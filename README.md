@@ -1661,6 +1661,18 @@ several application programmes; this repository holds the papers and
 certified evidence common to all of them. **If you arrived here from a
 specific application, jump straight to your programme below.**
 
+## Corrections and version scope
+
+[Corrections dated 2026-09-25](papers/corrections-2026-09-25/README.md) supersede
+identified statements in T50/T54, SPECTRAL 2 Corollary 16.2, information
+invariance, Morphic manuscripts and the thermodynamic Pluecker test.
+The [corrected information-invariance paper and certificates](papers/information-invariance-corrected/) cover Theorems N and O.
+The [corrected thermo source edition](papers/thermodynamic-response-corrections/)
+includes the complete source and exact provenance. Archived PDFs and the
+collected volume retain their original edition identity; read them with the
+correction record. A finite certificate PASS is distinct from a general proof,
+formal verification, empirical support and independent review.
+
 ## Programme index — find your lane
 
 | If you are evaluating... | Go to | Headline |
@@ -1692,7 +1704,8 @@ papers/
 Author: Monty Dabas  
 ORCID: 0009-0005-6948-209X
 
-Claim boundary:
+Claim boundary reported by the latest source (not a fresh independent
+revalidation of its full numerical certificate):
 
 ```text
 SOURCE FLOOR S_(.01,-) >= .008 I               PROVED
