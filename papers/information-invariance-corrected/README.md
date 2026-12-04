@@ -22,8 +22,8 @@
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
 ```bash
-python papers/information-invariance/certificates/l1_certificates.py
-python -m pytest papers/information-invariance/tests
+python papers/information-invariance-corrected/certificates/l1_certificates.py
+python -m pytest papers/information-invariance-corrected/tests
 ```
 
 ## Correction, 2026-09-25
