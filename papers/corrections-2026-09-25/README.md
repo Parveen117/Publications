@@ -4,6 +4,8 @@ Date: 2026-09-25. These corrections supersede the identified statements at the
 source revisions below. They repair proofs and evidence scope; they do not
 certify the complete theory, RH, the Yang--Mills mass gap, or quantum gravity.
 
+The [corrected information-invariance edition](../information-invariance-corrected/) contains the manuscript, PDF, ledger and tests. Run `python -m pytest papers/information-invariance-corrected/tests` from the repository root. The verification manifest records original publication paths. Historical proof packets use the earlier edition at its original path.
+
 | Source examined | Revision |
 |---|---|
 | Recognition-Kernel-Framework main | 86198d29cbf30390059079f38675c952e506ea9c |

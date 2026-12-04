@@ -1,0 +1,56 @@
+{
+  "certificate_sha256": "1c63419e58ce3a257238a78275de4eb1868efc4fd66a796ebb613f40835c03ca",
+  "chain": "delta I = 0  <=>  Omega = 0 (Theorem A)  <=  chi == 1 (Theorems N, O); the last arrow is one-directional.",
+  "claim_boundary": "Finite regression checks only; the general indicator-observable proof is in Theorem N. Finite phase space, positive exact rational weights, linear coarse-graining. The continuum Green-Kubo statement of the companion work is cited, not re-derived.",
+  "consequence": "Time-reversal-invariant weights imply information invariance on the declared chart. Coarse information invariance alone does not characterize those weights; the reverse requires ker(K) intersect admissible antisymmetric responses = {0}.",
+  "experimental_logic": {
+    "Omega_nonzero_across_cycles": "implies chi != 1 \u2014 informative",
+    "Omega_zero": "implies nothing about chi",
+    "single_cycle_loop_area_nonzero": "implies nothing about Omega (Theorem B)"
+  },
+  "protocol": "INFORMATION_INVARIANCE_MICRO_V2",
+  "theorem_N_microscopic_characterisation": {
+    "checks": {
+      "chi_one_implies_symmetric": true,
+      "control_asymmetric_weight_breaks_symmetry": true,
+      "identity_exact": true,
+      "symmetric_for_all_implies_chi_one": true
+    },
+    "reading": "Full microscopic correlation symmetry for every observable pair is equivalent to chi = 1. It implies coarse Omega = 0; the reverse requires a faithful observation.",
+    "status": "PASS_FINITE_CHECKS"
+  },
+  "theorem_O_curvature_is_sufficient_not_necessary": {
+    "checks": {
+      "chi_differs_from_one": true,
+      "coarse_grained_curvature_vanishes": true,
+      "microscopic_antisymmetric_part_nonzero": true,
+      "orbit_contributions_are_opposite": true,
+      "sufficiency_direction_holds": true
+    },
+    "example": {
+      "W": [
+        "3",
+        "1",
+        "1",
+        "3"
+      ],
+      "asym_orbit1": "2",
+      "asym_orbit2": "-2",
+      "chi": [
+        "1/3",
+        "3",
+        "3",
+        "1/3"
+      ],
+      "coarse_image": "0",
+      "theta": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    "reading": "Omega = 0 does not imply chi = 1: microscopic irreversibility can cancel under coarse-graining. A null curvature measurement is uninformative; only Omega != 0 carries the inference.",
+    "status": "PASS_FINITE_CHECKS"
+  }
+}

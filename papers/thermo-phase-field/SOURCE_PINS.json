@@ -30,11 +30,12 @@
       "commit": "bf3193b74285e8dc0d0adc13dcca844ba84125ef"
     },
     {
-      "path": "papers/curvature-information-duality/README.md",
+      "path": "papers/curvature-information-duality-corrected/README.md",
       "git_blob_sha1": "39423ba75b05fd812f26399c7e557f035106f035",
       "sha256": "2b1851eb8122976e9bd94b0daaea4bd8961441fb6eb2165a0bbdbd70832614b3",
       "repository": "Parveen117/Publications",
-      "commit": "bf3193b74285e8dc0d0adc13dcca844ba84125ef"
+      "commit": "bf3193b74285e8dc0d0adc13dcca844ba84125ef",
+      "path_at_source_commit": "papers/curvature-information-duality/README.md"
     },
     {
       "path": "papers/thermodynamic-response-corrections/source/sections/06a0_thermodynamic_recognition_square.tex",

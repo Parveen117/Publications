@@ -13,6 +13,7 @@ jobs:
     strategy:
       matrix:
         python-version: ["3.12"]
+        edition: [curvature-information-duality, curvature-information-duality-corrected]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,8 +23,8 @@ jobs:
         run: python -m pip install pytest
       - name: Regenerate CID-1 certificate and check pin
         run: |
-          python papers/curvature-information-duality/certificates/cid1_curvature_information_duality.py
-          python papers/curvature-information-duality/certificates/qth1_quantum_recognition_information.py
-          git diff --exit-code papers/curvature-information-duality/certificates
+          python papers/${{ matrix.edition }}/certificates/cid1_curvature_information_duality.py
+          python papers/${{ matrix.edition }}/certificates/qth1_quantum_recognition_information.py
+          git diff --exit-code papers/${{ matrix.edition }}/certificates
       - name: Tests
-        run: python -m pytest papers/curvature-information-duality/tests -v
+        run: python -m pytest papers/${{ matrix.edition }}/tests -v

@@ -4,10 +4,12 @@ on:
   push:
     paths:
       - 'papers/uncut-cut-measurement/**'
+      - 'papers/curvature-information-duality-corrected/**'
       - '.github/workflows/uncut-cut-measurement.yml'
   pull_request:
     paths:
       - 'papers/uncut-cut-measurement/**'
+      - 'papers/curvature-information-duality-corrected/**'
       - '.github/workflows/uncut-cut-measurement.yml'
 
 permissions:
