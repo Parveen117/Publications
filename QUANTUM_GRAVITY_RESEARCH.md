@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: smooth 3D metric Gaussian field family
+
+[QG-H15](papers/native-3d-smooth-metric-fibers/THEOREM.md) extends H12's flat discrete metric-indexed construction to every smooth unit-volume three-torus metric and every smooth orientation-preserving diffeomorphism. The heat trace makes the covariance \(h(1-\Delta_q)^{-3/2}\) a Gaussian distribution law on each \(H_q^{-\delta}\), \(\delta>0\). Metric and field pullback intertwine the Laplacian, so the probability laws and their \(L^2\) Hilbert fibers have exact composing arrows. A nonlinear continuous shear and a genuinely curved conformal seed distinguish variable coordinates from intrinsic curvature. The metric is still an external label; smooth-metric Wick source/detector, metric dynamics and 3+1 constraints remain open. [Source and review map](papers/native-3d-smooth-metric-fibers/SOURCE_MAP.md).
+
 ## 8 December 2026: one 3D parent for calibrated source and conjugate labels
 
 [QG-H14](papers/native-3d-metric-common-parent/THEOREM.md) adapts the credited coherent common-parent construction to H12/H13's flat 3D metric-indexed source. A single countable POVM reads noisy configuration \(u=s+\xi\) and generalized conjugate \(v\), with physical Stone spectral marginals plus declared Gaussian noise. The raw outcome Wick measure uses \(2hC_q\), and its conditional first moment is exactly H13's positive physical source at \(hC_q\). The full parent and source calibration transport across metric fibers under integral shears; finite coherent and signed-mode checks verify orientation.
