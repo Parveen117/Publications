@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: spectral Fisher form on flat-torus shapes
+
+[QG-H25](papers/native-flat-moduli-information/THEOREM.md) derives an exactly shear-covariant finite spectral Fisher form and a positive normalized limit pi/5 times the established affine-invariant matrix metric on unit-volume flat-torus moduli. It closes a selected statistical shape geometry, not a full-field finite Fisher metric, physical kinetic action, metric transition law or 3+1 gravitational constraints. [Review map](papers/native-flat-moduli-information/SOURCE_MAP.md).
+
 ## 8 December 2026: relational spatial Gaussian/source observables
 
 [QG-H24](papers/native-relational-rod-observables/THEOREM.md) shows that an invertible rod field gives a complete spatial orbit chart for H15's metric/scalar triples. Finite rod-frame Gaussian data and H16's positive source remain invariant under simultaneous spatial diffeomorphisms; a non-isometric flat torus retains a positive rod-frame rate, and H18's curved-sector source correlation remains positive. This closes a selected kinematic spatial-observable adapter, not dynamic rods, canonical gravitational constraints or physical 3+1 observables. [Review map](papers/native-relational-rod-observables/SOURCE_MAP.md).
