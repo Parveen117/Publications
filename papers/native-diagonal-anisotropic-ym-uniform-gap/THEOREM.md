@@ -8,7 +8,7 @@ Use H38's periodic cubic SU(2) lattice of side \(L\ge4\), original untruncated \
 
 \[
  C=\operatorname{diag}(a_1,a_2,a_3),\quad a_i>0,
- \qquad m=\min_i a_i,quad M=\max_i a_i,
+ \qquad m=\min_i a_i,\quad M=\max_i a_i,
  \qquad \rho=M/m.                                    \tag{H49.1}
 \]
 
@@ -17,7 +17,7 @@ H38.1–H38.3 reduce exactly to
 \[
  A_C=\sum_{e\parallel i}a_i L_e
    +\theta\sum_{p\perp k}a_k(1-W_p^2),
- \qquad K_C=A_C-E_0(C)I,quad\theta\ge0.          \tag{H49.2}
+ \qquad K_C=A_C-E_0(C)I,\quad\theta\ge0.          \tag{H49.2}
 \]
 
 Subtract the scalar \(\theta\sum_{p\perp k}a_k\) and divide by \(m\). The resulting vacuum-normalized operator is \(K_C/m=\widetilde A-\widetilde E_0\), where
@@ -84,6 +84,8 @@ This replaces the volume-dependent H38.14 input in H41's continuous-shape matter
 ## 4. Boundary and sources
 
 The theorem is for constant **diagonal** positive \(C\) in H38's chosen lattice model and small plaquette strength. The broader full-SPD H38 operator has correlated outgoing-link electric cross terms and rooted cross-orientation magnetic products, so the product-link/one-plaquette proof does not apply directly. Local metric variation, gravitational constraints, physical time, continuum spacing limit and real Yang–Mills mass gap remain open. In particular, no fixed positive \(\theta\) window here survives automatically along the physical YM76 weak-coupling trajectory \(\theta(a)\to\infty\).
+
+**Later extension.** [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md) treats full-SPD and vertex-dependent \(C(v)\) by three-link vertex heat blocks and four-block magnetic interactions, with a smaller sufficient small-coupling window. This does not alter H49's sharper diagonal constants or close the continuum/joint-gravity gates.
 
 - [H38](../native-full-tensor-ym-metric-link/THEOREM.md): exact diagonal electric and magnetic coefficients and earlier volume-dependent form comparison.
 - [YM82](../yang-mills-certified-benchmark/YM82_NONLINEAR_LATTICE_SPECTRAL_GAPS.md): weighted plaquette oscillation/block contraction, nonlinear norm refinement and full-source gap extraction.

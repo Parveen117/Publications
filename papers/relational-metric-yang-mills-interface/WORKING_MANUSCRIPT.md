@@ -2,7 +2,9 @@
 
 **Working research manuscript — 8 December 2026.** This text integrates the repository's QG-H24–H38 results. It is a selected mathematical model with an explicit finite-lattice matter/geometry response. It is not a claim to have derived general relativity, a continuum Yang–Mills mass gap, or a physical quantum-gravity device.
 
-**Later research note.** [H49](../native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) extends the finite-spacing matter gap uniformly in lattice volume to the spatially constant **diagonal** anisotropic subfamily in an explicit small-coupling window. The H24–H38 claim table and next-gate text below are preserved as the original synthesis; full non-diagonal/local metric gaps, the coupled geometry gap, gravitational constraints and continuum remain open.
+**Later research note.** [H49](../native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) extends the finite-spacing matter gap uniformly in lattice volume to the spatially constant **diagonal** anisotropic subfamily in an explicit small-coupling window. The H24–H38 claim table and next-gate text below are preserved as the original synthesis; its open-gate language records the state at that stage.
+
+**Further research note.** [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md) extends the fixed-spacing volume-uniform matter gap to uniformly elliptic, vertex-dependent **full SPD** tensors in a smaller small-coupling window. The full non-diagonal/local **matter-gap** item in the historical table is thereby resolved under H50's conditions; joint metric dynamics, constraints and continuum remain open.
 
 ## Abstract
 
