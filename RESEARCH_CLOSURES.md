@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: selected continuous spatial-shape quantum sector
+
+[QG-H40](papers/native-continuous-shape-ym-coupling/THEOREM.md) replaces a metric qubit by a continuous one-dimensional flat-shape coordinate with a chosen information-metric kinetic term. A noncommon SU(2) vacuum yields strictly positive joint ground energy and nonproduct positive ground at fixed lattice volume, with an exact zero-plaquette product control. The kinetic term is selected; local gravitational degrees, constraints, uniform coupled gap and continuum physics remain open. [Review map](papers/native-continuous-shape-ym-coupling/SOURCE_MAP.md).
+
 ## 8 December 2026: integrated bridge claim audit
 
 The [relational metric–Yang–Mills working manuscript](papers/relational-metric-yang-mills-interface/WORKING_MANUSCRIPT.md) collects H24–H38's assumptions, exact finite-lattice results, negative controls and open gates in one place. It adds no continuum mass-gap, gravitational constraint or physical device claim.

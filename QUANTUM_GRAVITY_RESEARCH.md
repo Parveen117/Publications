@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: continuous spatial shape coupled to Yang–Mills links
+
+[QG-H40](papers/native-continuous-shape-ym-coupling/THEOREM.md) selects a one-coordinate flat-torus shape kinetic operator using H25's positive renormalized information metric and couples it to H38's untruncated finite SU(2) link Hamiltonians. At sufficiently small nonzero pure-quadratic plaquette strength, the matter vacuum varies with shape; the joint compact elliptic Hamiltonian has a unique positive, entangled ground, strictly positive energy relative to the selected fiber zero and a positive first gap at each fixed finite lattice. A restricted Born–Huang term measures the vacuum's shape variation. Geometry inertia, Neumann interval and kinetic choice are added assumptions; this is not a local metric field, gravitational constraint or continuum YM mass-gap proof. [Source and review map](papers/native-continuous-shape-ym-coupling/SOURCE_MAP.md).
+
 ## 8 December 2026: relational metric and Yang–Mills working synthesis
 
 The [working manuscript](papers/relational-metric-yang-mills-interface/WORKING_MANUSCRIPT.md) integrates H24–H38 into a single claim ledger, exact finite-link model and next-gate sequence. It separates ideal metric information channels, selected lattice coefficients, isotropic gap input and fixed-volume anisotropic entanglement from the unresolved gravitational constraints and continuum. This is a research draft, not a claim of completed quantum gravity.
