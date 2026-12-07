@@ -32,6 +32,8 @@ For a desired upper multiplicative factor \(1+\varepsilon\), choose
 
 At zero shape separation H38's selected two-label Hamiltonian has exact gap \(\min(\operatorname{gap}K,2\Omega)\). For \(0<\varepsilon\le3\), (H48.2) places \(\Omega\le\delta/2\), so this gap is \(2\Omega\), tending to zero with the requested interval width. This is a **spectral preparation tradeoff within the chosen model**, not a proven experimental runtime law.
 
+The later [H49 weighted-link theorem](../native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) gives a uniform fiber-gap input \(\delta_T\) also along a constant diagonal anisotropic shape interval, within its stated small-coupling window. A rate scan around a non-isotropic reference still requires its own two-label perturbation calculation.
+
 ## 2. H48-T2: finite-window stress-relaxation interval
 
 Let \(0<\Omega_0<\cdots<\Omega_N\) be exact positive scan rates, \(R_i=R(\Omega_i)\), \(\Delta_i=\Omega_{i+1}-\Omega_i\), and let \(\overline V\ge V=\int d\mu\) be an independently certified variance upper bound. Put \(c_0=(1+2\Omega_0/\delta)^2\). H47's \(\chi=4\int_0^\infty R(\Omega)d\Omega\), monotonicity of \(R\), H48.1, and the exact high-rate tail identity give

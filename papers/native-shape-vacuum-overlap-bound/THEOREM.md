@@ -83,6 +83,8 @@ The last coefficient uses H40's ordered \(\|\dot h_0\|^2=9\theta^2L^3/512+O_\Lam
 
 At \(\theta=0\), every matter vacuum is Haar constant, \(\overline P_T\) is rank one, \(\lambda_T=0\), and the H40 joint energy is exactly zero. The bound respects this control. A nonzero overlap defect does not by itself determine a physical metric inertia, Hamiltonian constraint, 3+1 spacetime or continuum Yang–Mills behavior.
 
+**Later stronger fiber-gap input.** [H49](../native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) gives an L-independent lower bound \(\delta_T\) for this entire diagonal shape interval when \(\theta(e^{4T}+e^{2T})<1/2000\). Substituting \(\delta_T\) in (H41.3) improves the gap input but does not make the overlap defect, joint energy or joint gap uniform in L.
+
 ## 3. Review obligations and sources
 
 - [H40](../native-continuous-shape-ym-coupling/THEOREM.md) defines the selected shape kinetic and matter vacuum family.

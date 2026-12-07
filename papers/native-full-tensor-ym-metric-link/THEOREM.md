@@ -145,6 +145,8 @@ The normalized Haar constant is a trial state with zero electric energy and mean
 
 This estimate holds also in the gauge-invariant subspace by the same form order, using the full-space isotropic gap as a lower input and the gauge-invariant Haar trial. For the diagonal q_t path, epsilon=e^{2|t|}−1 gives a concrete small-|t| window at each fixed L. The term proportional to |P| reflects the crudeness of comparing **unshifted** extensive energies; its growth does not prove that the true anisotropic gap closes at fixed t. A volume-uniform off-isotropic bound requires a sharper local or ground-state comparison.
 
+**Later extension (H49).** The [weighted-link proof](../native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) supplies such a volume-uniform bound for constant **diagonal** C at small effective plaquette coupling, without using (H38.14). The general off-diagonal/full-SPD case remains open.
+
 There is one exact uniform off-isotropic control at **zero plaquette strength**. For theta=0, all C(v) share the constant Haar vacuum. The product-link free Casimir has first full-space gap 3/4, and (H38.4) yields
 
 \[
@@ -154,9 +156,13 @@ There is one exact uniform off-isotropic control at **zero plaquette strength**.
 
 uniformly in lattice volume, also as a lower bound after gauge-invariant restriction. Thus the metric cross-electric form itself is compatible with a uniform gap; extending that conclusion to nonzero local plaquette interaction remains the specific open step.
 
+The later H49 extension resolves that step for the constant diagonal subfamily only.
+
 ## 6. Scope and next gate
 
 This is a full-tensor, internally gauge-invariant finite-link *model choice*. The flux B uses sin of the SU(2) plaquette angle, not the unbounded Lie-algebra logarithm; near identity it has the desired small-curvature behavior, but the nonlinear potential is specifically 1-W² on the diagonal. H38 changes H36's pure-linear base to YM82's pure-quadratic base and derives its own metric-response coefficient. Gauge-covariant rooting removes an internal color-frame ambiguity; it does not produce a spatial diffeomorphism generator, canonical metric momentum, lapse, Hamiltonian constraint, Einstein equation or continuum YM mass gap. A uniform anisotropic gap and a justified matter–geometry backreaction remain open.
+
+The H38 statement above is historical: H49 later closes the constant diagonal small-coupling matter-gap subcase. A uniform full-SPD/non-diagonal interacting gap and physically derived backreaction remain open.
 
 - [YM82](../yang-mills-certified-benchmark/YM82_NONLINEAR_LATTICE_SPECTRAL_GAPS.md): exact untruncated-link pure-quadratic gap region and normalization.
 - [H37](../native-observed-metric-ym-coefficients/THEOREM.md): ideal metric-to-C inverse and classical Hodge duality.
