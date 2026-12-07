@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: weak-coupling raw harmonic response
+
+[QG-H3](papers/native-lmd-raw-shape-response/THEOREM.md) bounds the denominator in QG-H2's unresolved raw first-harmonic response. On the shared LMD detector outcome, the raw/posterior cross numerator is exactly \(I_1(h)\), and the raw coefficient differs from it by at most \(C_0h^{3/2}\) for \(0<h\le1/24\). The resulting raw shape/conjugate-label covariance is \(te(h/4+O(h^{3/2}))\); a sufficient positive-sign interval is explicit. This closes the leading weak-coupling order, not the exact coefficient or sign across \(0<h<1/2\).
+
+The posterior harmonic \(teh/8\) result remains distinct. This is written mathematics dependent on the credited circular measure law and Gaussian hypercontractivity, with no new experiment, gravity dynamics or independent certification. [Review map](papers/native-lmd-raw-shape-response/SOURCE_MAP.md).
+
 ## 7 December 2026: bounded LMD shape/conjugate-label response
 
 [QG-H2](papers/native-lmd-joint-response/THEOREM.md) proves a bounded joint detector characteristic \(\mathbb E_{U_t1}[g(u)e^{ikv_0}]=e^{-hk^2/4}\mathbb E[g(s+\xi)e^{ia_t(k)J_e(s)}]\) for the inherited nonuniform physical source pulse, in the vacuum and \(0<h<1/2\). The physical source posterior given \(u=s+\xi\) is a third Wick measure at parameter \(h/2\), distinct from the physical source \(h\) and raw detector \(2h\). For the bounded posterior harmonic \(g_\beta\), the same-outcome mixed covariance is exactly \(teh/8\); the configuration marginal alone does not respond. A ratio error bound retains all outcomes and separates source cutoff from detector cutoff.
