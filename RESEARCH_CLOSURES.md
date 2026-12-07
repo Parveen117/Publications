@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conformal metric affinity and full-field posterior
+
+[QG-H20](papers/native-conformal-metric-affinity/THEOREM.md) gives a convergent likelihood martingale and positive Hellinger affinity within H19's conformal Gaussian sector. Its two-metric ideal field posterior is strictly between zero and one there, while nonconformal singular laws have an ideal full-record separating set. The selected matched vacuum configuration noise preserves the affinity exactly. This closes a **probability-overlap and ideal-discrimination classification**, not a finite apparatus, quantum metric coupling or 3+1 dynamics. [Review map](papers/native-conformal-metric-affinity/SOURCE_MAP.md).
+
 ## 8 December 2026: conformal fixed-field equivalence boundary
 
 [QG-H19](papers/native-3d-conformal-gaussian-sectors/THEOREM.md) proves that the selected critical 3D Gaussian metric-fiber laws are equivalent under fixed scalar identification exactly for conformal metrics, and singular for nonconformal metrics. This sharpens the distinction between an identity-field comparison and H15's exact diffeomorphism transport. The positive Radon–Nikodym unitary exists only within a conformal class and does not select H18's metric transitions. This closes a **Gaussian-measure comparison classification**, not stress-energy, physical metric motion or 3+1 constraints. [Review map](papers/native-3d-conformal-gaussian-sectors/SOURCE_MAP.md).
