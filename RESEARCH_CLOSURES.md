@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: a bounded LMD density-shape reading, with detector noise retained
+
+[QG-H1 theorem](papers/native-lmd-harmonic-readout/THEOREM.md) proves, on the selected common parent and \(0<h<1/2\), that the first normalized harmonic of its positive measured density is a bounded same-outcome reading. Heat smoothing has exact multiplier \(e^{-\ell^2}\); its bounded effect limit needs no accepted-length threshold. The vacuum shape law is Beta\((1,1/h)\), while the physical source shape is Beta\((1,2/h)\). Their separate second-moment laws give a positive noise excess \(D_h(e)\) for any positive first-harmonic window. The proposed additive classical outcome kick after a nonuniform quantum pulse fails the vacuum variance by \(t^2D_h(e)\). This extends the inherited uniform refusal. Four-window reconstruction, finite-label convergence, coherent zero-noise recovery and a rigid-rotation comparison are written under their stated hypotheses.
+
+This closes the **bounded first-harmonic detector** construction inside the selected LMD adapter, not the full coframe limit, the unsmoothed or accepted-length domain, material-diffeomorphism covariance, a joint conjugate-field state law, a spacetime curvature operator or a physically calibrated gauge/gravity dynamics. The source theorem and measure-valued law are frozen external inputs; there is no fresh numerical/CI/certificate/hardware result or independent review. [Source map](papers/native-lmd-harmonic-readout/SOURCE_MAP.md).
+
 ## 31 October 2026: finite work-accounting calibration, no vacuum-extraction closure
 
 [Vacuum-work audit](papers/native-vacuum-work-audit/README.md): one fresh NRQC request, ten finite calibration cases, 50 checks and six negative controls pass. A supplied positive-gap Hamiltonian gives exact zero net gain for three complete ideal drive/recovery cycles. Basis covariance and absolute-offset independence of cycle work are verified; omitted drive energy and nonclosed cycles are detected. These are finite implementation checks under an added Hamiltonian. No physical load, vacuum-field model, gravity energy generator or zero-point energy extraction is demonstrated. The physical energy/coupling/reset/backreaction construction remains open, alongside the existing QG obligations. Prior certificates and the pending joint-law solver are preserved.

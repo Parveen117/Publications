@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: bounded joint harmonic reading on the LMD parent
+
+[QG-H1](papers/native-lmd-harmonic-readout/THEOREM.md) continues the existing LMD common-parent POVM. On its *same* outcome measure, four positive source windows recover total density mass and its complex first spatial harmonic. Their normalized ratio is bounded by one, has an exact heat-resolution law \(Z_\ell=e^{-\ell^2}Z\), and admits a bounded reading as \(\ell\to0\) without the accepted-length threshold. This is a density-shape observable in the selected material chart, not an unsmoothed coframe, curvature or a gravity Hamiltonian.
+
+For the vacuum in \(0<h<1/2\), the imported exact circular measure law gives \(|Z|^2\sim\mathrm{Beta}(1,1/h)\) for the noisy detector, versus \(\mathrm{Beta}(1,2/h)\) for the physical source. The detector's first-moment calibration is exact; its second moment exceeds the source's by the explicit strictly positive \(D_h(e)\). Consequently a nonuniform density pulse cannot be represented by the additive outcome kick \(v_0\mapsto v_0+t\widehat J_e\): that shortcut overstates its variance by \(t^2D_h(e)\). The selected coherent limit recovers the classical normalized harmonic. These are written analytic deductions from frozen inputs; no new execution or independent review is claimed. The all-material-flow, source/detector joint dynamics and physical 3+1 gates stay open. [Read the pinned cross-repo source map](papers/native-lmd-harmonic-readout/SOURCE_MAP.md).
+
 ## 31 October 2026: vacuum-work feasibility and an explicit energy-model boundary
 
 [Finite work audit](papers/native-vacuum-work-audit/README.md) checks the proposal to extract zero-point energy using observer dynamics. One fresh pinned NRQC request executes ten calibration cases; 50 checks and six negative controls pass. For the supplied Hamiltonian E_off I+Delta(I-Z)/2, driven pi/2, pi/4 and pi/8 rotations increase bare energy; their inverses return exactly to the ground state, with zero net ideal cycle gain. Passive co-transformation of state and energy observable preserves energy. Omitting drive input, changing only the state, counting an absolute offset as work, or failing to return the state produces the expected false-gain or open-cycle controls.
