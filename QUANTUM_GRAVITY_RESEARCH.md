@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: unshifted Yang–Mills vacuum shape response
+
+[QG-H45](papers/native-ym-vacuum-shape-force/THEOREM.md) retains H38's positive unshifted finite SU(2) link energy along H40's flat-torus shape coordinate. At fixed lattice volume and small plaquette coupling, the fiber vacuum energy has leading surface (3 theta L^3/4)(e^(2t)+e^(-2t)+1), positive isotropic curvature 6 theta L^3, and a selected joint ground shape distribution whose mean anisotropy decreases at first order. H40's fiber-wise vacuum subtraction removes this first-order shape potential. The response depends on the bare finite-link normalization, chosen inertia, interval and transport; it is not a renormalized stress tensor, cosmological constant or gravitational constraint. [Source and review map](papers/native-ym-vacuum-shape-force/SOURCE_MAP.md).
+
 ## 8 December 2026: gauge-invariant transport rigidity
 
 [QG-H44](papers/native-physical-algebra-transport-rigidity/THEOREM.md) strengthens H43 inside the finite-graph gauge-invariant SU(2) Hilbert space. A bounded shape connection preserving all bounded invariant configuration multipliers and one free-electric heat operator must be an overall scalar phase, since the heat operator's only fixed vector is constant. H40–H41's selected energy, overlap and shape/link entanglement therefore survive this explicit invariant-algebra transport class. A plaquette-trace multiplier supplies a common-vacuum negative control when the electric condition is dropped. The complete algebra/heat preservation is a premise, not yet derived from local gravitational constraints or finite Wilson-loop data. [Source and review map](papers/native-physical-algebra-transport-rigidity/SOURCE_MAP.md).
