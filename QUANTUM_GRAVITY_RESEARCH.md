@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: ideal balanced LMD probe realizes the selected detector
+
+[QG-H8](papers/native-lmd-probe-dilation/THEOREM.md) prepares a matched Gaussian probe copy of the logarithmic LMD representation and mixes system/probe modes by a balanced rotation. Commuting output quadratures pull back to \(S_j+A_j\) and \(D_j-B_j\). Their finite coherent marginals and countable cylinder limit are exactly the inherited selected common-parent POVM. A one-mode quadrature regression checks the coherent sign and normalization; this is a reduced-Hilbert ideal apparatus, not a laboratory implementation.
+
+The H7 phase pair now has distinct \(v_0\) output laws \(N(0,h/2)\) and \(N(b,h/2)\), so the density-only obstruction has an explicit ideal escape through a conjugate-sensitive coupling. Transporting probe preparation, rotation and output PVM also realizes H6's *chart-indexed family*. The balanced method is credited to MDD-1; its different smooth-covariance classical source lift and certificates are not imported. Local LMD source coupling, finite resource/energy accounting and autonomous 3+1 gravity remain open. [Source and review map](papers/native-lmd-probe-dilation/SOURCE_MAP.md).
+
 ## 7 December 2026: density-only apparatus cannot see the selected conjugate signal
 
 [QG-H7](papers/native-lmd-phase-blindness/THEOREM.md) applies the credited MDD decomposability argument to the logarithmic LMD source. Any independent-probe protocol whose system interactions remain configuration multipliers has the same complete record on \(\psi_0=1\) and \(\psi_b=e^{-ibs_0/h}\). The selected common parent instead reads \(v_0\sim N(0,h/2)\) versus \(N(b,h/2)\). The threshold \(v_0>b/2\) gives an exact probability separation \(\delta_h(b)=2\Phi(b/\sqrt{2h})-1\), so **every** density-only approximation makes error at least \(\delta_h(b)/2\) on one of these two preparations.
