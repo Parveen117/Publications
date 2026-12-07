@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: positive 3D Wick source across flat metric fibers
+
+[QG-H13](papers/native-3d-metric-wick-source/THEOREM.md) equips H12's selected flat three-torus Gaussian field with a positive heat-regularized Wick measure. A uniform three-dimensional kernel bound with coefficient \(1/(2\pi^2)\) makes the source smearings \(L^2\)-convergent for the chosen \(0<h<1/2\). Their first moment is the volume integral and their second moment is the explicit \(e^{hK_q}\) kernel. Under an integral shear, metric and field move together and the source measure/window intertwines exactly across Hilbert fibers. A finite heat-Wick regression checks Fourier and window orientation.
+
+The GMC method is credited to Kahane. This is a positive scalar source on externally labelled flat metrics; it supplies no stress-energy tensor, dynamical metric, 3+1 constraints or physical apparatus. [Source and review map](papers/native-3d-metric-wick-source/SOURCE_MAP.md).
+
 ## 8 December 2026: a 3D shear-covariant Gaussian metric–field family
 
 [QG-H12](papers/native-3d-metric-gaussian-fibers/THEOREM.md) takes LMD-T7's explicit three-torus shear obstruction seriously. A flat metric \(q\) labels a Gaussian distribution law with covariance \((1-\Delta_q)^{-3/2}\). For any integral volume-preserving shear \(B\), pulling back both the scalar field and metric gives the exact equality \((P_B)_*\mu_{q,h}=\mu_{B^TqB,h}\) and a unitary **between** their \(L^2\) Hilbert fibers. The same old shear still makes \(\mu_{I,h}\) and \(\mu_{A^TA,h}\) singular if compared in one fixed Fourier coordinate fiber; there is no hidden quasi-invariance assumption. Finite lattice checks verify the dual Fourier and composition orientations.
