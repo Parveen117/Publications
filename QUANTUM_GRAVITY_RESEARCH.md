@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: Gaussian metric affinity and ideal posterior
+
+[QG-H20](papers/native-conformal-metric-affinity/THEOREM.md) quantifies H19's fixed-field classification. A Hilbert–Schmidt relative covariance yields an explicit finite-cylinder likelihood martingale and strictly positive Hellinger product for conformal metric sectors. In H18's two-sector prior, even a complete ideal scalar-field record leaves a strictly interior posterior for equivalent conformal laws; nonconformal singular laws can be separated only by an infinite complete record, while finite nondegenerate Gaussian probes remain overlapping. H17's selected vacuum noisy configuration retains exactly the same affinity because both covariance laws double together. This is a statistical kinematic consequence, not metric dynamics or physical detector resources. [Source and review map](papers/native-conformal-metric-affinity/SOURCE_MAP.md).
+
 ## 8 December 2026: conformal equivalence versus anisotropic singularity
 
 [QG-H19](papers/native-3d-conformal-gaussian-sectors/THEOREM.md) classifies fixed-scalar-coordinate comparisons for H15's critical 3D Gaussian covariance. On one common distribution space, smooth metrics have equivalent laws exactly when they are pointwise conformal; a nonconformal change is singular. The half-density covariance symbol \(m_q^{-1}(q^{ij}\xi_i\xi_j)^{-3/2}\) is conformally invariant with vanishing Weyl subprincipal, making the relative difference Hilbert–Schmidt. A nonlinear shear remains singular in fixed coordinates while its metric/field pullback stays exact. Within a conformal class, a positive Radon–Nikodym unitary compares the same field, but does not transport the metric-dependent source or select dynamics. This is a credited elliptic-calculus/Feldman–Hájek application, not a physical gravity law. [Source and review map](papers/native-3d-conformal-gaussian-sectors/SOURCE_MAP.md).
