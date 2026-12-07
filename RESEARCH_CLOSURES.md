@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: selected anisotropic Yang–Mills metric response
+
+[QG-H36](papers/native-ym-anisotropic-metric-response/THEOREM.md) supplies a fixed-volume SU(2) matter response when a selected flat metric changes both electric and magnetic lattice coefficients. Its vacuum tangent is nonzero for sufficiently small pure plaquette coupling, giving perturbative entanglement with a two-level geometry register and a persisting finite-volume gap. A volume-uniform anisotropic gap, derived stress-energy, gravitational constraints and the continuum remain open. [Review map](papers/native-ym-anisotropic-metric-response/SOURCE_MAP.md).
+
 ## 8 December 2026: metric-dependent scale control
 
 [QG-H35](papers/native-ym-metric-scale-control/THEOREM.md) gives an exact fixed-spacing control: two metric labels can change the YM energy scale and retain a positive gap while leaving the unique ground state unentangled. Its unbounded scale contrast differs from H32's bounded plaquette coupling. This clarifies the coupling assumption behind H34 without deriving stress-energy, local gravity or a continuum YM mass gap. [Review map](papers/native-ym-metric-scale-control/SOURCE_MAP.md).

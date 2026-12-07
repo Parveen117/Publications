@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: anisotropic metric response in Yang–Mills link space
+
+[QG-H36](papers/native-ym-anisotropic-metric-response/THEOREM.md) selects flat anisotropic metric-density factors for both electric and plaquette terms on YM82's untruncated SU(2) link Hilbert space. A pure-linear small-coupling subfamily has a nonzero vacuum anisotropy tangent 3 theta times a difference of plaquette-orientation sums, so a two-label geometry register obtains a small-anisotropy entangled ground state. The base isotropic YM gap is volume-uniform, but persistence of the anisotropic coupled gap is proved only at fixed finite volume. Metric kinetic dynamics, constraints and continuum limits remain open. [Source and review map](papers/native-ym-anisotropic-metric-response/SOURCE_MAP.md).
+
 ## 8 December 2026: metric energy-scale negative control
 
 [QG-H35](papers/native-ym-metric-scale-control/THEOREM.md) exactly diagonalizes a second selected YM/metric-qubit bridge in which two geometry labels rescale the same positive YM82 Hamiltonian by different factors. The gapped ground remains h tensor |+>, with zero entanglement; its exact sector gap is an elementary two-level spectral function. The scale contrast is unbounded on the full link Hilbert space and cannot equal H32's bounded plaquette interaction. This identifies which coupling choice generates H34's stationary entanglement. No physical metric variation or continuum YM/GR result is claimed. [Source and review map](papers/native-ym-metric-scale-control/SOURCE_MAP.md).
