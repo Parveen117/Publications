@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: invariant-algebra transport condition
+
+[QG-H44](papers/native-physical-algebra-transport-rigidity/THEOREM.md) proves scalar-phase rigidity on the finite gauge-invariant link sector using all bounded invariant configuration multipliers and one gauge-invariant free-electric heat operator. It removes the need for H43's gauge-variant full-link algebra within this conditional preservation contract. A nonconstant gauge-invariant plaquette connection fails the electric half and lifts a common Haar vacuum; physical constraint-derived transport and continuum remain open. [Review map](papers/native-physical-algebra-transport-rigidity/SOURCE_MAP.md).
+
 ## 8 December 2026: conditional full-link transport rigidity
 
 [QG-H43](papers/native-holonomy-electric-transport-rigidity/THEOREM.md) classifies bounded connections that preserve the entire fixed finite-link holonomy/electric translation representation: only a removable scalar phase remains. H40–H41's selected ground conclusions are stable within that class; holonomy-only preservation is insufficient, as a common-vacuum negative control shows. The condition is stronger than preservation of gauge-invariant physical observables and is not derived from gravity constraints. [Review map](papers/native-holonomy-electric-transport-rigidity/SOURCE_MAP.md).
