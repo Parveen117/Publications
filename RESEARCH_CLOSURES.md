@@ -1,5 +1,21 @@
 # Research closure ledger
 
+## 8 December 2026: bounded gauge-invariant matter/metric gap window
+
+[QG-H32](papers/native-ym-metric-bounded-bridge/THEOREM.md) combines YM82's selected finite-spacing SU(2) gap with a bounded gauge-invariant plaquette average coupled to an independently selected two-level metric register. A standard min–max estimate gives an explicit volume-uniform gap window, conditional on positive metric transition rate and sufficiently small coupling. This closes a selected lattice bridge, not a derived gravitational action, coupled continuum theory or 3+1 constraints. [Review map](papers/native-ym-metric-bounded-bridge/SOURCE_MAP.md).
+
+## 8 December 2026: Yang–Mills gap transfer countermodel
+
+[QG-H31](papers/native-ym-gravity-gap-transfer/THEOREM.md) combines YM82's selected finite-spacing volume-uniform SU(2) gap with an independently selected two-level metric transition. The exact total gap is min(gap_YM,2 Omega), so arbitrarily small Omega defeats a positive coupled unique-vacuum gap without changing the matter-sector gap. This closes a non-transfer control, not continuum Yang–Mills existence, metric dynamics or 3+1 coupled gravity constraints. [Review map](papers/native-ym-gravity-gap-transfer/SOURCE_MAP.md).
+
+## 8 December 2026: conformal cross-vacuum source response
+
+[QG-H30](papers/native-conformal-source-comparison/THEOREM.md) derives a finite cross-vacuum Wick-source expectation and L^2 comparison from H19's continuous conformal covariance-kernel difference. The positive RN unitary transports the same source functional but does not identify two metric-dependent Wick sources. This closes a selected cross-law source calculation, not a source-preserving transition Hamiltonian, stress-energy equation or 3+1 constraints. [Review map](papers/native-conformal-source-comparison/SOURCE_MAP.md).
+
+## 8 December 2026: selected conformal metric-sector interference
+
+[QG-H29](papers/native-conformal-metric-coherence/THEOREM.md) builds a bounded Pauli-like sector algebra from H19's positive same-field comparison and computes a coherent vacuum phase visibility equal to H20's Hellinger affinity. It closes a selected conformal-sector kinematic coherence calculation, not physical interferometer availability, a canonical nonconformal comparison, metric transition dynamics or 3+1 constraints. [Review map](papers/native-conformal-metric-coherence/SOURCE_MAP.md).
+
 ## 8 December 2026: sampling control for selected metric channels
 
 [QG-H28](papers/native-metric-inverse-sampling/THEOREM.md) bounds the centered positive-source localization bias and second moment, plus Gaussian field-probe sample variance, under independent exact preparations. It establishes staged statistical consistency for H27's algebraic inverse. This closes selected repeated-sampling controls, not high-frequency hardware costs, detector noise, quantum rods, metric backreaction or 3+1 dynamics. [Review map](papers/native-metric-inverse-sampling/SOURCE_MAP.md).

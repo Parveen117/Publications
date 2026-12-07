@@ -1,5 +1,21 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: selected gapped Yang–Mills/metric bridge
+
+[QG-H32](papers/native-ym-metric-bounded-bridge/THEOREM.md) adds a bounded internally gauge-invariant all-plaquette average coupled to H31's selected two-level metric register. The combined untruncated-link finite-spacing Hamiltonian retains a volume-uniform gap at least min(delta_YM,2 Omega)-2|epsilon| whenever this is positive; the explicit window Omega=(7/2675)/2 and |epsilon|<=(7/2675)/8 gives gap at least 21/10700. Omega and epsilon remain added controls. No continuum Yang–Mills mass gap, spatial constraint algebra or Einstein–Yang–Mills dynamics is inferred. [Source and review map](papers/native-ym-metric-bounded-bridge/SOURCE_MAP.md).
+
+## 8 December 2026: Yang–Mills lattice gap and metric-sector non-transfer
+
+[QG-H31](papers/native-ym-gravity-gap-transfer/THEOREM.md) reads YM82's certified selected finite-spacing SU(2) gap alongside H18/H24's metric-sector register. An exact tensor countermodel has unique-vacuum gap min(gap_YM,2 Omega) for independently chosen positive metric transition rate Omega. Hence a volume-uniform YM lattice gap does not select a coupled quantum-gravity gap if Omega can approach zero under refinement. It does not claim a Yang–Mills continuum mass gap or a derived Einstein–Yang–Mills Hamiltonian. [Source and review map](papers/native-ym-gravity-gap-transfer/SOURCE_MAP.md).
+
+## 8 December 2026: cross-vacuum source under conformal field comparison
+
+[QG-H30](papers/native-conformal-source-comparison/THEOREM.md) uses H19's order-minus-five continuous covariance difference to compute H16's q_1-Wick source mean when its field is drawn from the equivalent q_0 Gaussian law. The exact result is an integral of w times exp[h D_01(x,x)/2] against q_1 volume; mixed-moment bounds also give L^2 cross-law convergence. H29's positive RN unitary transports multiplication by this same q_1 functional, not automatically H16's q_0 source. This quantifies why canonical same-field coherence does not itself determine metric-source dynamics. [Source and review map](papers/native-conformal-source-comparison/SOURCE_MAP.md).
+
+## 8 December 2026: conformal metric-sector coherence algebra
+
+[QG-H29](papers/native-conformal-metric-coherence/THEOREM.md) equips H18's flat/curved conformal two-sector Hilbert system with bounded Pauli-like off-diagonal operators built from H19's positive same-field Radon–Nikodym unitary. A coherent vacuum superposition has x/y phase contrast exactly equal to H20's positive Gaussian Hellinger affinity; H21 makes it strictly below one for a small nonzero curved deformation. The algebra transports under H15/H24 spatial pullback. For nonconformal singular laws no such selected positive comparison exists, although arbitrary abstract inter-fiber unitaries remain. This is a chosen kinematic coherence witness, not a physical gravity interferometer or derived metric dynamics. [Source and review map](papers/native-conformal-metric-coherence/SOURCE_MAP.md).
+
 ## 8 December 2026: repeated-preparation bounds for the metric inverse
 
 [QG-H28](papers/native-metric-inverse-sampling/THEOREM.md) gives H27's localized source-volume channel a finite-preparation statistical control. A centered window has O(epsilon^2) mean bias and variance bounded by O(epsilon^(-h/(2 pi^2))) from H16's logarithmic kernel; n independent source samples obey an explicit Chebyshev bound. Real Gaussian angular quadratures have exact relative sample-variance error 2/(n r^2), allowing a staged consistent plug-in inverse when frequency, localization and sample count are increased in order. No uniform frequency cost, additive device noise or physical readout budget is derived. [Source and review map](papers/native-metric-inverse-sampling/SOURCE_MAP.md).
