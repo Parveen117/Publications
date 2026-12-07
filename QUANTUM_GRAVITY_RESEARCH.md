@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: two geometry sectors and an exact source correlation
+
+[QG-H18](papers/native-two-geometry-source-sectors/THEOREM.md) puts a flat and an intrinsically curved metric from H15 into an explicit two-sector joint metric–field kinematic state. A nonnegative H16 source window distinguishes them in mean, yielding a strictly positive \(p(1-p)d_\kappa\) correlation with the curved-sector label; H17's noisy source preserves that first moment. A bounded family of cross-sector Hamiltonians shares all this kinematics yet has freely chosen metric transition rate \(\Omega\), proving that passive covariance and source calibration do not select dynamics. The inter-sector unitary and \(\Omega\) are added controls, not derived gravitational coupling or 3+1 constraints. [Source and review map](papers/native-two-geometry-source-sectors/SOURCE_MAP.md).
+
 ## 8 December 2026: smooth-metric source and conjugate parent
 
 [QG-H17](papers/native-3d-smooth-metric-parent/THEOREM.md) extends H14's credited countable coherent parent across H15/H16's smooth and curved 3D metric fibers. In a Laplace spectral frame, noisy configuration and generalized conjugate labels form one POVM; the raw \(2hC_q\) Wick measure with position-dependent subtraction has the physical \(hC_q\) positive source as exact first-moment form. Smooth metric/field pullback transports the entire parent, and orthogonal rotations within degenerate eigenspaces only relabel its coordinates. Finite frame and Wick checks cover selected identities. This mathematical detector is not a quantum metric, local apparatus, stress-energy or 3+1 dynamics. [Source and review map](papers/native-3d-smooth-metric-parent/SOURCE_MAP.md).
