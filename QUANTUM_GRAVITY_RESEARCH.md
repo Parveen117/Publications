@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: finite-rate geometry entanglement certificates
+
+[QG-H48](papers/native-finite-entanglement-rate-bounds/THEOREM.md) uses H47's positive resolvent scan and H38/YM82's isotropic fixed-spacing gap to bracket the matter-vacuum quantum metric from one positive geometry-qubit rate by a volume-uniform relative factor. A finite rate window and independent stress-variance upper bound bracket the relaxation response, with exact low/middle/high tail controls. The small-rate choice improves metric precision but closes the selected metric-qubit ground gap. The absolute metric value, variance bound, device error model and continuum remain open. [Source and review map](papers/native-finite-entanglement-rate-bounds/SOURCE_MAP.md).
+
 ## 8 December 2026: geometry entanglement scans the Yang–Mills stress spectrum
 
 [QG-H47](papers/native-ym-geometry-entanglement-spectroscopy/THEOREM.md) turns H38's small-shape ground linear entropy at variable two-label geometry transition rate into a positive squared-resolvent curve of H46's finite SU(2) shape-stress spectral measure. Its zero-rate limit, rate integral and high-rate limit recover the vacuum metric, relaxation and variance; the curve is completely monotone and scalar-counterterm invariant. An ideal continuum rate scan identifies the spectral measure, while any finite rate list leaves distinct positive spectra possible. The metric-qubit rate, ground preparation and entropy readout remain selected/unrealized. [Source and review map](papers/native-ym-geometry-entanglement-spectroscopy/SOURCE_MAP.md).
