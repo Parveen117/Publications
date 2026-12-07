@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: finite local quantum metric field with SU(2) matter
+
+[QG-H51](papers/native-local-spd-quantum-metric-field/THEOREM.md) promotes H40's one global shape coordinate to six continuous metric coordinates at each vertex. A selected bare local kinetic plus H38 full-SPD link form and its fiber-normalized variant each have a unique entangled ground and positive gap at fixed finite volume for sufficiently small nonzero coupling. H50 makes every matter-fiber gap uniform in volume in an explicit window; H41 extends to the metric-coordinate cube with a dimension-independent geometry Poincaré constant, but its overlap defect and joint gap remain unbounded under volume growth. First-order bare vacuum energy equals three theta quarters times the sum of local coefficient traces. [Review map](papers/native-local-spd-quantum-metric-field/SOURCE_MAP.md).
+
 ## 8 December 2026: full-SPD local finite-link matter gap
 
 [QG-H50](papers/native-full-spd-local-ym-uniform-gap/THEOREM.md) extends the small-coupling fixed-spacing volume-uniform SU(2) matter gap from H49's constant diagonal metrics to H38's vertex-dependent full SPD coefficient tensors under uniform ellipticity. Three-link vertex heat has an explicit volume-independent coarse minorization, and rooted magnetic terms form bounded four-block hyperedges with local half-oscillation at most 6 theta M/m. The sufficient window theta M/m<1/26400 is conservative. Joint geometry dynamics, local 3+1 constraints and continuum remain open. [Review map](papers/native-full-spd-local-ym-uniform-gap/SOURCE_MAP.md).
