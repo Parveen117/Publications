@@ -119,6 +119,8 @@ At \(X_v=0\), a diagonal coordinate has first derivative \(3\theta/4+O_{N,r}(\th
 
 No local metric momentum or Hamiltonian/momentum constraint algebra, diffeomorphism quotient, spacetime time, physical matter stress law, continuum limit, or uniform joint spectral gap follows. The flat coordinate kinetic, compact walls, fiber subtraction and metric-to-link map are declared model choices. H50's fixed-spacing small-coupling criterion does not reach the physical YM weak-coupling continuum trajectory.
 
+**Later control.** [H52](../native-joint-gap-overlap-control/THEOREM.md) gives an exact two-label positive model in which a uniform matter-fiber gap, fixed geometry-switch gap, entangled positive ground and nonvanishing average-vacuum projection defect coexist with an exponentially closing **joint** gap. Its rank-one projector fibers are nonlocal, so this is a logical nonimplication rather than an H51 gap-closing result.
+
 - [H38](../native-full-tensor-ym-metric-link/THEOREM.md): local full-SPD gauge-invariant link forms and noncommon-vacuum tangent.
 - [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md): uniform fixed-spacing full-SPD matter gap under ellipticity.
 - [H37](../native-observed-metric-ym-coefficients/THEOREM.md): the classical metric-to-\(C\) map.

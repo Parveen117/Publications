@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: exact joint-gap vacuum-overlap control
+
+[QG-H52](papers/native-joint-gap-overlap-control/THEOREM.md) diagonalizes a positive two-label geometry/matter model with uniformly gapped matter fibers and a fixed geometry switch. Positive product SU(2) Haar vacua have overlap q^N, while the average-projection defect tends to 1/2 and the entangled joint ground energy stays positive; nevertheless its exact joint gap decays as q^N. This nonlocal-projector control shows why H50's fiber gap and H51's geometry Poincaré/energy bounds do not alone certify a volume-uniform coupled gap. It does not establish gap closing for the local H51 operator. [Source and review map](papers/native-joint-gap-overlap-control/SOURCE_MAP.md).
+
 ## 8 December 2026: local SPD quantum geometry coupled to SU(2) links
 
 [QG-H51](papers/native-local-spd-quantum-metric-field/THEOREM.md) gives six continuous symmetric-matrix coordinates at each finite lattice vertex, a full-SPD metric-to-H38 coefficient map, and a selected local geometry kinetic coupled to untruncated SU(2) links. Both bare and fiber-normalized joint forms have unique entangled positive grounds and positive fixed-volume excitation gaps in a small nonzero plaquette window. H50 supplies one volume-uniform matter-fiber gap for every metric profile; a multi-coordinate H41 bound quantifies the normalized joint energy through the vacuum-overlap defect, which is not yet volume controlled. The bare local model retains a first-order metric-dependent matter vacuum energy; fiber subtraction changes the geometry potential. Physical constraints and continuum remain open. [Source and review map](papers/native-local-spd-quantum-metric-field/SOURCE_MAP.md).
