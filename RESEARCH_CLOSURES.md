@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: positive flat 3D Wick source and shear intertwining
+
+[QG-H13](papers/native-3d-metric-wick-source/THEOREM.md) constructs a finite positive Wick measure by heat regularization in H12's flat metric-indexed field family. The \(L^2\) source window limit, mean, second moment and exact metric/field shear transport are proved with an explicit kernel bound; the positive multiplication source operators intertwine across fibers. This closes a **selected flat 3D scalar source**, not a stress-energy tensor, dynamical metric, gravitational constraints, local apparatus or autonomous 3+1 dynamics. [Review map](papers/native-3d-metric-wick-source/SOURCE_MAP.md).
+
 ## 8 December 2026: flat 3D metric-indexed Gaussian covariance
 
 [QG-H12](papers/native-3d-metric-gaussian-fibers/THEOREM.md) constructs exact covariance across flat three-torus metric/field fibers under every \(SL(3,\mathbb Z)\) shear. Its unitary arrows compose, while the original fixed-metric scalar shear remains singular with the explicit \(1/27\) ray witness. This closes a **flat metric-indexed Gaussian family**, not same-fiber quasi-invariance, a quantum tensor metric, 3D density/source, gravitational constraints or 3+1 dynamics. [Review map](papers/native-3d-metric-gaussian-fibers/SOURCE_MAP.md).
