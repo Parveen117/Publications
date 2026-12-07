@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: Fourier resolution and transported metric frame
+
+[QG-H23](papers/native-metric-resolution-rate/THEOREM.md) derives a positive cubic Fourier Hellinger rate and a cubic Fisher divergence for fixed-coordinate flat anisotropic metric comparisons. It also proves affinity one for matched finite data when a shear-related metric and Fourier frame move together. This closes a selected finite-resolution comparison, not invariant physical geometry discrimination, detector resource costs, metric dynamics or 3+1 constraints. [Review map](papers/native-metric-resolution-rate/SOURCE_MAP.md).
+
 ## 8 December 2026: reciprocal configuration/conjugate metric information
 
 [QG-H22](papers/native-dual-detector-metric-affinity/THEOREM.md) shows that H17's selected vacuum reference has independent scalar configuration and dual conjugate outcome covariances \(2hB_q\) and \((h/2)B_q^{-1}\). For conformal metrics, their equal affinities give a squared joint affinity and doubled **classical outcome** Fisher form. This closes a **selected dual-detector statistical comparison**, not a fixed-device quantum Fisher bound, metric dynamics or 3+1 constraints. [Review map](papers/native-dual-detector-metric-affinity/SOURCE_MAP.md).
