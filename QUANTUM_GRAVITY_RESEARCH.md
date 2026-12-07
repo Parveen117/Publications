@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: a 3D shear-covariant Gaussian metric–field family
+
+[QG-H12](papers/native-3d-metric-gaussian-fibers/THEOREM.md) takes LMD-T7's explicit three-torus shear obstruction seriously. A flat metric \(q\) labels a Gaussian distribution law with covariance \((1-\Delta_q)^{-3/2}\). For any integral volume-preserving shear \(B\), pulling back both the scalar field and metric gives the exact equality \((P_B)_*\mu_{q,h}=\mu_{B^TqB,h}\) and a unitary **between** their \(L^2\) Hilbert fibers. The same old shear still makes \(\mu_{I,h}\) and \(\mu_{A^TA,h}\) singular if compared in one fixed Fourier coordinate fiber; there is no hidden quasi-invariance assumption. Finite lattice checks verify the dual Fourier and composition orientations.
+
+This is a flat-metric 3D covariance construction, not a dynamical metric, source Wick density, 3+1 constraint representation or local gravitational apparatus. The next gate is a joint metric–field state/measure and its source/constraint law. [Source and review map](papers/native-3d-metric-gaussian-fibers/SOURCE_MAP.md).
+
 ## 7 December 2026: before/after source conditioning on the finite detector
 
 [QG-H11](papers/native-lmd-conditional-source/THEOREM.md) separates two source laws that share H8's finite vacuum outcome \(u_N=s_N+a_N\). The *preinteraction* LMD source conditioned on \(u_N\) has Wick low field \(u_N/2\) and subtraction \(hK_N/4\). The *postinteraction* source from H10, jointly readable with the full finite \((u_N,v_N)\) output, has low field \(u_N/\sqrt2\) and subtraction \(hK_N/2\). Their ratio is explicit, and each separately retains the correct vacuum mean. A finite Gaussian quadrature check validates the two conditionings.

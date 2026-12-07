@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: flat 3D metric-indexed Gaussian covariance
+
+[QG-H12](papers/native-3d-metric-gaussian-fibers/THEOREM.md) constructs exact covariance across flat three-torus metric/field fibers under every \(SL(3,\mathbb Z)\) shear. Its unitary arrows compose, while the original fixed-metric scalar shear remains singular with the explicit \(1/27\) ray witness. This closes a **flat metric-indexed Gaussian family**, not same-fiber quasi-invariance, a quantum tensor metric, 3D density/source, gravitational constraints or 3+1 dynamics. [Review map](papers/native-3d-metric-gaussian-fibers/SOURCE_MAP.md).
+
 ## 7 December 2026: vacuum finite-record source before and after probe coupling
 
 [QG-H11](papers/native-lmd-conditional-source/THEOREM.md) gives distinct exact conditional Wick laws for the earlier source given \(u_N\) and the later source jointly readable with \((u_N,v_N)\). Their low fields are \(u_N/2\) and \(u_N/\sqrt2\), with corresponding subtractions \(hK_N/4\) and \(hK_N/2\). The high source tail averages out under the declared vacuum, and each law is separately mean calibrated. This closes a **selected vacuum finite-mode joint-reading comparison**, not a pre-source/full-conjugate joint law, a unique postmeasurement state, local apparatus or 3+1 gravity. [Review map](papers/native-lmd-conditional-source/SOURCE_MAP.md).
