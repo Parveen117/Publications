@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: metric-indexed 3D source/conjugate parent
+
+[QG-H14](papers/native-3d-metric-common-parent/THEOREM.md) constructs a countable coherent POVM on each flat 3D Gaussian fiber. Its configuration marginal is physical field plus matched Gaussian noise, its generalized conjugate marginal is the Stone spectral law plus explicit detector variance, and the raw Wick density has H13's positive source as its first-moment operator. Signed Fourier mode transport gives an exact chart-indexed POVM family. This closes a **selected 3D mathematical joint detector and source calibration**, not a local apparatus, quantum metric, stress-energy tensor or 3+1 gravitational constraints. [Review map](papers/native-3d-metric-common-parent/SOURCE_MAP.md).
+
 ## 8 December 2026: positive flat 3D Wick source and shear intertwining
 
 [QG-H13](papers/native-3d-metric-wick-source/THEOREM.md) constructs a finite positive Wick measure by heat regularization in H12's flat metric-indexed field family. The \(L^2\) source window limit, mean, second moment and exact metric/field shear transport are proved with an explicit kernel bound; the positive multiplication source operators intertwine across fibers. This closes a **selected flat 3D scalar source**, not a stress-energy tensor, dynamical metric, gravitational constraints, local apparatus or autonomous 3+1 dynamics. [Review map](papers/native-3d-metric-wick-source/SOURCE_MAP.md).

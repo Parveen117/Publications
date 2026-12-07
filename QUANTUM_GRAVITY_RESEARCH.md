@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: one 3D parent for calibrated source and conjugate labels
+
+[QG-H14](papers/native-3d-metric-common-parent/THEOREM.md) adapts the credited coherent common-parent construction to H12/H13's flat 3D metric-indexed source. A single countable POVM reads noisy configuration \(u=s+\xi\) and generalized conjugate \(v\), with physical Stone spectral marginals plus declared Gaussian noise. The raw outcome Wick measure uses \(2hC_q\), and its conditional first moment is exactly H13's positive physical source at \(hC_q\). The full parent and source calibration transport across metric fibers under integral shears; finite coherent and signed-mode checks verify orientation.
+
+This is a selected mathematical detector family. Local physical coupling, dynamical tensor metric, stress-energy and 3+1 constraints remain open. [Source and review map](papers/native-3d-metric-common-parent/SOURCE_MAP.md).
+
 ## 8 December 2026: positive 3D Wick source across flat metric fibers
 
 [QG-H13](papers/native-3d-metric-wick-source/THEOREM.md) equips H12's selected flat three-torus Gaussian field with a positive heat-regularized Wick measure. A uniform three-dimensional kernel bound with coefficient \(1/(2\pi^2)\) makes the source smearings \(L^2\)-convergent for the chosen \(0<h<1/2\). Their first moment is the volume integral and their second moment is the explicit \(e^{hK_q}\) kernel. Under an integral shear, metric and field move together and the source measure/window intertwines exactly across Hilbert fibers. A finite heat-Wick regression checks Fourier and window orientation.
