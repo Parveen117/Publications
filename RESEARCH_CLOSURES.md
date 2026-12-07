@@ -1,5 +1,17 @@
 # Research closure ledger
 
+## 8 December 2026: sampling control for selected metric channels
+
+[QG-H28](papers/native-metric-inverse-sampling/THEOREM.md) bounds the centered positive-source localization bias and second moment, plus Gaussian field-probe sample variance, under independent exact preparations. It establishes staged statistical consistency for H27's algebraic inverse. This closes selected repeated-sampling controls, not high-frequency hardware costs, detector noise, quantum rods, metric backreaction or 3+1 dynamics. [Review map](papers/native-metric-inverse-sampling/SOURCE_MAP.md).
+
+## 8 December 2026: complementary local metric channels
+
+[QG-H27](papers/native-two-channel-metric-reconstruction/THEOREM.md) gives an algebraic inverse for the full local metric using H26's shape-sensitive angular variance limits and H16's scale-sensitive source mean, in H24's selected rod frame. H18's curved conformal metric provides the negative control for angular-only detection. This closes a selected two-channel ideal metric inverse, not a single-shot or finite-resource gravity imager, stress-energy dynamics or physical 3+1 constraints. [Review map](papers/native-two-channel-metric-reconstruction/SOURCE_MAP.md).
+
+## 8 December 2026: local angular shape reconstruction
+
+[QG-H26](papers/native-local-shape-tomography/THEOREM.md) converts the selected critical Gaussian covariance symbol into an iterated high-frequency/localization variance limit. Six angular readings algebraically determine conformal metric shape and calibrated field scale; five differential scores recover the trace-free metric tangent. This closes a leading-symbol inverse map, not local-length recovery, finite detector costs, quantum rods, physical gravity dynamics or 3+1 constraints. [Review map](papers/native-local-shape-tomography/SOURCE_MAP.md).
+
 ## 8 December 2026: spectral Fisher form on flat-torus shapes
 
 [QG-H25](papers/native-flat-moduli-information/THEOREM.md) derives an exactly shear-covariant finite spectral Fisher form and a positive normalized limit pi/5 times the established affine-invariant matrix metric on unit-volume flat-torus moduli. It closes a selected statistical shape geometry, not a full-field finite Fisher metric, physical kinetic action, metric transition law or 3+1 gravitational constraints. [Review map](papers/native-flat-moduli-information/SOURCE_MAP.md).
