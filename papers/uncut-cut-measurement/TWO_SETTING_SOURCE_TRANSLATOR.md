@@ -124,7 +124,9 @@ The following inputs are load-bearing:
 1. Settings `h_1,h_2` must be independently calibrated and physically
    realizable for the *same* fixed `H`. If both `h_k` are unknown,
    `(H,h_k)->(a H,h_k/a)` leaves every channel unchanged and rescales
-   `H^(-1)`; the source response scale cannot be recovered.
+   `H^(-1)`; the source response scale cannot be recovered. Ordinary
+   fixed-H time evolution `exp(-i t H)` does not automatically implement
+   this variable-`h` Cayley family.
 2. The two-site probability shortcut needs the declared symmetric, positive
    grounded graph and known site preparation/readout. Other graph families
    can have population-only ambiguities. With only one setting, GP-2's two
