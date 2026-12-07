@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: bounded LMD shape/conjugate-label response
+
+[QG-H2](papers/native-lmd-joint-response/THEOREM.md) proves a bounded joint detector characteristic \(\mathbb E_{U_t1}[g(u)e^{ikv_0}]=e^{-hk^2/4}\mathbb E[g(s+\xi)e^{ia_t(k)J_e(s)}]\) for the inherited nonuniform physical source pulse, in the vacuum and \(0<h<1/2\). The physical source posterior given \(u=s+\xi\) is a third Wick measure at parameter \(h/2\), distinct from the physical source \(h\) and raw detector \(2h\). For the bounded posterior harmonic \(g_\beta\), the same-outcome mixed covariance is exactly \(teh/8\); the configuration marginal alone does not respond. A ratio error bound retains all outcomes and separates source cutoff from detector cutoff.
+
+This closes the *selected vacuum-pulse posterior-shape joint reading* as a written model result. The raw H1 shape's mixed-exponent coefficient, the complete conditional source characteristic as a numeric solver, non-rigid material covariance, full native \(\lambda\)-lift, nonlinear coframe domain and physical 3+1 spacetime dynamics remain open. No new certificate, CI run, hardware experiment or independent review has occurred. [Review and dependency map](papers/native-lmd-joint-response/SOURCE_MAP.md).
+
 ## 7 December 2026: a bounded LMD density-shape reading, with detector noise retained
 
 [QG-H1 theorem](papers/native-lmd-harmonic-readout/THEOREM.md) proves, on the selected common parent and \(0<h<1/2\), that the first normalized harmonic of its positive measured density is a bounded same-outcome reading. Heat smoothing has exact multiplier \(e^{-\ell^2}\); its bounded effect limit needs no accepted-length threshold. The vacuum shape law is Beta\((1,1/h)\), while the physical source shape is Beta\((1,2/h)\). Their separate second-moment laws give a positive noise excess \(D_h(e)\) for any positive first-harmonic window. The proposed additive classical outcome kick after a nonuniform quantum pulse fails the vacuum variance by \(t^2D_h(e)\). This extends the inherited uniform refusal. Four-window reconstruction, finite-label convergence, coherent zero-noise recovery and a rigid-rotation comparison are written under their stated hypotheses.

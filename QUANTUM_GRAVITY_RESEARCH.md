@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: exact joint shape–label pulse response on the LMD parent
+
+[QG-H2](papers/native-lmd-joint-response/THEOREM.md) continues the bounded QG-H1 harmonic on the existing countable \((u,v)\) detector. Conditioning its physical source *given* a noisy \(u\) outcome produces a positive source-posterior Wick measure. This estimator, the physical source and the raw detector have distinct circular shape laws with covariance parameters \(h/2,h,2h\). For a nonuniform source pulse \(U_t=\exp(-itJ_e/h)\), H2 derives a full bounded same-outcome joint characteristic \(\mathbb E_t[g(u)e^{ikv_0}]\), recovering the inherited marginal when \(g=1\).
+
+The bounded posterior shape \(g_\beta=\operatorname{Re}(e^{-i\beta}L_*/J_*)\) has the exact vacuum-pulse covariance \(\operatorname{Cov}_t(g_\beta,v_0)=teh/8\), with \(e=0\) and \(t=0\) controls. Its density-shape marginal alone remains unchanged by the pulse. A separate estimate controls finite-mode ratios without discarding low-mass outcomes. The raw H1 shape has an exact joint expectation, but its mixed-exponent coefficient is not evaluated here. These are written deductions on the selected LMD representation, with no new numerical/CI/hardware validation or physical gravity identification. [Source and review map](papers/native-lmd-joint-response/SOURCE_MAP.md).
+
 ## 7 December 2026: bounded joint harmonic reading on the LMD parent
 
 [QG-H1](papers/native-lmd-harmonic-readout/THEOREM.md) continues the existing LMD common-parent POVM. On its *same* outcome measure, four positive source windows recover total density mass and its complex first spatial harmonic. Their normalized ratio is bounded by one, has an exact heat-resolution law \(Z_\ell=e^{-\ell^2}Z\), and admits a bounded reading as \(\ell\to0\) without the accepted-length threshold. This is a density-shape observable in the selected material chart, not an unsmoothed coframe, curvature or a gravity Hamiltonian.
