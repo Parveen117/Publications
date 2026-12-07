@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conformal Fisher form and anisotropic fixed-field barrier
+
+[QG-H21](papers/native-conformal-information-metric/THEOREM.md) derives a finite Gaussian Fisher/Hellinger quadratic form along smooth conformal metric variation and an explicit strictly positive Fourier example. Nonconformal changes have zero Hellinger affinity at every nonzero parameter under fixed scalar-field comparison; simultaneous metric/field transport remains separately valid. This closes a **selected information-geometry comparison gate**, not a physical spacetime metric, kinetic action, stress-energy or 3+1 constraints. [Review map](papers/native-conformal-information-metric/SOURCE_MAP.md).
+
 ## 8 December 2026: conformal metric affinity and full-field posterior
 
 [QG-H20](papers/native-conformal-metric-affinity/THEOREM.md) gives a convergent likelihood martingale and positive Hellinger affinity within H19's conformal Gaussian sector. Its two-metric ideal field posterior is strictly between zero and one there, while nonconformal singular laws have an ideal full-record separating set. The selected matched vacuum configuration noise preserves the affinity exactly. This closes a **probability-overlap and ideal-discrimination classification**, not a finite apparatus, quantum metric coupling or 3+1 dynamics. [Review map](papers/native-conformal-metric-affinity/SOURCE_MAP.md).

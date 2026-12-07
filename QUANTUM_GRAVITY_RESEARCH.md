@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: finite conformal information metric, anisotropic barrier
+
+[QG-H21](papers/native-conformal-information-metric/THEOREM.md) differentiates H20's full-field Gaussian affinity along smooth conformal metric paths. Its finite Fisher form is \(\tfrac12\operatorname{Tr}(D^2)\) for the Hilbert–Schmidt relative covariance derivative; the Hellinger cost starts at \(t^2\operatorname{Tr}(D^2)/16\). H15's curved conformal seed has an explicit positive convergent Fourier sum. Anisotropic metric changes are singular at every nonzero parameter under fixed scalar-field identification, so that particular comparison has no finite information tangent, even though H15's simultaneous metric/field pullback exists. This is information geometry of a selected Gaussian state family, not spacetime curvature or a gravitational action. [Source and review map](papers/native-conformal-information-metric/SOURCE_MAP.md).
+
 ## 8 December 2026: Gaussian metric affinity and ideal posterior
 
 [QG-H20](papers/native-conformal-metric-affinity/THEOREM.md) quantifies H19's fixed-field classification. A Hilbert–Schmidt relative covariance yields an explicit finite-cylinder likelihood martingale and strictly positive Hellinger product for conformal metric sectors. In H18's two-sector prior, even a complete ideal scalar-field record leaves a strictly interior posterior for equivalent conformal laws; nonconformal singular laws can be separated only by an infinite complete record, while finite nondegenerate Gaussian probes remain overlapping. H17's selected vacuum noisy configuration retains exactly the same affinity because both covariance laws double together. This is a statistical kinematic consequence, not metric dynamics or physical detector resources. [Source and review map](papers/native-conformal-metric-affinity/SOURCE_MAP.md).
