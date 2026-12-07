@@ -1,5 +1,17 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: repeated-preparation bounds for the metric inverse
+
+[QG-H28](papers/native-metric-inverse-sampling/THEOREM.md) gives H27's localized source-volume channel a finite-preparation statistical control. A centered window has O(epsilon^2) mean bias and variance bounded by O(epsilon^(-h/(2 pi^2))) from H16's logarithmic kernel; n independent source samples obey an explicit Chebyshev bound. Real Gaussian angular quadratures have exact relative sample-variance error 2/(n r^2), allowing a staged consistent plug-in inverse when frequency, localization and sample count are increased in order. No uniform frequency cost, additive device noise or physical readout budget is derived. [Source and review map](papers/native-metric-inverse-sampling/SOURCE_MAP.md).
+
+## 8 December 2026: two-channel local spatial metric reconstruction
+
+[QG-H27](papers/native-two-channel-metric-reconstruction/THEOREM.md) combines H26's six-direction high-frequency Gaussian variance inverse for determinant-one conformal shape and common h with H16's localized positive source **ensemble mean** for metric volume density. Algebraically q=D^(2/3)Q-inverse reconstructs every local spatial metric component in H24's selected rod frame. H18's curved conformal seed has the same leading angular data as flat I yet a varying source-volume mean, giving an explicit complementary-channel control. The result uses ideal iterated limits and ensemble expectations, not a finite-cost device, single-shot pointwise source, gravitational dynamics or 3+1 constraints. [Source and review map](papers/native-two-channel-metric-reconstruction/SOURCE_MAP.md).
+
+## 8 December 2026: six-direction local shape tomography
+
+[QG-H26](papers/native-local-shape-tomography/THEOREM.md) uses H19's critical Gaussian principal symbol in localized high-frequency rod-frame scalar probes. Its iterated frequency/localization variance limit gives a positive angular quadratic form. Six calibrated directions reconstruct the local determinant-one conformal shape and common field scale; five directional log-variance scores reconstruct every trace-free metric tangent, while a pure conformal tangent is invisible at leading order. This is an ideal mathematical probe result, not a finite-cost local apparatus or full 3+1 geometry measurement. [Source and review map](papers/native-local-shape-tomography/SOURCE_MAP.md).
+
 ## 8 December 2026: spectral information metric on flat shape space
 
 [QG-H25](papers/native-flat-moduli-information/THEOREM.md) holds a base-metric spectral-ball cutoff fixed when differentiating H12's flat Gaussian field law. Its finite Fisher form is exactly invariant under integral shear re-marking. Dividing the cubic divergence by N^3 yields pi/5 times the standard positive affine-invariant metric tr(q-inverse H q-inverse K) on unit-volume flat-torus shapes; the result can be read in H24's selected rod frame. This is a renormalized kinematic information density, not the infinite-field Fisher metric, a chosen gravity action or 3+1 dynamics. [Source and review map](papers/native-flat-moduli-information/SOURCE_MAP.md).
