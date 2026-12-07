@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: metric fluctuations, histories and local response
+
+[QG-H54](papers/native-local-metric-histories-response/THEOREM.md) establishes for H53's bare local metric–SU(2) model a uniform local coordinate variance at least 35/144 under a smaller explicit plaquette gate. A ground-transform compactness construction yields nonconstant stationary fixed-spacing infinite-volume metric histories with exponential local temporal covariance decay. The bounded local metric-source susceptibility has a positive lower and finite upper bound uniform in lattice volume, and sufficiently small local sources preserve the uniform joint gap. No physical detector or gravitational constraint is derived. [Review map](papers/native-local-metric-histories-response/SOURCE_MAP.md).
+
 ## 8 December 2026: selected local metric–matter joint uniform gap
 
 [QG-H53](papers/native-local-metric-ym-joint-uniform-gap/THEOREM.md) proves a fixed-spacing volume-uniform spectral gap for H51's **bare** local SPD quantum-metric/SU(2) Hamiltonian at explicitly small theta. The joint free operator is a product of one metric-coordinate/three-link block per vertex; the rooted magnetic hyperedges have four-block support and bounded local oscillation. A one-block all-representation heat estimate and YM82 weighted all-source contraction deliver a positive joint-gap rate independent of finite lattice size. Fiber-wise vacuum subtraction, physical 3+1 constraints and continuum are not closed. [Review map](papers/native-local-metric-ym-joint-uniform-gap/SOURCE_MAP.md).

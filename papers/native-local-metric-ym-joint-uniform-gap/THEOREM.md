@@ -110,6 +110,8 @@ Here is the continuous-time gate. Each \(F_v\) is smooth on the finite block pro
 
 At \(\theta=0\), the exact free joint gap is at least \(\kappa\). At small nonzero \(\theta\), H51's varying-vacuum argument separately makes the fixed-volume bare ground entangled; (H53.10) now supplies a **uniform-in-volume joint excitation-gap bound** in the explicit window. The entanglement amount and any fixed nonzero-\(\theta\) uniformity of that entanglement are not claimed. H52's nonlocal projector example does not satisfy the vertex-block/hyperedge hypotheses.
 
+**Later local response.** [H54](../native-local-metric-histories-response/THEOREM.md) combines this gap with free-block energy positivity to show uniform nonzero local metric variance, bounded positive local source susceptibility and nonconstant stationary infinite-volume metric histories in a smaller coupling window.
+
 ## 4. Boundary and review obligations
 
 The theorem is for H51's chosen **bare**, finite-spacing, bounded-coordinate, positive local metric kinetic plus H38 finite-link SU(2) form. The shape-dependent fiber-normalized subtraction \(-E_0(X)\) is generally nonlocal, so (H53.10) is **not** asserted for that distinct Hamiltonian. Neither an arbitrary local metric kinetic, a lapse/shift constraint, diffeomorphism reduction, physical 3+1 time, measured gravitational backreaction, a continuum limit nor the Clay Yang–Mills mass-gap problem is solved. As in H50, the selected small-plaquette window does not automatically survive physical weak-coupling scaling.
