@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: nontrivial local metric histories and source response
+
+[QG-H54](papers/native-local-metric-histories-response/THEOREM.md) uses H53's selected bare joint gap and positive free-block energy to prove a volume-uniform local metric-coordinate variance floor 35/144 in a smaller explicit coupling window. The exact ground-source identity gives a two-sided, volume-uniform susceptibility interval for a bounded local metric source; the joint gap gives exponential temporal covariance decay. Compactness extracts stationary infinite-volume fixed-spacing metric histories with nonzero fluctuations. These are conditional consequences of the selected local model, not physical 3+1 constraints or continuum spacetime. [Source and review map](papers/native-local-metric-histories-response/SOURCE_MAP.md).
+
 ## 8 December 2026: volume-uniform joint gap in a selected local metric–SU(2) model
 
 [QG-H53](papers/native-local-metric-ym-joint-uniform-gap/THEOREM.md) uses H51's unshifted local quantum metric field: six coordinates plus three outgoing SU(2) links form an independent uniformly elliptic heat block per vertex at zero plaquette strength, while each rooted magnetic term touches at most four blocks. An all-representation metric-plus-link heat bound and YM82's weighted contraction prove a positive **joint metric–matter gap uniform in finite volume** at fixed spacing when theta*M<1/[1200(tau+1)], with tau explicitly determined by local kinetic, coordinate range and ellipticity constants. This directly uses locality missing in H52's nonlocal countercontrol. The fiber-subtracted joint model, gravitational constraints and continuum remain open. [Source and review map](papers/native-local-metric-ym-joint-uniform-gap/SOURCE_MAP.md).
