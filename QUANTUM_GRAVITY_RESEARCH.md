@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: covariant transport between spatial-shape fibers
+
+[QG-H42](papers/native-covariant-shape-transport/THEOREM.md) makes the matter-fiber connection in H40's continuous shape kinetic explicit. A simultaneous unitary frame/connection change preserves the spectrum and a parallel-transported version of H41's vacuum-overlap bound. For the same SU(2) fiber Hamiltonians, a deliberately vacuum-parallel connection has an exact zero-energy ground, while H40's fixed-link ordinary derivative gives positive energy: these are different kinetic choices. The positive-energy and tensor-factor entanglement interpretations therefore require a declared transport/observable frame; H24–H25 do not yet derive it. [Source and review map](papers/native-covariant-shape-transport/SOURCE_MAP.md).
+
 ## 8 December 2026: vacuum-overlap lower bound for continuous shape
 
 [QG-H41](papers/native-shape-vacuum-overlap-bound/THEOREM.md) turns H40's strict positive joint energy into a fixed-volume numerical lower bound using the shape-average matter-vacuum projection, the minimum fiber gap and the Neumann Poincaré scale. The phase-independent double-overlap defect supplies a lower estimate for the projection input; H38's small-shape comparison makes the gap input explicit in a volume-dependent window. The short-interval overlap coefficient follows H40's vacuum tangent. This selected fiber-normalized energy is not absolute cosmological energy, and no volume-uniform anisotropic/continuum gap follows. [Source and review map](papers/native-shape-vacuum-overlap-bound/SOURCE_MAP.md).

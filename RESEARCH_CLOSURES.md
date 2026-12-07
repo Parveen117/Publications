@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: shape-fiber transport choice exposed
+
+[QG-H42](papers/native-covariant-shape-transport/THEOREM.md) transports H41's overlap defect covariantly under a declared bounded matter connection and constructs a vacuum-parallel zero-energy control for the same H40 matter fibers. A frame change of all data is unitary equivalence; replacing the connection alone changes the Hamiltonian. Physical shape transport, accessible factor observables and local gravitational constraints remain unresolved. [Review map](papers/native-covariant-shape-transport/SOURCE_MAP.md).
+
 ## 8 December 2026: quantitative shape-vacuum obstruction
 
 [QG-H41](papers/native-shape-vacuum-overlap-bound/THEOREM.md) bounds H40's selected continuous-shape/SU(2) ground energy below by a positive function of average vacuum-projection defect, finite-lattice fiber gap and geometry kinetic scale. A short-interval expansion connects the defect to H38's matter-vacuum tangent. This is a finite-volume energy estimate under a chosen fiber-wise zero convention, not a physical vacuum-energy or continuum result. [Review map](papers/native-shape-vacuum-overlap-bound/SOURCE_MAP.md).
