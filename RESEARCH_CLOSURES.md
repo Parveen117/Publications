@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: full-SPD local finite-link matter gap
+
+[QG-H50](papers/native-full-spd-local-ym-uniform-gap/THEOREM.md) extends the small-coupling fixed-spacing volume-uniform SU(2) matter gap from H49's constant diagonal metrics to H38's vertex-dependent full SPD coefficient tensors under uniform ellipticity. Three-link vertex heat has an explicit volume-independent coarse minorization, and rooted magnetic terms form bounded four-block hyperedges with local half-oscillation at most 6 theta M/m. The sufficient window theta M/m<1/26400 is conservative. Joint geometry dynamics, local 3+1 constraints and continuum remain open. [Review map](papers/native-full-spd-local-ym-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: diagonal anisotropic interacting matter gap
 
 [QG-H49](papers/native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) closes the volume-uniform finite-spacing gap gate for H38's constant diagonal SU(2) metric family at sufficiently small weighted plaquette oscillation. It adapts YM82's all-source block contraction to independent link heat with different positive rates, including norm-refinement and the exact four-plaquette influence budget. The H40 shape interval inherits a uniform matter fiber gap in its explicit small-coupling window. Non-diagonal cross-link/flux terms, the joint geometry gap and continuum remain unresolved. [Review map](papers/native-diagonal-anisotropic-ym-uniform-gap/SOURCE_MAP.md).

@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: uniform full-SPD local-metric Yang–Mills matter gap
+
+[QG-H50](papers/native-full-spd-local-ym-uniform-gap/THEOREM.md) groups H38's three outgoing SU(2) links at each vertex into a uniformly elliptic free heat block, while each rooted magnetic Gram interaction touches at most four neighboring blocks. An all-representation heat trace/min–max bound gives a uniform coarse kernel floor; YM82's weighted hyperedge contraction then yields a fixed-spacing matter gap uniform in finite volume and every vertex-dependent SPD profile with mI<=C(v)<=MI when theta*M/m<1/26400. H49 keeps a wider diagonal-specific window. Coupled quantum geometry, physical gravitational constraints and continuum YM mass gap remain open. [Source and review map](papers/native-full-spd-local-ym-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: volume-uniform diagonal-anisotropic Yang–Mills matter gap
 
 [QG-H49](papers/native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) extends YM82's weighted plaquette block proof to H38's spatially constant diagonal positive metric coefficients. Independent SU(2) link heat with rates above a positive minimum and the exact complementary plaquette oscillation budget give a fixed-spacing matter gap uniform in finite lattice volume whenever theta*(tr C−min C)/min C<1/2000. For H40's t∈[0,T] path, theta*(e^(4T)+e^(2T))<1/2000 yields one positive gap lower bound uniform in both t and volume. Full non-diagonal/local metrics, coupled shape gap and continuum YM remain open. [Source and review map](papers/native-diagonal-anisotropic-ym-uniform-gap/SOURCE_MAP.md).
