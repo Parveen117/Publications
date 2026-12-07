@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: gapped selected Yang–Mills/metric entanglement
+
+[QG-H33](papers/native-gapped-ym-metric-entanglement/THEOREM.md) shows that H32's bounded internally gauge-invariant plaquette-average coupling generates short-time matter/metric-register entanglement from the YM82 vacuum and a symmetric two-level geometry state. Its linear entropy starts at 2 epsilon^2 Var_vac(F) t^2 with strictly positive coefficient at each finite lattice, while H32's explicit parameter window retains a uniform spectral gap. This is a selected finite-spacing metric qubit, not a fully quantized 3+1 geometry, continuum YM mass gap or Einstein–Yang–Mills dynamics. [Source and review map](papers/native-gapped-ym-metric-entanglement/SOURCE_MAP.md).
+
 ## 8 December 2026: selected gapped Yang–Mills/metric bridge
 
 [QG-H32](papers/native-ym-metric-bounded-bridge/THEOREM.md) adds a bounded internally gauge-invariant all-plaquette average coupled to H31's selected two-level metric register. The combined untruncated-link finite-spacing Hamiltonian retains a volume-uniform gap at least min(delta_YM,2 Omega)-2|epsilon| whenever this is positive; the explicit window Omega=(7/2675)/2 and |epsilon|<=(7/2675)/8 gives gap at least 21/10700. Omega and epsilon remain added controls. No continuum Yang–Mills mass gap, spatial constraint algebra or Einstein–Yang–Mills dynamics is inferred. [Source and review map](papers/native-ym-metric-bounded-bridge/SOURCE_MAP.md).
