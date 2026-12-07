@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: metric energy-scale negative control
+
+[QG-H35](papers/native-ym-metric-scale-control/THEOREM.md) exactly diagonalizes a second selected YM/metric-qubit bridge in which two geometry labels rescale the same positive YM82 Hamiltonian by different factors. The gapped ground remains h tensor |+>, with zero entanglement; its exact sector gap is an elementary two-level spectral function. The scale contrast is unbounded on the full link Hilbert space and cannot equal H32's bounded plaquette interaction. This identifies which coupling choice generates H34's stationary entanglement. No physical metric variation or continuum YM/GR result is claimed. [Source and review map](papers/native-ym-metric-scale-control/SOURCE_MAP.md).
+
 ## 8 December 2026: selected gapped vacuum entanglement
 
 [QG-H34](papers/native-ym-metric-ground-entanglement/THEOREM.md) strengthens H33: the stationary ground eigenvector of H32's selected finite-lattice SU(2)/metric-qubit Hamiltonian is itself entangled at every nonzero coupling in the explicit gap window. The real-analytic nonconstant plaquette average has no normalizable multiplication eigenvector; a product eigenstate would require one. Its small-coupling linear entropy is 2 epsilon^2 times a resolvent-weighted vacuum variance. The full 3+1 gravitational constraints and continuum YM limit remain open. [Source and review map](papers/native-ym-metric-ground-entanglement/SOURCE_MAP.md).

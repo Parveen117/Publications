@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: metric-dependent scale control
+
+[QG-H35](papers/native-ym-metric-scale-control/THEOREM.md) gives an exact fixed-spacing control: two metric labels can change the YM energy scale and retain a positive gap while leaving the unique ground state unentangled. Its unbounded scale contrast differs from H32's bounded plaquette coupling. This clarifies the coupling assumption behind H34 without deriving stress-energy, local gravity or a continuum YM mass gap. [Review map](papers/native-ym-metric-scale-control/SOURCE_MAP.md).
+
 ## 8 December 2026: stationary entanglement in the selected model
 
 [QG-H34](papers/native-ym-metric-ground-entanglement/THEOREM.md) proves nonproduct stationary ground state for H32's selected gapped finite-lattice SU(2)/metric-qubit coupling, using the analytic plaquette observable's lack of L² eigenvectors. A separate resolvent expansion gives the small-coupling linear entropy. This is a model-level finite-spacing result; physical metric dynamics, continuum behavior and 3+1 constraints remain unresolved. [Review map](papers/native-ym-metric-ground-entanglement/SOURCE_MAP.md).
