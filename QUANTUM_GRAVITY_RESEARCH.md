@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: counterterm-robust Yang–Mills shape-stress response
+
+[QG-H46](papers/native-ym-shape-stress-sum-rules/THEOREM.md) links H38's centered shape-stress variance, spectral relaxation and H40's matter-vacuum quantum metric by exact fixed-volume spectral moments. At small coupling their leading coefficients are 9 theta² L³/8, 9 theta² L³/32 and 9 theta² L³/512. All three survive arbitrary scalar shape counterterms, whereas H45's mean restoring force and first-order joint shape bias can be removed or reversed without changing the normalized matter fibers, gaps or vacuum entanglement. A physical backreaction sign therefore needs an independent shape-counterterm or energy-difference calibration. [Source and review map](papers/native-ym-shape-stress-sum-rules/SOURCE_MAP.md).
+
 ## 8 December 2026: unshifted Yang–Mills vacuum shape response
 
 [QG-H45](papers/native-ym-vacuum-shape-force/THEOREM.md) retains H38's positive unshifted finite SU(2) link energy along H40's flat-torus shape coordinate. At fixed lattice volume and small plaquette coupling, the fiber vacuum energy has leading surface (3 theta L^3/4)(e^(2t)+e^(-2t)+1), positive isotropic curvature 6 theta L^3, and a selected joint ground shape distribution whose mean anisotropy decreases at first order. H40's fiber-wise vacuum subtraction removes this first-order shape potential. The response depends on the bare finite-link normalization, chosen inertia, interval and transport; it is not a renormalized stress tensor, cosmological constant or gravitational constraint. [Source and review map](papers/native-ym-vacuum-shape-force/SOURCE_MAP.md).

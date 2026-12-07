@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: invariant stress fluctuations, ambiguous mean force
+
+[QG-H46](papers/native-ym-shape-stress-sum-rules/THEOREM.md) proves fixed-lattice spectral sum rules for centered shape stress and evaluates their leading pure-quadratic SU(2) coefficients. Scalar shape counterterms preserve variance, relaxation, vacuum metric and all fiber-normalized H40–H44 statements, while changing H45's mean force even after isotropic energy/first-derivative calibration. The physical renormalization contract remains open. [Review map](papers/native-ym-shape-stress-sum-rules/SOURCE_MAP.md).
+
 ## 8 December 2026: selected finite-link matter-to-shape response
 
 [QG-H45](papers/native-ym-vacuum-shape-force/THEOREM.md) calculates the unshifted H38 SU(2) vacuum energy surface on H40's non-isometric shape interval. Its positive leading isotropic curvature and the exact first-order negative shift of the joint mean shape are finite-volume consequences of the selected bare potential and Neumann kinetic. Fiber-wise vacuum subtraction erases this first-order force; physical counterterms, stress-energy and 3+1 constraints remain open. [Review map](papers/native-ym-vacuum-shape-force/SOURCE_MAP.md).
