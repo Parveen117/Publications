@@ -18,3 +18,8 @@ conditional expectation in H4.3 is under the *transformed* independent
 noise law, not the original centred noise in an unchanged chart.
 No full \((u,v)\) POVM covariance, material-flow generator for the
 detector, spacetime curvature or physical 3+1 dynamics is established.
+
+The [finite chart regression](tests/test_material_calibration.py)
+checks the deterministic drift/variance cancellation and the positive
+heat-smoothing pullback on a non-rigid chart with a two-atom measure.
+It does not rerun LMD's continuum GMC proof.

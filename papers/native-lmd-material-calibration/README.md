@@ -19,3 +19,8 @@ not covariance of the full conjugate-label POVM or a 3+1 gravity law.
 - [Theorems and proof](THEOREM.md)
 - [Pinned source map and review boundary](SOURCE_MAP.md)
 - [Canonical quantum-gravity research record](../../QUANTUM_GRAVITY_RESEARCH.md)
+
+The [finite chart check](tests/test_material_calibration.py) tests the
+affine cocycle and a non-rigid heat-kernel pullback, including total mass
+and a fixed-kernel negative control. It does not certify the singular
+Wick-measure continuum law used in the theorem.
