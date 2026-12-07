@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: non-isometric two-metric source correlation and dynamics control
+
+[QG-H18](papers/native-two-geometry-source-sectors/THEOREM.md) constructs an explicit flat/curved two-sector joint metric–field state and a positive source reading correlated with the metric label. Its calibrated detector retains the first-moment correlation. Two different bounded metric transition laws have the same preceding source and covariance kinematics, so their rate is an extra choice. This closes a **finite metric-register kinematic and nonselection control**, not a physical off-diagonal coupling, stress-energy or 3+1 constraint theory. [Review map](papers/native-two-geometry-source-sectors/SOURCE_MAP.md).
+
 ## 8 December 2026: smooth 3D source/conjugate parent
 
 [QG-H17](papers/native-3d-smooth-metric-parent/THEOREM.md) constructs a countable coherent parent on each smooth 3D metric Gaussian fiber. The noisy source's first-moment form is H16's positive scalar source, with the variable Wick subtraction retained. Smooth diffeomorphism transport and spectral-frame equivariance are written. This closes a **selected curved-metric mathematical detector family**, not a metric quantum state, local apparatus, stress-energy or 3+1 gravitational constraints. [Review map](papers/native-3d-smooth-metric-parent/SOURCE_MAP.md).
