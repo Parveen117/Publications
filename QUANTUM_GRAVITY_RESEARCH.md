@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: selected gapped vacuum entanglement
+
+[QG-H34](papers/native-ym-metric-ground-entanglement/THEOREM.md) strengthens H33: the stationary ground eigenvector of H32's selected finite-lattice SU(2)/metric-qubit Hamiltonian is itself entangled at every nonzero coupling in the explicit gap window. The real-analytic nonconstant plaquette average has no normalizable multiplication eigenvector; a product eigenstate would require one. Its small-coupling linear entropy is 2 epsilon^2 times a resolvent-weighted vacuum variance. The full 3+1 gravitational constraints and continuum YM limit remain open. [Source and review map](papers/native-ym-metric-ground-entanglement/SOURCE_MAP.md).
+
 ## 8 December 2026: gapped selected Yang–Mills/metric entanglement
 
 [QG-H33](papers/native-gapped-ym-metric-entanglement/THEOREM.md) shows that H32's bounded internally gauge-invariant plaquette-average coupling generates short-time matter/metric-register entanglement from the YM82 vacuum and a symmetric two-level geometry state. Its linear entropy starts at 2 epsilon^2 Var_vac(F) t^2 with strictly positive coefficient at each finite lattice, while H32's explicit parameter window retains a uniform spectral gap. This is a selected finite-spacing metric qubit, not a fully quantized 3+1 geometry, continuum YM mass gap or Einstein–Yang–Mills dynamics. [Source and review map](papers/native-gapped-ym-metric-entanglement/SOURCE_MAP.md).
