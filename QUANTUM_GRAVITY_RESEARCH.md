@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: observed spatial metric to Yang–Mills coefficients
+
+[QG-H37](papers/native-observed-metric-ym-coefficients/THEOREM.md) composes H26–H27's ideal shape Q and positive-source volume D inverse with H36's selected metric-dependent SU(2) electric and plaquette weights. For diagonal rod-frame metrics, b_ij=a_k=D^(-1/3)(Q^(-1))_kk in the complementary direction. The full classical Hodge-dual electric/magnetic coefficient tensor is C=q/D=D^(-1/3)Q^(-1); off-diagonal quantum lattice flux terms remain a separate gate. A deterministic shape/volume error interval yields coefficient and positive-form bounds. This is an ideal information-to-model adapter, not a measured stress-energy law, coupled spectral-gap guarantee or 3+1 gravity dynamics. [Source and review map](papers/native-observed-metric-ym-coefficients/SOURCE_MAP.md).
+
 ## 8 December 2026: anisotropic metric response in Yang–Mills link space
 
 [QG-H36](papers/native-ym-anisotropic-metric-response/THEOREM.md) selects flat anisotropic metric-density factors for both electric and plaquette terms on YM82's untruncated SU(2) link Hilbert space. A pure-linear small-coupling subfamily has a nonzero vacuum anisotropy tangent 3 theta times a difference of plaquette-orientation sums, so a two-label geometry register obtains a small-anisotropy entangled ground state. The base isotropic YM gap is volume-uniform, but persistence of the anisotropic coupled gap is proved only at fixed finite volume. Metric kinetic dynamics, constraints and continuum limits remain open. [Source and review map](papers/native-ym-anisotropic-metric-response/SOURCE_MAP.md).
