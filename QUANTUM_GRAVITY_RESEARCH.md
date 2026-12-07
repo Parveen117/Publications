@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: all-mode cotangent transport of the selected parent
+
+[QG-H6](papers/native-lmd-all-mode-flow/THEOREM.md) extends the H5 \((u,v_0)\) joint reading to a chart-indexed **full countable POVM family**. For smooth material \(g\), the outcome configuration is \(u^g=F_g^{1+h}u\) and every dual label is \(v^g(k)=v(k\circ g^{-1})\). The pushed Gaussian reference has covariance \(2hC_g\) in configuration and \((h/2)C_g^{-1}\) in conjugate test directions, where \(C_g=L_gCL_g^*\). The physical Stone \(D(k)\) marginal retains its spectral meaning with transported added noise; a unitary-transported isometry gives the full parent, not independently normalized cutoffs.
+
+The construction is exact mathematical covariance of a **selected family** and preserves H4's density calibration and H5's source pulse response. It neither identifies one fixed detector with every chart nor creates a local apparatus or autonomous gravity. Nonlinear coframe domains, local hardware coupling, spacetime curvature and physical 3+1 dynamics remain open. [Source and orientation audit](papers/native-lmd-all-mode-flow/SOURCE_MAP.md).
+
 ## 7 December 2026: joint shape/conjugate reading across material charts
 
 [QG-H5](papers/native-lmd-joint-flow/THEOREM.md) transports the selected LMD \((u,v_0)\) marginal as a family of POVMs using the already implemented material-flow unitary. The active transformed state is \(P_g\psi=T_{g^{-1}}\psi\), and the outcome configuration is \(u^g=F_g^{1+h}u\), with \(v_0\) unchanged. LMD's strong \(T_g\)–\(D_0\) commutation preserves the total conjugate marginal; the actual source pulse intertwines with transported window \(w^g=w\circ g\). This yields an exact full-\(k\) chart formula and carries QG-H2's bounded posterior shape response \(teh/8\) across any fixed smooth material chart when its preparation, detector family and harmonic window all move together.
