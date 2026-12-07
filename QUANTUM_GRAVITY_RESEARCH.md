@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 31185)
-Total output lines: 1412
-
 # Quantum gravity: canonical research record
 
 ## 7 December 2026: density-only apparatus cannot see the selected conjugate signal
@@ -477,7 +474,431 @@ including its global P normalization, as smooth outcomes of a normalized
 POVM. Bounded metric functions act on every state. A recorded minimum
 density threshold gives a positive self-adjoint circumference mean on a
 dense domain, with finite accepted moments on finite Hermite vectors.
-Positive mass cutoffs and bounded ge…6185 tokens truncated…iance
+Positive mass cutoffs and bounded geometry effects converge; unbounded
+strong-resolvent convergence is not inferred from them.
+
+PCR's actual nonlinear density-phase-pulsed coherent states recover the
+smooth classical material profiles in H3/C2 probability when ell->0 and
+h ell^-8->0. Density and conjugate squared-error rates are O(h ell^-7)
+and O(h ell^-8). Their current law is generally non-Gaussian, so bounded
+reading convergence does not imply convergence of mean length.
+
+The fixed-h vacuum has infinite ungated mean length at every ell, and
+its raw point r laws are non-tight as ell vanishes. The next obligation
+is a compatible material-flow law for detector and resolution, or a
+justified composite prescription beyond this raw point obstruction.
+Exact first-moment calibration alone does not provide that covariance:
+the doubled detector measure and the system have different Wick flow
+corrections. The full 3+1 quantum-gravity source remains open.
+
+WCG validation: 354 exact checks, 15 symbolic certificates and 50 negative
+controls. The integrated quantum-geometry chain contains 48 stages.
+
+Phase/current continuation, 16 October:
+[PCR-1](papers/native-phase-current-response/THEOREM.md) supplies the
+conjugate-sensitive extension required by DCD. In the fixed prepared
+family exp(-i beta.X/h)psi_theta, actual original currents P_i=D(k_i)
+give p_i=beta_i m_i. The four ensemble means (m,p) identify the family
+globally; density statistics alone remain independent of beta.
+
+The quantum tensor has complex rank two and a positive metric on four
+real controls. Its Kähler normalization is F_Berry=-2 omega, and measured
+coordinates q_i=log m_i,p_i give F_Berry=(1/h)sum dq_i wedge dp_i.
+These are expectation coordinates, not four spacetime dimensions or
+sharp canonical operators. Standard quantum/Kähler geometry is credited.
+
+The exact phase-conjugated source lift retains the TVSP response
+intertwiner. Its Schrödinger equation holds on the common density domain;
+for each original current A it preserves Dom A intersect Dom T. A mixed
+amplitude/phase rectangle has a nonzero Berry holonomy. The uncorrected
+lift's dynamical phase cancels that phase on its base state, so a coherent
+comparison and phase calibration are required to expose it.
+
+A separate phase-pulsed coherent family supplies smeared classical
+conjugate material data with vanishing variances as h tends to zero.
+Its homogeneous specialization has beta=<D(1)>/<T> and classical label
+r=Y^(-1)(beta). It does not inherit the DCD preparation's curvature
+enclosure or define a sharp finite-h material-metric operator. The next
+obligation is a conjugate-sensitive quantum observable for the nonlinear
+material inverse, with stated resolution and continuum/domain limit.
+The original pointwise LMD inverse and full 3+1 source remain open.
+
+PCR validation: 247 exact checks, 14 symbolic certificates and 35 negative
+controls. The integrated quantum-geometry replay contains 47 stages.
+
+Source-control continuation, 16 October:
+[DCD-1](papers/native-density-cut-dynamics/THEOREM.md) derives
+B=[Q',Q]=[Pi+Q/2, dot(theta).X] from the actual density response source.
+The weights 1 and 1/2 are forced within the two-cut ansatz; a state-only
+test misses the second weight. The same unitary transports the filtered
+base state and the TVSP response frame.
+
+Smooth cell preparations with a bounded total-density support keep
+1/8<kappa<3/8 and establish preservation of every fixed original material-
+current and Cameron--Martin momentum domain. A four-pulse product of
+original density phases and declared coherent-cut phases converges to
+the transport in operator norm, with explicit finite-cycle and moving-
+path error bounds. Merely measuring a cut does not supply its phase gate.
+
+The old configuration-normalizing density/current flows cannot realize
+the same sufficiently small nontrivial loop even if their extension
+outside the base and response subspace is allowed to differ. The proof
+uses the actual nonzero cubic response moment. A separate phase-blindness
+theorem proves that density-response geometry cannot determine the old
+material metric, which also needs conjugate data. This identifies the
+required next extension: a specified coherent source interaction or a
+conjugate-sensitive response family, with its actual geometric domains.
+
+DCD validation: 143 exact checks, 13 symbolic certificates and 23 negative
+controls. The integrated quantum-geometry replay now contains 46 stages.
+The original LMD pointwise inverse and 3+1 endpoints remain open.
+
+Quantum-state realization, 16 October:
+[QRT-1](papers/native-quantum-response-transport/THEOREM.md) supplies the
+actual LMD Hilbert-space intertwiner requested after TET. Two existing
+commuting positive density observables generate filtered states with
+covariance Hessian H. Their response frame E satisfies H=E*E and
+H^(-1)E*partial_i E=(1/2)H^(-1)partial_i H, exactly TET's connection.
+Projection transport K is unitary on the whole existing sector and obeys
+K E(0)=E(t)U_TET(t), with the joint density polynomial domains preserved.
+
+This is an actual response-subspace construction, not an added qubit or
+an identification of the two orientation sectors. Its fixed rank-one
+response detector has loop probability sin²(Phi), where Phi is integrated
+oriented response curvature. Three small spectral cells prepare a normal
+state of the actual unbinned density with 1/8<kappa<3/8. Uniform moment
+bounds prove this continuum statement; finite native fixtures do not
+evaluate the density cell probabilities or assign curvature to the vacuum.
+A fixed detector at 45 degrees in the orthonormal response plane gives
+1/2+(1/2)sin(2Phi), resolving the orientation sign for sufficiently small
+loops. QRT replays 123 exact checks, 7 symbolic certificates and 28 negative
+controls; the integrated quantum-geometry chain now contains 45 stages.
+
+The source-positive quantum response/transport bridge is now constructed.
+Its metric is covariance geometry on observer-control space. Identification
+with the original material metric exp(2r) dz², a specified original
+density/current coupling that implements K, and the associated current
+domains remain explicit next obligations. The old LMD inverse-geometry
+and 3+1 endpoints below are preserved.
+
+User-directed source-transport continuation, 16 October:
+[TET-1](papers/native-tvsp-exponential-transport/THEOREM.md) connects the
+actual TLM source layers to exponential observer transport. H jets through
+N determine U jets through N. U^T H U=H_0 and the inverse-transported
+observer preserve their pairing; an H-orthogonal cut becomes the exact
+EGR unitary cut contract in an orthonormal frame. This is a carrier and
+transport connection, not an identification with EGR's Regge source coupling.
+
+The existing source gives closed straight-path transport. On gamma=(t,t²),
+discarding ordering produces the exact cubic defect t³ F_sv(0)/6.
+Small-loop comparison against a retained base observer detects the same
+curvature, while a fully co-moving observer cancels that reading. In the
+oriented two-dimensional frame the finite return is the exponential of
+integrated curvature. Actual response tensors need not be parallel.
+
+Stable holonomic TVSP sources with equal finite response/context jets can
+have different finite endpoint transports. Written residual bounds give
+controlled approximation only when interval bounds are supplied. This
+closes the stated source-layer/observer-transport bridge, leaving physical
+path selection and an intertwiner to the LMD/MPQ continuum quantum sector
+as explicit further obligations. The physical geometry endpoint below is
+preserved.
+
+TET validation: 302 exact native checks, 7 symbolic certificates/replays,
+43 negative controls and all 44 integrated stages pass locally. The inherited
+cut-action replay also passes. The six written theorems carry the general
+analytic statements; exact fixtures and source pins make the checks replayable.
+
+User-directed operator tool development, 16 October: [TLM-1](papers/native-tvsp-lambda-matrices/THEOREM.md)
+replaces the paused generic layered-matrix proposal with actual TVSP-generated
+response layers. One finite matrix retains the response jets; its spectrum
+can remain unchanged while the source curvature changes. The exact source
+keeps reading 5 and gives curvature 5 mu²/324. First context layers recover
+the selected curvature; all layers of one scalar reading need not suffice.
+This is a mathematical tool for future geometry readouts. It does not
+advance the LMD continuum domains or establish physical space quantization.
+The generic unpublished draft was preserved outside the checkout and is not
+an imported dependency. Continue this tool from its source contract; the
+physical geometry obligations below remain unchanged.
+
+[LMD-1](papers/native-logarithmic-material-density/THEOREM.md) constructs
+an explicitly different reduced representation that supports every
+smooth local material-circle flow. The Fourier covariance
+lambda_n=1/(2|n|) cancels MRM's leading local-current divergence;
+the written Gaussian-equivalence proof supplies actual finite unitaries
+and self-adjoint local Stone generators. The old smooth MPQ/RGR
+quantization is preserved, with no configuration-observable equivalence
+to the new distribution-valued Gaussian representation asserted.
+
+In the declared dimensionless L2 range 0<hbar<1, a Wick exponential
+gives a positive random density measure and self-adjoint smeared
+readings J_h(w). Its exact transformation forces the coefficient
+1+hbar/2 in s -> s composed with g + (1+hbar/2) log g'. Keeping the
+classical coefficient 1 instead produces a different density weight.
+The corrected local current has a finite coherent-state variance,
+the original smeared density-pulse balance on specified physical
+domains, and controlled classical recovery. This is an explicit
+quantum correction within a selected alternative quantization.
+
+An actual three-spatial-dimensional diagnostic is also proved:
+a volume-preserving integer shear of T^3 changes the variance of an
+infinite Fourier ray by 1/27 for the isotropic scalar logarithmic
+covariance. Its Gaussian measures are mutually singular. Thus this
+scalar prescription does not automatically extend to all spatial
+diffeomorphisms; the result does not exclude tensor or other gravity
+representations, and does not construct the 3+1 constraints.
+
+Next geometry obligation: reconstruct a specified original geometric
+observable from the renormalized measure and its conjugate current,
+with a domain and classical limit, or identify exactly which inverse
+chart operation obstructs that reconstruction. The quantum correction
+also needs comparison with an independently ordered unreduced source
+construction. Original pointwise metric/curvature and physical 3+1
+quantum gravity remain open.
+
+Validation: 103 native exact checks, 8 symbolic proofs/replays and
+28 negative controls; all 42 integrated stages pass locally.
+Written analytic proofs carry the continuum, domain and measure claims;
+the established Gaussian equivalence and multiplicative-chaos inputs
+are cited separately in the packet's source map.
+
+Fable's bridge at 97bb7fe4ddccff1a5371689ecc2055b409606048 was read
+and replayed separately (12 exact checks, 5 negative controls).
+Its useful endpoint locates extra infinitesimal solutions in the
+annihilator of the core closure under its declared dependencies.
+Full-test-space density remains open; three precise corrections and
+the disjoint follow-up prompt are recorded in
+[FABLE_REVIEW.md](papers/native-logarithmic-material-density/FABLE_REVIEW.md).
+The external branch is unmerged and supplies no new LMD proof dependency.
+
+### Preserved MRM endpoint
+
+[MRM-1](papers/native-material-reference-momentum/THEOREM.md) derives
+the original source reference current rho=-d'+d s' and constructs its
+total as a self-adjoint physical observable on the selected RGR/MPQ
+space. It supplies an explicit spectral domain, a polynomial graph
+core, spectrum 2 pi hbar Z, strong resolvent cutoff convergence,
+an additional ideal spectral pointer and a positive clock quotient.
+The exact unchanged J-pulse balance is
+U^*R U=R-kappa Pi J(w'), and coherent states recover the classical
+charge with variance of order hbar. The charge is phase-sensitive;
+it has not been identified with physical energy.
+
+Operator existence and joint-detector reconstruction now separate
+sharply. MDD's raw product estimate of this total has the correct
+finite first-moment operator, but its vacuum laws escape every fixed
+bounded interval as the cutoff grows. The spectral charge law of
+the vacuum is instead delta_0. Thus divergent joint-readout noise
+does not establish nonexistence of the physical observable.
+
+For every nonconstant local window, the natural Weyl-current cutoff
+has a divergent vacuum second-chaos component, not removable by
+scalar or linear counterterms. Separately, applying frozen IGQ-T2's
+path-statistic proof to physical log density rules out a unitary
+implementer of its exact non-rigid material flow in this Gaussian
+measure class. Other domains/renormalizations are not excluded by
+the vacuum argument; other representations are not excluded by
+the finite-flow theorem. The inverse-embedding source gauge action
+and selected rigging are unchanged.
+
+Next geometry obligation: justify a representation/observable contract
+that supports the desired local source composites, or construct a
+specific renormalized geometric observable without claiming the
+obstructed canonical flow. Local metric/curvature fields and the full
+physical quantum-gravity construction remain open.
+
+Validation: 157 native exact checks, 10 symbolic proofs/replays and
+25 negative controls; all 41 integrated stages pass locally.
+Written analytic proofs carry the continuum, domain and measure claims.
+
+Fable's corrections at a9f44d5645448cc97dbc78418fd60cae09a90e96
+have been read and replayed separately (49 exact checks, 15 negative
+controls). They are unmerged and are not new MRM dependencies.
+Its disjoint next task is to prove or refute the equivalence between
+the continuous infinitesimal constraint kernel and the finite-group
+invariant dual, including density and differentiability in the FULL
+source test topology. The complete prompt is
+[here](papers/native-material-reference-momentum/FABLE_NEXT_PROMPT.md).
+
+### Preserved MDD endpoint
+
+[MDD-1](papers/native-material-detector-dilation/THEOREM.md) derives an
+explicit additional apparatus for the RMG/CMG measurement. A matched
+Gaussian probe, canonical mixing pulse and complementary commuting
+output readings realize exactly the same POVM. Finite mode couplings
+have a first-class classical lift through the actual MPQ source chart,
+with system feedback retained. Their reduced quantum rotations have a
+countable limit, a positive relational clock norm and convergent
+finite-bin apparatus instruments.
+
+The frozen J-only interaction class cannot access the conjugate phase
+needed for this measurement: all its effects are configuration
+multipliers. The new interaction is therefore an explicit added resource.
+Its added-noise variances have mode product hbar^2/4. Full-record smooth
+adapted readings are independent of response scale after known
+deconvolution; a Gaussian bias correction recovers exactly the original
+J-density first-moment form. These are noisy readings, not simultaneous
+sharp system observables or stable unlimited-resolution inversion.
+
+The new source lift is finite and classical; the quantum construction is
+after reduction. A local material detector, derived probe preparation,
+and all nonlinear unreduced quantum orderings remain open. The CMG
+point-geometry and ungated-length obstructions are unchanged. Next:
+nonlinear source-geometric observables beyond J with a justified smeared
+or distributional continuum definition, physical domains, compatible
+dynamics and controlled classical recovery.
+
+Validation: 272 native exact checks, 11 symbolic proofs/replays and
+18 negative controls; all 40 integrated stages pass locally. Continuum,
+source and domain results have written proofs separately scoped from
+finite certificates.
+
+Fable's ERGODICITY.md now supplies a weighted-divergence ergodicity
+argument on its separate branch. Review identified corrections to the
+ordinary invariant-measure claim, zero sector weights and a derivative
+factor, plus contracts to clarify. The complete follow-up prompt is
+[here](papers/native-material-detector-dilation/FABLE_REVIEW_PROMPT.md).
+The report remains unmerged and is not a dependency of MDD. Fable owns
+ergodicity/rigging audit; Codex owns nonlinear geometry and apparatus.
+
+### Preserved CMG endpoint
+
+[CMG-1](papers/native-coarse-material-geometry/THEOREM.md) constructs a
+countable coherent-state measurement whose finite marginals are exactly
+RMG's, on the unchanged selected RGR/MPQ physical space. A declared
+resolvent response scale ell>0 produces H^3/C^2 coarse source profiles
+at fixed hbar for every normal physical state. A density threshold
+delta>0 retains an explicit no-reading outcome with its probability.
+Accepted outputs use the original nonlinear inverse chart and global P.
+
+The accepted circumference has a closed positive form and a positive
+self-adjoint mean operator on a dense domain containing the vacuum and
+finite Hermite states, with all their finite length moments. Bounded
+readings and finite-bin instruments have a controlled Fourier cutoff
+limit. In the classical regime hbar ell^(-15) -> 0, with a fixed threshold
+below the classical minimum density, acceptance tends to one and actual
+length moments recover the classical value.
+
+This is a specified coarse measurement contract. Smoothing alone leaves
+the ungated vacuum mean length infinite; removing the response scale
+at fixed hbar still destroys point tightness. Thus the response scale
+and threshold have not been removed or derived from gravitational laws.
+The then-open source/calibration gate is addressed by MDD under its new
+explicit apparatus contract. Resolution-independent nonlinear metric
+and curvature observables remain beyond that result.
+
+### Preserved RMG endpoint
+
+[RMG-1](papers/native-resolved-material-geometry/THEOREM.md) constructs
+a normalized finite-resolution joint geometry measurement on the
+existing RGR/MPQ physical space. Its outcomes reconstruct the original
+r,m profiles, spatial coframe and circumference with the global P
+feedback retained. It supplies bounded geometry observables, dense
+r/m moment domains, positive self-adjoint m mean operators and a
+geometry reading that distinguishes conjugate phase information.
+The coherent-state POVM is an additional declared measurement contract;
+it does not replace the frozen sharp J pointer or assert sharp r fields.
+
+The construction also exposes a concrete limit: at fixed nonzero hbar,
+the vacuum point readings r_N are not tight as resolution N increases.
+Conjugate point variance grows as hbar N^9/9. Even N=0 has infinite
+vacuum mean circumference, although bounded length readings are valid.
+A simultaneous hbar N^15 -> 0 limit recovers smooth classical profiles,
+coframe and circumference in probability in C^2. Unbounded expectation
+convergence does not follow. These are written analytic results, not
+extrapolations from the native fixtures.
+
+CMG now supplies fixed-hbar coarse geometry and accepted-length domains
+under an explicit detector contract. The external agent's separate
+claude/residual-gauge-invariant-dual branch owns actual residual-Diff
+completeness/uniqueness. Do not duplicate or assume that classification.
+
+### Preserved RGR endpoint
+
+[RGR-1](papers/native-residual-gauge-rigging/THEOREM.md) constructs a
+nonzero full gauge-invariant generalized functional and a selected
+positive physical sector in the unchanged inverse-embedding
+representation. A conditional Fourier determinant calculation cancels
+the shape Jacobian against the angular Jacobian. An explicit continuous
+rough-profile energy difference then identifies the kinematic
+half-density cocycle with the full density cocycle of a Gaussian with
+twice the covariance. Ramer's change-of-variables theorem is used with
+the stochastic contraction and determinant factors checked explicitly.
+
+The kinematic covariance stays fixed. The second, mutually singular
+Gaussian is used only to integrate pointwise continuous test functions.
+A complete stronger Frechet test space makes this functional continuous;
+it is not continuous in the old Hilbert residual topology. Thus CGD's
+zero-dual theorem remains correct. A dense invariant calculation core
+supports all constraints, mixed products and the same Stone closures.
+
+The explicit positive form overline(ell(f))*ell(h) has one gauge channel.
+Tensoring with MPQ produces an onto map whose positive quotient is
+unitarily H_red, intertwining its physical norm, full spectral domains
+and declared clock/pointer instrument. This resolves IGQ-T6's existence
+condition for the selected pairing and observable contract. It does not
+classify the entire invariant dual or all admissible positive forms.
+The Gaussian integration prescription is unique within the scalar
+covariance family; uniqueness beyond that family remains open.
+
+RMG advances finite-resolution nonlinear physical geometry and identifies
+its fixed-hbar obstruction. The complete invariant/observable contract
+remains a separate task. The conditional determinant and rough contraction
+proof should receive independent mathematical review. Native finite
+checks are regression evidence, not substitutes for continuum proofs.
+
+## Frozen predecessor endpoints
+
+[CGD-1](papers/native-central-gauge-domain/THEOREM.md) supplies a positive
+central gauge reduction and the common source-operator core missing from
+IGQ, with a precise test-space obstruction to further physical averaging.
+The integer relative lift shifts form a central Z subgroup of the actual
+source gauge group. Rapid weighted L2 sequences in this coordinate admit
+an exact positive periodization average. Its completed quotient H_c carries
+the entire remaining circle-diffeomorphism gauge group. This descent is
+proved; it was unavailable for IGQ's nonnormal real-rotation subgroup.
+
+The descended representation extends continuously to C6 circle
+diffeomorphisms. Shimomura's stated smooth-vector theorem then supplies a
+dense common invariant core for all smooth source smearings and all finite
+mixed generator products. Real chiral and H/D smearings are essentially
+self-adjoint on it. The actual source H/D and chiral algebras close with
+zero central term on that core. This is after the proved central gauge
+reduction, and uses the explicit moment-map quantization; separate
+nonlinear original-field operators and other orderings are not inferred.
+
+The continuous full invariant dual of the chosen rapid-sequence test
+space Phi_Z is exactly zero. Its central coinvariants are topologically
+the residual Hilbert space H_c, whose full gauge invariant subspace is
+zero. Thus a nonzero separately continuous full physical rigging cannot
+exist on this particular topology. This is stronger than an empty
+normalizable kernel, but does not exclude invariant distributions in a
+stronger shape/angle test topology. Increasing relative-coordinate decay
+alone cannot repair it: every polynomial weight is already included.
+
+MPQ's observables, their domains and clock/pointer instrument pass exactly
+through the central quotient on the physical spectator factor. The next
+target is a residual test space compatible with the actual descended
+gauge action and common core, its invariant distributions and a positive
+full pairing with a derived channel count. Smooth-vector density supplies
+operator products; it does not by itself supply that physical pairing.
+
+[IGQ-1](papers/native-inverse-gauge-quantization/THEOREM.md) constructs
+the actual finite source gauge transformations in a selected positive
+continuum representation. Two monotone embeddings F_+,F_- give the exact
+chiral moment maps T_+=F_+'Pi_+ and T_-=-F_-'Pi_-. Their inverse maps
+carry independent left diffeomorphism actions. The common integer lift
+identification and real relative zero mode are retained. The physical
+conjugate needs an explicit correction linear in the gauge momenta off
+shell; its physical value is unchanged. The strongly invariant probe
+representative differs by the classical constraint ideal. Its quantum
+representative/ordering choice is explicit.
+
+A direct forward-embedding Gaussian lift is impossible under its specified
+configuration contract: every non-rigid smooth circle diffeomorphism makes
+the measure mutually singular. A path quadratic-variation statistic proves
+this generally; finite Gaussian marginal densities do not prevent the
+obstruction. Inverse embeddings with the same log-derivative covariance
 instead satisfy the checked Cameron--Martin, Hilbert--Schmidt and inverse
 hypotheses of Ramer's theorem. They give a quasi-invariant measure and an
 ordinary, nonprojective unitary representation of the full finite gauge
