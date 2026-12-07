@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conditional full-link transport rigidity
+
+[QG-H43](papers/native-holonomy-electric-transport-rigidity/THEOREM.md) classifies bounded connections that preserve the entire fixed finite-link holonomy/electric translation representation: only a removable scalar phase remains. H40–H41's selected ground conclusions are stable within that class; holonomy-only preservation is insufficient, as a common-vacuum negative control shows. The condition is stronger than preservation of gauge-invariant physical observables and is not derived from gravity constraints. [Review map](papers/native-holonomy-electric-transport-rigidity/SOURCE_MAP.md).
+
 ## 8 December 2026: shape-fiber transport choice exposed
 
 [QG-H42](papers/native-covariant-shape-transport/THEOREM.md) transports H41's overlap defect covariantly under a declared bounded matter connection and constructs a vacuum-parallel zero-energy control for the same H40 matter fibers. A frame change of all data is unitary equivalence; replacing the connection alone changes the Hamiltonian. Physical shape transport, accessible factor observables and local gravitational constraints remain unresolved. [Review map](papers/native-covariant-shape-transport/SOURCE_MAP.md).
