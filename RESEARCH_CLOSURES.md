@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: integrated bridge claim audit
+
+The [relational metric–Yang–Mills working manuscript](papers/relational-metric-yang-mills-interface/WORKING_MANUSCRIPT.md) collects H24–H38's assumptions, exact finite-lattice results, negative controls and open gates in one place. It adds no continuum mass-gap, gravitational constraint or physical device claim.
+
 ## 8 December 2026: full tensor SU(2) metric-link construction
 
 [QG-H38](papers/native-full-tensor-ym-metric-link/THEOREM.md) gives a positive, internally gauge-invariant finite-link operator with full SPD electric and rooted-plaquette magnetic cross contractions. Its isotropic vacuum-normalized limit matches YM82's pure-quadratic fixed-spacing gap theorem exactly. A nonzero diagonal metric tangent produces perturbative ground entanglement in a selected two-label register at each fixed volume. Off-isotropic volume-uniform gap, quantum metric dynamics, gravitational constraints and the continuum are not closed. [Review map](papers/native-full-tensor-ym-metric-link/SOURCE_MAP.md).

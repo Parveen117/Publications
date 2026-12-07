@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: relational metric and Yang–Mills working synthesis
+
+The [working manuscript](papers/relational-metric-yang-mills-interface/WORKING_MANUSCRIPT.md) integrates H24–H38 into a single claim ledger, exact finite-link model and next-gate sequence. It separates ideal metric information channels, selected lattice coefficients, isotropic gap input and fixed-volume anisotropic entanglement from the unresolved gravitational constraints and continuum. This is a research draft, not a claim of completed quantum gravity.
+
 ## 8 December 2026: full tensor SU(2) metric-link form
 
 [QG-H38](papers/native-full-tensor-ym-metric-link/THEOREM.md) selects a positive gauge-invariant SU(2) finite-link Hamiltonian for every SPD spatial metric coefficient C=q/sqrt(det q): cross electric generators on outgoing links and rooted plaquette flux cross terms use the same tensor. At C=I, its vacuum-normalized operator is exactly YM82's pure-quadratic plaquette model and inherits a fixed-spacing volume-uniform gap for 0<=theta<1/4000. A small anisotropic shape path has nonzero vacuum tangent 3 theta times a difference of quadratic plaquette modes and gives metric-register ground entanglement at fixed finite volume. Form comparison supplies an explicit volume-dependent off-isotropic gap window. Volume-uniform off-isotropic gap, gravitational constraints and continuum remain open. [Source and review map](papers/native-full-tensor-ym-metric-link/SOURCE_MAP.md).
