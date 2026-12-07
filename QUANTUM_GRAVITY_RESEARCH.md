@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: full tensor SU(2) metric-link form
+
+[QG-H38](papers/native-full-tensor-ym-metric-link/THEOREM.md) selects a positive gauge-invariant SU(2) finite-link Hamiltonian for every SPD spatial metric coefficient C=q/sqrt(det q): cross electric generators on outgoing links and rooted plaquette flux cross terms use the same tensor. At C=I, its vacuum-normalized operator is exactly YM82's pure-quadratic plaquette model and inherits a fixed-spacing volume-uniform gap for 0<=theta<1/4000. A small anisotropic shape path has nonzero vacuum tangent 3 theta times a difference of quadratic plaquette modes and gives metric-register ground entanglement at fixed finite volume. Form comparison supplies an explicit volume-dependent off-isotropic gap window. Volume-uniform off-isotropic gap, gravitational constraints and continuum remain open. [Source and review map](papers/native-full-tensor-ym-metric-link/SOURCE_MAP.md).
+
 ## 8 December 2026: observed spatial metric to Yang–Mills coefficients
 
 [QG-H37](papers/native-observed-metric-ym-coefficients/THEOREM.md) composes H26–H27's ideal shape Q and positive-source volume D inverse with H36's selected metric-dependent SU(2) electric and plaquette weights. For diagonal rod-frame metrics, b_ij=a_k=D^(-1/3)(Q^(-1))_kk in the complementary direction. The full classical Hodge-dual electric/magnetic coefficient tensor is C=q/D=D^(-1/3)Q^(-1); off-diagonal quantum lattice flux terms remain a separate gate. A deterministic shape/volume error interval yields coefficient and positive-form bounds. This is an ideal information-to-model adapter, not a measured stress-energy law, coupled spectral-gap guarantee or 3+1 gravity dynamics. [Source and review map](papers/native-observed-metric-ym-coefficients/SOURCE_MAP.md).
