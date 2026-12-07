@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: conformal equivalence versus anisotropic singularity
+
+[QG-H19](papers/native-3d-conformal-gaussian-sectors/THEOREM.md) classifies fixed-scalar-coordinate comparisons for H15's critical 3D Gaussian covariance. On one common distribution space, smooth metrics have equivalent laws exactly when they are pointwise conformal; a nonconformal change is singular. The half-density covariance symbol \(m_q^{-1}(q^{ij}\xi_i\xi_j)^{-3/2}\) is conformally invariant with vanishing Weyl subprincipal, making the relative difference Hilbert–Schmidt. A nonlinear shear remains singular in fixed coordinates while its metric/field pullback stays exact. Within a conformal class, a positive Radon–Nikodym unitary compares the same field, but does not transport the metric-dependent source or select dynamics. This is a credited elliptic-calculus/Feldman–Hájek application, not a physical gravity law. [Source and review map](papers/native-3d-conformal-gaussian-sectors/SOURCE_MAP.md).
+
 ## 8 December 2026: two geometry sectors and an exact source correlation
 
 [QG-H18](papers/native-two-geometry-source-sectors/THEOREM.md) puts a flat and an intrinsically curved metric from H15 into an explicit two-sector joint metric–field kinematic state. A nonnegative H16 source window distinguishes them in mean, yielding a strictly positive \(p(1-p)d_\kappa\) correlation with the curved-sector label; H17's noisy source preserves that first moment. A bounded family of cross-sector Hamiltonians shares all this kinematics yet has freely chosen metric transition rate \(\Omega\), proving that passive covariance and source calibration do not select dynamics. The inter-sector unitary and \(\Omega\) are added controls, not derived gravitational coupling or 3+1 constraints. [Source and review map](papers/native-two-geometry-source-sectors/SOURCE_MAP.md).
