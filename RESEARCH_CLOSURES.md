@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: smooth 3D metric-indexed Gaussian covariance
+
+[QG-H15](papers/native-3d-smooth-metric-fibers/THEOREM.md) constructs Gaussian distribution and Hilbert fibers for all smooth unit-volume three-torus metrics, covariant under all smooth orientation-preserving diffeomorphisms. Heat-trace summability, nonlinear continuous shear and curved conformal-seed checks are explicit. This closes a **smooth metric-labelled scalar Gaussian family**, not a probabilistic quantum metric, smooth-metric source/detector, stress-energy or 3+1 gravitational constraints. [Review map](papers/native-3d-smooth-metric-fibers/SOURCE_MAP.md).
+
 ## 8 December 2026: metric-indexed 3D source/conjugate parent
 
 [QG-H14](papers/native-3d-metric-common-parent/THEOREM.md) constructs a countable coherent POVM on each flat 3D Gaussian fiber. Its configuration marginal is physical field plus matched Gaussian noise, its generalized conjugate marginal is the Stone spectral law plus explicit detector variance, and the raw Wick density has H13's positive source as its first-moment operator. Signed Fourier mode transport gives an exact chart-indexed POVM family. This closes a **selected 3D mathematical joint detector and source calibration**, not a local apparatus, quantum metric, stress-energy tensor or 3+1 gravitational constraints. [Review map](papers/native-3d-metric-common-parent/SOURCE_MAP.md).
