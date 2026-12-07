@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: exact coupled-gap nonimplication control
+
+[QG-H52](papers/native-joint-gap-overlap-control/THEOREM.md) proves in an exactly soluble positive two-label model that fixed matter and geometry gaps, a unique entangled ground, positive selected ground energy and a projection defect tending to one half can coexist with an exponentially vanishing joint gap. The cross-label vacuum overlap q^N controls the exact split. These nonlocal rank-one fibers are not H38/H51 Yang–Mills and make no claim that the local metric model closes its gap. [Review map](papers/native-joint-gap-overlap-control/SOURCE_MAP.md).
+
 ## 8 December 2026: finite local quantum metric field with SU(2) matter
 
 [QG-H51](papers/native-local-spd-quantum-metric-field/THEOREM.md) promotes H40's one global shape coordinate to six continuous metric coordinates at each vertex. A selected bare local kinetic plus H38 full-SPD link form and its fiber-normalized variant each have a unique entangled ground and positive gap at fixed finite volume for sufficiently small nonzero coupling. H50 makes every matter-fiber gap uniform in volume in an explicit window; H41 extends to the metric-coordinate cube with a dimension-independent geometry Poincaré constant, but its overlap defect and joint gap remain unbounded under volume growth. First-order bare vacuum energy equals three theta quarters times the sum of local coefficient traces. [Review map](papers/native-local-spd-quantum-metric-field/SOURCE_MAP.md).
