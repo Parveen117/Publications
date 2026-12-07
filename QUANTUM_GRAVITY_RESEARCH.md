@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: observable-preserving shape transport rigidity
+
+[QG-H43](papers/native-holonomy-electric-transport-rigidity/THEOREM.md) proves that a bounded shape-fiber connection preserving every fixed full-link multiplication operator and every SU(2) left electric translation is only an overall imaginary scalar. Its phase removes on H40's interval, so the selected energy, overlap bound and shape/link entanglement survive this strong algebra-preserving transport class. A holonomy-only connection can generate positive energy even for a common Haar vacuum, showing why both halves of the contract matter. The full kinematic algebra includes gauge-variant operators; a physical gauge-invariant transport/constraint contract remains to be derived. [Source and review map](papers/native-holonomy-electric-transport-rigidity/SOURCE_MAP.md).
+
 ## 8 December 2026: covariant transport between spatial-shape fibers
 
 [QG-H42](papers/native-covariant-shape-transport/THEOREM.md) makes the matter-fiber connection in H40's continuous shape kinetic explicit. A simultaneous unitary frame/connection change preserves the spectrum and a parallel-transported version of H41's vacuum-overlap bound. For the same SU(2) fiber Hamiltonians, a deliberately vacuum-parallel connection has an exact zero-energy ground, while H40's fixed-link ordinary derivative gives positive energy: these are different kinetic choices. The positive-energy and tensor-factor entanglement interpretations therefore require a declared transport/observable frame; H24–H25 do not yet derive it. [Source and review map](papers/native-covariant-shape-transport/SOURCE_MAP.md).
