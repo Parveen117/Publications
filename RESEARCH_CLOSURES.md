@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: positive entanglement inside the selected gap window
+
+[QG-H33](papers/native-gapped-ym-metric-entanglement/THEOREM.md) proves a strictly positive short-time linear-entropy coefficient for H32's nonconstant gauge-invariant plaquette coupling from YM82's positive vacuum, while the selected finite-lattice gap remains open. It closes a finite-spacing gapped/entangling model witness, not a volume-uniform entanglement rate, physical graviton, local stress-energy law or 3+1 constraints. [Review map](papers/native-gapped-ym-metric-entanglement/SOURCE_MAP.md).
+
 ## 8 December 2026: bounded gauge-invariant matter/metric gap window
 
 [QG-H32](papers/native-ym-metric-bounded-bridge/THEOREM.md) combines YM82's selected finite-spacing SU(2) gap with a bounded gauge-invariant plaquette average coupled to an independently selected two-level metric register. A standard min–max estimate gives an explicit volume-uniform gap window, conditional on positive metric transition rate and sufficiently small coupling. This closes a selected lattice bridge, not a derived gravitational action, coupled continuum theory or 3+1 constraints. [Review map](papers/native-ym-metric-bounded-bridge/SOURCE_MAP.md).
