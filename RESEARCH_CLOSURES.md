@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: LMD density-only probe phase-blindness and error floor
+
+[QG-H7](papers/native-lmd-phase-blindness/THEOREM.md) proves every independently prepared, configuration-decomposable probe protocol has only multiplication effects and cannot distinguish equal-density states. The selected \(v_0\) marginal separates \(1\) and \(e^{-ibs_0/h}\) by two Gaussians of common variance \(h/2\); any density-only approximation has a two-preparation probability error at least \([2\Phi(b/\sqrt{2h})-1]/2\) on one state. A finite coherent check verifies the phase shift. The general logical argument is credited to MDD-1; the LMD source and selected-parent witness are explicit here.
+
+This closes a **restricted apparatus impossibility and quantitative control**, not a local implementation, all-coupling no-go, nonlinear metric or physical gravity dynamics. [Source map](papers/native-lmd-phase-blindness/SOURCE_MAP.md).
+
 ## 7 December 2026: transported full countable LMD detector family
 
 [QG-H6](papers/native-lmd-all-mode-flow/THEOREM.md) pushes the inherited common-parent isometry by the LMD material unitary and a dual outcome map. The entire countable \((u,v)\) Gaussian reference transforms with covariance \(2hC_g\) and \((h/2)C_g^{-1}\); every smooth conjugate smearing has the physical \(D(k)\) spectral marginal plus transported noise. This extends H5's invariant \(v_0\) and keeps the H4 source/detector density calibration. A finite-matrix cotangent regression checks orientation but not the infinite-dimensional argument.
