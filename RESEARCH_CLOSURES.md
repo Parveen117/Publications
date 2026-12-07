@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: ideal LMD balanced-probe dilation and chart transport
+
+[QG-H8](papers/native-lmd-probe-dilation/THEOREM.md) adapts MDD-1's balanced Gaussian probe to the distinct LMD covariance. The commuting output PVM compresses to every finite selected coherent marginal and the full countable common parent. The ideal \(D\)-sensitive interaction reads H7's missing \(v_0\) phase signal. Conjugating probe preparation, rotation and output PVM gives the H6 chart-indexed detector family, with no claim of one immutable chart-invariant device. A finite quadrature regression checks coherent sign and scale.
+
+This closes an **ideal reduced-Hilbert apparatus identity**. The classical first-class lift, local gravitating matter coupling, physical device, finite resource budget, nonlinear coframe domain and 3+1 dynamics remain open. [Review map](papers/native-lmd-probe-dilation/SOURCE_MAP.md).
+
 ## 7 December 2026: LMD density-only probe phase-blindness and error floor
 
 [QG-H7](papers/native-lmd-phase-blindness/THEOREM.md) proves every independently prepared, configuration-decomposable probe protocol has only multiplication effects and cannot distinguish equal-density states. The selected \(v_0\) marginal separates \(1\) and \(e^{-ibs_0/h}\) by two Gaussians of common variance \(h/2\); any density-only approximation has a two-preparation probability error at least \([2\Phi(b/\sqrt{2h})-1]/2\) on one state. A finite coherent check verifies the phase shift. The general logical argument is credited to MDD-1; the LMD source and selected-parent witness are explicit here.
