@@ -115,7 +115,37 @@ and the ordered, fixed-volume mixed susceptibility is
 
 At theta=0 the Haar vacuum is shared by all C_t and the register ground stays product. Equations (H38.8)–(H38.11) use the diagonal path inside the full-tensor family; they do **not** prove that every off-diagonal metric tangent entangles, nor a uniform-in-volume entanglement rate at fixed nonzero theta and t.
 
-## 5. Scope and next gate
+## 5. H38-T5: an explicit finite-volume sector gap window
+
+Suppose every vertex coefficient satisfies (1−epsilon)I≼C(v)≼(1+epsilon)I with 0<=epsilon<1. The positive electric form and magnetic Gram potential obey term by term
+
+\[
+ (1-\epsilon)A_I\preceq A_C\preceq(1+\epsilon)A_I
+ \quad\text{as quadratic forms}.                    \tag{H38.12}
+\]
+
+Let E_0(I) be the unshifted isotropic ground energy. The min–max principle and (H38.6) give
+
+\[
+ \operatorname{gap}K_C\ge
+   (1-\epsilon)\gamma(\theta)-2\epsilon E_0(I).
+                                                        \tag{H38.13}
+\]
+
+The normalized Haar constant is a trial state with zero electric energy and mean W_p²=1/4, so E_0(I)≤3 theta |P|/4. Hence a completely explicit, although volume-dependent, sufficient bound is
+
+\[
+ \boxed{\operatorname{gap}K_C\ge
+  (1-\epsilon)\gamma(\theta)
+      -\frac32\epsilon\theta|\mathcal P|>0
+ \quad\text{if }\epsilon<
+  \frac{\gamma(\theta)}{\gamma(\theta)+3\theta|\mathcal P|/2}.}
+                                                        \tag{H38.14}
+\]
+
+This estimate holds also in the gauge-invariant subspace by the same form order, using the full-space isotropic gap as a lower input and the gauge-invariant Haar trial. For the diagonal q_t path, epsilon=e^{2|t|}−1 gives a concrete small-|t| window at each fixed L. The term proportional to |P| reflects the crudeness of comparing **unshifted** extensive energies; its growth does not prove that the true anisotropic gap closes at fixed t. A volume-uniform off-isotropic bound requires a sharper local or ground-state comparison.
+
+## 6. Scope and next gate
 
 This is a full-tensor, internally gauge-invariant finite-link *model choice*. The flux B uses sin of the SU(2) plaquette angle, not the unbounded Lie-algebra logarithm; near identity it has the desired small-curvature behavior, but the nonlinear potential is specifically 1-W² on the diagonal. H38 changes H36's pure-linear base to YM82's pure-quadratic base and derives its own metric-response coefficient. Gauge-covariant rooting removes an internal color-frame ambiguity; it does not produce a spatial diffeomorphism generator, canonical metric momentum, lapse, Hamiltonian constraint, Einstein equation or continuum YM mass gap. A uniform anisotropic gap and a justified matter–geometry backreaction remain open.
 
