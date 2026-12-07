@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conformal fixed-field equivalence boundary
+
+[QG-H19](papers/native-3d-conformal-gaussian-sectors/THEOREM.md) proves that the selected critical 3D Gaussian metric-fiber laws are equivalent under fixed scalar identification exactly for conformal metrics, and singular for nonconformal metrics. This sharpens the distinction between an identity-field comparison and H15's exact diffeomorphism transport. The positive Radon–Nikodym unitary exists only within a conformal class and does not select H18's metric transitions. This closes a **Gaussian-measure comparison classification**, not stress-energy, physical metric motion or 3+1 constraints. [Review map](papers/native-3d-conformal-gaussian-sectors/SOURCE_MAP.md).
+
 ## 8 December 2026: non-isometric two-metric source correlation and dynamics control
 
 [QG-H18](papers/native-two-geometry-source-sectors/THEOREM.md) constructs an explicit flat/curved two-sector joint metric–field state and a positive source reading correlated with the metric label. Its calibrated detector retains the first-moment correlation. Two different bounded metric transition laws have the same preceding source and covariance kinematics, so their rate is an extra choice. This closes a **finite metric-register kinematic and nonselection control**, not a physical off-diagonal coupling, stress-energy or 3+1 constraint theory. [Review map](papers/native-two-geometry-source-sectors/SOURCE_MAP.md).
