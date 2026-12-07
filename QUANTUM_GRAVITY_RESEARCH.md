@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: density-only apparatus cannot see the selected conjugate signal
+
+[QG-H7](papers/native-lmd-phase-blindness/THEOREM.md) applies the credited MDD decomposability argument to the logarithmic LMD source. Any independent-probe protocol whose system interactions remain configuration multipliers has the same complete record on \(\psi_0=1\) and \(\psi_b=e^{-ibs_0/h}\). The selected common parent instead reads \(v_0\sim N(0,h/2)\) versus \(N(b,h/2)\). The threshold \(v_0>b/2\) gives an exact probability separation \(\delta_h(b)=2\Phi(b/\sqrt{2h})-1\), so **every** density-only approximation makes error at least \(\delta_h(b)/2\) on one of these two preparations.
+
+This is a quantitative design gate for an apparatus realizing the selected parent: some conjugate-sensitive mechanism beyond the declared density-only class is necessary, but no particular mechanism is proved sufficient. The older MDD source lift has a different smooth covariance and is not silently transferred. [Pinned sources and review map](papers/native-lmd-phase-blindness/SOURCE_MAP.md).
+
 ## 7 December 2026: all-mode cotangent transport of the selected parent
 
 [QG-H6](papers/native-lmd-all-mode-flow/THEOREM.md) extends the H5 \((u,v_0)\) joint reading to a chart-indexed **full countable POVM family**. For smooth material \(g\), the outcome configuration is \(u^g=F_g^{1+h}u\) and every dual label is \(v^g(k)=v(k\circ g^{-1})\). The pushed Gaussian reference has covariance \(2hC_g\) in configuration and \((h/2)C_g^{-1}\) in conjugate test directions, where \(C_g=L_gCL_g^*\). The physical Stone \(D(k)\) marginal retains its spectral meaning with transported added noise; a unitary-transported isometry gives the full parent, not independently normalized cutoffs.
