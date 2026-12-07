@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: quantitative shape-vacuum obstruction
+
+[QG-H41](papers/native-shape-vacuum-overlap-bound/THEOREM.md) bounds H40's selected continuous-shape/SU(2) ground energy below by a positive function of average vacuum-projection defect, finite-lattice fiber gap and geometry kinetic scale. A short-interval expansion connects the defect to H38's matter-vacuum tangent. This is a finite-volume energy estimate under a chosen fiber-wise zero convention, not a physical vacuum-energy or continuum result. [Review map](papers/native-shape-vacuum-overlap-bound/SOURCE_MAP.md).
+
 ## 8 December 2026: selected continuous spatial-shape quantum sector
 
 [QG-H40](papers/native-continuous-shape-ym-coupling/THEOREM.md) replaces a metric qubit by a continuous one-dimensional flat-shape coordinate with a chosen information-metric kinetic term. A noncommon SU(2) vacuum yields strictly positive joint ground energy and nonproduct positive ground at fixed lattice volume, with an exact zero-plaquette product control. The kinetic term is selected; local gravitational degrees, constraints, uniform coupled gap and continuum physics remain open. [Review map](papers/native-continuous-shape-ym-coupling/SOURCE_MAP.md).
