@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: diagonal anisotropic interacting matter gap
+
+[QG-H49](papers/native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) closes the volume-uniform finite-spacing gap gate for H38's constant diagonal SU(2) metric family at sufficiently small weighted plaquette oscillation. It adapts YM82's all-source block contraction to independent link heat with different positive rates, including norm-refinement and the exact four-plaquette influence budget. The H40 shape interval inherits a uniform matter fiber gap in its explicit small-coupling window. Non-diagonal cross-link/flux terms, the joint geometry gap and continuum remain unresolved. [Review map](papers/native-diagonal-anisotropic-ym-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: finite-scan response intervals
 
 [QG-H48](papers/native-finite-entanglement-rate-bounds/THEOREM.md) turns H47's ideal resolvent curve into one-rate bounds on the matter-vacuum metric and finite-window bounds on stress relaxation. The isotropic YM82 gap makes the metric's multiplicative factor volume-uniform at fixed spacing; an independent variance upper bound is essential for the high-rate relaxation tail. Ground preparation and scan errors remain uncalibrated, and no continuum gap follows. [Review map](papers/native-finite-entanglement-rate-bounds/SOURCE_MAP.md).

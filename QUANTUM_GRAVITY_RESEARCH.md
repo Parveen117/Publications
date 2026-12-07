@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: volume-uniform diagonal-anisotropic Yang–Mills matter gap
+
+[QG-H49](papers/native-diagonal-anisotropic-ym-uniform-gap/THEOREM.md) extends YM82's weighted plaquette block proof to H38's spatially constant diagonal positive metric coefficients. Independent SU(2) link heat with rates above a positive minimum and the exact complementary plaquette oscillation budget give a fixed-spacing matter gap uniform in finite lattice volume whenever theta*(tr C−min C)/min C<1/2000. For H40's t∈[0,T] path, theta*(e^(4T)+e^(2T))<1/2000 yields one positive gap lower bound uniform in both t and volume. Full non-diagonal/local metrics, coupled shape gap and continuum YM remain open. [Source and review map](papers/native-diagonal-anisotropic-ym-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: finite-rate geometry entanglement certificates
 
 [QG-H48](papers/native-finite-entanglement-rate-bounds/THEOREM.md) uses H47's positive resolvent scan and H38/YM82's isotropic fixed-spacing gap to bracket the matter-vacuum quantum metric from one positive geometry-qubit rate by a volume-uniform relative factor. A finite rate window and independent stress-variance upper bound bracket the relaxation response, with exact low/middle/high tail controls. The small-rate choice improves metric precision but closes the selected metric-qubit ground gap. The absolute metric value, variance bound, device error model and continuum remain open. [Source and review map](papers/native-finite-entanglement-rate-bounds/SOURCE_MAP.md).
