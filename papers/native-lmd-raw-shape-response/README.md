@@ -21,3 +21,8 @@ dimensionless selected-model result, not an observed gravity effect.
 - [Theorem and bound](THEOREM.md)
 - [Pinned sources and review obligations](SOURCE_MAP.md)
 - [Canonical quantum-gravity research record](../../QUANTUM_GRAVITY_RESEARCH.md)
+
+The [finite first-mode checks](tests/test_cross_response.py) integrate
+the same Gaussian outcome in both Wick measures. They verify the cross
+numerator, distinguish the random mass denominator and check the leading
+small-\(h\) slope. They do not test the continuum fourth-norm proof.

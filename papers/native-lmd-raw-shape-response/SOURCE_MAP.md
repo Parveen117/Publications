@@ -16,3 +16,8 @@ centred mass fourth-norm estimate at \(q=1/2\), and the gamma negative
 fourth moment. The interval in (H3.5) is a sufficient *proof interval*,
 not a universal physical cutoff. No full-range sign, calibrated
 gravity signal or numerical certification is implied.
+
+The [finite cutoff test](tests/test_cross_response.py) checks a one-mode
+Gaussian quadrature against an independent cross-kernel integral and
+the raw mass denominator. It is a model regression, not a proof of
+the infinite Fourier limit or an experimental measurement.
