@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: exact Wick-source feedback from the finite matched probe
+
+[QG-H10](papers/native-lmd-probe-source-feedback/THEOREM.md) connects H8's finite balanced probe to the actual LMD positive Wick source. Conjugating \(J_h(w)\) by the matched rotation replaces its selected system modes with \(c s_N+t a_N\), leaves higher modes intact and keeps the **physical** covariance-\(hK\) Wick subtraction. Probe averaging attenuates the first \(N\) system modes by \(c\) with subtraction \(hc^2K_N/2\); repeated nonselective fresh-probe transfers compose as \(\mathcal T_c\mathcal T_d=\mathcal T_{cd}\). The source generally changes during readout. At balance its low field is \((s_N+a_N)/\sqrt2\), which is not the raw detector's Wick measure.
+
+The smooth finite classical first-class source lift is credited to MDD-1; the new calculation checks the selected logarithmic LMD quantum source and its domains. A finite Gaussian quadrature check verifies the conditional subtraction. No countable unreduced constraint quantization or local 3+1 hardware is inferred. [Source and review map](papers/native-lmd-probe-source-feedback/SOURCE_MAP.md).
+
 ## 7 December 2026: a finite-probe information floor for raw LMD shape
 
 [QG-H9](papers/native-lmd-finite-probe-floor/THEOREM.md) quantifies the gap between H8's exact finite-mode marginals and its ideal countable detector. Under the selected vacuum outcome law, the unnormalized raw first harmonic \(L\) has conditional expectation \(L_N\) from the full \(N\)-mode \((u,v)\) record. Its omitted second Wick chaos contains adjacent pairs crossing the mode cutoff, forcing every finite-record estimator to have mean squared error at least \(h^2/N\) for \(N\ge1\). RMS accuracy \(\epsilon\) therefore needs \(N\ge h^2/\epsilon^2\) as a necessary condition.
