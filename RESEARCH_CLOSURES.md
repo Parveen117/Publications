@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: spatial metric data to selected YM weights
+
+[QG-H37](papers/native-observed-metric-ym-coefficients/THEOREM.md) gives an exact diagonal rod-frame map from H26–H27's ideal angular/positive-source metric channels to H36's selected Yang–Mills electric and plaquette coefficients. The full classical Hodge-dual coefficient tensor is the same C=q/D for electric and magnetic vectors; an off-diagonal quantum lattice operator is not constructed. Conditional deterministic data errors imply coefficient intervals and unshifted positive-form order, not a coupled gap or finite detector. Gravitational feedback, constraints and continuum behavior remain open. [Review map](papers/native-observed-metric-ym-coefficients/SOURCE_MAP.md).
+
 ## 8 December 2026: selected anisotropic Yang–Mills metric response
 
 [QG-H36](papers/native-ym-anisotropic-metric-response/THEOREM.md) supplies a fixed-volume SU(2) matter response when a selected flat metric changes both electric and magnetic lattice coefficients. Its vacuum tangent is nonzero for sufficiently small pure plaquette coupling, giving perturbative entanglement with a two-level geometry register and a persisting finite-volume gap. A volume-uniform anisotropic gap, derived stress-energy, gravitational constraints and the continuum remain open. [Review map](papers/native-ym-anisotropic-metric-response/SOURCE_MAP.md).
