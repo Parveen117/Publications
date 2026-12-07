@@ -15,4 +15,6 @@ Review the fixed \(dx\) scalar pairing, two half-density factors,
 the absent order \(-4\) Weyl term, order \(-2\) relative difference
 and Hilbert–Schmidt threshold in dimension three. The finite regression
 checks principal symbols and a shear negative control; the continuum
-classification is a written symbolic/operator proof.
+classification is a written symbolic/operator proof. An additional linearized
+Fourier check sees the order \(-4\) cancellation and fifth-order decay,
+without replacing the full pseudodifferential argument.

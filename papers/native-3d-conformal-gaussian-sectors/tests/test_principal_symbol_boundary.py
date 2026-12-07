@@ -11,6 +11,21 @@ def symbol(metric, xi, alpha):
 
 
 class PrincipalSymbolBoundaryTest(unittest.TestCase):
+    def test_first_order_conformal_fourier_cancellation(self):
+        # Linearize u at one Fourier mode, with 2pi absorbed into frequencies.
+        # Half-density Laplacian perturbation between n and n+1 is
+        # -(n^2+(n+1)^2+1/2); two density factors contribute -3/2(f(a)+f(b)).
+        def variation(n):
+            a, b = 1+n*n, 1+(n+1)**2
+            f = lambda x: x**-1.5
+            delta_a = -(n*n+(n+1)**2+0.5)
+            return -1.5*(f(a)+f(b))+(f(b)-f(a))/(b-a)*delta_a
+
+        ratio = abs(variation(40)/variation(80))
+        self.assertGreater(ratio, 28)
+        self.assertLess(ratio, 34)  # fifth-order, rather than fourth-order decay
+        self.assertLess(abs(variation(80))*80**4, 0.05)
+
     def test_critical_conformal_factor_cancels_only_at_alpha_three_halves(self):
         base = np.array([[1.5, 0.1, 0], [0.1, 0.9, 0], [0, 0, 1.1]])
         xi = np.array([1.0, 2.0, -1.0])
