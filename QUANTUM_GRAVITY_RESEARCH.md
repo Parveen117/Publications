@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: before/after source conditioning on the finite detector
+
+[QG-H11](papers/native-lmd-conditional-source/THEOREM.md) separates two source laws that share H8's finite vacuum outcome \(u_N=s_N+a_N\). The *preinteraction* LMD source conditioned on \(u_N\) has Wick low field \(u_N/2\) and subtraction \(hK_N/4\). The *postinteraction* source from H10, jointly readable with the full finite \((u_N,v_N)\) output, has low field \(u_N/\sqrt2\) and subtraction \(hK_N/2\). Their ratio is explicit, and each separately retains the correct vacuum mean. A finite Gaussian quadrature check validates the two conditionings.
+
+The pre-source need not commute with \(v_N\), so no pre-source/full-record classical joint law is asserted. This is an exact selected vacuum finite-mode distinction, not an arbitrary-state state update or physical local apparatus. [Source and review map](papers/native-lmd-conditional-source/SOURCE_MAP.md).
+
 ## 7 December 2026: exact Wick-source feedback from the finite matched probe
 
 [QG-H10](papers/native-lmd-probe-source-feedback/THEOREM.md) connects H8's finite balanced probe to the actual LMD positive Wick source. Conjugating \(J_h(w)\) by the matched rotation replaces its selected system modes with \(c s_N+t a_N\), leaves higher modes intact and keeps the **physical** covariance-\(hK\) Wick subtraction. Probe averaging attenuates the first \(N\) system modes by \(c\) with subtraction \(hc^2K_N/2\); repeated nonselective fresh-probe transfers compose as \(\mathcal T_c\mathcal T_d=\mathcal T_{cd}\). The source generally changes during readout. At balance its low field is \((s_N+a_N)/\sqrt2\), which is not the raw detector's Wick measure.

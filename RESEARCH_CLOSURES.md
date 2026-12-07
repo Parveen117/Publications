@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 7 December 2026: vacuum finite-record source before and after probe coupling
+
+[QG-H11](papers/native-lmd-conditional-source/THEOREM.md) gives distinct exact conditional Wick laws for the earlier source given \(u_N\) and the later source jointly readable with \((u_N,v_N)\). Their low fields are \(u_N/2\) and \(u_N/\sqrt2\), with corresponding subtractions \(hK_N/4\) and \(hK_N/2\). The high source tail averages out under the declared vacuum, and each law is separately mean calibrated. This closes a **selected vacuum finite-mode joint-reading comparison**, not a pre-source/full-conjugate joint law, a unique postmeasurement state, local apparatus or 3+1 gravity. [Review map](papers/native-lmd-conditional-source/SOURCE_MAP.md).
+
 ## 7 December 2026: finite-probe LMD source feedback
 
 [QG-H10](papers/native-lmd-probe-source-feedback/THEOREM.md) proves the exact finite matched-probe conjugation of the LMD Wick source, including its high-mode tail and positive operator domains. Probe averaging gives an attenuated low-mode Wick source, with subtraction \(hc^2K_N/2\), and repeated nonselective fresh-probe transfers compose by multiplying attenuation factors. A finite quadrature check covers the Gaussian factor. MDD-1's smooth finite classical constraint lift is credited; H10 closes the **reduced logarithmic source-feedback identity**, not a countable unreduced lift, local apparatus, physical cost or 3+1 dynamics. [Review map](papers/native-lmd-probe-source-feedback/SOURCE_MAP.md).
