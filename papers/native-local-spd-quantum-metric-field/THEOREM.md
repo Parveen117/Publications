@@ -121,6 +121,8 @@ No local metric momentum or Hamiltonian/momentum constraint algebra, diffeomorph
 
 **Later control.** [H52](../native-joint-gap-overlap-control/THEOREM.md) gives an exact two-label positive model in which a uniform matter-fiber gap, fixed geometry-switch gap, entangled positive ground and nonvanishing average-vacuum projection defect coexist with an exponentially closing **joint** gap. Its rank-one projector fibers are nonlocal, so this is a logical nonimplication rather than an H51 gap-closing result.
 
+**Later local result.** [H53](../native-local-metric-ym-joint-uniform-gap/THEOREM.md) uses the vertex-block locality of the **bare** form (H51.3) to prove a volume-uniform joint metric–matter gap in a smaller explicit small-coupling window. It does not transfer to the fiber-normalized form, whose subtraction \(-E_0(X)\) is generally nonlocal.
+
 - [H38](../native-full-tensor-ym-metric-link/THEOREM.md): local full-SPD gauge-invariant link forms and noncommon-vacuum tangent.
 - [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md): uniform fixed-spacing full-SPD matter gap under ellipticity.
 - [H37](../native-observed-metric-ym-coefficients/THEOREM.md): the classical metric-to-\(C\) map.
