@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: vacuum-overlap lower bound for continuous shape
+
+[QG-H41](papers/native-shape-vacuum-overlap-bound/THEOREM.md) turns H40's strict positive joint energy into a fixed-volume numerical lower bound using the shape-average matter-vacuum projection, the minimum fiber gap and the Neumann Poincaré scale. The phase-independent double-overlap defect supplies a lower estimate for the projection input; H38's small-shape comparison makes the gap input explicit in a volume-dependent window. The short-interval overlap coefficient follows H40's vacuum tangent. This selected fiber-normalized energy is not absolute cosmological energy, and no volume-uniform anisotropic/continuum gap follows. [Source and review map](papers/native-shape-vacuum-overlap-bound/SOURCE_MAP.md).
+
 ## 8 December 2026: continuous spatial shape coupled to Yang–Mills links
 
 [QG-H40](papers/native-continuous-shape-ym-coupling/THEOREM.md) selects a one-coordinate flat-torus shape kinetic operator using H25's positive renormalized information metric and couples it to H38's untruncated finite SU(2) link Hamiltonians. At sufficiently small nonzero pure-quadratic plaquette strength, the matter vacuum varies with shape; the joint compact elliptic Hamiltonian has a unique positive, entangled ground, strictly positive energy relative to the selected fiber zero and a positive first gap at each fixed finite lattice. A restricted Born–Huang term measures the vacuum's shape variation. Geometry inertia, Neumann interval and kinetic choice are added assumptions; this is not a local metric field, gravitational constraint or continuum YM mass-gap proof. [Source and review map](papers/native-continuous-shape-ym-coupling/SOURCE_MAP.md).
