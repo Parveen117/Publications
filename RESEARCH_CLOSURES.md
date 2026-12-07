@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: positive scalar source over smooth 3D metrics
+
+[QG-H16](papers/native-3d-smooth-wick-source/THEOREM.md) constructs an \(L^2\)-finite positive Wick measure for each smooth three-torus metric in H15, including curved examples. Its heat-kernel normalization is position-dependent; mean, second moment and exact smooth-diffeomorphism operator transport are written. This closes a **metric-labelled positive scalar source**, not stress-energy, a quantum metric, a smooth-metric joint detector or 3+1 constraints. [Review map](papers/native-3d-smooth-wick-source/SOURCE_MAP.md).
+
 ## 8 December 2026: smooth 3D metric-indexed Gaussian covariance
 
 [QG-H15](papers/native-3d-smooth-metric-fibers/THEOREM.md) constructs Gaussian distribution and Hilbert fibers for all smooth unit-volume three-torus metrics, covariant under all smooth orientation-preserving diffeomorphisms. Heat-trace summability, nonlinear continuous shear and curved conformal-seed checks are explicit. This closes a **smooth metric-labelled scalar Gaussian family**, not a probabilistic quantum metric, smooth-metric source/detector, stress-energy or 3+1 gravitational constraints. [Review map](papers/native-3d-smooth-metric-fibers/SOURCE_MAP.md).
