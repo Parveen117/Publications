@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: volume-uniform joint gap in a selected local metric–SU(2) model
+
+[QG-H53](papers/native-local-metric-ym-joint-uniform-gap/THEOREM.md) uses H51's unshifted local quantum metric field: six coordinates plus three outgoing SU(2) links form an independent uniformly elliptic heat block per vertex at zero plaquette strength, while each rooted magnetic term touches at most four blocks. An all-representation metric-plus-link heat bound and YM82's weighted contraction prove a positive **joint metric–matter gap uniform in finite volume** at fixed spacing when theta*M<1/[1200(tau+1)], with tau explicitly determined by local kinetic, coordinate range and ellipticity constants. This directly uses locality missing in H52's nonlocal countercontrol. The fiber-subtracted joint model, gravitational constraints and continuum remain open. [Source and review map](papers/native-local-metric-ym-joint-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: exact joint-gap vacuum-overlap control
 
 [QG-H52](papers/native-joint-gap-overlap-control/THEOREM.md) diagonalizes a positive two-label geometry/matter model with uniformly gapped matter fibers and a fixed geometry switch. Positive product SU(2) Haar vacua have overlap q^N, while the average-projection defect tends to 1/2 and the entangled joint ground energy stays positive; nevertheless its exact joint gap decays as q^N. This nonlocal-projector control shows why H50's fiber gap and H51's geometry Poincaré/energy bounds do not alone certify a volume-uniform coupled gap. It does not establish gap closing for the local H51 operator. [Source and review map](papers/native-joint-gap-overlap-control/SOURCE_MAP.md).

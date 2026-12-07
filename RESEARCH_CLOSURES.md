@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: selected local metric–matter joint uniform gap
+
+[QG-H53](papers/native-local-metric-ym-joint-uniform-gap/THEOREM.md) proves a fixed-spacing volume-uniform spectral gap for H51's **bare** local SPD quantum-metric/SU(2) Hamiltonian at explicitly small theta. The joint free operator is a product of one metric-coordinate/three-link block per vertex; the rooted magnetic hyperedges have four-block support and bounded local oscillation. A one-block all-representation heat estimate and YM82 weighted all-source contraction deliver a positive joint-gap rate independent of finite lattice size. Fiber-wise vacuum subtraction, physical 3+1 constraints and continuum are not closed. [Review map](papers/native-local-metric-ym-joint-uniform-gap/SOURCE_MAP.md).
+
 ## 8 December 2026: exact coupled-gap nonimplication control
 
 [QG-H52](papers/native-joint-gap-overlap-control/THEOREM.md) proves in an exactly soluble positive two-label model that fixed matter and geometry gaps, a unique entangled ground, positive selected ground energy and a projection defect tending to one half can coexist with an exponentially vanishing joint gap. The cross-label vacuum overlap q^N controls the exact split. These nonlocal rank-one fibers are not H38/H51 Yang–Mills and make no claim that the local metric model closes its gap. [Review map](papers/native-joint-gap-overlap-control/SOURCE_MAP.md).

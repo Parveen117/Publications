@@ -100,6 +100,8 @@ The even ground is entangled for every finite \(N\): the nonzero off-diagonal \(
 
 For a two-label design of precisely the form (H52.2), a uniform lower bound \(s_N\ge s_*>0\) would give the explicit joint-gap lower bound \(2\delta\Omega s_*/(\delta+2\Omega)\). In H51's many-coordinate local model the relevant replacement is a quantitative coupled conductance or transport estimate across the actual metric-vacuum bundle; a bare fiber gap, a geometry kinetic gap and H41's projection defect cannot be substituted for it. H52 does **not** establish exponential closing in H51, nor a no-go theorem for local quantum gravity. It identifies an exact obstruction to a shortcut in the proof programme.
 
+**Later resolution for the selected bare local operator.** [H53](../native-local-metric-ym-joint-uniform-gap/THEOREM.md) exploits the locality absent here to give a direct uniform joint-gap proof at small coupling. H52 continues to show why that proof cannot rest only on the separate sector gaps and projection defect.
+
 - [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md): genuine fixed-spacing volume-uniform full-SPD Yang–Mills matter gap.
 - [H51](../native-local-spd-quantum-metric-field/THEOREM.md): selected local metric-coordinate joint model and its open uniform joint-gap gate.
 - [H41](../native-shape-vacuum-overlap-bound/THEOREM.md): average projection defect bounds selected joint **energy**.
