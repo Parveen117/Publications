@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: reciprocal configuration/conjugate metric information
+
+[QG-H22](papers/native-dual-detector-metric-affinity/THEOREM.md) shows that H17's selected vacuum reference has independent scalar configuration and dual conjugate outcome covariances \(2hB_q\) and \((h/2)B_q^{-1}\). For conformal metrics, their equal affinities give a squared joint affinity and doubled **classical outcome** Fisher form. This closes a **selected dual-detector statistical comparison**, not a fixed-device quantum Fisher bound, metric dynamics or 3+1 constraints. [Review map](papers/native-dual-detector-metric-affinity/SOURCE_MAP.md).
+
 ## 8 December 2026: conformal Fisher form and anisotropic fixed-field barrier
 
 [QG-H21](papers/native-conformal-information-metric/THEOREM.md) derives a finite Gaussian Fisher/Hellinger quadratic form along smooth conformal metric variation and an explicit strictly positive Fourier example. Nonconformal changes have zero Hellinger affinity at every nonzero parameter under fixed scalar-field comparison; simultaneous metric/field transport remains separately valid. This closes a **selected information-geometry comparison gate**, not a physical spacetime metric, kinetic action, stress-energy or 3+1 constraints. [Review map](papers/native-conformal-information-metric/SOURCE_MAP.md).
