@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: local metric spatial clustering from prior stability theory
+
+[QG-H56](papers/native-local-metric-spatial-clustering/THEOREM.md) verifies Yarotsky's infinite-dimensional product-site hypotheses for H53's selected bare metric–SU(2) lattice. At a separate, unspecified weak-coupling threshold, the thermodynamic ground state has exponential spatial clustering and analytic local readings; H54's nonzero local metric variance survives in the same intersection window. The theorem is credited as prior general theory, and its threshold is not identified with H53's explicit gap constants. [Review map](papers/native-local-metric-spatial-clustering/SOURCE_MAP.md).
+
 ## 8 December 2026: finite local metric spectral band
 
 [QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) proves a volume-uniform minimum 35/288 spectral weight for each normalized local metric coordinate in the finite band [gamma,288 alpha/(35 r²)] of H53's selected bare joint model, under H54's variance window. The proof combines a positive spectral measure, joint gap, nonzero local variance and exact first Dirichlet moment. It also bounds connected Euclidean-time covariance above and below. Physical clock/detector calibration and continuum remain open. [Review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).

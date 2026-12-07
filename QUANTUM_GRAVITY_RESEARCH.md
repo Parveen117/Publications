@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: spatial clustering of nontrivial local metric fluctuations
+
+[QG-H56](papers/native-local-metric-spatial-clustering/THEOREM.md) maps H53's infinite-dimensional metric-plus-three-link vertex block and bounded four-block magnetic interaction to Yarotsky's published weak-perturbation theorem. In a possibly narrower, nonnumerical small-coupling window it yields a thermodynamic ground state with exponential **spatial** clustering and analytic local expectations. H54's volume-uniform local metric variance floor persists in that state, and a stationary-history subsequence retains the temporal gap bound. The general stability theorem is prior art; H53's explicit rate remains a separate model-specific proof. No physical gravitational constraints or continuum are inferred. [Source and review map](papers/native-local-metric-spatial-clustering/SOURCE_MAP.md).
+
 ## 8 December 2026: finite-band local quantum-metric spectral witness
 
 [QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) forms the positive ground-state spectral measure of one normalized local metric coordinate in H53–H54's selected bare joint model. Its support starts above the volume-uniform joint gap gamma, its total weight is at least 35/144, and its exact first moment is alpha/r². At least 35/288 weight therefore lies in the explicit finite band [gamma,288 alpha/(35 r²)] uniformly over finite lattice volume; the same measure gives two-sided Euclidean-time covariance and the static local source susceptibility. A free metric coordinate already has signal, so this is a robust model calibration rather than a unique physical quantum-gravity signature. [Source and review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).

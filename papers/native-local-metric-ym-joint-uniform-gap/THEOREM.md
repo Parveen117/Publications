@@ -116,6 +116,8 @@ At \(\theta=0\), the exact free joint gap is at least \(\kappa\). At small nonze
 
 The theorem is for H51's chosen **bare**, finite-spacing, bounded-coordinate, positive local metric kinetic plus H38 finite-link SU(2) form. The shape-dependent fiber-normalized subtraction \(-E_0(X)\) is generally nonlocal, so (H53.10) is **not** asserted for that distinct Hamiltonian. Neither an arbitrary local metric kinetic, a lapse/shift constraint, diffeomorphism reduction, physical 3+1 time, measured gravitational backreaction, a continuum limit nor the Clay Yang–Mills mass-gap problem is solved. As in H50, the selected small-plaquette window does not automatically survive physical weak-coupling scaling.
 
+**Independent prior theorem.** [Yarotsky's Theorem 1](https://arxiv.org/abs/math-ph/0412040) gives a qualitative stability gap for sufficiently weak bounded finite-range perturbations of gapped product sites, explicitly allowing infinite-dimensional site spaces. H53 supplies model-specific heat-block constants. [H56](../native-local-metric-spatial-clustering/THEOREM.md) maps the same local blocks to Yarotsky's spatial-clustering conclusion in a possibly smaller, nonnumerical coupling window; the thresholds must not be conflated.
+
 - [H51](../native-local-spd-quantum-metric-field/THEOREM.md): exact local SPD coordinates and bare/normalized joint forms.
 - [H38](../native-full-tensor-ym-metric-link/THEOREM.md): positive gauge-invariant full-SPD electric/magnetic link terms.
 - [H50](../native-full-spd-local-ym-uniform-gap/THEOREM.md): all-representation block heat bound and rooted magnetic incidence for matter fibers.
