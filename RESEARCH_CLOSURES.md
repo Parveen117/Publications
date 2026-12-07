@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 7 December 2026: finite-probe LMD source feedback
+
+[QG-H10](papers/native-lmd-probe-source-feedback/THEOREM.md) proves the exact finite matched-probe conjugation of the LMD Wick source, including its high-mode tail and positive operator domains. Probe averaging gives an attenuated low-mode Wick source, with subtraction \(hc^2K_N/2\), and repeated nonselective fresh-probe transfers compose by multiplying attenuation factors. A finite quadrature check covers the Gaussian factor. MDD-1's smooth finite classical constraint lift is credited; H10 closes the **reduced logarithmic source-feedback identity**, not a countable unreduced lift, local apparatus, physical cost or 3+1 dynamics. [Review map](papers/native-lmd-probe-source-feedback/SOURCE_MAP.md).
+
 ## 7 December 2026: finite matched-probe information floor
 
 [QG-H9](papers/native-lmd-finite-probe-floor/THEOREM.md) proves that the full finite \(N\)-mode ideal LMD record cannot reconstruct the vacuum raw unnormalized first harmonic with mean squared error below \(h^2/N\) for \(N\ge1\). A Fourier-adjacent second Wick-chaos tail crossing the cutoff supplies an explicit orthogonal component. Probe and output conjugate coordinate variances are separately accounted for; they are not energy budgets. This closes a **selected vacuum finite-record accuracy bound**, with the normalized shape, non-vacuum states and physical apparatus costs outside its claim. [Review map](papers/native-lmd-finite-probe-floor/SOURCE_MAP.md).
