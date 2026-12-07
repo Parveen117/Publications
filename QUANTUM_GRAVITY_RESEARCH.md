@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: local SPD quantum geometry coupled to SU(2) links
+
+[QG-H51](papers/native-local-spd-quantum-metric-field/THEOREM.md) gives six continuous symmetric-matrix coordinates at each finite lattice vertex, a full-SPD metric-to-H38 coefficient map, and a selected local geometry kinetic coupled to untruncated SU(2) links. Both bare and fiber-normalized joint forms have unique entangled positive grounds and positive fixed-volume excitation gaps in a small nonzero plaquette window. H50 supplies one volume-uniform matter-fiber gap for every metric profile; a multi-coordinate H41 bound quantifies the normalized joint energy through the vacuum-overlap defect, which is not yet volume controlled. The bare local model retains a first-order metric-dependent matter vacuum energy; fiber subtraction changes the geometry potential. Physical constraints and continuum remain open. [Source and review map](papers/native-local-spd-quantum-metric-field/SOURCE_MAP.md).
+
 ## 8 December 2026: uniform full-SPD local-metric Yang–Mills matter gap
 
 [QG-H50](papers/native-full-spd-local-ym-uniform-gap/THEOREM.md) groups H38's three outgoing SU(2) links at each vertex into a uniformly elliptic free heat block, while each rooted magnetic Gram interaction touches at most four neighboring blocks. An all-representation heat trace/min–max bound gives a uniform coarse kernel floor; YM82's weighted hyperedge contraction then yields a fixed-spacing matter gap uniform in finite volume and every vertex-dependent SPD profile with mI<=C(v)<=MI when theta*M/m<1/26400. H49 keeps a wider diagonal-specific window. Coupled quantum geometry, physical gravitational constraints and continuum YM mass gap remain open. [Source and review map](papers/native-full-spd-local-ym-uniform-gap/SOURCE_MAP.md).
