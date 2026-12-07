@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: selected finite-link matter-to-shape response
+
+[QG-H45](papers/native-ym-vacuum-shape-force/THEOREM.md) calculates the unshifted H38 SU(2) vacuum energy surface on H40's non-isometric shape interval. Its positive leading isotropic curvature and the exact first-order negative shift of the joint mean shape are finite-volume consequences of the selected bare potential and Neumann kinetic. Fiber-wise vacuum subtraction erases this first-order force; physical counterterms, stress-energy and 3+1 constraints remain open. [Review map](papers/native-ym-vacuum-shape-force/SOURCE_MAP.md).
+
 ## 8 December 2026: invariant-algebra transport condition
 
 [QG-H44](papers/native-physical-algebra-transport-rigidity/THEOREM.md) proves scalar-phase rigidity on the finite gauge-invariant link sector using all bounded invariant configuration multipliers and one gauge-invariant free-electric heat operator. It removes the need for H43's gauge-variant full-link algebra within this conditional preservation contract. A nonconstant gauge-invariant plaquette connection fails the electric half and lifts a common Haar vacuum; physical constraint-derived transport and continuum remain open. [Review map](papers/native-physical-algebra-transport-rigidity/SOURCE_MAP.md).
