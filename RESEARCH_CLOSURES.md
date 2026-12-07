@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: finite-scan response intervals
+
+[QG-H48](papers/native-finite-entanglement-rate-bounds/THEOREM.md) turns H47's ideal resolvent curve into one-rate bounds on the matter-vacuum metric and finite-window bounds on stress relaxation. The isotropic YM82 gap makes the metric's multiplicative factor volume-uniform at fixed spacing; an independent variance upper bound is essential for the high-rate relaxation tail. Ground preparation and scan errors remain uncalibrated, and no continuum gap follows. [Review map](papers/native-finite-entanglement-rate-bounds/SOURCE_MAP.md).
+
 ## 8 December 2026: ideal entanglement-resolvent spectral scan
 
 [QG-H47](papers/native-ym-geometry-entanglement-spectroscopy/THEOREM.md) identifies H38's small-shape two-label ground entropy curvature as a squared resolvent of H46's centered SU(2) stress spectrum. Exact endpoint/integral sum rules recover variance, relaxation and vacuum metric; the full ideal transition-rate curve is injective, while finitely many rates are not. No apparatus, stable finite-data inversion, continuum YM gap or physical gravity sector is supplied. [Review map](papers/native-ym-geometry-entanglement-spectroscopy/SOURCE_MAP.md).
