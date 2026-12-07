@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: raw detector-shape response at weak coupling
+
+[QG-H3](papers/native-lmd-raw-shape-response/THEOREM.md) continues the actual nonuniform LMD source-pulse joint reading. QG-H2 left the *raw detector* first-harmonic/conjugate-label coefficient as a coupled-measure expectation. For the same noisy \(u\) field, H3 evaluates its unnormalised raw/posterior cross harmonic exactly as \(I_1(h)=I(h)h/(2-h)\), then bounds the random-mass denominator remainder by \(C_0h^{3/2}\) for \(0<h\le1/24\). Consequently the raw bounded shape response is \(te(h/4+O(h^{3/2}))\) and has the sign of \(te\) on an explicit, conservative weak-coupling interval. The posterior estimator's exact \(teh/8\) response is a separate reading.
+
+The proof uses the pinned circular joint law and standard Gaussian-chaos hypercontractivity. It is a written same-outcome model result, not numerical or experimental gravity validation. The full-range raw sign/coefficient, material-flow covariance, nonlinear coframe domain, native \(\lambda\)-lift and physical 3+1 dynamics remain open. [Source and review map](papers/native-lmd-raw-shape-response/SOURCE_MAP.md).
+
 ## 7 December 2026: exact joint shape–label pulse response on the LMD parent
 
 [QG-H2](papers/native-lmd-joint-response/THEOREM.md) continues the bounded QG-H1 harmonic on the existing countable \((u,v)\) detector. Conditioning its physical source *given* a noisy \(u\) outcome produces a positive source-posterior Wick measure. This estimator, the physical source and the raw detector have distinct circular shape laws with covariance parameters \(h/2,h,2h\). For a nonuniform source pulse \(U_t=\exp(-itJ_e/h)\), H2 derives a full bounded same-outcome joint characteristic \(\mathbb E_t[g(u)e^{ikv_0}]\), recovering the inherited marginal when \(g=1\).
