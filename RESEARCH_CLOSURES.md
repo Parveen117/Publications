@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 7 December 2026: finite matched-probe information floor
+
+[QG-H9](papers/native-lmd-finite-probe-floor/THEOREM.md) proves that the full finite \(N\)-mode ideal LMD record cannot reconstruct the vacuum raw unnormalized first harmonic with mean squared error below \(h^2/N\) for \(N\ge1\). A Fourier-adjacent second Wick-chaos tail crossing the cutoff supplies an explicit orthogonal component. Probe and output conjugate coordinate variances are separately accounted for; they are not energy budgets. This closes a **selected vacuum finite-record accuracy bound**, with the normalized shape, non-vacuum states and physical apparatus costs outside its claim. [Review map](papers/native-lmd-finite-probe-floor/SOURCE_MAP.md).
+
 ## 7 December 2026: ideal LMD balanced-probe dilation and chart transport
 
 [QG-H8](papers/native-lmd-probe-dilation/THEOREM.md) adapts MDD-1's balanced Gaussian probe to the distinct LMD covariance. The commuting output PVM compresses to every finite selected coherent marginal and the full countable common parent. The ideal \(D\)-sensitive interaction reads H7's missing \(v_0\) phase signal. Conjugating probe preparation, rotation and output PVM gives the H6 chart-indexed detector family, with no claim of one immutable chart-invariant device. A finite quadrature regression checks coherent sign and scale.
