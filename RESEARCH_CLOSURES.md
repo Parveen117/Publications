@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: relational spatial Gaussian/source observables
+
+[QG-H24](papers/native-relational-rod-observables/THEOREM.md) shows that an invertible rod field gives a complete spatial orbit chart for H15's metric/scalar triples. Finite rod-frame Gaussian data and H16's positive source remain invariant under simultaneous spatial diffeomorphisms; a non-isometric flat torus retains a positive rod-frame rate, and H18's curved-sector source correlation remains positive. This closes a selected kinematic spatial-observable adapter, not dynamic rods, canonical gravitational constraints or physical 3+1 observables. [Review map](papers/native-relational-rod-observables/SOURCE_MAP.md).
+
 ## 8 December 2026: Fourier resolution and transported metric frame
 
 [QG-H23](papers/native-metric-resolution-rate/THEOREM.md) derives a positive cubic Fourier Hellinger rate and a cubic Fisher divergence for fixed-coordinate flat anisotropic metric comparisons. It also proves affinity one for matched finite data when a shear-related metric and Fourier frame move together. This closes a selected finite-resolution comparison, not invariant physical geometry discrimination, detector resource costs, metric dynamics or 3+1 constraints. [Review map](papers/native-metric-resolution-rate/SOURCE_MAP.md).
