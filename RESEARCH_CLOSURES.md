@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: finite local metric spectral band
+
+[QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) proves a volume-uniform minimum 35/288 spectral weight for each normalized local metric coordinate in the finite band [gamma,288 alpha/(35 r²)] of H53's selected bare joint model, under H54's variance window. The proof combines a positive spectral measure, joint gap, nonzero local variance and exact first Dirichlet moment. It also bounds connected Euclidean-time covariance above and below. Physical clock/detector calibration and continuum remain open. [Review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).
+
 ## 8 December 2026: metric fluctuations, histories and local response
 
 [QG-H54](papers/native-local-metric-histories-response/THEOREM.md) establishes for H53's bare local metric–SU(2) model a uniform local coordinate variance at least 35/144 under a smaller explicit plaquette gate. A ground-transform compactness construction yields nonconstant stationary fixed-spacing infinite-volume metric histories with exponential local temporal covariance decay. The bounded local metric-source susceptibility has a positive lower and finite upper bound uniform in lattice volume, and sufficiently small local sources preserve the uniform joint gap. No physical detector or gravitational constraint is derived. [Review map](papers/native-local-metric-histories-response/SOURCE_MAP.md).

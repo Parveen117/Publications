@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: finite-band local quantum-metric spectral witness
+
+[QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) forms the positive ground-state spectral measure of one normalized local metric coordinate in H53–H54's selected bare joint model. Its support starts above the volume-uniform joint gap gamma, its total weight is at least 35/144, and its exact first moment is alpha/r². At least 35/288 weight therefore lies in the explicit finite band [gamma,288 alpha/(35 r²)] uniformly over finite lattice volume; the same measure gives two-sided Euclidean-time covariance and the static local source susceptibility. A free metric coordinate already has signal, so this is a robust model calibration rather than a unique physical quantum-gravity signature. [Source and review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).
+
 ## 8 December 2026: nontrivial local metric histories and source response
 
 [QG-H54](papers/native-local-metric-histories-response/THEOREM.md) uses H53's selected bare joint gap and positive free-block energy to prove a volume-uniform local metric-coordinate variance floor 35/144 in a smaller explicit coupling window. The exact ground-source identity gives a two-sided, volume-uniform susceptibility interval for a bounded local metric source; the joint gap gives exponential temporal covariance decay. Compactness extracts stationary infinite-volume fixed-spacing metric histories with nonzero fluctuations. These are conditional consequences of the selected local model, not physical 3+1 constraints or continuum spacetime. [Source and review map](papers/native-local-metric-histories-response/SOURCE_MAP.md).

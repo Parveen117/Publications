@@ -88,6 +88,8 @@ The lower bound is strictly positive: a weak local metric source changes the cor
 
 H54 uses the unshifted, vertex-local, Neumann-coordinate Hamiltonian and its exact ground transform. The variance and response estimates are consequences of that chosen model's block positivity, translation symmetry and H53 gap. They do not apply automatically to H51's fiber-subtracted geometry potential, to arbitrary metric kinetic choices, or to physical diffeomorphism/Hamiltonian constraints. The time in (H54.5) is the selected semigroup parameter; it is not derived Einstein time. No continuum or experimental observation is claimed.
 
+**Later spectral witness.** [H55](../native-local-metric-spectral-band/THEOREM.md) combines the variance floor, exact metric-coordinate Dirichlet first moment and H53 gap to put a volume-independent amount of local metric spectral weight in a finite positive frequency band. This is an ideal model reading, not a calibrated gravity detector.
+
 - [H53](../native-local-metric-ym-joint-uniform-gap/THEOREM.md): volume-uniform bare joint gap and local free-block constant \(\kappa\).
 - [H51](../native-local-spd-quantum-metric-field/THEOREM.md): local SPD metric coordinates and unshifted versus normalized joint forms.
 - [H38](../native-full-tensor-ym-metric-link/THEOREM.md): positive bounded magnetic term and internal gauge invariance.
