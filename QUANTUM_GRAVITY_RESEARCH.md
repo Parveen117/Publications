@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: material-flow calibration family for the noisy density
+
+[QG-H4](papers/native-lmd-material-calibration/THEOREM.md) addresses the non-rigid material-coordinate mismatch in the LMD common parent. The physical source transforms with affine weight \(1+h/2\), while the raw detector field of covariance \(2hK\) requires \(1+h\). For each fixed smooth flow \(g\), a transported independent noise law with mean drift \((h/2)\log g'\) and pulled-back covariance makes both positive source and raw detector measures transform as densities. Their conditional first-moment calibration survives. The source posterior under the pushed prior needs the explicit factor \((g')^{1/2-h/4}\) multiplying the naive \(u^g/2\) Wick measure; positive heat smoothing also has to transport its kernel.
+
+This closes a **configuration-marginal calibration family**, not covariance of one fixed, centred apparatus or of the full \((u,v)\) POVM. The physical conjugate labels, unitary intertwining of the selected parent, nonlinear coframe domains and autonomous 3+1 dynamics remain open. It is a written derivation from LMD-T4 and QG-H2, without a new experiment or numerical certificate. [Dependency and review map](papers/native-lmd-material-calibration/SOURCE_MAP.md).
+
 ## 7 December 2026: raw detector-shape response at weak coupling
 
 [QG-H3](papers/native-lmd-raw-shape-response/THEOREM.md) continues the actual nonuniform LMD source-pulse joint reading. QG-H2 left the *raw detector* first-harmonic/conjugate-label coefficient as a coupled-measure expectation. For the same noisy \(u\) field, H3 evaluates its unnormalised raw/posterior cross harmonic exactly as \(I_1(h)=I(h)h/(2-h)\), then bounds the random-mass denominator remainder by \(C_0h^{3/2}\) for \(0<h\le1/24\). Consequently the raw bounded shape response is \(te(h/4+O(h^{3/2}))\) and has the sign of \(te\) on an explicit, conservative weak-coupling interval. The posterior estimator's exact \(teh/8\) response is a separate reading.

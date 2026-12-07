@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: a transported configuration detector calibration
+
+[QG-H4](papers/native-lmd-material-calibration/THEOREM.md) constructs, for each fixed smooth material flow \(g\), a coupled transformed source and independent Gaussian noise with \(u^g=F_g^{1+h}u\). This corrects the raw-detector affine-weight mismatch while retaining \(\mathbb E[\widehat M(u^g)\mid s^g]=M_h(s^g)\). The pushed-prior posterior and heat kernel have explicit chart factors. Source, raw detector and posterior agree on transported windows under their distinct laws.
+
+Only the positive configuration-outcome measures and their calibration are closed as written model deductions. No single \(g\)-invariant common \((u,v)\) parent, conjugate-label transport, physical coframe/curvature or autonomous gravity law is established. [Source map](papers/native-lmd-material-calibration/SOURCE_MAP.md).
+
 ## 7 December 2026: weak-coupling raw harmonic response
 
 [QG-H3](papers/native-lmd-raw-shape-response/THEOREM.md) bounds the denominator in QG-H2's unresolved raw first-harmonic response. On the shared LMD detector outcome, the raw/posterior cross numerator is exactly \(I_1(h)\), and the raw coefficient differs from it by at most \(C_0h^{3/2}\) for \(0<h\le1/24\). The resulting raw shape/conjugate-label covariance is \(te(h/4+O(h^{3/2}))\); a sufficient positive-sign interval is explicit. This closes the leading weak-coupling order, not the exact coefficient or sign across \(0<h<1/2\).
