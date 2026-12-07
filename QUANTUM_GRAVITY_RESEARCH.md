@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: geometry entanglement scans the Yang–Mills stress spectrum
+
+[QG-H47](papers/native-ym-geometry-entanglement-spectroscopy/THEOREM.md) turns H38's small-shape ground linear entropy at variable two-label geometry transition rate into a positive squared-resolvent curve of H46's finite SU(2) shape-stress spectral measure. Its zero-rate limit, rate integral and high-rate limit recover the vacuum metric, relaxation and variance; the curve is completely monotone and scalar-counterterm invariant. An ideal continuum rate scan identifies the spectral measure, while any finite rate list leaves distinct positive spectra possible. The metric-qubit rate, ground preparation and entropy readout remain selected/unrealized. [Source and review map](papers/native-ym-geometry-entanglement-spectroscopy/SOURCE_MAP.md).
+
 ## 8 December 2026: counterterm-robust Yang–Mills shape-stress response
 
 [QG-H46](papers/native-ym-shape-stress-sum-rules/THEOREM.md) links H38's centered shape-stress variance, spectral relaxation and H40's matter-vacuum quantum metric by exact fixed-volume spectral moments. At small coupling their leading coefficients are 9 theta² L³/8, 9 theta² L³/32 and 9 theta² L³/512. All three survive arbitrary scalar shape counterterms, whereas H45's mean restoring force and first-order joint shape bias can be removed or reversed without changing the normalized matter fibers, gaps or vacuum entanglement. A physical backreaction sign therefore needs an independent shape-counterterm or energy-difference calibration. [Source and review map](papers/native-ym-shape-stress-sum-rules/SOURCE_MAP.md).

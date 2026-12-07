@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: ideal entanglement-resolvent spectral scan
+
+[QG-H47](papers/native-ym-geometry-entanglement-spectroscopy/THEOREM.md) identifies H38's small-shape two-label ground entropy curvature as a squared resolvent of H46's centered SU(2) stress spectrum. Exact endpoint/integral sum rules recover variance, relaxation and vacuum metric; the full ideal transition-rate curve is injective, while finitely many rates are not. No apparatus, stable finite-data inversion, continuum YM gap or physical gravity sector is supplied. [Review map](papers/native-ym-geometry-entanglement-spectroscopy/SOURCE_MAP.md).
+
 ## 8 December 2026: invariant stress fluctuations, ambiguous mean force
 
 [QG-H46](papers/native-ym-shape-stress-sum-rules/THEOREM.md) proves fixed-lattice spectral sum rules for centered shape stress and evaluates their leading pure-quadratic SU(2) coefficients. Scalar shape counterterms preserve variance, relaxation, vacuum metric and all fiber-normalized H40–H44 statements, while changing H45's mean force even after isotropic energy/first-derivative calibration. The physical renormalization contract remains open. [Review map](papers/native-ym-shape-stress-sum-rules/SOURCE_MAP.md).
