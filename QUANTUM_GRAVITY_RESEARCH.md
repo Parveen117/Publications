@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: joint shape/conjugate reading across material charts
+
+[QG-H5](papers/native-lmd-joint-flow/THEOREM.md) transports the selected LMD \((u,v_0)\) marginal as a family of POVMs using the already implemented material-flow unitary. The active transformed state is \(P_g\psi=T_{g^{-1}}\psi\), and the outcome configuration is \(u^g=F_g^{1+h}u\), with \(v_0\) unchanged. LMD's strong \(T_g\)–\(D_0\) commutation preserves the total conjugate marginal; the actual source pulse intertwines with transported window \(w^g=w\circ g\). This yields an exact full-\(k\) chart formula and carries QG-H2's bounded posterior shape response \(teh/8\) across any fixed smooth material chart when its preparation, detector family and harmonic window all move together.
+
+This is covariance of a **unitary-transported selected detector family**, not equality with the original fixed apparatus. The nonzero conjugate modes, source-independent local measurement calibration, nonlinear coframe domains and physical spacetime gravity remain open. [Pinned orientation and source map](papers/native-lmd-joint-flow/SOURCE_MAP.md).
+
 ## 7 December 2026: material-flow calibration family for the noisy density
 
 [QG-H4](papers/native-lmd-material-calibration/THEOREM.md) addresses the non-rigid material-coordinate mismatch in the LMD common parent. The physical source transforms with affine weight \(1+h/2\), while the raw detector field of covariance \(2hK\) requires \(1+h\). For each fixed smooth flow \(g\), a transported independent noise law with mean drift \((h/2)\log g'\) and pulled-back covariance makes both positive source and raw detector measures transform as densities. Their conditional first-moment calibration survives. The source posterior under the pushed prior needs the explicit factor \((g')^{1/2-h/4}\) multiplying the naive \(u^g/2\) Wick measure; positive heat smoothing also has to transport its kernel.
