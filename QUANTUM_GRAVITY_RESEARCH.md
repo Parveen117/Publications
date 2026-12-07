@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: gauge-invariant transport rigidity
+
+[QG-H44](papers/native-physical-algebra-transport-rigidity/THEOREM.md) strengthens H43 inside the finite-graph gauge-invariant SU(2) Hilbert space. A bounded shape connection preserving all bounded invariant configuration multipliers and one free-electric heat operator must be an overall scalar phase, since the heat operator's only fixed vector is constant. H40–H41's selected energy, overlap and shape/link entanglement therefore survive this explicit invariant-algebra transport class. A plaquette-trace multiplier supplies a common-vacuum negative control when the electric condition is dropped. The complete algebra/heat preservation is a premise, not yet derived from local gravitational constraints or finite Wilson-loop data. [Source and review map](papers/native-physical-algebra-transport-rigidity/SOURCE_MAP.md).
+
 ## 8 December 2026: observable-preserving shape transport rigidity
 
 [QG-H43](papers/native-holonomy-electric-transport-rigidity/THEOREM.md) proves that a bounded shape-fiber connection preserving every fixed full-link multiplication operator and every SU(2) left electric translation is only an overall imaginary scalar. Its phase removes on H40's interval, so the selected energy, overlap bound and shape/link entanglement survive this strong algebra-preserving transport class. A holonomy-only connection can generate positive energy even for a common Haar vacuum, showing why both halves of the contract matter. The full kinematic algebra includes gauge-variant operators; a physical gauge-invariant transport/constraint contract remains to be derived. [Source and review map](papers/native-holonomy-electric-transport-rigidity/SOURCE_MAP.md).
