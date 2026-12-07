@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 7 December 2026: a finite-probe information floor for raw LMD shape
+
+[QG-H9](papers/native-lmd-finite-probe-floor/THEOREM.md) quantifies the gap between H8's exact finite-mode marginals and its ideal countable detector. Under the selected vacuum outcome law, the unnormalized raw first harmonic \(L\) has conditional expectation \(L_N\) from the full \(N\)-mode \((u,v)\) record. Its omitted second Wick chaos contains adjacent pairs crossing the mode cutoff, forcing every finite-record estimator to have mean squared error at least \(h^2/N\) for \(N\ge1\). RMS accuracy \(\epsilon\) therefore needs \(N\ge h^2/\epsilon^2\) as a necessary condition.
+
+The matched probe's summed conjugate coordinate variance through \(N\) is exactly \(h/4+hN(N+1)/2\); no physical energy or universal apparatus cost follows from this coordinate quantity. The result concerns the vacuum law and **unnormalized** \(L\), not H1's bounded ratio \(L/J\) or all input states. [Source and review map](papers/native-lmd-finite-probe-floor/SOURCE_MAP.md).
+
 ## 7 December 2026: ideal balanced LMD probe realizes the selected detector
 
 [QG-H8](papers/native-lmd-probe-dilation/THEOREM.md) prepares a matched Gaussian probe copy of the logarithmic LMD representation and mixes system/probe modes by a balanced rotation. Commuting output quadratures pull back to \(S_j+A_j\) and \(D_j-B_j\). Their finite coherent marginals and countable cylinder limit are exactly the inherited selected common-parent POVM. A one-mode quadrature regression checks the coherent sign and normalization; this is a reduced-Hilbert ideal apparatus, not a laboratory implementation.
