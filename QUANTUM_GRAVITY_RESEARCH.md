@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: smooth-metric source and conjugate parent
+
+[QG-H17](papers/native-3d-smooth-metric-parent/THEOREM.md) extends H14's credited countable coherent parent across H15/H16's smooth and curved 3D metric fibers. In a Laplace spectral frame, noisy configuration and generalized conjugate labels form one POVM; the raw \(2hC_q\) Wick measure with position-dependent subtraction has the physical \(hC_q\) positive source as exact first-moment form. Smooth metric/field pullback transports the entire parent, and orthogonal rotations within degenerate eigenspaces only relabel its coordinates. Finite frame and Wick checks cover selected identities. This mathematical detector is not a quantum metric, local apparatus, stress-energy or 3+1 dynamics. [Source and review map](papers/native-3d-smooth-metric-parent/SOURCE_MAP.md).
+
 ## 8 December 2026: positive source on smooth and curved 3D metrics
 
 [QG-H16](papers/native-3d-smooth-wick-source/THEOREM.md) extends H13's positive scalar Wick source to every smooth unit-volume metric in H15. The heat-kernel parametrix retains the universal local logarithmic coefficient \(1/(2\pi^2)\), while the diagonal subtraction and volume density vary across a curved metric. The positive finite random measure has explicit mean and second moment, and both source windows and maximal multiplication operators intertwine exactly under smooth metric/field pullback. A variable-diagonal finite Gaussian check protects the normalization. This selected scalar source is not stress-energy or gravitational dynamics; smooth-metric detector calibration and 3+1 constraints remain open. [Source and review map](papers/native-3d-smooth-wick-source/SOURCE_MAP.md).

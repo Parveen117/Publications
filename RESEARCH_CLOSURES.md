@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: smooth 3D source/conjugate parent
+
+[QG-H17](papers/native-3d-smooth-metric-parent/THEOREM.md) constructs a countable coherent parent on each smooth 3D metric Gaussian fiber. The noisy source's first-moment form is H16's positive scalar source, with the variable Wick subtraction retained. Smooth diffeomorphism transport and spectral-frame equivariance are written. This closes a **selected curved-metric mathematical detector family**, not a metric quantum state, local apparatus, stress-energy or 3+1 gravitational constraints. [Review map](papers/native-3d-smooth-metric-parent/SOURCE_MAP.md).
+
 ## 8 December 2026: positive scalar source over smooth 3D metrics
 
 [QG-H16](papers/native-3d-smooth-wick-source/THEOREM.md) constructs an \(L^2\)-finite positive Wick measure for each smooth three-torus metric in H15, including curved examples. Its heat-kernel normalization is position-dependent; mean, second moment and exact smooth-diffeomorphism operator transport are written. This closes a **metric-labelled positive scalar source**, not stress-energy, a quantum metric, a smooth-metric joint detector or 3+1 constraints. [Review map](papers/native-3d-smooth-wick-source/SOURCE_MAP.md).
