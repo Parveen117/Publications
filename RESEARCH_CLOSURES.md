@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: transported full countable LMD detector family
+
+[QG-H6](papers/native-lmd-all-mode-flow/THEOREM.md) pushes the inherited common-parent isometry by the LMD material unitary and a dual outcome map. The entire countable \((u,v)\) Gaussian reference transforms with covariance \(2hC_g\) and \((h/2)C_g^{-1}\); every smooth conjugate smearing has the physical \(D(k)\) spectral marginal plus transported noise. This extends H5's invariant \(v_0\) and keeps the H4 source/detector density calibration. A finite-matrix cotangent regression checks orientation but not the infinite-dimensional argument.
+
+This closes a chart-indexed **mathematical POVM family**, not invariance of one fixed apparatus, a source-independent local detector, nonlinear metric/curvature or 3+1 gravity. [Review map](papers/native-lmd-all-mode-flow/SOURCE_MAP.md).
+
 ## 7 December 2026: transported \((u,v_0)\) detector response
 
 [QG-H5](papers/native-lmd-joint-flow/THEOREM.md) constructs a unitary-transported joint marginal \(E_g^{(0)}\) from the frozen LMD common parent. It has H4's configuration calibration and the same noisy spectral \(D_0\) marginal, while physical source pulses intertwine with transported windows. For the transformed vacuum preparation and posterior harmonic, the same-outcome covariance remains \(teh/8\). The raw H3 coefficient is likewise carried without changing its limited proven range.
