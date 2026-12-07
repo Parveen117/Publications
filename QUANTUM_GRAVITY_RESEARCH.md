@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: finite Fourier resolution and transported frame
+
+[QG-H23](papers/native-metric-resolution-rate/THEOREM.md) quantifies H12's fixed-coordinate flat anisotropic sector comparison: the finite Fourier-cube Hellinger cost is c-square(q) N^3+O_q(N^2), with a positive angular coefficient for q different from I. Its trace-free flat Fisher tangent also grows as N^3, while H22's selected dual vacuum reference doubles the finite cost. If the metric is shear-related to the baseline and the Fourier frame moves with the field, matched finite data laws coincide exactly. This exposes coordinate dependence of the apparent metric rate, not a diffeomorphism-invariant gravity signal. [Source and review map](papers/native-metric-resolution-rate/SOURCE_MAP.md).
+
 ## 8 December 2026: dual-channel metric affinity in the coherent parent
 
 [QG-H22](papers/native-dual-detector-metric-affinity/THEOREM.md) computes H17's whole vacuum coherent outcome law on fixed scalar/density test spaces. The noisy configuration covariance is \(2hB_q\), while the generalized conjugate covariance is \((h/2)B_q^{-1}\). Within H19's conformal sector their relative operators are reciprocal, so the independent channels have equal Hellinger affinity: the selected joint parent affinity is the square of H20's configuration affinity, and the classical Fisher form is twice H21's. Nonconformal sectors remain singular through configuration alone. This compares metric-dependent ideal detector laws, not one fixed apparatus or a QTH-1 SLD QFI statement. [Source and review map](papers/native-dual-detector-metric-affinity/SOURCE_MAP.md).
