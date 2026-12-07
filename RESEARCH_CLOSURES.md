@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 7 December 2026: transported \((u,v_0)\) detector response
+
+[QG-H5](papers/native-lmd-joint-flow/THEOREM.md) constructs a unitary-transported joint marginal \(E_g^{(0)}\) from the frozen LMD common parent. It has H4's configuration calibration and the same noisy spectral \(D_0\) marginal, while physical source pulses intertwine with transported windows. For the transformed vacuum preparation and posterior harmonic, the same-outcome covariance remains \(teh/8\). The raw H3 coefficient is likewise carried without changing its limited proven range.
+
+Only this selected \((u,v_0)\) **family** and its response are closed as written deductions. The original fixed detector need not be invariant; the entire nonzero \(v\) field, a physical apparatus and 3+1 gravitational dynamics remain open. [Review map](papers/native-lmd-joint-flow/SOURCE_MAP.md).
+
 ## 7 December 2026: a transported configuration detector calibration
 
 [QG-H4](papers/native-lmd-material-calibration/THEOREM.md) constructs, for each fixed smooth material flow \(g\), a coupled transformed source and independent Gaussian noise with \(u^g=F_g^{1+h}u\). This corrects the raw-detector affine-weight mismatch while retaining \(\mathbb E[\widehat M(u^g)\mid s^g]=M_h(s^g)\). The pushed-prior posterior and heat kernel have explicit chart factors. Source, raw detector and posterior agree on transported windows under their distinct laws.
