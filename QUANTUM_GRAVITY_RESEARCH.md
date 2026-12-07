@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: spatial relational metric, field and positive source
+
+[QG-H24](papers/native-relational-rod-observables/THEOREM.md) introduces a selected invertible reference-coordinate field X alongside H15's metric and scalar field. The rod-frame pair of metric and field completely labels the spatial-diffeomorphism orbit of this triple, and finite Gaussian data are invariant under simultaneous pullback. H16's positive Wick source with a rod window is likewise invariant; H18's curved/flat metric-source correlation survives the dressing. A shear-related coordinate pair becomes identical in this frame, while a non-isometric flat torus retains H23's positive rod-frame rate. This is a kinematic spatial orbit construction with classical external rods, not a matter action, a Hamiltonian constraint or 3+1 gravity dynamics. [Source and review map](papers/native-relational-rod-observables/SOURCE_MAP.md).
+
 ## 8 December 2026: finite Fourier resolution and transported frame
 
 [QG-H23](papers/native-metric-resolution-rate/THEOREM.md) quantifies H12's fixed-coordinate flat anisotropic sector comparison: the finite Fourier-cube Hellinger cost is c-square(q) N^3+O_q(N^2), with a positive angular coefficient for q different from I. Its trace-free flat Fisher tangent also grows as N^3, while H22's selected dual vacuum reference doubles the finite cost. If the metric is shear-related to the baseline and the Fourier frame moves with the field, matched finite data laws coincide exactly. This exposes coordinate dependence of the apparent metric rate, not a diffeomorphism-invariant gravity signal. [Source and review map](papers/native-metric-resolution-rate/SOURCE_MAP.md).
