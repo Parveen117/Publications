@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: spectral information metric on flat shape space
+
+[QG-H25](papers/native-flat-moduli-information/THEOREM.md) holds a base-metric spectral-ball cutoff fixed when differentiating H12's flat Gaussian field law. Its finite Fisher form is exactly invariant under integral shear re-marking. Dividing the cubic divergence by N^3 yields pi/5 times the standard positive affine-invariant metric tr(q-inverse H q-inverse K) on unit-volume flat-torus shapes; the result can be read in H24's selected rod frame. This is a renormalized kinematic information density, not the infinite-field Fisher metric, a chosen gravity action or 3+1 dynamics. [Source and review map](papers/native-flat-moduli-information/SOURCE_MAP.md).
+
 ## 8 December 2026: spatial relational metric, field and positive source
 
 [QG-H24](papers/native-relational-rod-observables/THEOREM.md) introduces a selected invertible reference-coordinate field X alongside H15's metric and scalar field. The rod-frame pair of metric and field completely labels the spatial-diffeomorphism orbit of this triple, and finite Gaussian data are invariant under simultaneous pullback. H16's positive Wick source with a rod window is likewise invariant; H18's curved/flat metric-source correlation survives the dressing. A shear-related coordinate pair becomes identical in this frame, while a non-isometric flat torus retains H23's positive rod-frame rate. This is a kinematic spatial orbit construction with classical external rods, not a matter action, a Hamiltonian constraint or 3+1 gravity dynamics. [Source and review map](papers/native-relational-rod-observables/SOURCE_MAP.md).
