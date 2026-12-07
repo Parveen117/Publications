@@ -13,7 +13,7 @@ Keep H40's finite interval \([0,T]\), matter Hilbert space \(\mathcal K=L^2(SU(2
                                                         \tag{H42.1}
 \]
 
-The common H40 form domain remains valid. The bounded connection changes the first-order terms but preserves closedness and compact resolvent at each fixed finite lattice; the natural endpoint condition is covariant Neumann \(\nabla_t\Psi=0\). For any strongly differentiable unitary frame change \(U_t\), let
+The common H40 form domain remains valid. The bounded connection changes the first-order terms but preserves closedness and compact resolvent at each fixed finite lattice; the natural endpoint condition is covariant Neumann \(\nabla_t\Psi=0\). Take a strongly differentiable unitary frame change \(U_t\) with bounded derivative that preserves the common electric form domain (or transport that domain along with the frame), and let
 
 \[
  \Psi'_t=U_t\Psi_t,\qquad K'_t=U_tK_tU_t^*,\qquad
