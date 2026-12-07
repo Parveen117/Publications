@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: dual-channel metric affinity in the coherent parent
+
+[QG-H22](papers/native-dual-detector-metric-affinity/THEOREM.md) computes H17's whole vacuum coherent outcome law on fixed scalar/density test spaces. The noisy configuration covariance is \(2hB_q\), while the generalized conjugate covariance is \((h/2)B_q^{-1}\). Within H19's conformal sector their relative operators are reciprocal, so the independent channels have equal Hellinger affinity: the selected joint parent affinity is the square of H20's configuration affinity, and the classical Fisher form is twice H21's. Nonconformal sectors remain singular through configuration alone. This compares metric-dependent ideal detector laws, not one fixed apparatus or a QTH-1 SLD QFI statement. [Source and review map](papers/native-dual-detector-metric-affinity/SOURCE_MAP.md).
+
 ## 8 December 2026: finite conformal information metric, anisotropic barrier
 
 [QG-H21](papers/native-conformal-information-metric/THEOREM.md) differentiates H20's full-field Gaussian affinity along smooth conformal metric paths. Its finite Fisher form is \(\tfrac12\operatorname{Tr}(D^2)\) for the Hilbert–Schmidt relative covariance derivative; the Hellinger cost starts at \(t^2\operatorname{Tr}(D^2)/16\). H15's curved conformal seed has an explicit positive convergent Fourier sum. Anisotropic metric changes are singular at every nonzero parameter under fixed scalar-field identification, so that particular comparison has no finite information tangent, even though H15's simultaneous metric/field pullback exists. This is information geometry of a selected Gaussian state family, not spacetime curvature or a gravitational action. [Source and review map](papers/native-conformal-information-metric/SOURCE_MAP.md).
