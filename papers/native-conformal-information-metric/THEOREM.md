@@ -62,10 +62,11 @@ Thus the fixed-coordinate Hellinger comparison is discontinuous along this smoot
 
 ## 4. Boundary and credit
 
-The finite conformal Fisher form and anisotropic fixed-field barrier are properties of the **chosen critical Gaussian state family**. They do not define physical spacetime distance, collapse anisotropic directions, derive a metric kinetic term, select H18's transition Hamiltonian, or solve 3+1 gravitational constraints. They give a precise information-theoretic gate for any proposed inter-metric coupling: specify whether it compares the same scalar field or transports field coordinates with the metric.
+The finite conformal Fisher form and anisotropic fixed-field barrier are properties of the **chosen critical Gaussian state family**. They are separate from the repository's corrected CID-1 finite recognition ledger and QTH-1 qubit SLD tensor; no equality with their curvature residue, QFI or antisymmetric pairing follows. They do not define physical spacetime distance, collapse anisotropic directions, derive a metric kinetic term, select H18's transition Hamiltonian, or solve 3+1 gravitational constraints. They give a precise information-theoretic gate for any proposed inter-metric coupling: specify whether it compares the same scalar field or transports field coordinates with the metric.
 
 - [QG-H19](../native-3d-conformal-gaussian-sectors/THEOREM.md) and [H20](../native-conformal-metric-affinity/THEOREM.md): Gaussian equivalence boundary and exact affinity product.
 - [QG-H15](../native-3d-smooth-metric-fibers/THEOREM.md): curved conformal path and smooth nonlinear shear.
+- [Corrected CID-1/QTH-1](../curvature-information-duality-corrected/README.md): distinct finite recognition and selected qubit information precedents.
 - [*Relative Entropy and Mutual Information in Gaussian Statistical Field Theory*](https://doi.org/10.1007/s00023-024-01522-2): primary field-theoretic comparison of infinite-dimensional Gaussian measures; standard information-theoretic context is credited.
 
 Review the order \(-5\) parameter derivative, the factor \(1/16\), Fourier divided difference and the distinction between singular fixed-field comparison and exact inter-fiber pullback. This is a written analytic result with finite regression, not a physical gravity measurement.
