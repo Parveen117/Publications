@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: full tensor SU(2) metric-link construction
+
+[QG-H38](papers/native-full-tensor-ym-metric-link/THEOREM.md) gives a positive, internally gauge-invariant finite-link operator with full SPD electric and rooted-plaquette magnetic cross contractions. Its isotropic vacuum-normalized limit matches YM82's pure-quadratic fixed-spacing gap theorem exactly. A nonzero diagonal metric tangent produces perturbative ground entanglement in a selected two-label register at each fixed volume. Off-isotropic volume-uniform gap, quantum metric dynamics, gravitational constraints and the continuum are not closed. [Review map](papers/native-full-tensor-ym-metric-link/SOURCE_MAP.md).
+
 ## 8 December 2026: spatial metric data to selected YM weights
 
 [QG-H37](papers/native-observed-metric-ym-coefficients/THEOREM.md) gives an exact diagonal rod-frame map from H26–H27's ideal angular/positive-source metric channels to H36's selected Yang–Mills electric and plaquette coefficients. The full classical Hodge-dual coefficient tensor is the same C=q/D for electric and magnetic vectors; an off-diagonal quantum lattice operator is not constructed. Conditional deterministic data errors imply coefficient intervals and unshifted positive-form order, not a coupled gap or finite detector. Gravitational feedback, constraints and continuum behavior remain open. [Review map](papers/native-observed-metric-ym-coefficients/SOURCE_MAP.md).
