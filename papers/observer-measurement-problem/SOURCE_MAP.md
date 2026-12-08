@@ -1,4 +1,4 @@
-# OMP-1 source map and claim boundary
+# OMP-1/OMP-2 source map and claim boundary
 
 Checked 9 December 2026. Public predecessor pin:
 `Parveen117/Publications@014b7b15c87dfeb50c64414e8ade81362931d2ad`.
@@ -11,6 +11,26 @@ Links below refer to that baseline unless an external source is named.
 | [Physics from Cuts, CW-1–4](../uncut-cut-measurement/MEASUREMENT_CUT_WITNESS.md) | Effect-based witness for coherence lost by an actual channel and the operational-equivalence boundary. | OMP-T1's two-quadrature tomography and OMP-T2's second-record factorization are narrower added adapter choices, not novel physics. |
 | [RPM-1](../native-relational-pointer-measurement/THEOREM.md) | A normalized pointer instrument on an already reduced physical sector. | Its clock, pointer coupling and selected physical phase do not supply OMP-1's environment record or preferred event. |
 | [Cut-generated information transport PDF](../native-cut-generated-history/manuscript/paper.pdf) | A finite observer-verification predecessor. | Finite certificates do not decide a physical single outcome. |
+
+## Extra Ideas transfer into OMP-2
+
+Pinned public source: `Parveen117/extra-ideas@9b1eaed871e158ad867e6e35bf89ec7744e8ccf7`.
+The R-series is an existing scoped derivation, not a new OMP proof of its
+entire native foundation. Its source target, finite records and checked
+statuses are set out in the [live R register](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/CURRENT_STATUS.md).
+
+| Pinned source | Exact input transferred | Boundary retained |
+| --- | --- | --- |
+| [R13, sections 4–5](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/02-relational-response/COMPLEMENT_MEMORY_NOISE_R13.md) and [certificate](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/04-operator-evolution/R13_VERIFICATION.json) | A nonnegative, normalized, orthogonally additive norm-weight *readout rule* determines squared-norm weights; first-exit statistics additionally specify repeated monitoring. | Neither physical detector selection nor a single realized outcome is furnished. R13's monitored protocol is not silently identified with R20's record interaction. |
+| [R20.1–2, R20.6, R20.8](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/02-relational-response/NATIVE_RECORD_INTERACTION_R20.md) and [certificate](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/04-operator-evolution/R20_VERIFICATION.json) | Reversible two-role writing, exact record-matched pair response, fixed-step hidden-memory witness and record-only invariance. OMP-N1/N2 write their consequences for one explicit OMP input. | The constructed tuple carrier, W, U, record preparation and readout target remain specified native choices; no physical Hilbert tensor rule or Born event follows from matching alone. |
+| [R23.4–5](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/02-relational-response/FUTURE_RESPONSE_QUOTIENT_R23.md) and [certificate](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/04-operator-evolution/R23_VERIFICATION.json) | A specified finite future catalogue has a target-relative minimum linear observer, while distinct record labels can be invisible to one catalogue. | No universal observer or physical disappearance of the unseen distinctions is inferred. |
+
+OMP-2's identification of R20's *real* record Gram response with a
+two-dimensional *complex quantum adapter* is explicitly additional. Its
+visibility equations are consequences of OMP-1's assumed effects and Born
+rule; its native fixed-step memory witness is independent of that adapter.
+No claim that the full generalized native source selects these physical
+operations is made.
 
 ## External primary literature
 
@@ -36,3 +56,8 @@ elementary equivariance/fixed-point argument on a native relation space,
 conditional on an actually symmetric complete input. No measured
 observer, novel collapse law, full physical measurement solution, experimental
 confirmation or new worldwide priority is asserted.
+
+OMP-N1 is the explicit finite R20 input evaluated under the separate OMP-1
+adapter. OMP-N2 compares complete retained states with a common next native
+gate. `verify_native_bridge.py` checks rational examples, signed paths and
+record matching, not universal formal correctness or experimental behavior.

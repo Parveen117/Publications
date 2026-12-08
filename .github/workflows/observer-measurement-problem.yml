@@ -22,4 +22,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check finite observer record gates
-        run: python3.12 -B papers/observer-measurement-problem/verify_exact.py
+        run: |
+          python3.12 -B papers/observer-measurement-problem/verify_exact.py
+          python3.12 -B papers/observer-measurement-problem/verify_native_bridge.py
