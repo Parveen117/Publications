@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: cubic response resolves H112's cross-mode curl on one family
+
+[QG-H113](papers/native-cubic-normal-rate-curl/THEOREM.md) finds H112's arbitrary-smear residual \(\int(\gamma-\gamma_0)\gamma'(NM'-MN')/(2\gamma_0)\) on the flat constrained electric family. A homogeneous cubic of the ADM normal-rate deviation has the same cross functional, yielding first-order \(H\)-\(H\) cancellation for all smooth periodic lapses on that family. This is not a full quantum constraint: fixed nonzero branch label, missing action selection, higher orders, other backgrounds, domain and physical states remain open. [Source map](papers/native-cubic-normal-rate-curl/SOURCE_MAP.md).
+
 ## 8 December 2026: momentum frame reproduces the missing Fourier dependence
 
 [QG-H112](papers/native-normal-response-frame/THEOREM.md) derives \(\Gamma=\{A,H_0[1]\}\) from ADM momenta and a homogeneous projective contrast \(W_1=D\mathfrak S_A[\Gamma]\). Its H–H cross response on the H110 constrained sinusoidal family has \(3\pi\gamma_0\epsilon(m^2-1)/4\), matching the full \(m^2-1\) spectrum that H111 ruled out for intrinsic-only tensors. A branch-specific coefficient cancels those selected first-order pairings, with a smooth \(O(a)\) electric adjustment of the constraints. General local algebra, physical coefficient and quantum state remain open. [Source map](papers/native-normal-response-frame/SOURCE_MAP.md).
