@@ -139,7 +139,9 @@ relative source identity is
                                                         \tag{5}
 \]
 
-For a smooth field all sums converge absolutely. If only
+For a smooth field all sums converge absolutely by
+`sum lambda_rho*|T_rho|<=||Delta w||_2*||L(w)||_2`.
+If only
 one shell is occupied, its transfer `T_rho` vanishes,
 so `M(w)=0` and `Gamma_N=-nu*V_w<0` whenever `w!=0`.
 Hence the **active** net zero constructed in (4) must
