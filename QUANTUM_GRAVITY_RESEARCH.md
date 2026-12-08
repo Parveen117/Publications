@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: translation-invariant minimum quantum balance
+
+[QG-H79](papers/native-quantum-active-balance/THEOREM.md) extends H78's fixed-cosine nonempty shell to H62's **two-phase, compact-translation-projected physical sector**. Its integrated quadratic constraint reads zero on either volume-clock branch, while factorization of the radial TT oscillator gives \(\langle h_2\rangle\ge2\Omega>0\). At the unique Gaussian minimum, the TT kinetic and spatial-curvature-gradient contributions each equal \(|k|/2\); the compensating volume-momentum contribution equals \(|k|\) in the chosen tangent units. Equal radial distributions accompany opposite volume-momentum signs. This exact selected-sector result neither supplies material pressure nor closes the local quantum ADM algebra or native full-\(\lambda\) source map. [Sources and limits](papers/native-quantum-active-balance/SOURCE_MAP.md).
+
 ## 8 December 2026: nonempty quantum zero shell in the selected TT/volume sector
 
 [QG-H78](papers/native-nonempty-quantum-zero-shell/THEOREM.md) makes H77's balance intuition concrete in H61's **selected integrated quantum constraint**. Its kinematic \(L^2\) operator has trivial kernel because each Fourier–Hermite zero shell has measure zero, while the positive group-average quotient is a nonzero weighted \(\ell^2\) physical space. On the expanding ground shell \(p_0=-\sqrt{\Omega}\), the auxiliary TT oscillator contributes \(\Omega=p_0^2\), with nonzero Gaussian fluctuations and no shell at \(p_0=0\). The least \(|p_0|=\sqrt\Omega\) belongs to this ordering and action normalization; it is not a universal vacuum quantum or a full local \(H[N],D[\xi]\) solution. No native full-\(\lambda\) source/history map or measured readout is constructed. [Sources and limits](papers/native-nonempty-quantum-zero-shell/SOURCE_MAP.md).

@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: translation-compatible quantum balance floor and signed return
+
+[QG-H79](papers/native-quantum-active-balance/THEOREM.md) restores H78's missing sine phase and imposes H62's compact translation charge before reading the selected integrated quantum constraint. On the radial physical branch, the sharp \(2\Omega\) floor is attained by one Gaussian; its positive TT kinetic and spatial-gradient expectations each equal \(|k|/2\), balanced by \(|k|\) of homogeneous volume momentum. The two clock orientations share radial geometry statistics and have opposite normal momentum. This is a selected global tangent-sector calculation with no local quantum constraint closure, physical stress pressure, continuum or native Einstein map. [Review map](papers/native-quantum-active-balance/SOURCE_MAP.md).
+
 ## 8 December 2026: zero constraint with a nonzero physical shell
 
 [QG-H78](papers/native-nonempty-quantum-zero-shell/THEOREM.md) extracts an exact H61 corollary: \(\ker_{L^2}\widehat C=\{0\}\) but the positive group-averaged expanding branch contains a normalized \(n=0\) shell amplitude. There \(p_0^2=\Omega=\langle h_{\rm osc}\rangle_0\), and the oscillator's auxiliary Gaussian has nonzero position/momentum fluctuations. This is a selected-model relational balance witness; group averaging is an analytic adapter, the floor depends on ordering, and the full local gravity operator algebra and native zero-specialization remain open. [Review map](papers/native-nonempty-quantum-zero-shell/SOURCE_MAP.md).
