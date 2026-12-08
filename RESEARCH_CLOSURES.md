@@ -1,5 +1,13 @@
 # Research closure ledger
 
+## 9 December 2026: two directional displacements identified in a fixed chart
+
+[QG-H129](papers/native-two-direction-observer/THEOREM.md) closes the rank-one blindness and rank-two recovery of `(N/sqrt(A),ξ)` for two tagged H87 Maxwell characteristics, plus the exact finite constant-background displacement identities and clock-scale degeneracy. The result is conditional on a prepared two-direction probe and a fixed classical chart. It does not reconstruct `A`, `B`, backreaction, dimensionful lapse without calibration, refoliation-invariant observables or quantum gravity. [Source map](papers/native-two-direction-observer/SOURCE_MAP.md).
+
+## 9 December 2026: positive Maxwell zero transports; squared generator gate fails
+
+[QG-H128](papers/native-positive-zero-cocycle/THEOREM.md) closes an exact **classical-chart** finite positive-defect transport law and its composition cocycle from H87. It also proves the positive square is nonfaithful to the signed relation and has zero first variation on the balanced locus, so replacing the regular signed relation by its square as the sole Hamiltonian generator is an irregular-constraint error. Signed chiral modes are themselves second-class in H89 and cannot all annihilate an unreduced quantum state. Native source selection, physical reduction, positive quantum geometry and full local gravity constraints remain open. [Source map](papers/native-positive-zero-cocycle/SOURCE_MAP.md).
+
 ## 9 December 2026: clock-free finite transport gate closed; physical selection open
 
 [QG-H127](papers/native-clockfree-balance-transport/THEOREM.md) closes a finite-dimensional algebraic equivalence: `A(ker C_x) ⊆ ker C_y` if and only if `C_y A = L C_x` for some factor on the declared cut-field face, with exact composition. It supplies explicit moving-balance, path-inequivalence and nonconstant event-residue witnesses, plus the finite classical-characteristic form of H87's existing chiral propagation. Balance preservation alone cannot choose the action or decide which routes are gauge, even when the balance is nonempty and active. The physical law, full lambda/history selection, all-mode local constraints, positive quantum state and spacetime/clock correspondence are **not closed**. [Source map](papers/native-clockfree-balance-transport/SOURCE_MAP.md).
