@@ -65,6 +65,8 @@ derived spacetime is asserted.
 7. **NS-5:** each noncollinear cubic Fourier triad has its own
    wavevector plane; its integrated stretching contribution needs
    two out-of-plane polarizations and one in-plane polarization.
+   Equal-radius normal-polarization pairs cancel exactly in that
+   triad's cubic source.
    Different triad planes share modes and couple dynamically, so
    fixed-plane regularity cannot be summed into a 3D theorem.
 
@@ -89,7 +91,7 @@ calibration, is an explicit future obligation.
   finite-cut boundary correction, all-scale flux/strain identity,
   planar audit and signed 3D-dependent initial witness.
 - [NS5_TRIAD_PLANES_AND_COUPLING.md](NS5_TRIAD_PLANES_AND_COUPLING.md):
-  fixed-plane equations, exact triad-polarization selection, and
+  fixed-plane equations, triad-polarization and radius selection, and
   the dynamic cross-plane coupling gate.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
