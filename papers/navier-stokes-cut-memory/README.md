@@ -1,7 +1,8 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
-**Status (8 December 2026):** NS-1 and its [NS-2 continuation](NS2_RETURN_AND_ZERO_READING.md)
-are written stages for smooth solutions on the periodic three-torus.
+**Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md)
+and [NS-3](NS3_DISSIPATIVE_RETURN_GATE.md) are written stages for
+smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
 global regularity, an admissible blowup, or a solution of a Clay
@@ -47,6 +48,10 @@ derived spacetime is asserted.
    controlled by initial energy, even if high gradients grow. Two high
    modes can produce a nonzero low-mode derivative from zero visible
    velocity and zero instantaneous flux; its low energy grows quadratically.
+5. **NS-3:** viscous dissipation bounds the time-integrated return of
+   arbitrarily distant hidden pairs to each *fixed* observed mode.
+   A scaled smooth family shows why initial energy alone cannot give
+   a pointwise source bound uniform over every cut.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -62,6 +67,9 @@ calibration, is an explicit future obligation.
 - [NS2_RETURN_AND_ZERO_READING.md](NS2_RETURN_AND_ZERO_READING.md):
   return-frequency cancellation, complete source bounds, bounded fixed
   observers, active zero reading and exact composition between cuts.
+- [NS3_DISSIPATIVE_RETURN_GATE.md](NS3_DISSIPATIVE_RETURN_GATE.md):
+  time-integrated fixed-mode return, a scaled negative control and
+  the remaining collective all-scale source question.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
