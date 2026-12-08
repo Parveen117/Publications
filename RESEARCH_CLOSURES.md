@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: necessary Sobolev threshold for the cutoff defect
+
+[QG-H76](papers/native-sobolev-cutoff-gate/THEOREM.md) gives an exact unit-Sobolev-ball lower-bound witness for H75's sharp Fourier defect: \(\Delta_K=b^2/[2(1+b^2)^{(s_t+s_P)/2}]\). Uniform disappearance on the specified \(t,P\) balls requires \(s_t+s_P>2\); at equality the witness tends to \(1/2\). The sequence depends on \(K\). No full-field sufficiency, fixed-data nonconvergence, operator-norm estimate, quantum continuum or native EMK dynamics is claimed. [Review map](papers/native-sobolev-cutoff-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: no fixed sharp Fourier band for the next ADM coefficient
 
 [QG-H75](papers/native-finite-band-cascade/THEOREM.md) supplies, for every \(K>j\ge1\), a top-field-frequency datum within \(\mathcal E_K\) and a fixed nonzero lapse pair in \(\mathcal E_j\) where H70's projected next coefficient differs from the continuum ADM expression by \((2\pi K)^2TS/4\). The omitted \(K+j\) mode contributes the exact negative. Four retained and four omitted contractions prove the all-integer family; exact Fourier checks cover six separated choices. This is a sharp-cutoff obstruction in a restricted perturbative chart, not a global anomaly or continuum no-go. [Review map](papers/native-finite-band-cascade/SOURCE_MAP.md).
