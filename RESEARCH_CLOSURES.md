@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: all-base-data next-order Fourier tangent repair
+
+[QG-H71](papers/native-doubled-band-adm-jet/THEOREM.md) proves that \(\mathcal E_{2J}\) canonical tangent directions remove H70's next-coefficient projector defect **uniformly at padded \(\mathcal E_J\) base data and lapses**, because all four \(H_2\) gradient factors have support at most \(2J\). A top-mode witness establishes minimality among contiguous bands, and two focused spectral checks pass. This does not make \(\mathcal E_{2J}\) product closed or produce a quantum operator identity on its full Schwartz space; higher orders, high-mode quantum fluctuations, physical quotient, continuum and native EMK dynamics/readout remain open. [Review map](papers/native-doubled-band-adm-jet/SOURCE_MAP.md).
+
 ## 8 December 2026: nonlinear coefficient projector defect located
 
 [QG-H70](papers/native-next-order-fourier-quantum-bracket/THEOREM.md) preserves H68's all-pair **leading** result while exhibiting an exact next-order defect from omitted Fourier products. A \(J=2\) in-band constant-shift datum yields full \(2k^2\) versus projected zero; a separate varying-shift datum yields \(-ap k^2/8\). Their missing mode directions restore equality at the stated data, and the Weyl polynomial commutator inherits the defect on a shared Schwartz domain. No finite-band all-order closure, continuum limit, local physical state space or EMK-derived clock/action follows. [Review map](papers/native-next-order-fourier-quantum-bracket/SOURCE_MAP.md).
