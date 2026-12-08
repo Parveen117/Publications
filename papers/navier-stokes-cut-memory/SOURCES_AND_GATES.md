@@ -102,4 +102,11 @@ one Fourier shell; [read the derivation](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.m
 The unit-shell sign concerns the first derivative at the initial
 time, not a global sign or regularity claim.
 
+NS-12 gives a self-contained periodic derivation of the known
+small-`Hdot^(1/2)` global-smoothness result by absorbing the
+complete stretching source into enstrophy dissipation;
+[read the estimate](NS12_CRITICAL_SMALL_DATA_DOCK.md). This is
+a baseline theorem on a restricted small-data class, not a
+resolution of the universal large-data question.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
