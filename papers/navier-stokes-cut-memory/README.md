@@ -2,7 +2,8 @@
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
 [NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) and
-[NS-28](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md) are written
+[NS-28](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md)–
+[NS-29](NS29_MIDDLE_STRAIN_TIME_BUDGET.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -187,6 +188,11 @@ derived spacetime is asserted.
     gives a sign-sensitive, scale-critical sufficient condition
     for the net source to be viscously absorbed. Fixed energy
     does not certify that condition on NS-10's concentration.
+31. **NS-29:** at one fixed cut, a finite time integral of the
+    positive middle-strain `L^q` norm to power `p`, with
+    `2/p+3/q=2` and `q>3/2`, suffices for continuation.
+    Fixed-energy concentration rules out a universal allowance
+    for each finite `q`, while the `q=infinity` test remains neutral.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -282,6 +288,9 @@ calibration, is an explicit future obligation.
 - [NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md):
   the positive middle-strain geometry of the high-pass net
   source and a fixed-energy concentration check.
+- [NS29_MIDDLE_STRAIN_TIME_BUDGET.md](NS29_MIDDLE_STRAIN_TIME_BUDGET.md):
+  a time-integrated scale-critical strain gate and finite-`q`
+  concentration stress test, with its endpoint boundary.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
