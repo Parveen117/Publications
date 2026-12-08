@@ -193,6 +193,8 @@ derived spacetime is asserted.
     `2/p+3/q=2` and `q>3/2`, suffices for continuation.
     Fixed-energy concentration rules out a universal allowance
     for each finite `q`, while the `q=infinity` test remains neutral.
+    At `q=2`, energy pays the second time power but the criterion
+    asks for the fourth, exposing the short-burst gap.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
