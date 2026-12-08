@@ -154,6 +154,18 @@ stretching, but distinct first stretching-source derivatives;
 This discriminates a source-free shear from an active balanced zero.
 It does not make positive stretching a singularity criterion.
 
+NS-19 integrates the high-tail critical norm using only the exact
+energy law; [read its occupation estimate](NS19_SPARSE_TAIL_ACTIVATION.md).
+The `O(1/N)` bound on time above threshold can coexist with
+threshold crossings arbitrarily near a hypothetical finite
+singularity. Uniform temporal control is still missing.
+
+NS-20 expresses the nonlinear source through the complete projected
+Lamb vector and gives two source-specific continuation conditions;
+[read its balance and concentration stress test](NS20_PROJECTED_LAMB_BALANCE.md).
+The NS-15 family makes the time-integrated driver square unbounded
+at fixed energy, so this criterion needs scale-sensitive information.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
