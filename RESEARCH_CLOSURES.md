@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: H103's moving frame sourced by the ADM metric
+
+[QG-H104](papers/native-metric-sourced-projective-frame/THEOREM.md) obtains the projective frame from normalized longitudinal proper length and its conjugate from H86's existing cotangent one-form. Finite spatial covariance is exact on a new joint periodic kinematic regulator, so no extra scalar is required. This does **not** cancel the \(c=1\) matter central term: the connection is multiplicative and its self/matter commutators vanish in the naive tensor-product chart. The joint local Dirac algebra, regulator/ordering and H93 nonperiodic bridge are open. [Source map](papers/native-metric-sourced-projective-frame/SOURCE_MAP.md).
+
 ## 8 December 2026: local projective response found; canonical closure open
 
 [QG-H103](papers/native-moving-projective-frame/THEOREM.md) proves an all-reparametrization composition law for a candidate moving longitudinal frame. Its variation has the same \(m^3-m\) pattern as H97's regulated chiral current and conditionally restores spatial tensor covariance for \(T_m-a_{\rm mat}\mathfrak S[X]\). The dynamical frame, mixed brackets, \(H\)-\(H\) closure and physical quantum state are **not derived**. The local quantum-gravity gate stays open. [Source map](papers/native-moving-projective-frame/SOURCE_MAP.md).
