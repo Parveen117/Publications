@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: moving Maxwell observer transport
+
+[QG-H90](papers/native-moving-balance-observer/THEOREM.md) gives an exact dual-flow rule for H87/H89's balance density on a prescribed smooth ADM background. Co-moving test functions conserve both their balance readings and the chiral current-area pairing, retaining H89's finite-mode commutator under a c-number frame. A selected inhomogeneous H86 thermo longitudinal profile mixes Fourier \(k\) into \(k\pm K\) already at first order; fixed-mode quantum truncation is not invariant. The result neither supplies a solved gravitational source profile nor resolves operator-valued observer brackets, global Fock implementation or H84's full quantum constraint covariance.
+
 ## 8 December 2026: chiral balance is stable but second-class
 
 [QG-H89](papers/native-chiral-balance-quantum-gate/THEOREM.md) computes the Maxwell null-balance current algebra in H87/H88's admitted classical chart. The condition is preserved by \(H_{\rm tot},D_{\rm tot}\), yet a nonzero sine/cosine pair has Poisson bracket \(2\sigma e^2k\) and cannot both annihilate a nonzero vector in a canonical quantum representation. A finite-mode Robertson bound quantifies the selected balance fluctuations. Dirac reduction retains a chiral canonical pair and rotating Hamiltonian; bare quadratic cost and reduced oscillator spectra are distinguished, with no physical vacuum-energy prediction. This is not a quantum-gravity anomaly calculation. Global zero mode, boundary prescription, gauge-compatible quantum reduction and H84's full gravitational constraint covariance stay open.
