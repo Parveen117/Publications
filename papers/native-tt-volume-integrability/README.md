@@ -1,0 +1,5 @@
+# QG-H60 — the flat-torus TT/volume integrability gate
+
+[Exact second-order calculation](THEOREM.md) · [Sources and limits](SOURCE_MAP.md)
+
+In the MG/H59 vacuum 3+1 Einstein sector on a compact flat torus, one transverse-traceless spatial wave solves every *linearized* constraint but fails the second-order integrated Hamiltonian constraint if its homogeneous volume momentum is held at zero. A precise nonzero volume momentum balances that obstruction; an explicit conformal second-order correction then solves the local Hamiltonian and momentum constraints through order two. Identical metric readings can still hide the failing versus satisfying momentum choices, so an operational native adapter must include a normal/clock channel. The source map checks H21/H24, EMK tensor/seam geometry and LCF/RMG measurement work without equating their distinct carriers. This is a programme-normalized witness of established Brill–Deser instability, not an exact nonlinear spacetime or quantum anomaly cancellation.
