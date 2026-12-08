@@ -1,0 +1,97 @@
+\section{Algebra-valued seam calculus}
+
+The categorical composition identity is the primary chain law of the theory.  To justify the usual algebraic meaning of the word \emph{calculus}, we now specialize to normed algebras and prove an exact product rule with an explicit coupling residue.
+
+\begin{definition}[Algebra-valued recognition system]
+For an arrow $a:x\to y$, assume $E_x,E_y,Y_x,Y_y$ are unital normed algebras, $\Tran_a:E_x\to E_y$ and $\RTran_a:Y_x\to Y_y$ are bounded algebra homomorphisms, and $\Rec_x,\Rec_y,\Ledger_a$ are bounded linear maps of the declared types.  Define the declared recognized output
+\[
+Q_a:=\RTran_a\Rec_x+\Ledger_a:E_x\to Y_y.
+\]
+Then
+\[
+\dseam(a)=\Rec_y\Tran_a-Q_a.
+\]
+\end{definition}
+
+\begin{definition}[Multiplicative and declared-product defects]
+For $p,q\in E_y$, define the target recognition defect
+\[
+\mu_y(p,q)
+:=
+\Rec_y(pq)-\Rec_y(p)\Rec_y(q).
+\]
+For $u,v\in E_x$, define the declared-product defect
+\[
+\eta_a(u,v)
+:=
+Q_a(u)Q_a(v)-Q_a(uv).
+\]
+The total product coupling residue is
+\[
+\mathfrak P_a(u,v)
+:=
+\mu_y(\Tran_a u,\Tran_a v)+\eta_a(u,v).
+\]
+\end{definition}
+
+\begin{theorem}[Recognition-seam Leibniz identity]\label{thm:seam-leibniz}
+For every $u,v\in E_x$,
+\[
+\boxed{
+\begin{aligned}
+\dseam(a)(uv)
+={}&
+\dseam(a)u\,\Rec_y(\Tran_a v)\\
+&+
+Q_a(u)\,\dseam(a)v
++
+\mathfrak P_a(u,v).
+\end{aligned}
+}
+\]
+If $\Rec_y$ and $Q_a$ are multiplicative, then $\mathfrak P_a=0$ and the displayed formula is an exact seam-Leibniz rule.
+\end{theorem}
+
+\begin{proof}
+Write
+\[
+\Rec_y(\Tran_a u)=Q_a(u)+\dseam(a)u
+\]
+and the analogous identity for $v$.  Then
+\begin{align*}
+&\dseam(a)u\,\Rec_y(\Tran_a v)
++Q_a(u)\,\dseam(a)v\\
+&\qquad=
+\Rec_y(\Tran_a u)\Rec_y(\Tran_a v)-Q_a(u)Q_a(v).
+\end{align*}
+Adding $\mu_y(\Tran_a u,\Tran_a v)$ replaces the first product by $\Rec_y(\Tran_a(uv))$, because $\Tran_a$ is multiplicative.  Adding $\eta_a(u,v)$ replaces $-Q_a(u)Q_a(v)$ by $-Q_a(uv)$.  The result is $\dseam(a)(uv)$.
+\end{proof}
+
+\begin{corollary}[Exact forward-difference product rule]\label{cor:forward-product}
+Let $E$ be a Banach algebra and use the path-space system of \Cref{prop:path-increment}.  For $f,g\in C^1(I,E)$,
+\[
+\boxed{
+\Delta_h(fg)(t)
+=
+\Delta_h f(t)\,g(t+h)
++
+f(t)\,\Delta_h g(t),
+}
+\]
+where $\Delta_h f(t)=f(t+h)-f(t)$.
+\end{corollary}
+
+\begin{proof}
+Evaluation maps are algebra homomorphisms, so the coupling residue in \Cref{thm:seam-leibniz} vanishes.  Here $Q_{a_{t,h}}=\operatorname{ev}_t$ and $\Rec_{t+h}\Tran_{a_{t,h}}=\operatorname{ev}_{t+h}$, giving the stated identity.
+\end{proof}
+
+\begin{corollary}[Classical Leibniz recovery]
+For $f,g\in C^1(I,E)$,
+\[
+(fg)'(t)=f'(t)g(t)+f(t)g'(t).
+\]
+\end{corollary}
+
+\begin{proof}
+Divide \Cref{cor:forward-product} by $h$ and let $h\to0$.
+\end{proof}

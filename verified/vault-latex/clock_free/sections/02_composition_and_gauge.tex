@@ -1,0 +1,239 @@
+\section{Composition, ledger curvature, and closure}
+
+\begin{definition}[Ledger curvature]
+For composable arrows $a:x\to y$ and $b:y\to z$, define the statewise ledger curvature
+\[
+\curv(b,a;u)
+:=
+\Ledger_b(\Tran_a u)
++
+\RTran_b\Ledger_a(u)
+-
+\Ledger_{ba}(u)
+\in\RecGroup_z.
+\]
+The ledger is \emph{coherent on $(b,a)$} when $\curv(b,a;u)=0$ for every $u\in\State_x$.
+\end{definition}
+
+\begin{theorem}[Exact seam-composition identity]\label{thm:composition}
+For every composable pair $a:x\to y$, $b:y\to z$, and every $u\in\State_x$,
+\[
+\boxed{
+\deltaSeam(ba;u)
+=
+\deltaSeam(b;\Tran_a u)
++
+\RTran_b\deltaSeam(a;u)
++
+\curv(b,a;u).
+}
+\]
+\end{theorem}
+
+\begin{proof}
+Expand the right-hand side:
+\begin{align*}
+&\Rec_z(\Tran_b\Tran_a u)
+-\RTran_b\Rec_y(\Tran_a u)
+-\Ledger_b(\Tran_a u)\\
+&\quad+
+\RTran_b\Rec_y(\Tran_a u)
+-\RTran_b\RTran_a\Rec_xu
+-\RTran_b\Ledger_a(u)\\
+&\quad+
+\Ledger_b(\Tran_a u)
++\RTran_b\Ledger_a(u)
+-\Ledger_{ba}(u).
+\end{align*}
+All intermediate terms cancel, and functoriality gives the stated formula.
+\end{proof}
+
+\begin{theorem}[Ledger-curvature cocycle identity]\label{thm:curvature-cocycle}
+For composable arrows
+\[
+x\xrightarrow{a}y\xrightarrow{b}z\xrightarrow{c}w
+\]
+and every $u\in\State_x$,
+\[
+\boxed{
+\curv(c,ba;u)
++
+\RTran_c\curv(b,a;u)
+=
+\curv(cb,a;u)
++
+\curv(c,b;\Tran_a u).
+}
+\]
+\end{theorem}
+
+\begin{proof}
+Both sides expand to
+\[
+\Ledger_c(\Tran_b\Tran_a u)
++
+\RTran_c\Ledger_b(\Tran_a u)
++
+\RTran_c\RTran_b\Ledger_a(u)
+-
+\Ledger_{cba}(u).
+\]
+\end{proof}
+
+\begin{remark}
+The curvature term is not inserted by analogy. It is forced by associativity whenever local ledgers fail to compose. \Cref{thm:curvature-cocycle} is the compatibility condition imposed by the two bracketings $(cb)a=c(ba)$.
+\end{remark}
+
+\begin{corollary}[Closed-transition subcategory]\label{cor:closed-subcategory}
+Assume $\Ledger_{\id_x}=0$ for every object and the ledger is coherent on every composable pair. Then the identity arrows and all globally recognition-closed arrows form a wide subcategory of $\mathcal C$.
+\end{corollary}
+
+\begin{proof}
+Identity arrows are closed by the identity transport laws and zero identity ledgers. If $a$ and $b$ are globally closed, then \Cref{thm:composition} and ledger coherence give $\deltaSeam(ba;u)=0$ for every source state $u$.
+\end{proof}
+
+\begin{proposition}[Approximate closure propagation]\label{prop:approximate-composition}
+For composable arrows $a:x\to y$, $b:y\to z$, and $u\in\State_x$,
+\[
+\begin{aligned}
+\nu_z\bigl(\deltaSeam(ba;u)\bigr)
+\le{}&
+\nu_z\bigl(\deltaSeam(b;\Tran_a u)\bigr)\\
+&+
+\opnorm{\RTran_b}
+\nu_y\bigl(\deltaSeam(a;u)\bigr)
++
+\nu_z\bigl(\curv(b,a;u)\bigr).
+\end{aligned}
+\]
+\end{proposition}
+
+\begin{proof}
+Apply the group norm, the triangle inequality, and boundedness of $\RTran_b$ to \Cref{thm:composition}.
+\end{proof}
+
+\begin{definition}[Path residue and recognition holonomy]
+For a path $\gamma=a_n\cdots a_1:x_0\to x_n$ and $u\in\State_{x_0}$, define
+\[
+\rho_\Sigma(\gamma;u):=\deltaSeam(\gamma;u).
+\]
+If $x_n=x_0$, define the recognition holonomy
+\[
+\Hol(\gamma;u):=\rho_\Sigma(\gamma;u).
+\]
+\end{definition}
+
+\begin{corollary}[Vanishing holonomy under local closure]
+If every arrow of a loop is globally recognition-closed and every intermediate ledger composition is coherent, then its recognition holonomy vanishes on every source state.
+\end{corollary}
+
+\begin{example}[Local closure with nonzero composite curvature]\label{ex:incoherent-ledger}
+Let $\mathcal C$ contain $x\xrightarrow{a}y\xrightarrow{b}z$ and the composite $ba$. Take every state set and recognition group to be $\R$, every actual and recognized transport and every recognition map to be the identity, and set
+\[
+\Ledger_a=\Ledger_b=0,
+\qquad
+\Ledger_{ba}(u)=C
+\]
+for a fixed nonzero constant $C$. Then $a$ and $b$ are globally closed, but
+\[
+\curv(b,a;u)=-C,
+\qquad
+\deltaSeam(ba;u)=-C.
+\]
+Thus local closure does not imply composite closure when the ledger is incoherent.
+\end{example}
+
+\section{Covariance and ledger gauge}
+
+\begin{definition}[Equivalent presentation]
+For each object $x$, let $U_x:\State_x\to\State'_x$ be a bijection and let $V_x:\RecGroup_x\to\RecGroup'_x$ be a norm-preserving group isomorphism. Define transformed data by
+\[
+\Tran'_a=U_y\Tran_aU_x^{-1},
+\qquad
+\Rec'_x=V_x\Rec_xU_x^{-1},
+\]
+\[
+\RTran'_a=V_y\RTran_aV_x^{-1},
+\qquad
+\Ledger'_a=V_y\Ledger_aU_x^{-1}.
+\]
+\end{definition}
+
+\begin{theorem}[Presentation covariance]\label{thm:covariance}
+For every arrow $a:x\to y$ and every $u\in\State_x$,
+\[
+\boxed{
+\deltaSeam'(a;U_xu)
+=
+V_y\deltaSeam(a;u).
+}
+\]
+Consequently, exact closure and residue norms are invariant under equivalent presentations.
+\end{theorem}
+
+\begin{proof}
+Substitute the transformed data and cancel $U_x^{-1}U_x$ and $V_x^{-1}V_x$.
+\end{proof}
+
+\begin{definition}[Zero-cochain and ledger coboundary]
+A zero-cochain is a family of maps $B_x:\State_x\to\RecGroup_x$. Its ledger coboundary is
+\[
+(\partial B)_a(u)
+:=
+B_y(\Tran_a u)-\RTran_aB_x(u).
+\]
+\end{definition}
+
+\begin{proposition}[Curvature invariance under ledger coboundaries]\label{prop:curvature-gauge}
+Let
+\[
+\Ledger^B_a=\Ledger_a+(\partial B)_a.
+\]
+Then
+\[
+\curv^{\Ledger^B}(b,a;u)
+=
+\curv^{\Ledger}(b,a;u)
+\]
+for every composable pair and every source state.
+\end{proposition}
+
+\begin{proof}
+The added contribution is
+\begin{align*}
+&(\partial B)_b(\Tran_a u)
++\RTran_b(\partial B)_a(u)
+-(\partial B)_{ba}(u)\\
+&=
+B_z(\Tran_b\Tran_a u)
+-\RTran_bB_y(\Tran_a u)
++\RTran_bB_y(\Tran_a u)\\
+&\quad-
+\RTran_b\RTran_aB_x(u)
+-B_z(\Tran_{ba}u)
++\RTran_{ba}B_x(u),
+\end{align*}
+which vanishes by functoriality.
+\end{proof}
+
+\begin{proposition}[Recognition-ledger gauge invariance]\label{prop:differential-gauge}
+Define
+\[
+\Rec_x^B:=\Rec_x+B_x,
+\qquad
+\Ledger_a^B:=\Ledger_a+(\partial B)_a,
+\]
+while leaving $\Tran$ and $\RTran$ unchanged. Then
+\[
+\deltaSeam^B(a;u)=\deltaSeam(a;u)
+\]
+for every arrow and every source state.
+\end{proposition}
+
+\begin{proof}
+Direct substitution cancels the terms $B_y(\Tran_a u)$ and $\RTran_aB_x(u)$.
+\end{proof}
+
+\begin{remark}
+A recognition convention and its lawful ledger may therefore be shifted together without changing the observable seam differential. Ledger curvature is also unchanged. This is the natural gauge freedom of the substrate-independent formalism.
+\end{remark}

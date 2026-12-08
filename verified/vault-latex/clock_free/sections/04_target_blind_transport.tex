@@ -1,0 +1,336 @@
+\section{Transport of target-blind quotients}
+
+We now let the recognition and target data vary along the transition category. For each object $x$, let
+\[
+\PiTarget_x:E_x\to Z_x
+\]
+be a bounded target map, and define
+\[
+K_x:=\kerop\Rec_x,
+\qquad
+\TargetBlind(x)
+:=
+K_x/(K_x\cap\kerop\PiTarget_x).
+\]
+Since kernels of bounded maps are closed, $\TargetBlind(x)$ carries its canonical quotient norm.
+
+\begin{definition}[Blind-compatible arrow]
+An arrow $a:x\to y$ is \emph{blind-compatible} when
+\[
+\Tran_a(K_x)\subseteq K_y.
+\]
+It is \emph{target-null compatible} when
+\[
+\Tran_a(K_x\cap\kerop\PiTarget_x)
+\subseteq
+K_y\cap\kerop\PiTarget_y.
+\]
+It is \emph{quotient-compatible} when both conditions hold.
+\end{definition}
+
+\begin{definition}[Blind and target-null leakage]
+For an arrow $a:x\to y$, define
+\[
+\Lambda_{\mathrm{blind}}(a)
+:=
+\Rec_y\Tran_a|_{K_x}:K_x\to Y_y
+\]
+and
+\[
+\Lambda_{\mathrm{null}}(a)
+:=
+\PiTarget_y\Tran_a|_{K_x\cap\kerop\PiTarget_x}:
+K_x\cap\kerop\PiTarget_x\to Z_y.
+\]
+\end{definition}
+
+\begin{proposition}[Seam criterion for blind transport]\label{prop:blind-leakage}
+For every arrow $a:x\to y$,
+\[
+\Lambda_{\mathrm{blind}}(a)
+=
+\bigl(\dseam(a)+\Ledger_a\bigr)|_{K_x}.
+\]
+Consequently, $a$ is blind-compatible if and only if
+\[
+\bigl(\dseam(a)+\Ledger_a\bigr)|_{K_x}=0.
+\]
+In particular, a recognition-closed arrow with a ledger satisfying
+\[
+\Ledger_a|_{K_x}=0
+\]
+is blind-compatible.
+\end{proposition}
+
+\begin{proof}
+For $k\in K_x$, one has $\Rec_xk=0$. Therefore
+\[
+\dseam(a)k
+=
+\Rec_y\Tran_ak-\Ledger_ak,
+\]
+which is the stated identity. Blind compatibility is exactly the vanishing of $\Rec_y\Tran_a$ on $K_x$.
+\end{proof}
+
+\begin{proposition}[Criterion for quotient compatibility]\label{prop:quotient-compatibility}
+An arrow $a:x\to y$ is quotient-compatible if and only if
+\[
+\Lambda_{\mathrm{blind}}(a)=0
+\qquad\text{and}\qquad
+\Lambda_{\mathrm{null}}(a)=0.
+\]
+\end{proposition}
+
+\begin{proof}
+The first equality is equivalent to $\Tran_a(K_x)\subseteq K_y$. Under that inclusion, the second equality says exactly that the denominator $K_x\cap\kerop\PiTarget_x$ is transported into $K_y\cap\kerop\PiTarget_y$.
+\end{proof}
+
+\begin{theorem}[Induced transport on the target-blind quotient]\label{thm:induced-blind-transport}
+If $a:x\to y$ is quotient-compatible, then
+\[
+\overline{\Tran}_a:\TargetBlind(x)\to\TargetBlind(y),
+\qquad
+\overline{\Tran}_a[k]:=[\Tran_ak],
+\]
+is a well-defined bounded linear map satisfying
+\[
+\opnorm{\overline{\Tran}_a}
+\le
+\opnorm{\Tran_a}.
+\]
+\end{theorem}
+
+\begin{proof}
+Blind compatibility places $\Tran_ak$ in $K_y$. If $k-k'\in K_x\cap\kerop\PiTarget_x$, target-null compatibility gives
+\[
+\Tran_a(k-k')\in K_y\cap\kerop\PiTarget_y,
+\]
+so $[\Tran_ak]=[\Tran_ak']$. Hence the map is well defined and linear. The norm estimate is the standard quotient-map estimate induced by a bounded operator preserving numerator and denominator subspaces.
+\end{proof}
+
+\begin{theorem}[Target-blind transport functor]\label{thm:blind-functor}
+Suppose every arrow in a subcategory $\mathcal C_{\Pi}\subseteq\mathcal C$ is quotient-compatible. Then
+\[
+x\longmapsto\TargetBlind(x),
+\qquad
+a\longmapsto\overline{\Tran}_a
+\]
+defines a functor from $\mathcal C_{\Pi}$ to the category of normed vector spaces and bounded linear maps.
+\end{theorem}
+
+\begin{proof}
+Identity transport induces the identity on each quotient. For composable quotient-compatible arrows $a:x\to y$ and $b:y\to z$,
+\[
+\overline{\Tran}_{ba}[k]
+=[\Tran_b\Tran_ak]
+=\overline{\Tran}_b\bigl(\overline{\Tran}_a[k]\bigr).
+\]
+\end{proof}
+
+\subsection{Repair-rank birth and loss}
+
+Assume in the remainder of this subsection that the target-blind quotients are finite dimensional. Define the repair rank
+\[
+r_{\Pi}(x):=\dim\TargetBlind(x).
+\]
+By \Cref{prop:target-quotient}, this equals
+\[
+r_{\Pi}(x)=\rank(\PiTarget_x|_{K_x}).
+\]
+
+\begin{definition}[Blind-mode loss and birth]
+For a quotient-compatible arrow $a:x\to y$, define
+\[
+\ell_{\Pi}(a):=\dim\kerop\overline{\Tran}_a
+\]
+and
+\[
+\beta_{\Pi}(a):=\dim\operatorname{coker}\overline{\Tran}_a.
+\]
+The first number counts target-blind modes identified or annihilated by transport; the second counts target-blind modes at the target not generated from the source quotient.
+\end{definition}
+
+\begin{theorem}[Exact repair-rank ledger]\label{thm:repair-rank-ledger}
+For every quotient-compatible arrow $a:x\to y$,
+\[
+\boxed{
+r_{\Pi}(y)-r_{\Pi}(x)
+=
+\beta_{\Pi}(a)-\ell_{\Pi}(a).
+}
+\]
+Equivalently, the repair index
+\[
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(a)
+:=
+\ell_{\Pi}(a)-\beta_{\Pi}(a)
+\]
+satisfies
+\[
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(a)
+=
+r_{\Pi}(x)-r_{\Pi}(y).
+\]
+\end{theorem}
+
+\begin{proof}
+The induced map fits into the exact sequence
+\[
+0\to\kerop\overline{\Tran}_a
+\to\TargetBlind(x)
+\xrightarrow{\overline{\Tran}_a}
+\TargetBlind(y)
+\to\operatorname{coker}\overline{\Tran}_a
+\to0.
+\]
+Taking dimensions gives the identity.
+\end{proof}
+
+\begin{corollary}[Monotonicity criteria]\label{cor:repair-monotonicity}
+For a quotient-compatible arrow $a:x\to y$:
+\begin{enumerate}[label=(\roman*)]
+\item if $\overline{\Tran}_a$ is injective, then $r_{\Pi}(x)\le r_{\Pi}(y)$;
+\item if $\overline{\Tran}_a$ is surjective, then $r_{\Pi}(x)\ge r_{\Pi}(y)$;
+\item if $\overline{\Tran}_a$ is an isomorphism, then $r_{\Pi}(x)=r_{\Pi}(y)$.
+\end{enumerate}
+\end{corollary}
+
+\begin{theorem}[Composition exact sequence for repair transport]\label{thm:repair-composition-exact}
+Let $a:x\to y$ and $b:y\to z$ be quotient-compatible. There is a natural exact sequence
+\[
+\begin{aligned}
+0\to&\kerop\overline{\Tran}_a
+\to\kerop\overline{\Tran}_{ba}
+\to\kerop\overline{\Tran}_b
+\to\operatorname{coker}\overline{\Tran}_a\\
+\to&\operatorname{coker}\overline{\Tran}_{ba}
+\to\operatorname{coker}\overline{\Tran}_b
+\to0.
+\end{aligned}
+\]
+Consequently,
+\[
+\boxed{
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(ba)
+=
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(a)
++
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(b).
+}
+\]
+Equivalently, the net repair-rank increment
+\[
+\Delta r_{\Pi}(a):=r_{\Pi}(y)-r_{\Pi}(x)
+\]
+is additive under composition.
+\end{theorem}
+
+\begin{proof}
+Apply the standard kernel--cokernel exact sequence to the composable finite-dimensional maps
+\[
+\TargetBlind(x)
+\xrightarrow{\overline{\Tran}_a}
+\TargetBlind(y)
+\xrightarrow{\overline{\Tran}_b}
+\TargetBlind(z).
+\]
+Taking alternating dimensions in the exact sequence yields index additivity. The formula for $\Delta r_{\Pi}$ follows from \Cref{thm:repair-rank-ledger}.
+\end{proof}
+
+\subsection{A finite dynamic calibration}
+
+\begin{example}[Blind-mode merger followed by blind-mode birth]\label{ex:dynamic-blind-transport}
+Let $x\xrightarrow{a}y\xrightarrow{b}z$ and take
+\[
+E_x=E_y=E_z=\R^3,
+\qquad
+Y_x=Y_y=Y_z=\R,
+\]
+with
+\[
+\Rec_x(u,v,w)=\Rec_y(u,v,w)=\Rec_z(u,v,w)=u.
+\]
+Define
+\[
+\Tran_a=
+\begin{pmatrix}
+2&0&0\\
+0&1&1\\
+0&0&1
+\end{pmatrix},
+\qquad
+\RTran_a(s)=2s,
+\qquad
+\Ledger_a=0,
+\]
+and
+\[
+\Tran_b=
+\begin{pmatrix}
+3&0&0\\
+0&1&0\\
+0&0&0
+\end{pmatrix},
+\qquad
+\RTran_b(s)=3s,
+\qquad
+\Ledger_b=0.
+\]
+Then
+\[
+\dseam(a)=\dseam(b)=0.
+\]
+Choose targets
+\[
+\PiTarget_x(u,v,w)=(v,w),
+\qquad
+\PiTarget_y(u,v,w)=v,
+\qquad
+\PiTarget_z(u,v,w)=(v,w).
+\]
+The blind kernel at each object is $\{0\}\times\R^2$, and
+\[
+\TargetBlind(x)\cong\R^2,
+\qquad
+\TargetBlind(y)\cong\R,
+\qquad
+\TargetBlind(z)\cong\R^2.
+\]
+The induced maps are
+\[
+\overline{\Tran}_a(v,w)=v+w
+\]
+and
+\[
+\overline{\Tran}_b(s)=(s,0).
+\]
+Thus
+\[
+\ell_{\Pi}(a)=1,
+\quad
+\beta_{\Pi}(a)=0,
+\quad
+r_{\Pi}(y)-r_{\Pi}(x)=-1,
+\]
+while
+\[
+\ell_{\Pi}(b)=0,
+\quad
+\beta_{\Pi}(b)=1,
+\quad
+r_{\Pi}(z)-r_{\Pi}(y)=1.
+\]
+For the composite,
+\[
+\overline{\Tran}_{ba}(v,w)=(v+w,0),
+\]
+so
+\[
+\ell_{\Pi}(ba)=1,
+\qquad
+\beta_{\Pi}(ba)=1,
+\qquad
+\operatorname{Ind}^{\mathrm{rep}}_{\Pi}(ba)=0.
+\]
+The first transition merges one target-blind mode, the second creates one target-blind direction not generated from the intermediate quotient, and the net repair rank returns to its original value. No clock is used in this ledger.
+\end{example}

@@ -1,0 +1,236 @@
+\section{Bounded target decoders}
+
+The algebraic factorization criterion in \Cref{prop:factorization} decides whether a target decoder exists on $\ran A$. It does not decide whether the decoder is continuous. We now isolate the exact normed-space condition.
+
+\begin{definition}[Decoder amplification and target stability]
+Let $X,Y,Z$ be normed spaces, let $A:X\to Y$ and $\PiTarget:X\to Z$ be bounded, and define
+\[
+\kappa_{\PiTarget}(A)
+:=
+\begin{cases}
+\displaystyle
+\sup_{Ax\neq0}
+\frac{\opnorm{\PiTarget x}}{\opnorm{Ax}},
+& \kerop A\subseteq\kerop\PiTarget,\\[2ex]
++\infty,
+& \kerop A\not\subseteq\kerop\PiTarget.
+\end{cases}
+\]
+The supremum over an empty set is zero; in particular, the zero target
+through the zero observation has decoder amplification zero.
+When $\kappa_{\PiTarget}(A)<\infty$, define the target stability modulus
+\[
+\alpha_{\PiTarget}(A)
+:=
+\begin{cases}
+\kappa_{\PiTarget}(A)^{-1},&\kappa_{\PiTarget}(A)>0,\\
++\infty,&\kappa_{\PiTarget}(A)=0.
+\end{cases}
+\]
+\end{definition}
+
+\begin{theorem}[Bounded target-decoder criterion]\label{thm:bounded-target-decoder}
+The following statements are equivalent.
+\begin{enumerate}[label=(\roman*)]
+\item There exists a bounded linear map $D:\ran A\to Z$ such that
+\[
+\PiTarget=DA.
+\]
+\item There exists $C\ge0$ such that
+\[
+\opnorm{\PiTarget x}\le C\opnorm{Ax}
+\qquad(x\in X).
+\]
+\item One has $\kappa_{\PiTarget}(A)<\infty$.
+\end{enumerate}
+When these conditions hold, the decoder is unique on $\ran A$ and
+\[
+\boxed{
+\opnorm{D}
+=
+\kappa_{\PiTarget}(A)
+=
+\alpha_{\PiTarget}(A)^{-1}
+}
+\]
+with the convention $0=(+\infty)^{-1}$. If $Z$ is Banach, $D$ extends uniquely, with the same norm, to $\overline{\ran A}$.
+\end{theorem}
+
+\begin{proof}
+If $D$ exists, then
+\[
+\opnorm{\PiTarget x}
+=
+\opnorm{D(Ax)}
+\le
+\opnorm{D}\opnorm{Ax},
+\]
+so (i) implies (ii), and in particular $\kerop A\subseteq\kerop\PiTarget$. Statement (ii) is exactly the finiteness of the supremum in (iii).
+
+Conversely, assume $\kappa_{\PiTarget}(A)<\infty$. The kernel inclusion permits the algebraic definition
+\[
+D(Ax):=\PiTarget x.
+\]
+It is well defined, and
+\[
+\opnorm{D(Ax)}
+\le
+\kappa_{\PiTarget}(A)\opnorm{Ax},
+\]
+so $D$ is bounded. Since every value of $D$ is forced by $D(Ax)=\PiTarget x$, uniqueness holds. Taking the supremum over $Ax\neq0$ gives
+\[
+\opnorm{D}=\kappa_{\PiTarget}(A).
+\]
+If $Z$ is complete, the standard extension theorem for bounded maps on a dense subspace extends $D$ uniquely from $\ran A$ to its closure.
+\end{proof}
+
+\begin{corollary}[Residual-to-target error bound]\label{cor:target-residual-bound}
+Under the hypotheses of \Cref{thm:bounded-target-decoder}, for all $x,\widehat{x}\in X$,
+\[
+\opnorm{\PiTarget(\widehat{x}-x)}
+\le
+\kappa_{\PiTarget}(A)
+\opnorm{A\widehat{x}-Ax}.
+\]
+Thus target error is controlled directly by the observation residual even when full state recovery is neither possible nor required.
+\end{corollary}
+
+\begin{proof}
+Apply the decoder to $A\widehat{x}-Ax$.
+\end{proof}
+
+\section{Stable seam repair in complemented Banach spaces}
+
+Let $X,Y,W$ be Banach spaces, let $A:X\to Y$ be bounded, and set $K=\kerop A$. Assume that $K$ admits a closed topological complement $H$:
+\[
+X=K\oplus H.
+\]
+Let $G:X\to W$ be a bounded supplemental bank and equip $Y\oplus W$ with the $\ell^1$ direct-sum norm
+\[
+\opnorm{(y,w)}_1:=\opnorm{y}+\opnorm{w}.
+\]
+Assume constants $\sigma,\gamma>0$ and $L\ge0$ satisfy
+\[
+\opnorm{Ah}\ge\sigma\opnorm{h}
+\quad(h\in H),
+\]
+\[
+\opnorm{Gk}\ge\gamma\opnorm{k}
+\quad(k\in K),
+\]
+and
+\[
+\opnorm{Gh}\le L\opnorm{h}
+\quad(h\in H).
+\]
+
+\begin{theorem}[Banach stable seam repair]\label{thm:banach-stable-repair}
+Let $F=(A,G):X\to Y\oplus_1 W$ and define
+\[
+C_{\sigma,\gamma,L}
+:=
+\max\left\{
+\sigma^{-1}+L(\gamma\sigma)^{-1},
+\gamma^{-1}
+\right\},
+\qquad
+\delta_B(\sigma,\gamma,L):=C_{\sigma,\gamma,L}^{-1}.
+\]
+Then
+\[
+\boxed{
+\opnorm{Fx}_1
+\ge
+\delta_B(\sigma,\gamma,L)\opnorm{x}
+\qquad(x\in X).
+}
+\]
+Consequently, $F$ is injective, $\ran F$ is closed, and
+\[
+F^{-1}:\ran F\to X
+\]
+is bounded with norm at most $\delta_B(\sigma,\gamma,L)^{-1}$.
+\end{theorem}
+
+\begin{proof}
+Write $x=h+k$ with $h\in H$ and $k\in K$, and put
+\[
+y=Ah,
+\qquad
+z=Gk+Gh.
+\]
+The visible-sector bound gives
+\[
+\opnorm{h}\le\sigma^{-1}\opnorm{y}.
+\]
+The blind-sector and cross-action bounds give
+\[
+\opnorm{k}
+\le
+\gamma^{-1}\opnorm{Gk}
+\le
+\gamma^{-1}\opnorm{z}
++
+L(\gamma\sigma)^{-1}\opnorm{y}.
+\]
+Therefore
+\begin{align*}
+\opnorm{x}
+&\le\opnorm{h}+\opnorm{k}\\
+&\le
+\left(\sigma^{-1}+L(\gamma\sigma)^{-1}\right)\opnorm{y}
++
+\gamma^{-1}\opnorm{z}\\
+&\le
+C_{\sigma,\gamma,L}
+\left(\opnorm{y}+\opnorm{z}\right)\\
+&=
+\delta_B(\sigma,\gamma,L)^{-1}\opnorm{Fx}_1.
+\end{align*}
+A bounded-below operator on a Banach space is injective and has closed range, and the inverse on its range has the displayed norm bound.
+\end{proof}
+
+\begin{corollary}[Separated repair sectors]
+If $G(H)=\{0\}$, then one may take
+\[
+\delta_B(\sigma,\gamma,0)=\min\{\sigma,\gamma\}.
+\]
+\end{corollary}
+
+\begin{corollary}[Bounded decoder after repair]\label{cor:decoder-after-repair}
+Let $\PiTarget:X\to Z$ be any bounded target map. Under the hypotheses of \Cref{thm:banach-stable-repair}, the repaired observation $F=(A,G)$ admits the bounded target decoder
+\[
+D_F(Fx):=\PiTarget x,
+\]
+with
+\[
+\opnorm{D_F}
+\le
+\frac{\opnorm{\PiTarget}}{\delta_B(\sigma,\gamma,L)}.
+\]
+Consequently, for every $x,\widehat{x}\in X$,
+\[
+\opnorm{\PiTarget(\widehat{x}-x)}
+\le
+\frac{\opnorm{\PiTarget}}{\delta_B(\sigma,\gamma,L)}
+\opnorm{F\widehat{x}-Fx}_1.
+\]
+\end{corollary}
+
+\begin{proof}
+The lower bound makes $F$ injective, so $D_F$ is well defined. Moreover,
+\[
+\opnorm{D_F(Fx)}
+=
+\opnorm{\PiTarget x}
+\le
+\opnorm{\PiTarget}\opnorm{x}
+\le
+\frac{\opnorm{\PiTarget}}{\delta_B}\opnorm{Fx}_1.
+\]
+The residual estimate follows by applying this inequality to $\widehat{x}-x$.
+\end{proof}
+
+\begin{remark}[Why Hilbert structure is deferred]
+No inner product, orthogonal complement, adjoint, or Moore--Penrose inverse is used in \Cref{thm:bounded-target-decoder,thm:banach-stable-repair}. Hilbert geometry may later be derived from a compatible positive recognition form and used to sharpen constants, produce canonical orthogonal lifts, and define minimum-norm reconstruction. It is not part of the primitive RSC transport calculus.
+\end{remark}

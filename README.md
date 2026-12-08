@@ -16,7 +16,7 @@ The [public repository map](https://github.com/Parveen117/Recognition-Kernel-Fra
 
 > **[Published source collection — 17 repos, 3,252 files](https://zenodo.org/records/23671480)** · DOI [10.5281/zenodo.23671480](https://doi.org/10.5281/zenodo.23671480) · [Exact commits and verification](COLLECTION_ARCHIVE.md). Snapshot: 26 October 2026.
 
-> **[Public research evidence index](PUBLIC_RESEARCH_INDEX.md)** · **Research record:** [Dated snapshot, content hashes and archive links](RESEARCH_PROVENANCE.md) · [Canonical repository governance](GOVERNANCE.md). Cite the exact version used.
+> **[Work index — 24 major research threads](RESEARCH_WORK_INDEX.md)** · [Reviewed Vault LaTeX and verification scope](verified/vault-latex/README.md) · [Public repository evidence index](PUBLIC_RESEARCH_INDEX.md) · [Dated provenance](RESEARCH_PROVENANCE.md) · [Governance](GOVERNANCE.md). Cite the exact version used.
 
 Latest RH continuation: [BRT-T64--T74 — complete-source positivity through L=1](RH_BOUNDARY_REGULAR_TRIAL.md#brt-t64-a-width-dependent-complement-comparison-with-boundary-energy-allocation).
 

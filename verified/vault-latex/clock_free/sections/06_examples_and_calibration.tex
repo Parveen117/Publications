@@ -1,0 +1,59 @@
+\section{Exact ordered-product calibration}
+
+The first precursor paper provides a finite calibration rather than a metaphor. In its degree-five formal ordered-product coordinate model,
+\[
+\dim X_5=50,
+\qquad
+\rank A_{\mathrm{coll}}=45,
+\qquad
+\dim\kerop A_{\mathrm{coll}}=5.
+\]
+On a displayed blind basis, five split-occurrence probes have restriction matrix
+\[
+G_{\mathrm{split}}
+=
+\begin{pmatrix}
+-6&-6&0&0&0\\
+0&6&0&0&0\\
+0&0&-12&-6&0\\
+0&0&6&0&0\\
+0&0&0&0&2
+\end{pmatrix},
+\qquad
+\det G_{\mathrm{split}}=-2592
+\]
+\cite{DabasSpectralBlindness2026,DabasStableRecovery2026}.
+
+\begin{proposition}[Ordered-product calibration]
+The split-occurrence bank is injective on the five-dimensional blind kernel. Hence it is a minimal full seam repair of the collapsed observation. More generally, a target that sees an $r$-dimensional image of the blind kernel requires exactly $r$ arbitrary scalar repair channels.
+\end{proposition}
+
+\begin{proof}
+The nonzero determinant proves injectivity on the blind kernel. Minimality for full recovery follows from dimension. The target-relative statement follows from \Cref{thm:repair-count}.
+\end{proof}
+
+\section{A clock-free graph example}
+
+Let $Q$ be a directed graph and let $\mathcal C_Q$ be its free path category. Assign state sets, recognition groups, transports, recognition maps, recognized transports, and ledgers to vertices and edges. For an edge $e:v\to w$ and state $u$,
+\[
+\deltaSeam(e;u)
+=
+\Rec_w(\Tran_eu)
+-
+\RTran_e(\Rec_vu)
+-
+\Ledger_e(u)
+\]
+is defined without a physical time variable. For a path $p=e_n\cdots e_1$, \Cref{thm:composition} recursively determines its total residue. A numerical step index, edge length, cost, or physical duration may be attached afterward, but none is required for closure or holonomy.
+
+\begin{example}[Same endpoint, different seam residue]
+Suppose two paths $p,q:v\to w$ have the same actual endpoint action on a selected state,
+\[
+\Tran_pu=\Tran_qu,
+\]
+but different ledgers or different recognized path transports. Then one need not have
+\[
+\deltaSeam(p;u)=\deltaSeam(q;u).
+\]
+Endpoint equality can therefore coexist with path-sensitive recognition memory.
+\end{example}

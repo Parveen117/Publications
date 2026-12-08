@@ -1,0 +1,132 @@
+\section{Introduction}
+
+Classical differential language usually begins after several choices have already been made: a linear state space has been fixed, nearby states have been parameterized, and a variable serving as time, scale, or coordinate has been selected. This is appropriate when the chosen representation preserves every distinction relevant to the target problem. It is insufficient when a representation can consume a transition while erasing information required by a later decision.
+
+The immediate motivation comes from two precursor papers. The first constructs exact spectral blindness for ordered matrix products: a formal degree-five coordinate space has dimension $50$, the collapsed spectral representation has rank $45$, and five independent blind modes remain. Five split-occurrence probes repair those modes with a nonzero restriction determinant. The second paper abstracts that calibration into a reconstruction theory: blindness is target-relative, the minimum number of arbitrary scalar repair channels is determined by the target image of the blind kernel, and quantitative visible- and blind-sector margins produce stable decoders and completion-stable repair \cite{DabasSpectralBlindness2026,DabasStableRecovery2026}.
+
+These results suggest a more primitive differential question. Suppose a state crosses a transformation, reconstruction, change of presentation, proof step, graph edge, or observer seam. Which part of the observed change is expected lawful transport? Which part remains recognizable in the target presentation? Which part is a declared correction or memory ledger? Which part remains open after those contributions have been accounted for? A clock alone cannot answer these questions, and neither can a vector-space axiom when the native state is nonlinear.
+
+The central move of this paper is therefore to place the primitive differential object on an admissible arrow rather than on an external clock or a predetermined linear space. For an arrow $a:x\to y$ and a state $u$ at $x$, the clock-free seam differential will be
+\[
+\deltaSeam(a;u)
+=
+\Rec_y(\Tran_a u)
+-
+\RTran_a(\Rec_xu)
+-
+\Ledger_a(u).
+\]
+The subtraction takes place in a declared abelian recognition fiber. Vanishing means that recognition intertwines actual and recognized transport up to the lawful ledger. Nonvanishing is recognition residue, not automatically physical error.
+
+The phrase \emph{clock-free differentiation} is used carefully. The primitive object is an unnormalized transition differential, analogous to a group-valued categorical one-cochain. A clock, length, cost, scale, or continuous parameter can be attached later where the recognition fiber admits scalar normalization. Removing a clock does not remove mathematical structure; it requires the transition, source and target types, recognition fiber, and comparison law to be stated explicitly.
+
+\subsection{Positioning}
+
+The relation to category cohomology, naturality defects, discrete differential calculus, generalized sampling, frame repair, and operator factorization is treated explicitly in the next section.  No claim is made that those ingredients are separately new; the contribution lies in their recognition-first integration with lawful ledgers and target-relative repair.
+
+\subsection{Contributions}
+
+The paper proves the following.
+\begin{enumerate}[label=(\roman*)]
+\item A substrate-independent, group-valued clock-free seam differential is defined on every admissible transition.
+\item Exact composition and ledger-curvature cocycle identities are proved, together with closure propagation, covariance, gauge invariance, and path holonomy.
+\item Phase--Seam Configuration Space is introduced as a nonlinear realization, and an explicit loop returns in visible phase while carrying nonzero memory holonomy.
+\item The normed linear and Banach theory is recovered as a specialization of the substrate-independent core.
+\item An algebra-valued seam--Leibniz identity recovers the exact forward-difference product rule and the classical Leibniz rule.
+\item Optional clocks produce normalized rates with an exact change-of-clock law, and ordinary differentiation is recovered on $C^1(I,E)$ path space.
+\item Spectral blindness is embedded as non-faithful recognition relative to a target, and the target-blind quotient gives the exact scalar repair count.
+\item Quotient-compatible arrows induce a functor on target-blind quotients; kernel and cokernel measure blind-mode loss and birth, and the repair index is additive.
+\item A bounded target-decoder theorem and a complemented-Banach repair theorem yield residual-to-target control without assuming Hilbert geometry.
+\item Uniform repaired lower bounds, target decoders, and target-blind quotient transports pass to compatible completed direct-limit systems.
+\item The two precursor papers embed exactly as the calibrated blindness and repair sector of RSC.
+\item The degree-five $50/45/5$ model and finite nonlinear and linear transport examples provide exact calibrations.
+\end{enumerate}
+
+\section{Substrate-independent recognition-transport systems}
+
+\begin{definition}[Admissible transition category]
+Let $\mathcal C$ be a small category. Its objects are state descriptions and its arrows are admissible transitions. Composition is written $ba=b\circ a$ for $a:x\to y$ and $b:y\to z$.
+\end{definition}
+
+\begin{definition}[Normed abelian recognition group]
+A normed abelian recognition group is an abelian group $A$, written additively, equipped with a function
+\[
+\nu:A\to[0,\infty)
+\]
+such that
+\[
+\nu(0)=0,
+\qquad
+\nu(-v)=\nu(v),
+\qquad
+\nu(v+w)\le \nu(v)+\nu(w).
+\]
+It is separated when $\nu(v)=0$ implies $v=0$.
+\end{definition}
+
+\begin{definition}[Recognition-transport system]
+A recognition-transport system over $\mathcal C$ consists of:
+\begin{enumerate}[label=(\alph*)]
+\item a state set $\State_x$ for each object $x$;
+\item a normed abelian recognition group $\RecGroup_x$ for each object $x$;
+\item an actual transport map $\Tran_a:\State_x\to\State_y$ for each arrow $a:x\to y$;
+\item a recognition map $\Rec_x:\State_x\to\RecGroup_x$ for each object $x$;
+\item a bounded group homomorphism $\RTran_a:\RecGroup_x\to\RecGroup_y$ for each arrow $a:x\to y$;
+\item a lawful ledger map $\Ledger_a:\State_x\to\RecGroup_y$ for each arrow $a:x\to y$.
+\end{enumerate}
+The transport families are functorial:
+\[
+\Tran_{\id_x}=\id_{\State_x},
+\qquad
+\Tran_{ba}=\Tran_b\Tran_a,
+\]
+\[
+\RTran_{\id_x}=\id_{\RecGroup_x},
+\qquad
+\RTran_{ba}=\RTran_b\RTran_a.
+\]
+For a bounded homomorphism $S:A\to B$, write
+\[
+\opnorm{S}
+:=
+\sup_{\nu_A(v)>0}
+\frac{\nu_B(Sv)}{\nu_A(v)}.
+\]
+Here bounded means that $\nu_B(Sv)\le C\nu_A(v)$ for every $v$, including
+those of zero seminorm; the supremum of the empty set is defined to be zero.
+This convention covers a trivial recognition fiber without dividing by zero.
+\end{definition}
+
+\begin{remark}[Admissibility of ledgers]
+A ledger is not arbitrary slack. Its admissible class must be fixed independently by the application, theorem, model, or seam module. A ledger selected after observing a failed comparison has no evidentiary force.
+\end{remark}
+
+\begin{definition}[Clock-free seam differential]
+For an arrow $a:x\to y$ and a state $u\in\State_x$, define
+\[
+\boxed{
+\deltaSeam(a;u)
+:=
+\Rec_y(\Tran_a u)
+-
+\RTran_a(\Rec_xu)
+-
+\Ledger_a(u)
+\in\RecGroup_y.
+}
+\]
+The arrow is \emph{recognition-closed on $u$} when $\deltaSeam(a;u)=0$. It is \emph{globally recognition-closed} when it is closed on every $u\in\State_x$.
+\end{definition}
+
+\begin{definition}[Tolerance closure]
+For a declared tolerance $\varepsilon_a\ge0$, the transition $a$ is $\varepsilon_a$-closed on $u$ when
+\[
+\nu_y\bigl(\deltaSeam(a;u)\bigr)
+\le
+\varepsilon_a.
+\]
+\end{definition}
+
+\begin{remark}[Difference is not obstruction]
+A nontrivial state displacement under $\Tran_a$ need not be open residue. It may be entirely represented by recognized transport and the lawful ledger. Conversely, two states may be close or even identical under a visible endpoint map while carrying nonzero recognition residue.
+\end{remark}

@@ -22,4 +22,4 @@ Read the [framework AGENTS instructions](https://github.com/Parveen117/Recogniti
 
 ### Local starting points
 
-Read `PUBLIC_RESEARCH_INDEX.md`, `RH_BOUNDARY_REGULAR_TRIAL.md`, and `RH_CLOSURE_AUDIT.md` for the RH result and gap; each manuscript's stated gates control its claim.
+Read `RESEARCH_WORK_INDEX.md` for the 24 major work threads and `verified/vault-latex/SOURCE_AUDIT.md` for Vault transfers. Read `PUBLIC_RESEARCH_INDEX.md`, `RH_BOUNDARY_REGULAR_TRIAL.md`, and `RH_CLOSURE_AUDIT.md` for the RH result and gap; each manuscript's stated gates control its claim.

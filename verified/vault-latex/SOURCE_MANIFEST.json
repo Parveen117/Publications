@@ -1,0 +1,96 @@
+{
+  "source_repository": "Parveen117/EMK-UGD-Provisional-Vault",
+  "source_commit": "161f3b07bc358aa390be9769ced7b9c94ce61914",
+  "reviewed_on": "2026-12-08",
+  "source_file_count": 16,
+  "files": [
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/main.tex",
+      "source_blob_sha": "638acb52a68615ffbe8c1d191df508d32e4117ee",
+      "source_size_bytes": 2844
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/references.tex",
+      "source_blob_sha": "a1c75a0f4e25da1f97926599fd7491cf96684d45",
+      "source_size_bytes": 3246
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/00_frontmatter.tex",
+      "source_blob_sha": "4b10a36d4f17e9c3df937e3f6d6273f49a1edec0",
+      "source_size_bytes": 2554
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/01_foundations.tex",
+      "source_blob_sha": "191950388322e2590f311260f25443376ea6f0f9",
+      "source_size_bytes": 7855
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/01_related_work.tex",
+      "source_blob_sha": "681d4bf90e73bcd06af4d63c0067468ca890ebfe",
+      "source_size_bytes": 3479
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/02_composition_and_gauge.tex",
+      "source_blob_sha": "cf172df0125423d509a0775f2d07ed5ae4fbf2ca",
+      "source_size_bytes": 6284
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/03_clocks_and_blindness.tex",
+      "source_blob_sha": "1d17fcad390d9d3bc7f6b92e740617237f47536e",
+      "source_size_bytes": 6839
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/03_phase_seam_configuration.tex",
+      "source_blob_sha": "4608a6867e7150641b8601aa33eee1a55baee627",
+      "source_size_bytes": 4506
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/03_phase_seam_holonomy.tex",
+      "source_blob_sha": "b763ab4bf6986501d20016752be776985e1e31c3",
+      "source_size_bytes": 2716
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/04_algebra_calculus.tex",
+      "source_blob_sha": "0fffb9372c1a923b8eac255a804ee07dafabecca",
+      "source_size_bytes": 2760
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/04_target_blind_transport.tex",
+      "source_blob_sha": "cf00d650b1cb06c6a2e6f657e2a31bd3972ed13e",
+      "source_size_bytes": 7975
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/05_boundaries_and_conclusion.tex",
+      "source_blob_sha": "da4caec9545202eb7e749faaf8610d5d108a4f6c",
+      "source_size_bytes": 4250
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/05_completion_stability.tex",
+      "source_blob_sha": "6537833d9fabc193d328fea19bf2f0ca9f52fd96",
+      "source_size_bytes": 5743
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/05_decoder_and_banach_repair.tex",
+      "source_blob_sha": "d123ddceb0675a2b0a8094831d18971d59a99712",
+      "source_size_bytes": 6144
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/06_examples_and_calibration.tex",
+      "source_blob_sha": "61f0e4b93ebaf8ea5f26e5aea031c83c4bd47582",
+      "source_size_bytes": 2161
+    },
+    {
+      "source_path": "11_ARXIV_PUBLICATIONS/rsc_clock_free_differentiation/sections/06_precursor_embedding.tex",
+      "source_blob_sha": "93632d1caec10826f10acd1c4638bb01850833a5",
+      "source_size_bytes": 2014
+    }
+  ],
+  "public_derivative_changes": [
+    "sections/01_foundations.tex",
+    "sections/03_clocks_and_blindness.tex",
+    "sections/03_phase_seam_configuration.tex",
+    "sections/05_decoder_and_banach_repair.tex",
+    "sections/05_completion_stability.tex"
+  ],
+  "source_exclusion": "private filing-package LaTeX not copied"
+}
