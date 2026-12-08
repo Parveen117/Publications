@@ -91,10 +91,64 @@ changes the next source derivative through a distinct
 four-wave term. Initial source zero is therefore an **active
 balance**, not proof that the nonlinear history is absent.
 
-## 3. What this does not decide
+## 3. NS11-T2 — an exact negative response from a higher shell
+
+The sign in (2) can really be negative; it is not just an
+indefinite-looking formula. Take the planar wavevectors and
+three-component polarizations
+
+\[
+ p=(1,2,0),\quad q=(-2,-1,0),\quad
+ a=(-2,1,1),\quad b=(1,-2,-1),
+ \qquad u_0=a\cos(2\pi p\cdot x)+b\cos(2\pi q\cdot x).
+                                                        \tag{6}
+\]
+
+They obey `p·a=q·b=0`, `|p|²=|q|²=5`,
+`a·q=3`, `b·p=-3`. The two cross interactions before Leray
+projection have outputs at `p+q=(-1,1,0)` and
+`q-p=(-3,-3,0)`:
+
+\[
+ (u_0\cdot\nabla)u_0
+ =-3\pi\{(b-a)\sin[2\pi(p+q)\cdot x]
+           +(b+a)\sin[2\pi(q-p)\cdot x]\}.
+                                                        \tag{7}
+\]
+
+Here `b+a=(-1,-1,0)` is parallel to `q-p`, so the
+high-frequency second term is a pure gradient and disappears
+under Leray projection. The in-plane part of
+`b-a=(3,-3,-2)` is parallel to `p+q`; its transverse
+part is `-2e_3`. Thus the **entire** nonlinear field is
+
+\[
+ \boxed{B_0=6\pi\sin[2\pi(p+q)\cdot x]e_3,
+ \quad\|B_0\|_2^2=18\pi^2,
+ \quad |p+q|^2=2<5.}                            \tag{8}
+\]
+
+Insert (8) in (2) with `K²=5` to get the exact sign and value
+
+\[
+ \boxed{\mathcal M(0)=0,
+ \qquad\mathcal M'(0)=4\pi^2(2-5)(18\pi^2)
+ =-216\pi^4<0.}                                 \tag{9}
+\]
+
+This datum is independent of `x_3`: its horizontal velocity
+solves the globally smooth 2D Navier–Stokes equation, and its
+third component is a passive scalar. The negative initial
+source response, like the positive one in section 2, is
+compatible with global smoothness. The cancellation of the
+high output uses the **Leray projection**; omitting it would
+give the wrong sign ledger.
+
+## 4. What this does not decide
 
 For a general shell `K`, generated modes can lie on both sides
-of `K`, so (2) has no universal sign. Even the strict positive
+of `K`; (6)–(9) show explicitly that (2) has no universal sign.
+Even the strict positive
 derivative in (5) describes only one instant. The enstrophy
 equation is `W'=M-nu*||grad omega||²`; the viscous term is
 already nonzero at `t=0`. Neither (2) nor (5) yields a
@@ -105,4 +159,5 @@ singularity. Those remain the all-scale gate from NS-1.
 | --- | --- |
 | Single-shell source acceleration (2) | Exact smooth periodic identity |
 | Unit-shell sign (5) | Exact support geometry |
+| Negative higher-shell response (6)–(9) | Explicit polarization and Leray calculation |
 | All-scale continuation or admissible blowup | Open |
