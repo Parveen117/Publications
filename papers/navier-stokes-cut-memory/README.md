@@ -13,7 +13,9 @@
 [NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md),
 [NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) and
 [NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) and
-[NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md) are written stages for
+[NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md),
+[NS-16](NS16_CRITICAL_TAIL_CONTINUATION.md) and
+[NS-17](NS17_CRITICAL_SIZE_COST.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -129,6 +131,15 @@ derived spacetime is asserted.
     multiple of viscous enstrophy dissipation by an unbounded amount
     at fixed energy. The interval shrinks with concentration, and
     the initial scale profile changes; no singularity follows.
+18. **NS-16:** the complete nonlinear source yields a fixed-cut
+    continuation criterion when its unresolved critical-size tail
+    stays small relative to viscosity. Low modes may be large;
+    certifying the tail condition for all data remains open.
+19. **NS-17:** the concentration family has initial critical size
+    proportional to the square root of its concentration scale;
+    any pointwise or uniform-horizon compensated allowance expressed
+    through that norm needs at least ninth or fourth-power growth,
+    respectively, along this family.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -183,6 +194,12 @@ calibration, is an explicit future obligation.
 - [NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md):
   a uniform rescaled smooth interval and a fixed-energy obstruction
   to any energy-only viscously compensated positive-source budget.
+- [NS16_CRITICAL_TAIL_CONTINUATION.md](NS16_CRITICAL_TAIL_CONTINUATION.md):
+  complete-source high/high absorption, low-mode cost, and a
+  conditional fixed-cut continuation criterion.
+- [NS17_CRITICAL_SIZE_COST.md](NS17_CRITICAL_SIZE_COST.md):
+  a critical-norm audit of the concentration family and lower-growth
+  calibration for candidate source allowances.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
