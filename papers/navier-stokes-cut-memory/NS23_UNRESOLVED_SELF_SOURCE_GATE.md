@@ -70,21 +70,20 @@ The bound grows with N. Its role is finiteness for each
 
 ## 3. NS23-T1 — necessary high-output divergence
 
-The cross/low terms satisfy NS-16 (6):
+The cross/low terms satisfy the transport-commutator
+estimate NS-16 (6):
 
 \[
- |C_N(t)|\le\tfrac{\nu}{4}V(t)
- +A_N W(t)+B_N,\quad
- A_N=\frac{C(1+N)^3E}{\nu},\quad
- B_N=\frac{C(1+N)^5E^2}{\nu}.                 \tag{6}
+ |C_N(t)|\le A_N W(t),\qquad
+ A_N=C(1+N)^{5/2}\sqrt E.                     \tag{6}
 \]
 
 Insert (1) and (6) in W'+nu*V=M:
 
 \[
- \boxed{W'+\tfrac{3\nu}{4}V
+ \boxed{W'+\nu V
  \le(H_N^{\rm high})_+
-     +|H_N^{\rm low}|+A_NW+B_N.}              \tag{7}
+     +|H_N^{\rm low}|+A_NW.}                  \tag{7}
 \]
 
 If T_*<infinity and the positive part of H_N^high has a
@@ -143,7 +142,8 @@ For each **fixed** N, equations (1), (5), (6) imply
  &\ge\int_0^{t_\ell}M\,dt
        -\int_0^{t_\ell}|H_N^{\rm low}|dt
        -\int_0^{t_\ell}|C_N|dt\\
- &\ge c\ell^2-C_N'\ell^{3/2}-C_N''\longrightarrow\infty.
+ &\ge c\ell^2-C_N'\ell^{-1/2}-C_N''
+                 \longrightarrow\infty.
  \end{split}                                          \tag{9}
 \]
 
