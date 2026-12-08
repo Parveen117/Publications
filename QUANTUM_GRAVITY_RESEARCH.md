@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: relational zero as nonempty balance and a typed coherence gate
+
+[QG-H77](papers/native-relational-zero-coherence/THEOREM.md) takes the owner's zero/vacuum premise as a **typed condition on a retained relation**: an exact balance reading vanishes while a return/history witness remains nonzero. Within a selected two-leg chart, a classical null Maxwell wave and H60's TT/volume gravitational constraint jet share the signed quadratic form \(x^2-y^2\) after separate unit calibrations; both have positive retained magnitude and require two indispensable channels. The relation has no least nonzero amplitude. R9's clock-free cut balance supplies a separate exact operator prototype with zero odd readings and nonzero even commutator return. RH compressed motion and finite Yang–Mills ground kernels have different targets; a real positive RH form cannot be isometric to the indefinite EM/GR form. This is a **restricted balance-form coherence**, not a common physical vacuum, full-\(\lambda\) source map or quantum-gravity closure. [Sources and limits](papers/native-relational-zero-coherence/SOURCE_MAP.md).
+
 ## 8 December 2026: Sobolev regularity gate for uniform sharp-cutoff control
 
 [QG-H76](papers/native-sobolev-cutoff-gate/THEOREM.md) normalizes H75's every-cutoff witness to unit \(H^{s_t}\times H^{s_P}\) balls. Its exact classical defect is \(\Delta_K=b^2[2(1+b^2)^{(s_t+s_P)/2}]^{-1}\), \(b=2\pi K\). It grows for \(s_t+s_P<2\) and tends to \(1/2\) at equality, so \(s_t+s_P>2\) is **necessary** for uniform vanishing over those balls at fixed lapses. Above two, only this witness decays; no sufficiency, operator-norm convergence, all-mode Hilbert space or native physical map is proved. [Sources and limits](papers/native-sobolev-cutoff-gate/SOURCE_MAP.md).

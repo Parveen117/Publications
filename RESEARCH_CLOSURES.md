@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: nonempty relational zero and cross-branch coherence boundary
+
+[QG-H77](papers/native-relational-zero-coherence/THEOREM.md) defines a conditional full-carrier balance/return/record signature and proves an exact two-leg minimum **relative to a selected observer and deletion rule**. Both classical null Maxwell waves and H60's order-two compact gravitational balance have an isomorphic normalized \((1,1)\) quadratic form with nonzero retained magnitude; their field equations and vacua are not identified. R9's odd/odd return gives an exact finite native countercontrol to erasing balanced channels, while a commutative pair with the same zero readings has no return. RH and Yang–Mills zeros remain separately typed; full-\(\lambda\) compatibility, physical dynamics/clock map, all-mode gravity constraints and experimental readout are open. [Review map](papers/native-relational-zero-coherence/SOURCE_MAP.md).
+
 ## 8 December 2026: necessary Sobolev threshold for the cutoff defect
 
 [QG-H76](papers/native-sobolev-cutoff-gate/THEOREM.md) gives an exact unit-Sobolev-ball lower-bound witness for H75's sharp Fourier defect: \(\Delta_K=b^2/[2(1+b^2)^{(s_t+s_P)/2}]\). Uniform disappearance on the specified \(t,P\) balls requires \(s_t+s_P>2\); at equality the witness tends to \(1/2\). The sequence depends on \(K\). No full-field sufficiency, fixed-data nonconvergence, operator-norm estimate, quantum continuum or native EMK dynamics is claimed. [Review map](papers/native-sobolev-cutoff-gate/SOURCE_MAP.md).
