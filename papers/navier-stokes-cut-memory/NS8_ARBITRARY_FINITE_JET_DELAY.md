@@ -141,6 +141,14 @@ cannot predict the next low jet for all smooth data. A complete
 hidden source or a sufficiently rich history may of course
 restore prediction; this theorem does not disprove such laws.
 
+One may even keep the energy fixed **across all chosen depths**:
+set `A=1/sqrt(1+M²)` and `B=D=1` in (4). Then (5) gives
+`||u_0^sigma||²=3/2` for every `M` and both signs. The first
+nonzero coefficient remains nonzero, but its magnitude is
+`(pi/sqrt(1+M²))^M/2` and can be very small. This normalization
+strengthens the finite-jet distinction without yielding a
+uniform observable signal or a singular limit.
+
 **Changed-claim checks.** Direct exact Fourier recursion from
 (2) at `M=2,3`, with `L=2`, found the low `e_1,e_3` jet
 sequence `(0,0,-1/2)` and `(0,0,0,i/2)` after normalizing
