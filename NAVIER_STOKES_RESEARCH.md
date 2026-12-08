@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–18: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–20: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -47,6 +47,12 @@ critical norm must grow at least quartically along this family.
 NS-18 gives a matched zero-source pair: equal initial energy,
 enstrophy, viscosity loss and helicity, yet distinct first
 stretching-source derivatives. Both solutions are globally smooth.
+NS-19 bounds high critical-tail occupation time by `O(1/N)` from
+energy, while identifying the short-burst gap in a hypothetical
+finite breakdown. NS-20 retains the complete projected Lamb
+driver; its time-integrated square or a critical misalignment
+integral suffices for continuation, and NS-15 rules out an
+energy-only universal bound for the driver integral.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
