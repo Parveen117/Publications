@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: momentum frame reproduces the missing Fourier dependence
+
+[QG-H112](papers/native-normal-response-frame/THEOREM.md) derives \(\Gamma=\{A,H_0[1]\}\) from ADM momenta and a homogeneous projective contrast \(W_1=D\mathfrak S_A[\Gamma]\). Its H–H cross response on the H110 constrained sinusoidal family has \(3\pi\gamma_0\epsilon(m^2-1)/4\), matching the full \(m^2-1\) spectrum that H111 ruled out for intrinsic-only tensors. A branch-specific coefficient cancels those selected first-order pairings, with a smooth \(O(a)\) electric adjustment of the constraints. General local algebra, physical coefficient and quantum state remain open. [Source map](papers/native-normal-response-frame/SOURCE_MAP.md).
+
 ## 8 December 2026: intrinsic geometry alone misses the H–H spectrum
 
 [QG-H111](papers/native-intrinsic-hh-spectrum-gate/THEOREM.md) proves a scoped Fourier obstruction: H110's constrained family has projective cross responses \(\pi\epsilon(1-m^2)/2\), while any smooth flat-zero, homogeneous and translation-equivariant intrinsic \(W[A,B]\) contributes only a mode-independent mean coefficient on that family. One \(W\) cannot cancel both \(m=2\) and \(m=3\). This is a gate for intrinsic metric-only corrections, not for full quantum gravity; momentum, matter and quantum mixed terms remain open. [Source map](papers/native-intrinsic-hh-spectrum-gate/SOURCE_MAP.md).
