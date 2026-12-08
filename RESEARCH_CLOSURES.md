@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: exact repair of the first mode-projection bracket defect
+
+[QG-H67](papers/native-fourier-bracket-mode-repair/THEOREM.md) adds canonically paired zero and \(2k\) Fourier modes to H64's off-shell chart, recovering the omitted \(+15\kappa_g^2\epsilon^3p^3/8\) kinetic contraction and hence the exact full ADM bracket at H64's flat witness. The finite chart is not shown to close for other data/higher products; a common-domain local quantum regulator, physical quotient and native EMK adapter remain open. [Review map](papers/native-fourier-bracket-mode-repair/SOURCE_MAP.md).
+
 ## 8 December 2026: compact-translation-invariant physical TT readout
 
 [QG-H66](papers/native-radial-tt-physical-readout/THEOREM.md) transports H62's weighted radial physical space to a full-line log-radius chart, proves the symmetric dilation self-adjoint there, and defines a positive normalized finite-resolution POVM/instrument for both invariant variables. Same radial distributions with opposite dilation have distinct outcome probabilities. The selected reference amplitude/resolution, single global translation quotient and absence of a local/EMK detector remain explicit. [Review map](papers/native-radial-tt-physical-readout/SOURCE_MAP.md).
