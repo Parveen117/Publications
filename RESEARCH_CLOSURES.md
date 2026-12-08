@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: third-time reduced null-wave gate repaired at selected order
+
+[QG-H126](papers/native-cubic-relation-time-tower/THEOREM.md) derives H125's arbitrary-profile \(O(a\eta t^3)\) residual on H93's exact classical null wave and cancels its five independent spatial-gradient coefficients with five regular cubic-in-\((B-1)\) energy/flux densities. Exact symbolic normal-flow algebra fixes \(\nu_0=-2113/768,\nu_1=-\lambda/8-149/96,\nu_2=-\lambda/6-13/48,\nu_3=1/16,\nu_4=-1/16\) for a held-fixed branch \(\lambda\); the functional vanishes for every smooth local wave and compact lapse. The earlier reduced mixed, flat, lower null-time and first transverse all-smear gates remain at their stated orders. No convergence of the tower, higher time/intensity/coupling closure, full four-dimensional action/algebra or nonzero quantum physical state is established. [Source map](papers/native-cubic-relation-time-tower/SOURCE_MAP.md).
+
 ## 8 December 2026: next-time reduced null-wave gradient gate repaired at selected order
 
 [QG-H125](papers/native-quadratic-relation-time-tower/THEOREM.md) supplies four smooth, spatial weight-one densities with a factor \((B-1)^2\). They first respond in the antisymmetric H–H bracket at order \(a\eta t^2\) on H93's physical classical null wave and furnish independent \(v',v'',v''',v''''\) channels. Exact arbitrary-function symbolic algebra fixes \(\mu_E=83/48,\mu_J=\lambda/2+9/8,\mu_2=-1/4,\mu_3=1/8\) for a held-fixed positive-branch transverse coefficient \(\lambda\); the full \(O(a\eta t^2)\) cross then vanishes for every smooth local wave and compact lapse. The prior reduced mixed, flat, first-time and first transverse all-smear gates remain at their stated orders. This does not establish exact nonflat closure, corrected four-dimensional evolution, an all-branch law, higher orders or a quantum state. [Source map](papers/native-quadratic-relation-time-tower/SOURCE_MAP.md).
