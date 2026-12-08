@@ -25,9 +25,10 @@ a fixed multiple of enstrophy dissipation, using a compactly
 supported positive-source field and spatial concentration.
 NS-11 gives an exact single-shell source-acceleration identity:
 the initial zero source is followed by a signed response set by
-the generated modes' frequency displacement. A higher-shell
-two-wave example has negative initial source acceleration because
-its high-frequency nonlinear output is projected away.
+the generated modes' frequency displacement. A matched higher-shell
+pair has opposite source accelerations with the same initial energy,
+enstrophy, helicity and frequency support; Leray selects opposite
+output radii when one polarization sign changes.
 NS-12 derives the established small-critical-data global regime
 with the complete source, as a positive calibration for any
 proposed all-data extension.
