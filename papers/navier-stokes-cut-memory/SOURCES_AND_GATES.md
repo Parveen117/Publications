@@ -37,4 +37,9 @@ time-Lipschitz bound, an active zero-reading witness, and a composition
 identity between cuts; [read its scoped proofs](NS2_RETURN_AND_ZERO_READING.md).
 Its constants depend on cut depth, so the all-scale gate above remains.
 
+NS-3 adds a time-integrated `N^-2` bound for return to each fixed
+nonzero observed mode and a scaled, fixed-energy counterfamily to a
+pointwise source bound independent of cut depth; [read the proof](NS3_DISSIPATIVE_RETURN_GATE.md).
+The all-scale signed budget in NS-1 (13) is still open.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
