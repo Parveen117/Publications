@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–8: cut memory, rank-three quartet and delayed return](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–9: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -18,6 +18,8 @@ returns and gives an explicit zero-then-active source history.
 NS-7 isolates a genuinely noncoplanar four-wave term behind an
 identical first low observer jet. NS-8 proves that any preassigned
 finite low-jet depth can remain blind before the next return.
+NS-9 rules out an energy-only universal bound for the time-integrated
+positive stretching source using fixed-energy smooth scaled data.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
