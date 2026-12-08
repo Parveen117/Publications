@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: off-constraint flat H–H remainder is weakly zero
+
+[QG-H115](papers/native-flat-offshell-constraint/THEOREM.md) shows that H114's extra flat off-constraint normal response is \(\kappa_gN\mathcal H_0\). Its projective H–H residual is \(a\kappa_gH_a[NM''-MN''-\langle M\rangle N+\langle N\rangle M]/(3\gamma_0)+O(a^2)\), so it lies in the Hamiltonian constraint ideal on a fixed nonzero-mean flat reduced-system leaf. This extends the H–H algebraic check beyond constrained data, but the leaf is not dynamically invariant, \(D\)–\(H\) remains a mixed quantum gate, and nonflat/higher-order/operator/physical-state closure remains open. [Source map](papers/native-flat-offshell-constraint/SOURCE_MAP.md).
+
 ## 8 December 2026: variable-P transport curl closes on reduced flat data
 
 [QG-H114](papers/native-transverse-response-frame/THEOREM.md) adds the spatial \(q_0=2\kappa_g^2P(x)^2\) normal-rate channel missing from H113's constant-\(P\) family. Its cross functional is \(\mathcal E_{q_0}=\int(M L[Nq_0]-N L[Mq_0])dx\). A positive momentum/transverse-metric frame \(C_{\rm tr}=A\exp[-\kappa_g(\Pi\sqrt A)(B-1)]\) has identical first normal-response functional at flat \(A=B=1\), giving first-order H–H cancellation for all smooth periodic lapses on the reduced constrained family at fixed nonzero branch label. The explicit nonconstant \(P\) datum is generally nonnull and not a preserved full four-dimensional transverse-symmetric sector; the periodic null flat case has a topological flux obstruction. This is an engineered response match, not action selection or full quantum closure. [Source map](papers/native-transverse-response-frame/SOURCE_MAP.md).
