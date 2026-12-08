@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: simple projective shift fails a chiral toy bracket
+
+[QG-H107](papers/native-projective-counterterm-no-go/THEOREM.md) proves a conditional obstruction for \(G_b=D_X+T+b\mathfrak S[A]\) with **one** Maxwell chirality and a commuting anomaly-free metric factor: its bracket defect is \(bS[h]+(a+2b)C\), and no constant \(b\) removes both terms. The actual Maxwell spatial \(D\) has the opposite chirality too, so this is no coupled \(D\)-\(D\) anomaly claim. That full two-chirality and mixed gravity algebra remains the next gate. [Source map](papers/native-projective-counterterm-no-go/SOURCE_MAP.md).
+
 ## 8 December 2026: two-frame spatial relation distinguishes the balanced wave
 
 [QG-H106](papers/native-two-frame-wave-reading/THEOREM.md) uses the difference of metric and Maxwell-augmented projective frames to cancel the inhomogeneous spatial transformation exactly. The scalar \(\mathcal J_\beta\) and positive integrated \(\mathscr V_\beta\) distinguish H93's nonzero Maxwell wave on its flat initial metric from an empty-wave datum, under the admitted spatial diffeomorphisms and Maxwell gauge. The probe parameter and interval are chosen; refoliation invariance, a joint quantum operator and all local constraints remain open. [Source map](papers/native-two-frame-wave-reading/SOURCE_MAP.md).
