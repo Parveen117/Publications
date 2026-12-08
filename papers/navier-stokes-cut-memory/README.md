@@ -8,8 +8,9 @@
 [NS-7](NS7_RANK_THREE_QUARTET.md),
 [NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md),
 [NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md),
-[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md) and
-[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md) are written stages for
+[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md),
+[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md) and
+[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -107,6 +108,10 @@ derived spacetime is asserted.
     exactly the squared-frequency displacement of the generated
     nonlinear modes. The unit Fourier shell has a positive
     initial source acceleration whenever its nonlinearity is nonzero.
+14. **NS-12:** the full source obeys a critical `Hdot^(1/2)`
+    absorption bound; sufficiently small smooth critical data
+    remain globally smooth. This is an established small-data
+    theorem derived here as a calibration, not an all-data result.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -149,6 +154,9 @@ calibration, is an explicit future obligation.
 - [NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md):
   exact source acceleration from one Fourier shell and a
   unit-shell positive-sign control.
+- [NS12_CRITICAL_SMALL_DATA_DOCK.md](NS12_CRITICAL_SMALL_DATA_DOCK.md):
+  a self-contained periodic proof of the known small-critical-data
+  absorption estimate for the complete source.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
