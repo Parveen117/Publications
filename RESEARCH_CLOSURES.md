@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: exact solution-family symplectic response
+
+[QG-H100](papers/native-balanced-family-symplectic-pullback/THEOREM.md) pulls H86's full ADM–Maxwell one-form back to H87/H93's **exact classical** balanced-wave family. On its flat marked slice the gravitational configuration variations vanish, leaving a chiral two-form whose Fourier bracket equals H89's Dirac-reduced bracket exactly. Fixed intensity and fixed momentum ends make tangent variations compact on H93's short-time slab, so the admitted on-shell symplectic current has no end flux in this scope. The fixed-intensity surface is presymplectic with profile translation in its kernel. The derived \(P_x=-u^2/(2e^2)\) inherits a noncommuting chiral stress bracket, reconciling H98's local no-go with a genuinely reduced bracket; H97's quantum central return and full unreduced constraints remain. The pullback does not derive H99's independent edge phase or a physical quantum spacetime.
+
 ## 8 December 2026: edge-dressed oscillator and positivity boundary
 
 [QG-H99](papers/native-quantum-edge-shift/THEOREM.md) represents H98's integrated edge constraint as \(M-W=0\) on a discrete Maxwell energy lattice. A unitary edge shift yields explicit dressed modes \(S^{-n}a_n\) commuting with this single constraint and satisfying exact uncut CCR. Fixed incoming momentum plus strict outgoing positivity imposes a finite energy ceiling; the projected CCR has a calculable boundary term supported where creation crosses the ceiling. Fixing the outgoing end and letting the incoming reference rise by half the active energy preserves positive **initial endpoints** and full mode CCR, but H93's branchwise short-time bounds have no common positive interval over an unbounded energy superposition. No physical ADM edge symplectic pair, positive interior coframe, full quantum spacetime, local \(H,D,\mathrm{Gauss}\) closure or EMK identification follows.
