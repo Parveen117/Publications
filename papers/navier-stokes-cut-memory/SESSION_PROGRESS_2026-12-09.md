@@ -40,6 +40,13 @@ that integral to diverge for **every fixed N** (NS-26).
 At a smooth time the same balance has an exact dyadic
 signed-rung expansion with a top-cut boundary; no rung
 has a universal sign.
+NS-29 makes one necessary geometric exposure explicit:
+at every fixed cut, a hypothetical finite breakdown would
+require infinite time integral of the high-pass viscous
+quantity `V_w` weighted by the positive excess of the
+middle-strain `L^(3/2)` norm above its viscosity threshold.
+This follows from an upper bound on the signed net source;
+such exposure has not been constructed.
 
 The NS-15 concentration family disproves an allowance
 for this net integral depending only on initial energy,
@@ -58,6 +65,10 @@ singular solution with all problem hypotheses verified.
    defect bound for the complete dyadic signed sum of NS-26.
    State the initial norm/profile dependence and the cut
    boundary explicitly.
+   NS-29's critical middle-strain line identifies two sharp
+   stress tests: finite-`q` energy-only allowances fail under
+   concentration, while the `q=infinity` integral remains
+   order one on that particular short-time family.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
