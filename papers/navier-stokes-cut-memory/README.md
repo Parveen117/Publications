@@ -178,6 +178,12 @@ calibration, is an explicit future obligation.
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
   sanity check for the displayed triad; its result is **not** a proof.
+- [check_source_algebra.py](check_source_algebra.py): dependency-free
+  Gaussian-rational Fourier enumeration of the NS-7 quartet
+  coefficients and second low jet, NS-8 delay at `M=2,3`, and
+  NS-11 unit-shell acceleration; the written proofs carry the
+  unrestricted quantifiers.
 
 Run the single changed-claim check with `python3.12 check_triad.py`.
+For the NS-7/8/11 algebra use `python3.12 check_source_algebra.py`.
 No predecessor certificate, theorem packet, or CI suite is modified.
