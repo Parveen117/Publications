@@ -111,7 +111,47 @@ on `L`, `nu`, `B` and `D`.
 `pi²*M²*B*D²*a`, for `nu=0,0.1,1`. This is a sign/factor
 check for (5), not a substitute for the above derivation.
 
-## 3. Where the proof programme now stops
+## 3. NS6-T3 — an exact global benchmark and its geometric limit
+
+The two-wave datum (4) admits an exact smooth evolution for **all**
+physical times, which further checks the return mechanism. Put
+`phi=2*pi*(M*x_1+x_2)` and `z=x_3`. Seek
+
+\[
+ u(x,t)=U(z,t)e_1+a f(\phi,z,t),\qquad
+ U(z,t)=D e^{-4\pi^2\nu L^2t}\cos(2\pi Lz),
+                                                        \tag{8}
+\]
+
+with `f(phi,z,0)=B cos phi`. Direct substitution into the full
+three-dimensional incompressible equation gives constant pressure
+and the **linear** advection-diffusion equation
+
+\[
+ \partial_t f+2\pi M U(z,t)\partial_\phi f
+ =\nu\big((2\pi)^2(M^2+1)\partial_{\phi\phi}f
+                 +\partial_{zz}f\big).             \tag{9}
+\]
+
+Indeed `a·(M,1,0)=a_z=0`: the self-advection of `a f` and its
+advection of `U e_1` vanish, while `U e_1` advects `a f`.
+The advective field is divergence free; its smooth coefficient
+`U` and positive viscosity give a unique global smooth periodic
+solution of (9). This is an exact, nontrivial Navier–Stokes
+solution family, with the delayed return (5)–(7).
+
+There is an important geometric limit. All frequencies created by
+(8)–(9) lie in the *tilted* plane spanned by `p=(M,1,0)` and
+`s_*=(0,0,L)`. Thus the family is a fixed-plane 2D-plus-scalar
+solution when viewed in that plane, even though it depends on all
+three standard coordinates and returns hidden modes to the
+`x_1,x_2` observer plane. It is a sharp test of observer/source
+history, **not** a genuinely rank-three Fourier-support example.
+The four-wave NS-4 family does have rank-three initial support,
+but its exact results there concern the initial source and
+stretching sign only.
+
+## 4. Where the proof programme now stops
 
 The fixed-plane equation can be read exactly only with `F_V`.
 Equation (3) controls each finite output, and the example (5)
@@ -126,5 +166,6 @@ no such uniform estimate.
 | --- | --- |
 | Exact plane/complement equation (1)–(3) | Proved for smooth periodic flow |
 | Delayed source and plane response (5)–(7) | Exact local calculation |
+| Global special-family solution (8)–(9) | Exact linear reduction, fixed tilted plane |
 | All-plane, all-scale positive source budget | Open |
 | Global regularity or admissible blowup | Not established |
