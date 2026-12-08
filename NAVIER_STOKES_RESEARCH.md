@@ -1,6 +1,7 @@
 # Navier–Stokes research in Publications
 
 Start with [NS-1–27: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+[Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
