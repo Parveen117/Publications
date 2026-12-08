@@ -10,8 +10,9 @@
 [NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md),
 [NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md),
 [NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md),
-[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md) and
-[NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) are written stages for
+[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md),
+[NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) and
+[NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -117,6 +118,11 @@ derived spacetime is asserted.
     derivative order at which a sign-flipped hidden input can be
     observed. NS-1, NS-7 and NS-8 attain the bound in distinct
     finite-cut examples; the distance says nothing about signal size.
+16. **NS-14:** the admitted physical-time low-jet module has a
+    valid degree-zero reading, but any finite visible jet plus
+    initial energy and viscosity fails to predict its next layer
+    for all smooth data. This is a typed use of the programme's
+    cut-record factorization test; the native TVSP lift stays open.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -165,6 +171,9 @@ calibration, is an explicit future obligation.
 - [NS13_MARKED_RECOGNITION_DEPTH.md](NS13_MARKED_RECOGNITION_DEPTH.md):
   a tagged Fourier-tree lower bound for finite observer delay,
   attained by the previous distinguishing examples.
+- [NS14_TYPED_JET_FACTORIZATION_GATE.md](NS14_TYPED_JET_FACTORIZATION_GATE.md):
+  a typed classical time-jet adapter, its finite-record
+  factorization obstruction and the missing native bridge.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
