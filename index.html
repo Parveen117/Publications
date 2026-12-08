@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3e8">
+  <meta name="description" content="Open SETU, the browser-based private messaging app. Connect without phone numbers.">
+  <title>SETU · Web messaging</title>
+  <style>
+    :root { color-scheme: light; --paper: #f8f3e8; --ink: #1a1208; --muted: #5f574c; --orange: #e8940a; --line: #d9cdb7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    .wrap { width: min(100% - 40px, 940px); margin: auto; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 760; letter-spacing: .12em; text-decoration: none; }
+    .mark { width: 36px; height: 27px; }
+    .mark path { stroke: var(--orange); stroke-width: 4; stroke-linecap: round; fill: none; }
+    header small { color: var(--muted); font-size: 13px; }
+    main { padding: clamp(64px, 10vw, 120px) 0 82px; }
+    .eyebrow { margin: 0 0 14px; color: #965d00; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 750; }
+    h1 { font-size: clamp(46px, 8vw, 88px); line-height: 1.06; letter-spacing: -.055em; max-width: 780px; margin: 0 0 24px; }
+    .intro { font-size: clamp(18px, 2.5vw, 23px); color: var(--muted); max-width: 620px; margin: 0 0 32px; }
+    .actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .primary { display: inline-block; background: var(--ink); color: var(--paper); padding: 15px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .primary:hover { background: #4a321a; }
+    .secondary { font-weight: 650; text-underline-offset: 4px; }
+    .details { margin-top: 86px; padding-top: 28px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .details h2 { font-size: 16px; margin: 0 0 8px; }
+    .details p { font-size: 14px; color: var(--muted); margin: 0; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 36px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      header small { display: none; }
+      .details { grid-template-columns: 1fr; margin-top: 68px; gap: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://connect-code-montydabas.replit.app/" aria-label="Open SETU">
+        <svg class="mark" viewBox="0 0 40 29" aria-hidden="true"><path d="M4 25C5 4 35 4 36 25"/><path d="M4 25h1M35 25h1"/></svg>
+        SETU
+      </a>
+      <small>Publications · web application</small>
+    </header>
+    <main>
+      <p class="eyebrow">The full browser app</p>
+      <h1>Connect without numbers.<br>Talk without noise.</h1>
+      <p class="intro">Create an identity with a display name, exchange SETU codes and start a one-to-one conversation in your browser.</p>
+      <div class="actions">
+        <a class="primary" href="https://connect-code-montydabas.replit.app/">Open SETU web app <span aria-hidden="true">↗</span></a>
+        <a class="secondary" href="https://github.com/Parveen117/Publications/blob/main/setu/README.md">About this publication</a>
+      </div>
+      <section class="details" aria-label="SETU at a glance">
+        <div><h2>Identity</h2><p>Get started with a display name. The app shows a code you can share with someone you know.</p></div>
+        <div><h2>Connection</h2><p>Use the other person's code to make a mutual connection.</p></div>
+        <div><h2>Conversation</h2><p>Open the live app to send and receive messages. The messaging service runs on the linked SETU host.</p></div>
+      </section>
+    </main>
+    <footer>SETU web access · <a href="https://github.com/Parveen117/Publications">Parveen117/Publications</a> · <a href="https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1">Public protocol challenge</a></footer>
+  </div>
+</body>
+</html>
