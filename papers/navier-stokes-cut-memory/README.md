@@ -1,8 +1,9 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
-[NS-3](NS3_DISSIPATIVE_RETURN_GATE.md) and
-[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md) are written stages for
+[NS-3](NS3_DISSIPATIVE_RETURN_GATE.md),
+[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md) and
+[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -61,6 +62,11 @@ derived spacetime is asserted.
    three-coordinate-dependent smooth family has either sign of
    stretching and a nonzero dynamic third-coordinate coupling.
    The identity does not bound its own positive part.
+7. **NS-5:** each noncollinear cubic Fourier triad has its own
+   wavevector plane; its integrated stretching contribution needs
+   two out-of-plane polarizations and one in-plane polarization.
+   Different triad planes share modes and couple dynamically, so
+   fixed-plane regularity cannot be summed into a 3D theorem.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -82,6 +88,9 @@ calibration, is an explicit future obligation.
 - [NS4_SCALE_MOMENT_AND_STRAIN.md](NS4_SCALE_MOMENT_AND_STRAIN.md):
   finite-cut boundary correction, all-scale flux/strain identity,
   planar audit and signed 3D-dependent initial witness.
+- [NS5_TRIAD_PLANES_AND_COUPLING.md](NS5_TRIAD_PLANES_AND_COUPLING.md):
+  fixed-plane equations, exact triad-polarization selection, and
+  the dynamic cross-plane coupling gate.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
