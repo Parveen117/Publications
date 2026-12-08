@@ -1,0 +1,104 @@
+# NS-30 — Four distinct zero readings of a fluid cut
+
+9 December 2026. The framework's balance language is useful
+only if a zero reading names its **operator and retained source**.
+For a smooth unforced periodic 3D flow, one Fourier cut has
+several inequivalent zeros. This note formalizes them using
+the exact NS-20/26 source ledger. The classical fluid clock,
+viscosity and Fourier space remain admitted coordinates;
+this is not a native TVSP identification.
+
+## 1. Typed readings
+
+Fix `N>=1` and set `w=Q_Nu`, `V_w=||Delta w||_2^2`.
+Since `w` is divergence free and has zero mean, define
+
+\[
+ \begin{split}
+ L(w)&=\mathbb P[(\nabla\times w)\times w],\\
+ M(w)&=-\langle-\Delta w,L(w)\rangle
+       =-4\int\det S(w),\\
+ \Gamma_N&=M(w)-\nu V_w.
+ \end{split}                                           \tag{1}
+\]
+
+| Reading at one time | Exact condition | What it implies |
+| --- | --- | --- |
+| No unresolved field | `w=0` | `L=M=V_w=Gamma_N=0` |
+| No projected self-driver | `L(w)=0` | `M(w)=0`, `Gamma_N=-nu*V_w<=0` |
+| Zero scalar self-source | `M(w)=0` | `Gamma_N=-nu*V_w<=0`; `L(w)` may be nonzero |
+| Zero net self-balance | `Gamma_N=0` | `M(w)=nu*V_w`; neither `w` nor `L(w)` must vanish |
+
+The implications run down from a stronger record to some
+weaker scalar records, not backward. These are *instantaneous*
+readings. The full high-pass evolution still includes mixed
+forcing and low returned interactions from NS-26 (2).
+
+## 2. NS30-L1 — nontrivial net zero with an active driver
+
+Let `v_0` be the smooth mean-zero finite-Fourier field of
+NS-4/10 with `m=M(v_0)>0` and `v=V(v_0)>0`.
+For a chosen finite `N`, take an integer `ell>N` and put
+`g_ell(x)=v_0(ell*x)`. Every nonzero Fourier mode of
+`g_ell` lies above `N`, so `Q_Ng_ell=g_ell` and
+
+\[
+ M(g_\ell)=\ell^3m>0,
+ \qquad V(g_\ell)=\ell^4v>0.               \tag{2}
+\]
+
+Set the positive amplitude
+
+\[
+ a_\ell={\nu V(g_\ell)\over M(g_\ell)}
+            ={\nu\ell v\over m},
+ \qquad u_0=a_\ell g_\ell.                \tag{3}
+\]
+
+The source is cubic in amplitude and the viscous
+quantity is quadratic. Consequently the **actual**
+high-pass net source of this smooth, nonzero datum is
+
+\[
+ \Gamma_N(0)
+  =a_\ell^3 M(g_\ell)
+      -\nu a_\ell^2 V(g_\ell)=0,
+ \quad M(u_0)=\nu V(u_0)>0.                \tag{4}
+\]
+
+Moreover `L(u_0)` cannot vanish, because its pairing
+with `-Delta u_0` is nonzero in (4). Standard local
+smooth theory supplies a genuine unforced solution
+through this initial reading. Thus a *balanced net zero*
+can be an active relation of production to dissipation,
+not an empty or inactive state. The construction does
+not say that (4) persists for a positive time or that
+its flow is globally smooth.
+
+## 3. Existing counter-readings and the continuation boundary
+
+The nonzero shear in NS-1 and Beltrami base in NS-25
+have zero projected driver, hence zero scalar source,
+with negative net high-pass balance whenever their
+selected high-pass field is nonzero. NS-18 supplies
+a globally smooth zero scalar source with a **nonzero**
+driver and positive first source derivative. The NS-21
+matched pair can also share an initial zero source and
+opposite later source responses. None permits the
+inference that a scalar zero reading stays zero.
+
+If one fixed cut satisfies `Gamma_N(t)<=0` for every
+time up to a finite proposed maximal endpoint, the
+NS-26 complete low-return and mixed-source estimates
+bound full enstrophy and continue the solution. An
+instantaneous equality (4) supplies no such history.
+For a universal all-data theorem one must control the
+ordered future balance at one fixed cut, including its
+actual hidden/hidden and mixed source channels.
+
+| Claim | Status |
+| --- | --- |
+| Typed implications in (1) | Exact projected Lamb and enstrophy identities |
+| Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
+| Zero scalar reading can have an active next event | NS-18/21 exact witnesses |
+| Persistence of zero net balance or all-data source budget | Not established |
