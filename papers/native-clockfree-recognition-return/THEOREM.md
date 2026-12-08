@@ -126,6 +126,35 @@ m_{r+1}=\min(m_r,a_{r+1}).                              \tag{H80.12}
 
 That elementary identity is realized by the **separately typed** RKF POS-1 prime-depth register example, which allows new detail energies \(a_k\) and has gap \(\min_{k\le r}a_k\); its prime arithmetic alone does **not** select those energies. An off-diagonal source coupling, changed constraint, or moving admissible cut needs its actual new positive operator before (H80.12) may be used. In the RH moving-observer source, prime-3 activation genuinely changes the pulled-back prime/Gamma/pole form, while a covariant frame relabeling alone does not create a new source. The quantum calculator likewise distinguishes a closed rotation schedule from source-state return and jointly transports its analyzer and record. These are informative cross-branch *tests of the distinction*, not an RH/prime-to-gravity energy identification.
 
-## 7. What would make this quantum gravity rather than a selected adapter?
+## 7. H80-T6: a finite moving-cut floor and its exact return
 
-H80 supplies a clock-free exact phase relation, a checked selected-sector quantum realization, a minimum **linear** future observer, a precise every-cutoff return, and a conditional prime-cycle memory-rank transition. The free-residue lambda lift in H80.2–3 is algebraically compatible but constant in the event residues; it does not derive the phase, shell, action or clock from the framework's primitive recognition rules. A next physical construction must source the TT/volume quadratic form, eligible cuts and phase arrow from a typed EMK/coframe history, retain the sign and complementary channels, and test the same proposed map on a common domain against H70's local nonzero normal–normal bracket and its high-mode returns. A changing physical gravity floor would require an actual source-selected new admissible sector or changed operator, with co-transport and its coupling checked. H79's integrated constraint is only one global balance; no full local quantum constraint closure, all-mode positive physical space, continuum, empirical vacuum energy or universal minimum is claimed here. [Sources and scope](SOURCE_MAP.md).
+There is a closer **gravity-sector control** for the owner's idea. Work inside H62's positive radial physical branch, now retaining \(\phi_0,\phi_1,\phi_2\) with \(h_2/\Omega=\operatorname{diag}(2,6,10)\) in that shell basis. At one recognition step, admit an *active preparation aperture* \(P_\theta\) onto the two-dimensional span of
+
+\[
+v_\theta=\cos\theta\,\phi_0+\sin\theta\,\phi_2,
+\qquad w=\phi_1,\qquad 0\le\theta\le\pi/2.             \tag{H80.13}
+\]
+
+All normalized states supported in this aperture remain states of the full H62 physical branch and obey its integrated constraint \(C=-P_0^2+h_2=0\); the cut changes which states are **eligible for this particular observer**, not the full branch. Since \(w\) and \(v_\theta\) are orthogonal and \(h_2\) is diagonal in shells, the least retained positive reading is exactly
+
+\[
+\boxed{m_\theta=\min_{\psi\in\operatorname{Ran}P_\theta,\ \|\psi\|=1}
+ \langle\psi,h_2\psi\rangle
+ =\Omega\min\{2+8\sin^2\theta,6\}>0.}                \tag{H80.14}
+\]
+
+This is a **moving aperture minimum** while the zero integrated constraint remains exact. For a proposed prime-indexed cut rule \(\theta_p=\pi/p\), which is an extra admission rather than an RH/POS derivation, \(m_2=m_3=6\Omega\) but \(m_5=(7-\sqrt5)\Omega\), and for primes \(p\ge5\) it decreases strictly as \(p\) increases. All are finite comparisons; no prime limit or universal Planck scale is asserted.
+
+Let \(Q_\theta=I-P_\theta\) on the three-shell space. The complementary unit vector in \(\operatorname{span}\{\phi_0,\phi_2\}\) is \(v_\theta^\perp=-\sin\theta\,\phi_0+\cos\theta\,\phi_2\). Its return amplitude is \(\langle v_\theta^\perp,h_2v_\theta\rangle=8\Omega\sin\theta\cos\theta\). N06 therefore gives another exact finite identity,
+
+\[
+\boxed{P_\theta h_2^2P_\theta-(P_\theta h_2P_\theta)^2
+ =64\Omega^2\sin^2\theta\cos^2\theta\,
+ |v_\theta\rangle\langle v_\theta|.}                   \tag{H80.15}
+\]
+
+Writing \(E_\theta=\langle v_\theta,h_2v_\theta\rangle=\Omega(2+8\sin^2\theta)\), the nonzero coefficient in (H80.15) is exactly \((E_\theta-2\Omega)(10\Omega-E_\theta)\). This connects a rotating retained reading with the positive return it would lose by treating its cut as a multiplicative algebra projection. At the endpoints the defect vanishes; at an intermediate active cut it need not. A co-transported cut \(P'=WP_\theta W^\dagger\) **together with** \(h_2'=Wh_2W^\dagger\) leaves both (H80.14) and (H80.15) invariant. Under H62's own phase evolution \(U(\tau)\), the mixed aperture is generally not invariant; keeping it as a continuing admissibility rule requires an actual re-preparation/selection mechanism. The chosen \(\theta_p\), its physical source, cost and observer coupling remain unconstructed.
+
+## 8. What would make this quantum gravity rather than a selected adapter?
+
+H80 supplies a clock-free exact phase relation, a checked selected-sector quantum realization, a minimum **linear** future observer, a precise every-cutoff return, a conditional prime-cycle memory-rank transition, and an exact aperture-relative moving-floor/return identity in a three-shell physical branch. The free-residue lambda lift in H80.2–3 is algebraically compatible but constant in the event residues; it does not derive the phase, shell, action or clock from the framework's primitive recognition rules. A next physical construction must source the TT/volume quadratic form, eligible cuts and phase arrow from a typed EMK/coframe history, retain the sign and complementary channels, and test the same proposed map on a common domain against H70's local nonzero normal–normal bracket and its high-mode returns. A changing full physical gravity floor would require an actual source-selected new admissible sector or changed operator, with co-transport and its coupling checked; H80.14 changes only the specified aperture's floor. H79's integrated constraint is only one global balance; no full local quantum constraint closure, all-mode positive physical space, continuum, empirical vacuum energy or universal minimum is claimed here. [Sources and scope](SOURCE_MAP.md).
