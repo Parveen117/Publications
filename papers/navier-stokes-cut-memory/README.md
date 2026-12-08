@@ -23,7 +23,8 @@
 [NS-22](NS22_RANK_THREE_SIGN_ROBUSTNESS.md) and
 [NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) and
 [NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) and
-[NS-25](NS25_LARGE_BELTRAMI_BALANCE.md) are written stages for
+[NS-25](NS25_LARGE_BELTRAMI_BALANCE.md) and
+[NS-26](NS26_COMPENSATED_HIGH_PASS_GATE.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -191,6 +192,11 @@ derived spacetime is asserted.
     global heat evolution. A quantified small H1 perturbation
     neighborhood around each large base is also globally smooth
     by a standard enstrophy bootstrap.
+28. **NS-26:** after paying the fixed-cut low return and mixed
+    transport, the remaining gate is the positive time integral
+    of high-pass self-stretching **minus its own viscous loss**.
+    Finite net excess at one fixed cut implies continuation;
+    NS-15 rules out an energy-only universal allowance for it.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -275,6 +281,9 @@ calibration, is an explicit future obligation.
 - [NS25_LARGE_BELTRAMI_BALANCE.md](NS25_LARGE_BELTRAMI_BALANCE.md):
   a large three-dimensional zero-driver base and a written
   perturbative global-smoothness neighborhood.
+- [NS26_COMPENSATED_HIGH_PASS_GATE.md](NS26_COMPENSATED_HIGH_PASS_GATE.md):
+  the exact compensated high-pass enstrophy ledger, its
+  continuation criterion and fixed-energy stress test.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
