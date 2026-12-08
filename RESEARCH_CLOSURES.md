@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conditional native coframe-to-normal-momentum bridge
+
+[QG-H69](papers/native-emk-coframe-normal-momentum/THEOREM.md) gives an exact frame-covariant two-slice metric increment from U20 coframes and R7 transported differences. Under separately admitted smooth clock/foliation/lapse/shift and MG action, the limit reconstructs the signed ADM momentum required in H63/H68; opposite-rate flat-slice histories and a distinct two-path native parity control test its limits. This does not derive gravitational dynamics or a physical detector from EMK, and local nonlinear quantum algebra/continuum remain open. [Review map](papers/native-emk-coframe-normal-momentum/SOURCE_MAP.md).
+
 ## 8 December 2026: common-domain leading bracket for all in-band lapses
 
 [QG-H68](papers/native-bandlimited-leading-quantum-bracket/THEOREM.md) represents the linear and quadratic ADM constraint coefficients on a single Schwartz space for a finite x-Fourier band. Their leading quantum normal–normal commutator closes to the linearized diffeomorphism generator for every two lapses inside the band, with two nonzero witnesses and a quantified outside-band failure. Nonlinear \(H_2\)-\(H_2\), field-dependent structure functions, all spatial directions, full quantum domain/quotient, continuum and EMK adapter remain open. [Review map](papers/native-bandlimited-leading-quantum-bracket/SOURCE_MAP.md).

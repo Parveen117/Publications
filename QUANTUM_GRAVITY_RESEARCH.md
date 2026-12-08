@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: typed EMK/coframe two-slice normal-momentum adapter
+
+[QG-H69](papers/native-emk-coframe-normal-momentum/THEOREM.md) joins U20's admitted post-cut coframe geometry with R7's typed transported increment. An exact, frame-covariant finite identity gives \(\Delta q\) from the coframe increment, including its quadratic term. With an added calibrated smooth clock, matched spatial directions, lapse/shift and MG Einstein dynamics, its limit yields ADM \(K_{ij},\pi^{ij}\). A unit-volume flat-slice coframe history realizes opposite H63 bracket signs at the same initial metric for opposite normal rates. A separate two-path KIR \(-I\) return shows why even metric/response data must not erase native odd/sheet information. The coframe, clock, dynamics and detector are **admissions**, not EMK-derived physical laws or full quantum closure. [Sources and limits](papers/native-emk-coframe-normal-momentum/SOURCE_MAP.md).
+
 ## 8 December 2026: every finite-band lapse pair passes the leading quantum bracket
 
 [QG-H68](papers/native-bandlimited-leading-quantum-bracket/THEOREM.md) extends H63's one nonzero local quantum commutator coefficient to **all lapse pairs** in a fixed real Fourier band of an x-dependent diagonal 3+1 ADM tangent chart. On one Schwartz domain, the antisymmetrized \(H_1,H_2\) commutator equals \(i\hbar_{\rm eff}D_1[NM'-MN']\); two distinct pairs give nonzero values. An outside-band lapse has a computed \(2k^2p\) projection defect, and dropping the mixed DeWitt momentum term makes the in-band nonzero tests fail. This is leading perturbative coefficient closure for a restricted polarized family, not nonlinear structure-function closure, arbitrary smooth lapses, a physical quotient or a native EMK quantization. [Sources and limits](papers/native-bandlimited-leading-quantum-bracket/SOURCE_MAP.md).
