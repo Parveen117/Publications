@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conditional mixed Hamiltonian transformation repair
+
+[QG-H109](papers/native-mixed-projective-hamiltonian/THEOREM.md) places a projective response in the **two-current Hamiltonian stress** while leaving the spatial generator unchanged. At H104's flat marked metric, matched H108 matter and metric cocycles cancel in the \(D\)-\(H\) transformation. This is a kinematic common-convention lemma, not an ordered coupled Hamiltonian constraint: off-flat stress, \(H\)-\(H\), positive operator geometry, Gauss, nonperiodic boundary and physical states remain open. [Source map](papers/native-mixed-projective-hamiltonian/SOURCE_MAP.md).
+
 ## 8 December 2026: two-current Maxwell algebra narrows the coupled gate
 
 [QG-H108](papers/native-two-chirality-mixed-return/THEOREM.md) computes both \(c=1\) Maxwell chiralities in the selected flat full-Fock regulator. Their opposite spatial orientations cancel central terms in pure matter \(D\)-\(D\) and \(H\)-\(H\), but add to a \((m^3-m)/6\) term in matter \(D\)-\(H\) (\(m=2\): \(1\)). This corrects any inference from H107's one-chirality toy to the sourced ADM spatial algebra. Coupled metric/matter ordering, full local constraint closure and a physical state remain open. [Source map](papers/native-two-chirality-mixed-return/SOURCE_MAP.md).
