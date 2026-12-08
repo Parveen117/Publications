@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–25: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–26: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -74,6 +74,10 @@ NS-25 provides a positive large-amplitude 3D calibration: an
 explicit Beltrami base has zero projected nonlinear driver;
 each amplitude admits a quantified small H1 perturbation
 neighborhood with global smoothness.
+NS-26 narrows the remaining cut gate to positive **net** high-pass
+self-stretching after subtracting the high-pass viscous loss.
+An integrable net excess at one fixed cut gives continuation,
+but its energy-only uniform bound fails under NS-15 concentration.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
