@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: a mean-balanced wave fails the frozen quantum constraint
+
+[QG-H96](papers/native-balanced-wave-variance-gate/THEOREM.md) quantifies a necessary quantum-gravity response missing from H95's coherent wave. H87's c-number geometry cancels the wave's normal-ordered Maxwell Hamiltonian in expectation on the initial slice, but its selected unit-lapse frozen comparator has variance \(\hbar_*\sum_{n\ge1}k_nE_n>0\), so the coherent product is not an exact constraint state. Smooth compact wave rescalings can hold \(\mathcal I\), \(P_0\), and *all finite-time H94 two-end histories* fixed while multiplying the large-cell spectral variance by \(\lambda\). For a true zero-eigenvalue joint constraint, gravity and matter fluctuation vectors must cancel, giving equal variances and negative covariance. This is a necessary algebraic gate in a chosen Maxwell regulator and classical Einstein–Maxwell chart; it neither constructs the correlated gravitational state nor resolves covariant stress, Gauss/ADM closure or native identification.
+
 ## 8 December 2026: coherent minimum-balance quantum Maxwell state
 
 [QG-H95](papers/native-coherent-minimum-balance/THEOREM.md) addresses H89's no-common-kernel gate without erasing the H93 wave. In the chosen finite periodic Maxwell regulator and H93's classical metric, a right-moving coherent displacement leaves both off-balance operators invariant, so their expectations vanish while each retains variance \(\hbar_*e^2k\). The state has positive normal-ordered chiral energy but is an exact minimum eigenstate of H89's unsubtracted balance cost at \(\hbar_*k\); the wave's smooth compact profile gives finite total excitation and coordinate energy \(\mathcal I\) over all modes. The Maxwell regulator does not periodize gravity; zero mode, covariant curved-space stress subtraction, backreaction, native identification and common-domain gravitational/Gauss quantum constraints remain open.
