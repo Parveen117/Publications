@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: nonempty null balance has a finite two-current transport law
+
+[QG-H132](papers/native-two-chiral-intensity-arrows/THEOREM.md) closes the selected source-free classical transport of both positive Maxwell intensity channels and their energy/flux reconstruction for arbitrary smooth positive moving `A,N`. The exactly balanced H93 branch has one vanishing and one active positive channel. A single common source footpoint fails for generic two-current input profiles on the constant chart; the branch label and complementary source information must be kept. This is not a gravitational all-mode/quantum closure or a physical clock derivation. [Source map](papers/native-two-chiral-intensity-arrows/SOURCE_MAP.md).
+
 ## 9 December 2026: two-direction observer has an exact transverse blind family
 
 [QG-H131](papers/native-transverse-area-observer-blindness/THEOREM.md) constructs a continuous `B=b` family of nonzero Einstein–Maxwell **initial constraint data** with identical `A,N,ξ,u,π` and both initial longitudinal characteristic velocities, but distinct fixed-torus transverse area and normal stress. All classical initial constraints cancel in the stated positive patch. The equal initial readings do not establish equivalent future coupled spacetimes; a covariant transverse observer and full quantum geometry remain open. [Source map](papers/native-transverse-area-observer-blindness/SOURCE_MAP.md).
