@@ -131,4 +131,18 @@ standard-library Gaussian rationals. It is a changed-claim
 factor/sign audit, not proof of the all-depth or all-data
 statements.
 
+**Difficulty equivalence for the remaining gate.** For one smooth
+datum and any finite physical interval on which the solution stays
+smooth, its complete stretching source has a finite positive
+time integral. Conversely, if its maximal smooth time were finite,
+the standard `H1` continuation criterion would force unbounded
+enstrophy, and the exact identity `W'+nu*V=M` would force the
+positive source integral to diverge toward that endpoint.
+Thus a universal finite positive time budget for *all* smooth
+data is essentially the original global-continuation difficulty;
+writing the source as a signed scale moment does not itself
+reduce the proof burden. The contribution of this packet is
+the exact source organization, attained observer obstructions,
+negative controls and a known small-data calibration.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
