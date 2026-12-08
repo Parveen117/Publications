@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: source-derived moving end action
+
+[QG-H101](papers/native-end-momentum-wave-translation/THEOREM.md) extends H100's symplectic conservation from fixed end momenta to moving ends on H93's exact local solution. The t,x formulas \(Q=1-\kappa_g\int_{x-t}^{x+t}P\) and \(E=P(x+t)/[P(x-t)\sqrt Q]\) make each tail a one-parameter family, giving zero antisymmetric bulk symplectic flux there. The reduced outgoing momentum \(P_+=P_0-\mathcal I/2\) generates half a spatial translation of the wave and has the same mode action as H99's declared dressed edge, although its independent conjugate phase remains unproved. All finite-time two-end response depths are blind to a translation of the compact wave; an interior reference is required to read its position. No quantum metric, local ADM/Gauss state or universal prime/response law follows.
+
 ## 8 December 2026: exact solution-family symplectic response
 
 [QG-H100](papers/native-balanced-family-symplectic-pullback/THEOREM.md) pulls H86's full ADM–Maxwell one-form back to H87/H93's **exact classical** balanced-wave family. On its flat marked slice the gravitational configuration variations vanish, leaving a chiral two-form whose Fourier bracket equals H89's Dirac-reduced bracket exactly. Fixed intensity and fixed momentum ends make tangent variations compact on H93's short-time slab, so the admitted on-shell symplectic current has no end flux in this scope. The fixed-intensity surface is presymplectic with profile translation in its kernel. The derived \(P_x=-u^2/(2e^2)\) inherits a noncommuting chiral stress bracket, reconciling H98's local no-go with a genuinely reduced bracket; H97's quantum central return and full unreduced constraints remain. The pullback does not derive H99's independent edge phase or a physical quantum spacetime.
