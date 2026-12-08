@@ -129,6 +129,35 @@ Nothing here certifies (5) for arbitrary smooth data.
 The endpoint's scale neutrality makes it a precise **open
 stress-test target**; it is not evidence of a universal bound.
 
+## 4. The exact geometric exposure demanded by a putative breakdown
+
+Let `C` be the fixed torus constant in NS-28 (2), and set
+`Lambda_N(t)=||lambda_2^+(S(Q_Nu(t)))||_(L^(3/2))`.
+NS-28 gives pointwise
+
+\[
+ (\Gamma_N)_+
+ \le [C\Lambda_N-\nu]_+ V_w.                 \tag{7}
+\]
+
+By NS-26, a finite maximal smooth time would therefore require,
+for **every fixed finite** `N`,
+
+\[
+ \boxed{\int_0^{T_*}
+   [C\Lambda_N(t)-\nu]_+
+   \|\Delta Q_Nu(t)\|_2^2dt=\infty.}          \tag{8}
+\]
+
+This is a necessary *weighted supercritical exposure*:
+the positive middle-strain norm must exceed its viscosity
+threshold at times carrying enough high-pass dissipation.
+The implication is one-way because the upper bound (7) can
+be strict, including cancellation of the signed source.
+Energy gives an integral of `||grad u||_2^2`, not the
+weighted high-pass `V_w` in (8). Neither (7) nor (8)
+is a proof that such an exposure can actually persist.
+
 Prior source: [E. Miller, middle-eigenvalue regularity
 criterion](https://arxiv.org/abs/1710.05569).
 
@@ -137,4 +166,5 @@ criterion](https://arxiv.org/abs/1710.05569).
 | Scale-critical high-pass estimate (1)–(4) | Written determinant, interpolation and Young proof |
 | Conditional continuation (5) | Fixed-cut source ledger and Gronwall |
 | Finite-`q` concentration obstruction (6) | NS-15 scaling with bounded low strain |
+| Necessary weighted endpoint exposure (7)–(8) | NS-28 upper bound and NS-26 divergence |
 | All-data time-integrated geometry budget | Open |
