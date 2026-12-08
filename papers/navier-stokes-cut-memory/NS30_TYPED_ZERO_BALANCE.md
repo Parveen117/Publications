@@ -179,6 +179,24 @@ The strict shell span is essential; its transfer cost is
 measured on the **complete** projected nonlinear field.
 At later times a finite Fourier support can generate more
 shells, so (7) is not a uniform global band assumption.
+In the special **two-shell** case, with
+`lambda_low<lambda_high`, energy orthogonality gives
+`T_high=-T_low`, and (5) reduces to
+
+\[
+ M(w)=(\lambda_{\rm high}-\lambda_{\rm low})T_{\rm low}.
+ \quad \Gamma_N=0, w\ne0
+ \Longrightarrow
+ T_{\rm low}={\nu V_w\over
+       \lambda_{\rm high}-\lambda_{\rm low}}>0.       \tag{8}
+\]
+
+The self-advection contribution to the low-shell
+kinetic-energy derivative is `-T_low`; it loses energy
+while the high shell gains the same amount before
+viscosity. This is a statement about the **self-source
+component**, not an autonomous high-pass evolution or
+a theorem that a two-shell net-zero example exists.
 
 | Claim | Status |
 | --- | --- |
@@ -187,5 +205,6 @@ shells, so (7) is not a uniform global band assumption.
 | Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
 | Relative shell source (5)–(6) | Energy orthogonality and Laplacian spectral decomposition |
 | Finite-band necessary transfer (7) | Midpoint choice in the exact relative-shell identity |
+| Two-shell direction if active net zero (8) | Energy orthogonality and distinct shell weights |
 | Zero scalar reading can have an active next event | NS-18/21 exact witnesses |
 | Persistence of zero net balance or all-data source budget | Not established |
