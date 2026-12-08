@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: one boundary-area reference gate closed negatively
+
+[QG-H136](papers/native-one-area-normal-rank-gate/THEOREM.md) proves on H93's active exact classical constraint datum that a compact interior lapse change leaves the far-left area first response unchanged while changing integrated Maxwell energy by a strict nonzero amount. The normal-orbit differential of that energy therefore cannot factor through one boundary-area reading; eliminating time in one selected chart is insufficient for full gauge completion. The result concerns this energy and reference, with a large positive momentum branch, and leaves native multi-reference selection, individual gauge-invariant observables and full quantum closure open. [Source map](papers/native-one-area-normal-rank-gate/SOURCE_MAP.md).
+
 ## 9 December 2026: active spatial readout passes square but fails individual normal invariance
 
 [QG-H135](papers/native-positive-area-relation/THEOREM.md) closes exact reduced classical spatial invariance and the zero two-normal commutator for a family of field-windowed Maxwell energy readings. An exact H93 balanced null wave gives positive integrated energy and a strictly nonzero single-normal derivative on a positive `P_0` branch, so this family is not a complete Dirac observable. Eliminating H93's chosen time gives an exact energy-versus-boundary-area relation on that selected trajectory. It is not a native clock law or arbitrary-refoliation invariant; all-dimensional/quantum physical readouts remain open. [Source map](papers/native-positive-area-relation/SOURCE_MAP.md).
