@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: 3+1 classical local constraint closure; quantum anomaly remains open
+
+[QG-H59](papers/native-local-adm-bracket-bridge/THEOREM.md) derives the standard off-shell ADM normal–normal bracket of MG's selected torsion-free 3+1 Einstein action, with a nonzero torus control `−4 pi²`. The LR/zero-`Lambda` cosmological choice cancels from this algebra. This is the local classical spatial-diffeomorphism structure that the homogeneous H57/H58 models could not test. A common-domain quantum representation, its anomaly check, physical quotient and inhomogeneous information readout are still absent. [Cross-repo gravity map](papers/native-local-adm-bracket-bridge/CROSS_REPO_GRAVITY_MAP.md).
+
 ## 8 December 2026: finite LR sign/scale reaches an exact homogeneous direct-constraint sector
 
 [QG-H58](papers/native-lr-volume-clock-quantum-sector/THEOREM.md) retains the positive-LR cosmological term in the selected H25/MG diagonal flat-torus vacuum reduction. The additional exponential volume potential has the fixed coefficient `Lambda/(2 kappa_g²)`, yields a decreasing classical shape rate in the H25 chart (consistent with the pre-existing BI native matter/shear analysis), and admits normalized positive-current in-modes of the direct Wheeler–DeWitt equation. A unitary reduced square-root clock evolution exists but has a nonzero derivative residual in the direct constraint, so those quantizations cannot be identified without an extra contract. This remains a homogeneous, selected-ordering and selected-boundary-condition result; spatially local 3+1 closure and operational predictions are unproved. [Review map](papers/native-lr-volume-clock-quantum-sector/SOURCE_MAP.md).
