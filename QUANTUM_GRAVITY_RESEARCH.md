@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 9 December 2026: active chiral current detects classical normal-deformation square
+
+[QG-H134](papers/native-active-chiral-gauge-square/THEOREM.md) varies H87's Maxwell chiral transport while moving the longitudinal metric by H119's exact normal flow. With `δ_N F={F,H_0[N]}` it obtains `[δ_N,δ_M]s_σ=-∂_x(βs_σ)`, `β=(NM'-MN')/A`, for arbitrary smooth positive admitted data. Metric-rate terms cancel antisymmetrically; the field-dependent shift has no extra Poisson action on the matter current because `{s_σ,A}=0`. On H93's nonzero exact null wave, balanced `s_-=0` stays zero while `s_+=-2u` generically reads a nonzero shift. This is a necessary **classical infinitesimal** adapter target, not a native finite gauge square or quantum-gravity constraint closure. [Source map](papers/native-active-chiral-gauge-square/SOURCE_MAP.md).
+
 ## 9 December 2026: sourced classical two-current event lift, chiral cut return zero
 
 [QG-H133](papers/native-two-current-event-lift/THEOREM.md) gives a T24-style **classical matter** source/event intertwiner: the invertible linear map `(π,u) → (s_+,s_-)` diagonalizes H87's actual Maxwell evolution into H132's two finite signed characteristic arrows. The event transport composes exactly, and a fixed cut retaining one chirality has zero crossing blocks `P U Q=Q U P=0`; this selected matter cut produces **no** T24 seam return. The invertible lift retains signed data lost by the positive intensity shadow, but begins with an admitted metric, lapse, shift and Maxwell action. It does not select a native gravitational event lift, quantum physical domain or refoliation-invariant readouts. H130's defect-only no-go and H131's transverse blind family remain negative controls for that next step. [Source map](papers/native-two-current-event-lift/SOURCE_MAP.md).

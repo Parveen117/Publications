@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: classical chiral normal-square adapter target
+
+[QG-H134](papers/native-active-chiral-gauge-square/THEOREM.md) closes the exact current-level commutator of two normal deformations in H87's coupled classical reduced chart, including the moving `A`: `[δ_N,δ_M]s_σ=-[βs_σ]'` for `β=(NM'-MN')/A`. H93's nonempty null wave has a balanced zero current and an active complementary current that detects the shift. Field-dependent-smearing terms are absent for this current, not for arbitrary metric observables. A native finite arrow square, selected gravitational action, quantum mixed closure and physical readouts remain open. [Source map](papers/native-active-chiral-gauge-square/SOURCE_MAP.md).
+
 ## 9 December 2026: Maxwell two-current intertwiner closed in classical chart
 
 [QG-H133](papers/native-two-current-event-lift/THEOREM.md) proves an invertible signed two-current event lift and exact finite source/event intertwining for the selected source-free Maxwell action on a prescribed smooth metric. Its chiral cut is block compatible and has **zero** complementary crossing return. This is a conditional classical matter gate. Coupled native gravitational action, nontrivial metric/matter cut return, positive quantum states and all local constraint/gauge-square gates remain open. [Source map](papers/native-two-current-event-lift/SOURCE_MAP.md).
