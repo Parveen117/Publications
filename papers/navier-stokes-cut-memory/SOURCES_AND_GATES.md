@@ -201,6 +201,13 @@ time moment sufficient for continuation. Energy alone yields only
 a weak-`L1` occupation estimate for that cut. Neither assertion
 closes the gap for all initial data.
 
+NS-25 records an explicit rank-three Beltrami flow with zero
+projected nonlinear driver at any amplitude and proves a small
+H1 perturbation neighborhood is globally smooth;
+[read its structured-data bootstrap](NS25_LARGE_BELTRAMI_BALANCE.md).
+This is a standard perturbative mechanism around a special base,
+not a claim about generic large data or a novel universal theorem.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
