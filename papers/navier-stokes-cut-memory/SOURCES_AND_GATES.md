@@ -123,4 +123,12 @@ It compares formal jet mechanics with TLM-1 while explicitly
 leaving the TVSP constitutive-source map and native
 zero-specialization unconstructed.
 
+The new [exact source-algebra checker](check_source_algebra.py)
+recomputes the NS-7 pair ledger and mixed term, the NS-8
+`M=2,3` return coefficients, and the NS-11 unit-shell
+acceleration from the full Fourier convolution in Python 3.12
+standard-library Gaussian rationals. It is a changed-claim
+factor/sign audit, not proof of the all-depth or all-data
+statements.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
