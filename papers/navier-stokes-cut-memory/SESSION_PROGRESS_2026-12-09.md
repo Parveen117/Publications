@@ -47,6 +47,11 @@ quantity `V_w` weighted by the positive excess of the
 middle-strain `L^(3/2)` norm above its viscosity threshold.
 This follows from an upper bound on the signed net source;
 such exposure has not been constructed.
+At spatial exponent `q=2`, energy pays the second time
+power of the positive middle-strain norm, whereas the
+continuation criterion asks for its fourth. The NS-15
+concentrated family realizes a short, large burst despite
+its small contribution to the energy-paid integral.
 
 The NS-15 concentration family disproves an allowance
 for this net integral depending only on initial energy,
