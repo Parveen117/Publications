@@ -80,12 +80,25 @@ on p,T_*,E,nu. This does **not** imply the 5/2-power
 integrability in (3). A moving cut that becomes very
 large on very brief intervals is compatible with (5).
 
+For an elementary comparison, the scalar function
+`F(t)=(T_*-t)^(-2/5)` on a finite interval has superlevel
+occupation `O(n^(-5/2))`, stronger than (5), while
+`integral F(t)^(5/2)dt` diverges logarithmically. This is a
+time-profile counterexample to the *logical implication*,
+not a Navier–Stokes trajectory.
+
 The exponents 1 and 5/2 quantify the present proof gap.
 They are estimates from this particular cutoff/commutator
 argument, not a claim of optimality. NS-15/17 rule out a
 shortcut using only initial energy to make the high
 critical tail uniformly small, and NS-20/23 show why the
 signed nonlinear self-source must remain visible.
+A fixed-energy concentration has velocity-gradient amplitude
+of order `ell^(5/2)` and a controlled advective interval of
+order `ell^(-5/2)`. This scale match explains why crude
+finite-cut growth can spend order-one amplification in a
+single concentrated event; it is not a repeatable cascade
+or a singularity mechanism.
 A closing argument would need a sharper signed
 time-distribution mechanism or a different source-specific
 control of the high-pass strain, not just (5).
