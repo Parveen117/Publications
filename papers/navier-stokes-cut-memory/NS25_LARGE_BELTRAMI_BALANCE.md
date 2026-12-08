@@ -138,6 +138,15 @@ energy method and does not settle the behavior of generic
 large data, the NS-23 high-pass source gate, or any Clay
 alternative.
 
+For prior structured-data and stability context, see
+[Lei, Lin and Zhou, *Structure of Helicity and Global Solutions
+of Incompressible Navier-Stokes Equation*](https://arxiv.org/abs/1505.00142)
+and [Burczak and Zajączkowski, *Quantitative robustness of
+regularity for 3D Navier-Stokes system in homogeneous Sobolev
+spaces*](https://arxiv.org/abs/1409.3485). The explicit
+periodic ABC-type base and elementary neighborhood estimate
+above are presented as a calibration, not a priority claim.
+
 | Claim | Status |
 | --- | --- |
 | Rank-three zero-driver base (1)–(3) | Exact curl/Laplacian identities |
