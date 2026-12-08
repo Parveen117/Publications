@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–27: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–28: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -84,6 +84,10 @@ NS-27 proves the universal instantaneous interpolation bound
 exponent is sharp among energy-only power-law controls through
 the NS-10 concentrated family. This upper bound does not close
 the signed time budget.
+NS-28 gives a prior-theory geometric dock: if the positive
+middle eigenvalue of a fixed high-pass strain stays small in
+critical `L^(3/2)`, viscosity absorbs its net source. NS-10
+concentration shows energy alone cannot guarantee that size.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
