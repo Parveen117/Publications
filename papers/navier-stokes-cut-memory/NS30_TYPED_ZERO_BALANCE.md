@@ -122,10 +122,48 @@ For a universal all-data theorem one must control the
 ordered future balance at one fixed cut, including its
 actual hidden/hidden and mixed source channels.
 
+## 4. NS30-L2 — a balance zero needs more than one shell
+
+Decompose a smooth high-pass field into its orthogonal
+Laplacian shells, `w=sum_rho w_rho`, where
+`-Delta w_rho=lambda_rho*w_rho` and the positive
+`lambda_rho` are distinct. Set
+`T_rho=<w_rho,L(w)>`. The standard energy orthogonality
+of incompressible advection gives `sum_rho T_rho=0`.
+For any reference shell weight `lambda_*`, the **exact**
+relative source identity is
+
+\[
+ \boxed{M(w)=-\sum_\rho\lambda_\rho T_\rho
+       =-\sum_\rho(\lambda_\rho-\lambda_*)T_\rho.}
+                                                        \tag{5}
+\]
+
+For a smooth field all sums converge absolutely. If only
+one shell is occupied, its transfer `T_rho` vanishes,
+so `M(w)=0` and `Gamma_N=-nu*V_w<0` whenever `w!=0`.
+Hence the **active** net zero constructed in (4) must
+involve at least two distinct Laplacian shell radii.
+Its exact condition is
+
+\[
+ -\sum_\rho(\lambda_\rho-\lambda_*)T_\rho
+ =\nu\sum_\rho\lambda_\rho^2\|w_\rho\|_2^2>0.
+                                                        \tag{6}
+\]
+
+This is a relative weighting of energy-neutral exchange,
+not positivity of every `T_rho`. It connects the typed
+zero to NS-4's signed all-cut moment and NS-11's
+one-shell cancellation. It gives a **necessary** minimal
+structure for an instantaneous active balance, not a
+bound on its future time history.
+
 | Claim | Status |
 | --- | --- |
 | Typed implications in (1) | Exact projected Lamb and enstrophy identities |
 | Zero-intersection rule (1a) | Positive viscosity and high-pass Poincare |
 | Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
+| Relative shell source (5)–(6) | Energy orthogonality and Laplacian spectral decomposition |
 | Zero scalar reading can have an active next event | NS-18/21 exact witnesses |
 | Persistence of zero net balance or all-data source budget | Not established |
