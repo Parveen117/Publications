@@ -1,9 +1,10 @@
 # Publications: work index
 
 An entry map to substantial mathematics, physics, and evidence in this
-repository. Updated 8 December 2026 from the public main source at
-34767236da8b6f321365620d3806e5766c375955 plus the Vault review in
-this branch. Use each linked source's own assumptions and claim ledger.
+repository. First assembled 8 December 2026 from the public source at
+34767236da8b6f321365620d3806e5766c375955 and the reviewed Vault packet.
+The observer-measurement entry was added 9 December 2026. Use each linked
+source's own assumptions and claim ledger.
 The [cross-repository archive index](PUBLIC_RESEARCH_INDEX.md) serves a
 different purpose: dated provenance for public repositories and Zenodo.
 
@@ -38,19 +39,20 @@ that their older source appendices lacked.
 | 14 | Information invariance | [Paper and ledger](papers/information-invariance/README.md) | Working manuscript with proved finite structure and explicitly open dynamics. |
 | 15 | Nonlinear spectral blindness | [NSB1](papers/nonlinear-spectral-blindness/README.md) | Convex and electromagnetic examples show what unmarked spectra omit under stated models. |
 | 16 | Uncut ground, measurement and lawful continuation | [Physics from Cuts](papers/uncut-cut-measurement/README.md) | Conditional geometry/measurement development with named apparatus and empirical gates. |
-| 17 | Corrected thermodynamic response manuscript | [Correction edition](papers/thermodynamic-response-corrections/README.md) | Independent skew-entry test repairs a measurement contract; no experimental confirmation asserted. |
+| 17 | Observer and quantum measurement problem | [OMP-1](papers/observer-measurement-problem/README.md) | Two-phase coherence recovery and persistent-record gate in a declared finite quantum adapter; physical outcome selection remains open. |
+| 18 | Corrected thermodynamic response manuscript | [Correction edition](papers/thermodynamic-response-corrections/README.md) | Independent skew-entry test repairs a measurement contract; no experimental confirmation asserted. |
 
 ## Open-problem programmes and applications
 
 | # | Work | Starting point | Current scope |
 | ---: | --- | --- | --- |
-| 18 | Riemann Hypothesis positivity programme | [Boundary regular trial](RH_BOUNDARY_REGULAR_TRIAL.md) · [closure audit](RH_CLOSURE_AUDIT.md) | Working computer-assisted result for the stated admitted family through L=1, pending external review; all-width positivity and full RH open. |
-| 19 | Yang–Mills gap programme | [Certified benchmark and continuations](papers/yang-mills-certified-benchmark/README.md) | Finite and selected uniform bounds with explicit physical/continuum gates; no full mass-gap theorem claimed here. |
-| 20 | Quantum gravity research programme | [Research record](QUANTUM_GRAVITY_RESEARCH.md) | Native cut, metric, response and constraint interfaces with stated unresolved physical-sector obligations. |
-| 21 | Quantum consistency of a cut response | [QGC-1](papers/native-quantum-gravity-consistency/README.md) | Exact finite ensemble obstruction, a selected instrument and bounded readout claims. |
-| 22 | Relational event clocks | [REC-1](papers/native-relational-event-clock/README.md) | Homogeneous classical reduction with potential-identification limits. |
-| 23 | Low/high operator mixing | [QG-H73](papers/native-operator-mixed-mode-return/README.md) | Mixed commutator in an actual quadratic ADM coefficient; full anomaly question remains open. |
-| 24 | Quantum evidence verdicts | [RNKE-Q](papers/quantum-certified-verdicts/README.md) | Preregistered finite hardware/emulator verdicts with their source and outcome ledgers. |
+| 19 | Riemann Hypothesis positivity programme | [Boundary regular trial](RH_BOUNDARY_REGULAR_TRIAL.md) · [closure audit](RH_CLOSURE_AUDIT.md) | Working computer-assisted result for the stated admitted family through L=1, pending external review; all-width positivity and full RH open. |
+| 20 | Yang–Mills gap programme | [Certified benchmark and continuations](papers/yang-mills-certified-benchmark/README.md) | Finite and selected uniform bounds with explicit physical/continuum gates; no full mass-gap theorem claimed here. |
+| 21 | Quantum gravity research programme | [Research record](QUANTUM_GRAVITY_RESEARCH.md) | Native cut, metric, response and constraint interfaces with stated unresolved physical-sector obligations. |
+| 22 | Quantum consistency of a cut response | [QGC-1](papers/native-quantum-gravity-consistency/README.md) | Exact finite ensemble obstruction, a selected instrument and bounded readout claims. |
+| 23 | Relational event clocks | [REC-1](papers/native-relational-event-clock/README.md) | Homogeneous classical reduction with potential-identification limits. |
+| 24 | Low/high operator mixing | [QG-H73](papers/native-operator-mixed-mode-return/README.md) | Mixed commutator in an actual quadratic ADM coefficient; full anomaly question remains open. |
+| 25 | Quantum evidence verdicts | [RNKE-Q](papers/quantum-certified-verdicts/README.md) | Preregistered finite hardware/emulator verdicts with their source and outcome ledgers. |
 
 ## Vault transfer status
 
