@@ -19,7 +19,8 @@
 [NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md),
 [NS-19](NS19_SPARSE_TAIL_ACTIVATION.md) and
 [NS-20](NS20_PROJECTED_LAMB_BALANCE.md) and
-[NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) are written stages for
+[NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) and
+[NS-22](NS22_RANK_THREE_SIGN_ROBUSTNESS.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -167,6 +168,11 @@ derived spacetime is asserted.
     normal polarization. Opposite signs can have identical initial
     energy, enstrophy, helicity, source and frequency support;
     the whole family evolves globally smoothly.
+24. **NS-22:** adding a small third-direction wave preserves the
+    opposite source derivatives and matched initial scalar budgets.
+    An explicit nonzero cross-direction nonlinear coefficient
+    confirms genuine rank-three coupling; the new solutions have
+    only local smoothness established here.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -239,6 +245,9 @@ calibration, is an explicit future obligation.
 - [NS21_EQUAL_SHELL_SIGN_SELECTOR.md](NS21_EQUAL_SHELL_SIGN_SELECTOR.md):
   an exact angle/polarization sign law for the complete two-wave
   projected source and its globally smooth family.
+- [NS22_RANK_THREE_SIGN_ROBUSTNESS.md](NS22_RANK_THREE_SIGN_ROBUSTNESS.md):
+  matched opposite source derivatives under an explicitly coupled
+  third-direction perturbation.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
