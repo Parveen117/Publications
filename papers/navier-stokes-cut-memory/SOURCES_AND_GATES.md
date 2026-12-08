@@ -225,6 +225,13 @@ The positive compact NS-10 concentration family saturates the
 exponent. Superlinear growth cannot be absorbed pointwise by
 the linear viscous term from energy alone.
 
+NS-28 uses the positive middle strain eigenvalue of the high-pass
+field to bound the *signed* complete determinant source;
+[read the geometric continuation dock](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md).
+This is a scoped use of Miller's prior strain geometry. NS-10's
+fixed-energy concentration makes the full field's critical
+middle-strain norm grow, so energy alone cannot certify the dock.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
