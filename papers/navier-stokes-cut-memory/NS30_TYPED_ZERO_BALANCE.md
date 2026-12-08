@@ -161,11 +161,31 @@ one-shell cancellation. It gives a **necessary** minimal
 structure for an instantaneous active balance, not a
 bound on its future time history.
 
+For an instantaneous field occupying finitely many shells,
+let `lambda_min<lambda_max` be the extreme shell weights
+and `T_abs=sum_rho |T_rho|`. Choosing the midpoint as
+`lambda_*` in (5) yields the quantitative necessary cost
+
+\[
+ |M(w)|\le{\lambda_{\max}-\lambda_{\min}\over2}T_{\rm abs},
+ \qquad \Gamma_N=0,\ w\ne0
+ \Longrightarrow
+ T_{\rm abs}\ge
+ {2\nu V_w\over\lambda_{\max}-\lambda_{\min}}.
+                                                        \tag{7}
+\]
+
+The strict shell span is essential; its transfer cost is
+measured on the **complete** projected nonlinear field.
+At later times a finite Fourier support can generate more
+shells, so (7) is not a uniform global band assumption.
+
 | Claim | Status |
 | --- | --- |
 | Typed implications in (1) | Exact projected Lamb and enstrophy identities |
 | Zero-intersection rule (1a) | Positive viscosity and high-pass Poincare |
 | Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
 | Relative shell source (5)–(6) | Energy orthogonality and Laplacian spectral decomposition |
+| Finite-band necessary transfer (7) | Midpoint choice in the exact relative-shell identity |
 | Zero scalar reading can have an active next event | NS-18/21 exact witnesses |
 | Persistence of zero net balance or all-data source budget | Not established |
