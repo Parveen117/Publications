@@ -197,8 +197,10 @@ derived spacetime is asserted.
     zero scalar source, and zero viscosity-compensated net
     source are distinct readings. An exact amplitude choice
     gives a nonzero high-pass state with zero net balance and
-    an active driver; only a time-history inequality closes
-    continuation.
+    an active driver. The source is a relative weighted
+    shell transfer: one occupied Laplacian shell cannot
+    support this active net zero. Only a time-history
+    inequality closes continuation.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -299,7 +301,8 @@ calibration, is an explicit future obligation.
   concentration stress test, with its endpoint boundary.
 - [NS30_TYPED_ZERO_BALANCE.md](NS30_TYPED_ZERO_BALANCE.md):
   exact operator typing of four zero readings and an active
-  nonzero field whose net high-pass source is zero.
+  nonzero field whose net high-pass source is zero, with
+  its necessary multishell transfer relation.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
