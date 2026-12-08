@@ -29,7 +29,7 @@ manuscript, computer certificate or external proof claim.
 1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
 2. **Actual all-scale source:** use the explicit velocity triad sum (NS-1, (5a)) to derive the corresponding complete `G_N` vorticity source, separating retained/hidden stretch and transport. Bound all omitted triads in a stated function class; do not truncate the source and call it positive.
 3. **Discriminating control:** test any proposed sign, monotonicity or uniform-bound lemma against NS-T2, the high-frequency shear and the publicly available blowup constructions. If one fails, preserve the counterexample and narrow the lemma.
-4. **Possible closure route:** establish a new, source-specific uniform estimate strong enough for (13), **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present exact finite-cut observations supply neither result.
+4. **Possible closure route:** use NS-23's exact localization to establish a new scale-sensitive, source-specific time budget for the positive high-pass strain source `M(Q_Nu)` at one fixed cut for each datum, **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present identities and concentration tests supply neither result.
 5. **Native bridge:** specify the full operator/compass carrier, typed source-to-fluid map, admissible domains and clock calibration, then prove an actual zero-specialization identity with all memory channels retained. Until then this is a classical PDE adapter with a relational reading.
 
 NS-2 now supplies exact return-frequency cancellation, a fixed-cut
@@ -187,7 +187,10 @@ and high-output enstrophy channels; [read its fixed-cut budget and
 remaining source gate](NS23_UNRESOLVED_SELF_SOURCE_GATE.md). The low
 return has a finite absolute time integral from energy. A
 hypothetical finite smooth breakdown requires divergent positive
-high-output source for every fixed cut. NS-15's concentration
+high-output source for every fixed cut. The high-output source
+also equals the stretching/determinant/scale moment of the
+high-pass field itself, with no autonomous evolution claim.
+NS-15's concentration
 family shows that this isolated channel has no energy-only
 uniform-horizon budget across different initial data.
 
