@@ -1,0 +1,63 @@
+# NS-1 — A cut-complete observer for Navier–Stokes
+
+**Status (8 December 2026):** first written research stage. The exact
+identities and the three-mode example in [THEOREM.md](THEOREM.md) hold for
+smooth solutions on the periodic three-torus. They establish that a finite
+velocity reading alone cannot predict its own next evolution. They do not
+establish global regularity, an admissible blowup, or a solution of a Clay
+alternative. The proposed all-scale bound remains open.
+
+## Why begin here?
+
+The Recognition Kernel programme asks what a cut sees, what it hides, and
+which retained information makes an operation lawful. In a fluid, the
+unresolved modes can interact with each other and change a visible mode.
+The exact observable therefore has two channels: the retained velocity
+and its unresolved nonlinear source. The latter is computed from the full
+fluid state, not guessed from a finite reading.
+
+The study starts from the **actual three-dimensional incompressible
+Navier–Stokes equation** with positive viscosity and zero force on
+`T³ = R³/Z³`. The examples happen to be independent of the third spatial
+coordinate; their role is to audit the observer, not to model a
+three-dimensional singularity. The physical clock and spatial torus are
+explicitly admitted classical PDE coordinates. No identification with a
+native thermodynamic TVSP response, physical measurement device, or
+derived spacetime is asserted.
+
+## What has been established in this stage
+
+1. **Exact source-preserving cut:** for every Fourier cutoff `N`, the
+   projected equation includes an explicit source `R_N` made of every
+   retained/hidden and hidden/hidden interaction. The retained kinetic
+   energy has the signed transfer `Pi_N = <u_N,R_N>`.
+2. **An exact distinguishing pair:** two smooth divergence-free data
+   have the same entire retained velocity at a selected finite cutoff,
+   but different instantaneous retained derivatives. The flux has
+   either sign. Thus there is no source-free autonomous finite-cut law
+   valid for all smooth data.
+3. **A separate continuation gate:** the complete positive part of a
+   projected vorticity-source budget, if bounded uniformly across every
+   cutoff by a finite function of initial data, viscosity and elapsed
+   time, implies continuation. Establishing such a bound is the open
+   mathematical task. The condition is a sufficient restatement of the
+   missing a priori control, not a proven new regularity theorem.
+
+This is a **resolution-operator scaffold**: all cut levels, source
+channels and ordered evolution histories are retained before any
+single-level readout. The cut depth `N` is neither elapsed time nor the
+thermodynamic `lambda` in the existing TVSP tower. A faithful lift into
+that full native operator/compass carrier, with typed specialization and
+calibration, is an explicit future obligation.
+
+## Reading order
+
+- [THEOREM.md](THEOREM.md): definitions, derivations, exact negative
+  controls and conditional continuation statement.
+- [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
+  current 2026 Navier–Stokes claims, provenance and next proof gates.
+- [check_triad.py](check_triad.py): an independent numerical quadrature
+  sanity check for the displayed triad; its result is **not** a proof.
+
+Run the single changed-claim check with `python3.12 check_triad.py`.
+No predecessor certificate, theorem packet, or CI suite is modified.
