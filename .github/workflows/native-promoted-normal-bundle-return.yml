@@ -1,0 +1,40 @@
+name: Native promoted normal-bundle return controls
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'papers/native-promoted-normal-bundle-return/**'
+      - '.github/workflows/native-promoted-normal-bundle-return.yml'
+  push:
+    branches: [main, 'codex/quantum-gravity-*']
+    paths:
+      - 'papers/native-promoted-normal-bundle-return/**'
+      - '.github/workflows/native-promoted-normal-bundle-return.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  promoted-return:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Publications
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Checkout canonical RKF engine at source pin
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Parveen117/Recognition-Kernel-Framework
+          ref: c5cb1b066c82067f6817f60ece9d7deb57af5487
+          path: rkf
+          persist-credentials: false
+      - name: Check tensor CCR identity and proof replay
+        run: node papers/native-promoted-normal-bundle-return/tests/test_tensor_return.cjs rkf
+      - name: Install pinned symbolic checker
+        run: python -m pip install sympy==1.14.0
+      - name: Check full H2 J2/J3 Fourier brackets
+        run: python papers/native-promoted-normal-bundle-return/tests/test_full_h2_fixture.py
