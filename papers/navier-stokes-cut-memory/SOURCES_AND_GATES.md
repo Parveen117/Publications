@@ -217,6 +217,14 @@ energy concentration family defeats any energy-only universal
 budget even for this compensated channel. A complete-data,
 signed estimate remains open.
 
+NS-27 gives the standard full-source Sobolev interpolation upper
+bound with `V^(9/8)` and proves the exponent cannot be smaller
+for a universal energy-only instantaneous power-law allowance;
+[read the sharpness calculation](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md).
+The positive compact NS-10 concentration family saturates the
+exponent. Superlinear growth cannot be absorbed pointwise by
+the linear viscous term from energy alone.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
