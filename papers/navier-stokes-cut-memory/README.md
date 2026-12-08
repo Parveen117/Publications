@@ -1,10 +1,10 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
-**Status (8 December 2026):** first written research stage. The exact
-identities and the three-mode example in [THEOREM.md](THEOREM.md) hold for
-smooth solutions on the periodic three-torus. They establish that a finite
-velocity reading alone cannot predict its own next evolution. They do not
-establish global regularity, an admissible blowup, or a solution of a Clay
+**Status (8 December 2026):** NS-1 and its [NS-2 continuation](NS2_RETURN_AND_ZERO_READING.md)
+are written stages for smooth solutions on the periodic three-torus.
+They prove exact cut identities, a distinguishing example, fixed-cut
+control and a zero-visible-velocity return. They do not establish
+global regularity, an admissible blowup, or a solution of a Clay
 alternative. The proposed all-scale bound remains open.
 
 ## Why begin here?
@@ -42,6 +42,11 @@ derived spacetime is asserted.
    time, implies continuation. Establishing such a bound is the open
    mathematical task. The condition is a sufficient restatement of the
    missing a priori control, not a proven new regularity theorem.
+4. **NS-2:** incompressibility replaces the large input frequency in a
+   hidden pair by its small returned frequency. A fixed cut is Lipschitz
+   controlled by initial energy, even if high gradients grow. Two high
+   modes can produce a nonzero low-mode derivative from zero visible
+   velocity and zero instantaneous flux; its low energy grows quadratically.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -54,6 +59,9 @@ calibration, is an explicit future obligation.
 
 - [THEOREM.md](THEOREM.md): definitions, derivations, exact negative
   controls and conditional continuation statement.
+- [NS2_RETURN_AND_ZERO_READING.md](NS2_RETURN_AND_ZERO_READING.md):
+  return-frequency cancellation, complete source bounds, bounded fixed
+  observers, active zero reading and exact composition between cuts.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
