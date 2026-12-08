@@ -151,14 +151,55 @@ be individually bounded by their rung's dissipation.
 The positive part of the **complete signed sum** in
 (8), with its ordered time history, is the gate (4).
 
-## 5. Exact open task
+## 5. Source amplitude and signed balance are distinct readings
+
+At any smooth time with V_w>0 define
+
+\[
+ \eta_N=\frac{\|\mathbb P((\nabla\times w)\times w)\|_2}
+                 {\nu\sqrt{V_w}},
+ \qquad
+ \sigma_N=\frac{\mathcal M(w)}{\nu V_w}.
+                                                        \tag{9}
+\]
+
+Set both to zero if V_w=0 (then w=0 for the high-pass
+mean-zero field). NS-20's projected driver identity and
+the NS-12 Sobolev interpolation give
+
+\[
+ \boxed{|\sigma_N|\le\eta_N
+   \le\frac{C}{\nu}\|w\|_{\dot H^{1/2}},
+ \qquad
+ \Gamma_N=\nu V_w(\sigma_N-1).}              \tag{10}
+\]
+
+The amplitude eta sees whether a nonlinear driver exists;
+the signed sigma sees its alignment with -Delta w.
+The ratios are dimensionless under the corresponding
+local whole-space Navier–Stokes scaling. If sigma_N<=1
+throughout a finite smooth interval at one fixed cut,
+Gamma_N<=0 there and (4) closes across that interval;
+eta_N<=1 throughout is a stronger sufficient condition.
+The critical-tail condition of NS-16 implies a bound
+on eta_N, but the reverse need not hold for a
+projected-gradient shear or a Beltrami field.
+
+At N=1, the two NS-21 higher-shell data have identical
+initial V_w, the same ||B(w,w)||_2, and M(w)=0. Hence
+they have identical initial (eta_N,sigma_N), while their
+first stretching-source derivatives have opposite signs.
+Even these two scalar balance readings do not determine
+the next event; their mode/polarization relation matters.
+
+## 6. Exact open task
 
 Prove (4) for each smooth datum and each finite
 horizon by a new source-specific estimate, or find a
 single admissible datum where (5)'s divergence and
 the required PDE breakdown are rigorously certified.
 For the universal data class this is equivalent in
-difficulty to global continuation; (1)–(8) isolate
+difficulty to global continuation; (1)–(10) isolate
 the unresolved **net high-pass source** without
 claiming that it has been bounded.
 
@@ -168,4 +209,5 @@ claiming that it has been bounded.
 | Conditional continuation (4)–(5) | Fixed-cut Gronwall plus H1 continuation |
 | Energy-only obstruction (6) | NS-15 concentration with paid low/mixed channels |
 | Dyadic ledger and top boundary (7)–(8) | Trilinear expansion and orthogonal viscosity split |
+| Balance readings (9)–(10) | Projected Lamb identity and critical interpolation |
 | Universal signed estimate or singularity | Open |
