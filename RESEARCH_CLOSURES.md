@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: Maxwell two-current intertwiner closed in classical chart
+
+[QG-H133](papers/native-two-current-event-lift/THEOREM.md) proves an invertible signed two-current event lift and exact finite source/event intertwining for the selected source-free Maxwell action on a prescribed smooth metric. Its chiral cut is block compatible and has **zero** complementary crossing return. This is a conditional classical matter gate. Coupled native gravitational action, nontrivial metric/matter cut return, positive quantum states and all local constraint/gauge-square gates remain open. [Source map](papers/native-two-current-event-lift/SOURCE_MAP.md).
+
 ## 9 December 2026: nonempty null balance has a finite two-current transport law
 
 [QG-H132](papers/native-two-chiral-intensity-arrows/THEOREM.md) closes the selected source-free classical transport of both positive Maxwell intensity channels and their energy/flux reconstruction for arbitrary smooth positive moving `A,N`. The exactly balanced H93 branch has one vanishing and one active positive channel. A single common source footpoint fails for generic two-current input profiles on the constant chart; the branch label and complementary source information must be kept. This is not a gravitational all-mode/quantum closure or a physical clock derivation. [Source map](papers/native-two-chiral-intensity-arrows/SOURCE_MAP.md).
