@@ -116,8 +116,9 @@ derived spacetime is asserted.
     exactly the squared-frequency displacement of the generated
     nonlinear modes. The unit Fourier shell has a positive
     initial source acceleration whenever its nonlinearity is nonzero;
-    an explicit higher-shell two-wave field has a strictly negative
-    derivative after its high output cancels under Leray projection.
+    a matched higher-shell two-wave pair has opposite source
+    derivatives after Leray selects different output radii, despite
+    identical initial scalar budgets and Fourier support.
 14. **NS-12:** the full source obeys a critical `Hdot^(1/2)`
     absorption bound; sufficiently small smooth critical data
     remain globally smooth. This is an established small-data
@@ -201,7 +202,7 @@ calibration, is an explicit future obligation.
   family that defeats energy-only pointwise viscous domination.
 - [NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md):
   exact source acceleration from one Fourier shell, a unit-shell
-  positive-sign control, and an explicit higher-shell negative example.
+  positive-sign control and a matched opposite-sign higher-shell pair.
 - [NS12_CRITICAL_SMALL_DATA_DOCK.md](NS12_CRITICAL_SMALL_DATA_DOCK.md):
   a self-contained periodic proof of the known small-critical-data
   absorption estimate for the complete source.
