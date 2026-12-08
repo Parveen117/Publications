@@ -194,6 +194,13 @@ NS-15's concentration
 family shows that this isolated channel has no energy-only
 uniform-horizon budget across different initial data.
 
+NS-24 defines the smallest moving cut whose high critical tail is
+absorbable by viscosity; [read its frontier and exponent gap](NS24_MOVING_OBSERVER_FRONTIER.md).
+The sharpened NS-16 low-mode commutator makes a finite `5/2`-power
+time moment sufficient for continuation. Energy alone yields only
+a weak-`L1` occupation estimate for that cut. Neither assertion
+closes the gap for all initial data.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
