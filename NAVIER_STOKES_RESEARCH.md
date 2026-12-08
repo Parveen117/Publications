@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–9: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–10: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -20,6 +20,9 @@ identical first low observer jet. NS-8 proves that any preassigned
 finite low-jet depth can remain blind before the next return.
 NS-9 rules out an energy-only universal bound for the time-integrated
 positive stretching source using fixed-energy smooth scaled data.
+NS-10 also rules out an energy-only pointwise estimate that subtracts
+a fixed multiple of enstrophy dissipation, using a compactly
+supported positive-source field and spatial concentration.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
