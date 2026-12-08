@@ -3078,7 +3078,7 @@ The same elementary variance and Taylor estimates give
 \]
 Thus (108) remains valid:
 \[
-\|e_{{\rm pole},L}\|_{\mathcal D_L^{-1}}<\frac1{6000}.
+\|e_{\mathrm{pole},L}\|_{\mathcal D_L^{-1}}<\frac1{6000}.
 \]
 
 All four terms sum to the actual r_L. The triangle inequality
@@ -4470,7 +4470,7 @@ commute with these projections.
 
 Restore the full Gamma and pole columns from T36:
 \[
-r_L=v_L+Q_0^{(L)}\mathcal R_Lp_L+e_{{\rm pole},L},
+r_L=v_L+Q_0^{(L)}\mathcal R_Lp_L+e_{\mathrm{pole},L},
 \qquad
 \|r_L\|_{\mathcal D_L^{-1}}
 <\frac{23}{2000}+\frac{11}{10000}+\frac1{6000}
