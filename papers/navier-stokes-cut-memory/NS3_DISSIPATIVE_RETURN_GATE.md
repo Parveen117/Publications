@@ -54,6 +54,9 @@ Summing the individual coefficient bounds in `L²` only gives
 \]
 
 whose displayed upper bound grows like `N^(1/2)`.
+For the stated lattice count, the cube bound gives `K_N=O(N^(5/2))`;
+the annulus of integer points with `N/2<|k|<=N` gives the matching
+lower order for large `N`. No numerical fit is used.
 Equation (4) is an **insufficient upper bound**, not evidence that
 the actual integrated source grows. Replacing the complete source by
 only one fixed observed mode would lose the collective all-scale
