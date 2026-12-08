@@ -1,9 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) and
-[NS-28](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md)–
-[NS-29](NS29_MIDDLE_STRAIN_TIME_BUDGET.md) are written
+[NS-30](NS30_TYPED_ZERO_BALANCE.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -195,6 +193,12 @@ derived spacetime is asserted.
     for each finite `q`, while the `q=infinity` test remains neutral.
     At `q=2`, energy pays the second time power but the criterion
     asks for the fourth, exposing the short-burst gap.
+32. **NS-30:** a zero unresolved field, zero projected driver,
+    zero scalar source, and zero viscosity-compensated net
+    source are distinct readings. An exact amplitude choice
+    gives a nonzero high-pass state with zero net balance and
+    an active driver; only a time-history inequality closes
+    continuation.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -293,6 +297,9 @@ calibration, is an explicit future obligation.
 - [NS29_MIDDLE_STRAIN_TIME_BUDGET.md](NS29_MIDDLE_STRAIN_TIME_BUDGET.md):
   a time-integrated scale-critical strain gate and finite-`q`
   concentration stress test, with its endpoint boundary.
+- [NS30_TYPED_ZERO_BALANCE.md](NS30_TYPED_ZERO_BALANCE.md):
+  exact operator typing of four zero readings and an active
+  nonzero field whose net high-pass source is zero.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
