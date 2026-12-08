@@ -1,0 +1,108 @@
+# NS-11 — An active zero on one Fourier shell
+
+9 December 2026. For an initial field supported on one Fourier
+radius, the full stretching source is zero at that instant by
+energy orthogonality. The *next* source derivative has an exact
+spectral formula. It can be positive, negative, or zero according
+to the generated modes; this is an initial Taylor statement,
+not a global sign law or a blowup criterion.
+
+## 1. NS11-T1 — exact acceleration identity
+
+Let `u_0` be a smooth, real, mean-zero, divergence-free
+trigonometric polynomial on the unit three-torus, with every
+nonzero Fourier mode on the same sphere `|k|=K>0`. Put
+
+\[
+ \lambda=4\pi^2K^2,\quad -\Delta u_0=\lambda u_0,
+ \quad B_0=\mathbb P[(u_0\cdot\nabla)u_0],
+ \quad\mathcal M(t)=\int\omega^{\mathsf T}S\omega.
+                                                        \tag{1}
+\]
+
+For the smooth local unforced solution of viscosity `nu>0`,
+
+\[
+ \boxed{\mathcal M(0)=0,
+ \qquad\mathcal M'(0)=\|\nabla B_0\|_2^2
+                         -\lambda\|B_0\|_2^2
+ =4\pi^2\sum_k(|k|^2-K^2)|\widehat B_0(k)|^2.} \tag{2}
+\]
+
+In particular, it is the **radius of the actual generated
+nonlinear field**, not an assumed sign of a single cut flux,
+that sets the initial source acceleration. The coefficient is
+independent of `nu` at this first derivative; viscosity remains
+in the full enstrophy equation.
+
+**Proof.** In the notation of NS-7 (7),
+`M(u)=-<-Delta u,B(u,u)>`. Since `<u_0,B_0>=0` by
+incompressibility and `-Delta u_0=lambda*u_0`, the initial
+source vanishes. Differentiate at time zero and substitute
+`u'(0)=-nu*lambda*u_0-B_0`.
+The contribution involving `-nu*lambda*u_0` is
+`-3*nu*lambda*M(u_0)=0`, since `M` is homogeneous cubic.
+The remaining terms give
+
+\[
+ \mathcal M'(0)=\langle-\Delta B_0,B_0\rangle
+ +\lambda\langle u_0,
+       B(B_0,u_0)+B(u_0,B_0)\rangle.           \tag{3}
+\]
+
+Differentiate the identity `<u,B(u,u)>=0` at `u=u_0`
+in the divergence-free direction `B_0`:
+
+\[
+ \|B_0\|_2^2+
+ \langle u_0,B(B_0,u_0)+B(u_0,B_0)\rangle=0.
+                                                        \tag{4}
+\]
+
+Insert (4) into (3), then apply Parseval. This proves (2).
+No Galerkin truncation or sign assumption is used. QED.
+
+## 2. A unit-shell rank-three control
+
+If `K=1` on the integer lattice, the only nonzero wavevectors
+are `+/-e_1,+/-e_2,+/-e_3`. Self-interaction of a single
+divergence-free wave vanishes. Distinct-axis sums and
+differences have `|k|²=2`; the zero mode has no advective
+source. Hence `B_0` is supported entirely on `|k|²=2`, and
+
+\[
+ \boxed{\mathcal M'(0)=4\pi^2\|B_0\|_2^2\ge0,
+ \quad\hbox{strict if }B_0\ne0.}                \tag{5}
+\]
+
+This applies even when the initial unit-shell support spans
+three independent wavevector directions. For example the
+first two waves of NS-7 at unit amplitude,
+`u_0=e_2 cos(2*pi*x_1)+e_3 cos(2*pi*x_2)`, have
+`B_0=-2*pi*e_3*cos(2*pi*x_1)*sin(2*pi*x_2)`,
+`||B_0||²=pi²`, and `M'(0)=4*pi^4`.
+Adding the independent third unit-shell wave from NS-7
+gives a rank-three initial support with the same strict
+positivity for these specified polarizations.
+
+The identity (5) explains the NS-7 two-wave coefficient `4`
+in units of `pi^4`. The NS-7 hidden `|k|=sqrt(3)` mode
+changes the next source derivative through a distinct
+four-wave term. Initial source zero is therefore an **active
+balance**, not proof that the nonlinear history is absent.
+
+## 3. What this does not decide
+
+For a general shell `K`, generated modes can lie on both sides
+of `K`, so (2) has no universal sign. Even the strict positive
+derivative in (5) describes only one instant. The enstrophy
+equation is `W'=M-nu*||grad omega||²`; the viscous term is
+already nonzero at `t=0`. Neither (2) nor (5) yields a
+uniform positive time integral, a global H1 bound, or a
+singularity. Those remain the all-scale gate from NS-1.
+
+| Claim | Status |
+| --- | --- |
+| Single-shell source acceleration (2) | Exact smooth periodic identity |
+| Unit-shell sign (5) | Exact support geometry |
+| All-scale continuation or admissible blowup | Open |
