@@ -109,4 +109,11 @@ complete stretching source into enstrophy dissipation;
 a baseline theorem on a restricted small-data class, not a
 resolution of the universal large-data question.
 
+NS-13 packages the source-labeled frequency-leaf induction into
+a marked observer-depth lower bound;
+[read its proof and attained examples](NS13_MARKED_RECOGNITION_DEPTH.md).
+It is a finite-support classical adapter. It does not derive
+the native operator tower, a physical clock or the all-scale
+positive source estimate.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
