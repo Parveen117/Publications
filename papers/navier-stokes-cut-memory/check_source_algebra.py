@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact changed-claim checks for NS-7, NS-8 and NS-11.
+"""Exact changed-claim checks for NS-7, NS-8, NS-11 and NS-21.
 
 Fourier characters are exp(2*pi*i*k.x). We set pi=1 **only while
 extracting the rational coefficient of the appropriate pi power**:
@@ -167,6 +167,14 @@ def delayed(m: int) -> Wave:
     return out
 
 
+def signed_equal_shell(normal_sign: int) -> Wave:
+    """NS-11/21 matched equal-shell data with opposite source response."""
+    out: Wave = {}
+    cosine(out, (1, 2, 0), (-2, 1, 1), 1)
+    cosine(out, (-2, -1, 0), (1, -2, normal_sign), 1)
+    return out
+
+
 def main() -> None:
     pair_coefficients = (Q(4), Q(0), Q(4, 3), Q(0), Q(44, 3), Q(8))
     pairs = ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3))
@@ -201,7 +209,10 @@ def main() -> None:
     cosine(unit_shell, (0, 1, 0), (0, 0, 1), 1)
     assert source_prime(unit_shell, Q(0)) == G(Q(4))
     assert source_prime(unit_shell, Q(1, 5)) == G(Q(4))
-    print("PASS: exact NS-7 quartet/low jet, NS-8 M=2,3, NS-11 unit shell")
+    for nu in (Q(0), Q(1, 5)):
+        assert source_prime(signed_equal_shell(-1), nu) == G(Q(-216))
+        assert source_prime(signed_equal_shell(+1), nu) == G(Q(936))
+    print("PASS: exact NS-7 quartet/low jet, NS-8 M=2,3, NS-11/21 signed shells")
 
 
 if __name__ == "__main__":
