@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: operator-valued low coefficients expose mixed return
+
+[QG-H73](papers/native-operator-mixed-mode-return/THEOREM.md) derives a nonzero \(u/P\) low-to-high commutator from actual \(H_2\) gradients at a selected Fourier datum. The exact ten-token compiler control and frozen-coefficient countercontrol separate it from H72's fibrewise high-mode return. It is nonzero on a shared Schwartz domain but has zero centered-Gaussian expectation. No claim of a full quantum anomaly or physical measurement follows: remaining \(H_2\) terms, \(H_1\)-\(H_3\), ordering, structure functions, quotient and continuum still need a common calculation. [Review map](papers/native-operator-mixed-mode-return/SOURCE_MAP.md).
+
 ## 8 December 2026: high Fourier CCR return cannot be erased
 
 [QG-H72](papers/native-paninic-ccr-return/THEOREM.md) normal-orders and replays a finite high-mode CCR algebra with the canonical RKF Pāṇinian compiler. For every fixed classical base datum and in-band lapse pair, its affine high-mode commutator equals minus H70's next-order projection defect; a selected positive Gaussian compression exposes that complementary-channel return. The top-frequency datum gives a nonzero exact compiler control, while a false high-mode erasure gives LOCAL_UNIT_COLLAPSE. An algebraic PG14 residue lift preserves products/dagger and zero-specialization without identifying native history with the ADM chart. No single all-mode physical operator identity, nonlinear constraint quotient, continuum or native coframe/clock derivation is closed. [Review map](papers/native-paninic-ccr-return/SOURCE_MAP.md).
