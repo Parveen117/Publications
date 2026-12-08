@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: nonlinear coefficient projector defect located
+
+[QG-H70](papers/native-next-order-fourier-quantum-bracket/THEOREM.md) preserves H68's all-pair **leading** result while exhibiting an exact next-order defect from omitted Fourier products. A (J=2) in-band constant-shift datum yields full (2k^2) versus projected zero; a separate varying-shift datum yields (-ap k^2/8). Their missing mode directions restore equality at the stated data, and the Weyl polynomial commutator inherits the defect on a shared Schwartz domain. No finite-band all-order closure, continuum limit, local physical state space or EMK-derived clock/action follows. [Review map](papers/native-next-order-fourier-quantum-bracket/SOURCE_MAP.md).
+
 ## 8 December 2026: conditional native coframe-to-normal-momentum bridge
 
 [QG-H69](papers/native-emk-coframe-normal-momentum/THEOREM.md) gives an exact frame-covariant two-slice metric increment from U20 coframes and R7 transported differences. Under separately admitted smooth clock/foliation/lapse/shift and MG action, the limit reconstructs the signed ADM momentum required in H63/H68; opposite-rate flat-slice histories and a distinct two-path native parity control test its limits. This does not derive gravitational dynamics or a physical detector from EMK, and local nonlinear quantum algebra/continuum remain open. [Review map](papers/native-emk-coframe-normal-momentum/SOURCE_MAP.md).
