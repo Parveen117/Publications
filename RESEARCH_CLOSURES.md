@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: second-order compact-torus TT/volume compatibility gate
+
+[QG-H60](papers/native-tt-volume-integrability/THEOREM.md) computes a nonzero integrated second-order Einstein constraint for a pure first-order TT wave around flat compact vacuum, then balances it with a homogeneous negative volume momentum and solves the local constraints through second order by a specified conformal metric correction. This prevents a free TT Fock sector from being silently called a perturbative physical sector of the full compact vacuum theory. Brill–Deser linearization instability is credited; all-order integrability, a coupled positive quantum physical Hilbert space and local quantum commutators remain open. [Review map](papers/native-tt-volume-integrability/SOURCE_MAP.md).
+
 ## 8 December 2026: 3+1 classical local constraint closure; quantum anomaly remains open
 
 [QG-H59](papers/native-local-adm-bracket-bridge/THEOREM.md) derives the standard off-shell ADM normal–normal bracket of MG's selected torsion-free 3+1 Einstein action, with a nonzero torus control `−4 pi²`. The LR/zero-`Lambda` cosmological choice cancels from this algebra. This is the local classical spatial-diffeomorphism structure that the homogeneous H57/H58 models could not test. A common-domain quantum representation, its anomaly check, physical quotient and inhomogeneous information readout are still absent. [Cross-repo gravity map](papers/native-local-adm-bracket-bridge/CROSS_REPO_GRAVITY_MAP.md).
