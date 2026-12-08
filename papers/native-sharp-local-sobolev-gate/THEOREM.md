@@ -213,6 +213,26 @@ The \(t,R\) angular expression in H81.16 annihilates the equal-width \(t\) Gauss
 
 The two nonzero creation channels have zero vacuum contractions, and the symmetric dilation has no scalar contraction. Subtracting a vacuum expectation or normally ordering this quadratic expression therefore cannot remove (H81.18). At fixed \(\hbar_{\rm eff}>0\) the defect does **not** approach zero strongly on this explicitly chosen product-Gaussian reference vector under those tensor embeddings. This rules out a **naive Gaussian vacuum-value subtraction for the sharp cutoff and chosen tangent ordering**. It does not exclude an interacting/entangled physical state, a soft regulator, a counterterm justified by a source action, or a different representation. In particular, a vanishing scalar expectation is not an operator closure test.
 
-## 7. Recognition and source obligation
+## 7. H81-T6: optimal \(K+j\) canonical padding at low-band base data
 
-H80 shows that a cut can keep an exact zero balance while returning information through a complementary channel. H81 places a quantitative constraint on doing that in H70's *local* canonical Fourier chart: at fixed low lapses, dropping high canonical directions is uniformly harmless for this **classical** next bracket coefficient on precisely the regularity region (H81.5), and not on weaker full product balls. The fixed-action raw quantum moments required to apply this sufficient bound cannot stay uniformly finite by (H81.13), and the specified product Gaussian still has a growing **operator** return by (H81.18) despite zero mean. This does not identify H80's radial \(\phi_N\) return with the ADM Fourier return. A source-derived EMK/coframe map would have to transport its cut, pairing and retained histories to \(u,t,P,R\), satisfy the same zero-specialization contract, and construct a viable quantum state/renormalization contract before the finite-form estimate could support physical quantum gravity. The active prime-cut choices in H80 supply neither these budgets nor a new gravitational energy law. [Source and review map](SOURCE_MAP.md).
+There is also a constructive **finite-order** repair to pair with the sharp-cutoff obstruction. Let all four base fields lie in \(\mathcal E_K\), all lapses in \(\mathcal E_j\), and \(K\ge j\ge1\). Embed the base data by zero-padding their higher coordinates into a canonical chart \(\mathcal E_L\). Take Poisson brackets using *all* canonical \(\mathcal E_L\) directions **before** evaluating at the padded base. Every H70 gradient in H81.1 has support at most \(K+j\): each is a product of one low lapse (or its derivative) and one base field (or its derivative). The \(H_1\)-\(H_3\) contraction already has no projection defect for \(L\ge j\). Therefore H70.7 vanishes term by term whenever \(L\ge K+j\), and H70.5–6 give, for **every** such base datum and lapse pair,
+
+\[
+\boxed{\mathcal B_L^{(2)}(N,M)\big|_{\mathcal E_K\text{ base}}
+=\langle (NM'-MN')(-Pu'+2Rt')\rangle
+=[\epsilon^2]D[q^{xx}(NM'-MN')],
+\quad L\ge K+j.}                                      \tag{H81.19}
+\]
+
+This extends H71's \(K=j\) doubled-band repair to a **fixed low lapse band** with only \(j\) additional frequencies beyond an arbitrary field cutoff \(K\). It is sharp among contiguous canonical pads. For \(K>j\), H75's datum \(N=\cos(2\pi jx)\), \(M=\sin(2\pi jx)\), \(t=T\cos(2\pi Kx)\), \(P=S\sin(2\pi Kx)\), \(u=R=0\) has its indispensable sum-frequency contraction at \(K+j\). Every \(K\le L<K+j\) omits it and gives the exact defect \((2\pi K)^2TS/4\ne0\). At \(K=j\), H71's top-frequency \(u,P\) control requires \(2j=K+j\). Hence no smaller contiguous pad works uniformly for all the stated data:
+
+\[
+\boxed{L_{\rm least}=K+j\quad
+\text{for this coefficient, base band and lapse catalogue}.} \tag{H81.20}
+\]
+
+At every \(K\), (H81.19) is a classical bracket **evaluated at padded base data**. The padded high canonical coordinates cannot be set to zero *as operators* in a CCR representation, and the \(\mathcal E_{K+j}\) phase space itself fails at its own top data until more directions are added. Thus (H81.19) does not cancel the Gaussian quantum action (H81.18), produce a finite exact Dirac algebra, or build a continuum limit. It instead specifies the least complementary channel count that an order-by-order, source-compatible regulator must retain at this gate.
+
+## 8. Recognition and source obligation
+
+H80 shows that a cut can keep an exact zero balance while returning information through a complementary channel. H81 places a quantitative constraint on doing that in H70's *local* canonical Fourier chart: at fixed low lapses, dropping high canonical directions is uniformly harmless for this **classical** next bracket coefficient on precisely the regularity region (H81.5), and not on weaker full product balls; \(K+j\) retained canonical directions repair it **exactly at every base datum** by (H81.19). The fixed-action raw quantum moments required to apply the sufficient bound cannot stay uniformly finite by (H81.13), and the specified product Gaussian still has a growing **operator** return by (H81.18) despite zero mean. This does not identify H80's radial \(\phi_N\) return with the ADM Fourier return. A source-derived EMK/coframe map would have to transport its cut, pairing and retained histories to \(u,t,P,R\), satisfy the same zero-specialization contract, and construct a viable quantum state/renormalization contract before the finite-form estimate could support physical quantum gravity. The active prime-cut choices in H80 supply neither these budgets nor a new gravitational energy law. [Source and review map](SOURCE_MAP.md).
