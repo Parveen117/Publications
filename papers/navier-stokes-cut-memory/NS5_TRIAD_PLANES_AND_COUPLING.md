@@ -102,7 +102,40 @@ separate fixed-plane two-dimensional estimates is therefore not a
 proof of a three-dimensional bound. This is the precise geometry
 that an all-scale signed-source estimate must keep.
 
-## 3. NS5-T3 — noncoplanar planes meet dynamically
+## 3. NS5-T3 — a sharper equal-radius cancellation
+
+There is an explicit scale factor behind the selection rule. On one
+fixed plane, let `theta_hat(a)` and `v_hat(b)` be Fourier coefficients
+of the normal scalar and in-plane velocity. The complete cubic source
+in (5) has the *ordered* resonant sum
+
+\[
+ \boxed{\mathcal M_V
+  =4\pi^3 i\!\sum_{a+b+c=0}
+   (|c|^2-|a|^2)
+   (\widehat v(b)\cdot c)
+   \widehat\theta(a)\widehat\theta(c).}       \tag{6}
+\]
+
+The sum is real after conjugate resonances are paired. To derive it,
+write the nonlinear part of `d||grad theta||²/2dt` as
+`-<-Delta theta,v·grad theta>`. Its ordered Fourier sum has the
+factor `-8*pi³*i*|a|²*(v_hat(b)·c)`. Average that sum with the
+same sum after exchanging `a` and `c`, and use
+`v_hat(b)·a=-v_hat(b)·c` because `a+b+c=0` and
+`b·v_hat(b)=0`. The averaged factor is (6). This derivation
+preserves every resonant term and its sign.
+
+For **one triad**, if its two normal-polarization inputs have
+`|a|=|c|`, the contribution in (6) vanishes exactly. The same fact
+has a short operator proof: if `theta` lies entirely on a single
+Fourier radius, `-Delta theta` is a scalar multiple of `theta`,
+so `-<-Delta theta,v·grad theta>=0` at that instant. Unequal
+normal-mode radii are necessary for nonzero instantaneous
+stretching in this triad channel, but they give no positive sign.
+An evolving scalar can immediately populate other radii.
+
+## 4. NS5-T4 — noncoplanar planes meet dynamically
 
 In NS-4 (6), the `w,v,z` wavevectors lie in the `x_1,x_2` plane.
 The fourth wave `s=D e_1 cos(2*pi*L*x_3)` has wavevector
@@ -110,13 +143,13 @@ The fourth wave `s=D e_1 cos(2*pi*L*x_3)` has wavevector
 
 \[
  \widehat{B(u_0,u_0)}(p+s_*)
-       =\frac{i\pi}{2}MBD(1,-M,0),\quad p=(M,1,0). \tag{6}
+       =\frac{i\pi}{2}MBD(1,-M,0),\quad p=(M,1,0). \tag{7}
 \]
 
 For nonzero `B,D` this is a nonzero new mode, transverse to
 `p+s_*`. The evolving field therefore cannot be treated as one
 fixed-plane solution. The initial signed source (NS-4 (8)) still
-comes from its three-mode subset; (6) identifies an actual
+comes from its three-mode subset; (7) identifies an actual
 cross-plane interaction that occurs immediately. Neither fact
 bounds the later sum of all interacting planes.
 
@@ -125,7 +158,9 @@ bounds the later sum of all interacting planes.
 The next mathematically decisive lemma would control the *positive
 time integral of the total triad-plane sum*, together with viscosity,
 without treating the changing normals as separate conserved
-sectors. Alternatively an admissible blowup construction would
+sectors. The radial mismatch in (6) is one exact cancellation to
+retain, but it does not control the remaining sum. Alternatively
+an admissible blowup construction would
 have to verify its original-data and force class. NS-4 (1) must
 retain its finite-cut boundary term in either route. A static
 single-triad sign or a fixed-plane two-dimensional estimate is
@@ -143,6 +178,7 @@ decomposition.
 | --- | --- |
 | Fixed-plane equations and budgets (2)–(5) | Exact for smooth periodic fields |
 | Per-triad polarization selection | Exact cubic algebra |
-| Cross-plane interaction (6) | Exact initial Fourier coefficient |
+| Equal-radius cancellation (6) | Exact resonant algebra |
+| Cross-plane interaction (7) | Exact initial Fourier coefficient |
 | Uniform control of all changing triad planes | Open |
 | Global regularity or admissible blowup | Not established |
