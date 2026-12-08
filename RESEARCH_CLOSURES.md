@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: next-time reduced null-wave gradient gate repaired at selected order
+
+[QG-H125](papers/native-quadratic-relation-time-tower/THEOREM.md) supplies four smooth, spatial weight-one densities with a factor \((B-1)^2\). They first respond in the antisymmetric H–H bracket at order \(a\eta t^2\) on H93's physical classical null wave and furnish independent \(v',v'',v''',v''''\) channels. Exact arbitrary-function symbolic algebra fixes \(\mu_E=83/48,\mu_J=\lambda/2+9/8,\mu_2=-1/4,\mu_3=1/8\) for a held-fixed positive-branch transverse coefficient \(\lambda\); the full \(O(a\eta t^2)\) cross then vanishes for every smooth local wave and compact lapse. The prior reduced mixed, flat, first-time and first transverse all-smear gates remain at their stated orders. This does not establish exact nonflat closure, corrected four-dimensional evolution, an all-branch law, higher orders or a quantum state. [Source map](papers/native-quadratic-relation-time-tower/SOURCE_MAP.md).
+
 ## 8 December 2026: next null-wave time order remains open for the co-moving trial
 
 [QG-H124](papers/native-next-time-null-obstruction/THEOREM.md) derives a nonzero \(O(a\eta t^2)\) reduced H–H coefficient on H93's exact smooth null wave after H123's mixed bracket and \(O(a\eta t)\) repairs. For local intensity \(v_z=1+x+zx^2\), the coefficient is \(-2\int M[(6\lambda+55)v_z'+(6\lambda+9)v_z'']/3\). On the single \(z=1\) profile, no fixed finite \(\lambda\) cancels the whole density for arbitrary compact lapses. The proof uses exact formal jets of H93's classical solution and the full reduced normal flow, with a smooth compact global realization and local corrected-constraint ODE. A new covariant density or a properly varied field-dependent coefficient is required; full four-dimensional action/algebra and quantum physical states remain unresolved. [Source map](papers/native-next-time-null-obstruction/SOURCE_MAP.md).
