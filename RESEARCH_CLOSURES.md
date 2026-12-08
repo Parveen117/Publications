@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: common-domain leading bracket for all in-band lapses
+
+[QG-H68](papers/native-bandlimited-leading-quantum-bracket/THEOREM.md) represents the linear and quadratic ADM constraint coefficients on a single Schwartz space for a finite x-Fourier band. Their leading quantum normal–normal commutator closes to the linearized diffeomorphism generator for every two lapses inside the band, with two nonzero witnesses and a quantified outside-band failure. Nonlinear \(H_2\)-\(H_2\), field-dependent structure functions, all spatial directions, full quantum domain/quotient, continuum and EMK adapter remain open. [Review map](papers/native-bandlimited-leading-quantum-bracket/SOURCE_MAP.md).
+
 ## 8 December 2026: exact repair of the first mode-projection bracket defect
 
 [QG-H67](papers/native-fourier-bracket-mode-repair/THEOREM.md) adds canonically paired zero and \(2k\) Fourier modes to H64's off-shell chart, recovering the omitted \(+15\kappa_g^2\epsilon^3p^3/8\) kinetic contraction and hence the exact full ADM bracket at H64's flat witness. The finite chart is not shown to close for other data/higher products; a common-domain local quantum regulator, physical quotient and native EMK adapter remain open. [Review map](papers/native-fourier-bracket-mode-repair/SOURCE_MAP.md).

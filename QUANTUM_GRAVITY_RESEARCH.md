@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: every finite-band lapse pair passes the leading quantum bracket
+
+[QG-H68](papers/native-bandlimited-leading-quantum-bracket/THEOREM.md) extends H63's one nonzero local quantum commutator coefficient to **all lapse pairs** in a fixed real Fourier band of an x-dependent diagonal 3+1 ADM tangent chart. On one Schwartz domain, the antisymmetrized \(H_1,H_2\) commutator equals \(i\hbar_{\rm eff}D_1[NM'-MN']\); two distinct pairs give nonzero values. An outside-band lapse has a computed \(2k^2p\) projection defect, and dropping the mixed DeWitt momentum term makes the in-band nonzero tests fail. This is leading perturbative coefficient closure for a restricted polarized family, not nonlinear structure-function closure, arbitrary smooth lapses, a physical quotient or a native EMK quantization. [Sources and limits](papers/native-bandlimited-leading-quantum-bracket/SOURCE_MAP.md).
+
 ## 8 December 2026: first nonlinear Fourier bracket cancellation restored
 
 [QG-H67](papers/native-fourier-bracket-mode-repair/THEOREM.md) augments H64's one-cosine canonical chart by zero and double-frequency diagonal metric/momentum modes. At the same flat off-shell datum, their exact bracket contributions are \(+(10/8)\kappa_g^2\epsilon^3p^3\) and \(+(5/8)\kappa_g^2\epsilon^3p^3\), cancelling H64's spurious cubic term and reproducing the full H59 value \(-\epsilon k^2p\). This is a constructive first nonlinear **classical** regulator control for one datum and lapse pair, not an invariant finite Fourier subalgebra or a nonlinear quantum anomaly proof. H63's leading operator check, H66's global physical readout, arbitrary local smearing/continuum and the EMK typed map remain distinct gates. [Sources and limits](papers/native-fourier-bracket-mode-repair/SOURCE_MAP.md).
