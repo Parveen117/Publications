@@ -81,9 +81,13 @@ high-pass net source of this smooth, nonzero datum is
 Moreover `L(u_0)` cannot vanish, because its pairing
 with `-Delta u_0` is nonzero in (4). Standard local
 smooth theory supplies a genuine unforced solution
-through this initial reading. Its **full enstrophy derivative**
-is exactly zero at that instant, `W'(0)=Gamma_N(0)=0`,
-because initially `P_Nu_0=0`. Yet the kinetic-energy law gives
+through this initial reading. The integer Fourier sublattice
+`ell*Z^3` is invariant under convolution and viscosity;
+uniqueness of the smooth evolution keeps `P_Nu(t)=0`
+for as long as this solution is smooth. Thus `w=u` and
+`W'(t)=Gamma_N(t)` on that whole interval. In particular
+its **full enstrophy derivative** is exactly zero initially,
+`W'(0)=Gamma_N(0)=0`. Yet the kinetic-energy law gives
 `E'(0)=-2nu*||grad u_0||_2^2<0`; the field is evolving.
 Thus a *balanced net zero* can be an active relation of
 production to dissipation, not an empty or inactive state.
