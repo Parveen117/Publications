@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–23: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–24: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -67,6 +67,9 @@ NS-23 isolates a sharper continuation gate: hidden/hidden return
 to a fixed low cut has a finite time budget from energy; any
 finite-time breakdown must instead have divergent positive
 high/high-to-high enstrophy source beyond every fixed cut.
+NS-24 permits a moving observation cut: its `5/2`-power time
+moment is a conditional continuation gate; energy supplies only
+a weak-`L1` distribution of the needed resolution.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
