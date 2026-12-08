@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: first time jet of the flat balanced seed
+
+[QG-H92](papers/native-balanced-seed-first-motion/THEOREM.md) computes H87-T4's actual first canonical motion: a positive lapse and positive \(P\) force \(\dot B=-2\kappa_gNP<0\), while the selected thermo coordinate rate is \(\dot{\mathcal P}_\perp=108\kappa_gNP\). With common lapse one, its two-end rate difference equals \(54\sigma\kappa_g\int u^2dx/e^2\) by the integrated momentum constraint; the nonzero baseline momentum cancels from this comparison. The Maxwell null-balance condition remains zero at first order. This first-jet and end-ledger result neither supplies finite-time evolution of H87's noncompact datum nor a physical pressure/stress law or quantum closure.
+
 ## 8 December 2026: silent and active light-direction constraints
 
 [QG-H91](papers/native-null-constraint-balance/THEOREM.md) provides the exact positive Maxwell squares in the two null combinations of H87's Einstein–Maxwell constraints. A nonzero null field vanishes in one matter branch, carries twice its energy in the other, and is balanced by gravity on both H87's initial seed and H88's evolving solution. An exact finite three-point thermo observation detects a positive second layer where the first odd contrast is silent; no prime-specific effect is inferred. H89's one-mode bare quantum square has a nonzero floor, so the classical silent branch cannot be promoted to a literal unreduced operator zero without an explicit reduction, polarization or ordering choice. Null smears depend on the metric; no new quantum constraint closure is claimed.
