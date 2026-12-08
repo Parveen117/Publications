@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–29: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–30: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -94,6 +94,11 @@ middle-strain `L^q` norm to power `p` suffices for continuation.
 At each finite `q` an energy-only time budget fails under the
 NS-15 concentration stress test. This is a scoped use of
 prior middle-strain regularity theory, not an all-data closure.
+NS-30 types the programme's zero reading: absent high-pass
+field, absent projected nonlinear driver, zero scalar
+stretching, and zero production-minus-viscosity are distinct.
+It constructs a nonzero field with exact instantaneous net
+balance and active source, without inferring persistent balance.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
