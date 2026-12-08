@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–13: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–14: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -32,6 +32,9 @@ proposed all-data extension.
 NS-13 gives a source-marked arithmetic recognition depth: it
 predicts the earliest possible distinguishing low jet without
 assuming that the actual nonlinear coefficient is nonzero.
+NS-14 builds a typed classical time-jet adapter and proves that
+no finite visible jet plus energy and viscosity predicts its
+next layer for every smooth datum; a full native lift remains open.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
