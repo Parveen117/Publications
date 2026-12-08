@@ -24,7 +24,8 @@
 [NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) and
 [NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) and
 [NS-25](NS25_LARGE_BELTRAMI_BALANCE.md) and
-[NS-26](NS26_COMPENSATED_HIGH_PASS_GATE.md) are written stages for
+[NS-26](NS26_COMPENSATED_HIGH_PASS_GATE.md) and
+[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -197,6 +198,10 @@ derived spacetime is asserted.
     of high-pass self-stretching **minus its own viscous loss**.
     Finite net excess at one fixed cut implies continuation;
     NS-15 rules out an energy-only universal allowance for it.
+29. **NS-27:** the universal instantaneous bound
+    `|M|<=C*E^(3/8)*V^(9/8)` has a scaling-sharp dissipation
+    exponent in the energy-only power-law class: NS-10's
+    fixed-energy concentration attains that exponent.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -284,6 +289,9 @@ calibration, is an explicit future obligation.
 - [NS26_COMPENSATED_HIGH_PASS_GATE.md](NS26_COMPENSATED_HIGH_PASS_GATE.md):
   the exact compensated high-pass enstrophy ledger, its
   continuation criterion and fixed-energy stress test.
+- [NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md):
+  a full-source Sobolev upper bound and an exact concentration
+  lower test for its energy-only dissipation exponent.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
