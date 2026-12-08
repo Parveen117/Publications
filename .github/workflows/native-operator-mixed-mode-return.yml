@@ -1,0 +1,36 @@
+name: Native operator mixed-mode return controls
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'papers/native-operator-mixed-mode-return/**'
+      - '.github/workflows/native-operator-mixed-mode-return.yml'
+  push:
+    branches: [main, 'codex/quantum-gravity-*']
+    paths:
+      - 'papers/native-operator-mixed-mode-return/**'
+      - '.github/workflows/native-operator-mixed-mode-return.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mixed-return:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Publications
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Checkout canonical RKF operator engine at source pin
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Parveen117/Recognition-Kernel-Framework
+          ref: c5cb1b066c82067f6817f60ece9d7deb57af5487
+          path: rkf
+          persist-credentials: false
+      - name: Check ten-token mixed CCR return and frozen control
+        run: node papers/native-operator-mixed-mode-return/tests/test_mixed_mode_ccr.cjs rkf
