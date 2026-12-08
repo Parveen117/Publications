@@ -1,0 +1,112 @@
+# NS-1 — A cut-complete observer for Navier–Stokes
+
+**Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
+[NS-3](NS3_DISSIPATIVE_RETURN_GATE.md),
+[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md),
+[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md) and
+[NS-6](NS6_PLANE_RETURN_MEMORY.md) are written stages for
+smooth solutions on the periodic three-torus.
+They prove exact cut identities, a distinguishing example, fixed-cut
+control and a zero-visible-velocity return. They do not establish
+global regularity, an admissible blowup, or a solution of a Clay
+alternative. The proposed all-scale bound remains open.
+
+## Why begin here?
+
+The Recognition Kernel programme asks what a cut sees, what it hides, and
+which retained information makes an operation lawful. In a fluid, the
+unresolved modes can interact with each other and change a visible mode.
+The exact observable therefore has two channels: the retained velocity
+and its unresolved nonlinear source. The latter is computed from the full
+fluid state, not guessed from a finite reading.
+
+The study starts from the **actual three-dimensional incompressible
+Navier–Stokes equation** with positive viscosity and zero force on
+`T³ = R³/Z³`. The first examples are independent of the third spatial
+coordinate; NS-4 adds a three-coordinate-dependent witness with
+nonzero dynamic coupling. These audit the observer and the stretching
+sign, not a singularity. The physical clock and spatial torus are
+explicitly admitted classical PDE coordinates. No identification with a
+native thermodynamic TVSP response, physical measurement device, or
+derived spacetime is asserted.
+
+## What has been established in this stage
+
+1. **Exact source-preserving cut:** for every Fourier cutoff `N`, the
+   projected equation includes an explicit source `R_N` made of every
+   retained/hidden and hidden/hidden interaction. The retained kinetic
+   energy has the signed transfer `Pi_N = <u_N,R_N>`.
+2. **An exact distinguishing pair:** two smooth divergence-free data
+   have the same entire retained velocity at a selected finite cutoff,
+   but different instantaneous retained derivatives. The flux has
+   either sign. Thus there is no source-free autonomous finite-cut law
+   valid for all smooth data.
+3. **A separate continuation gate:** the complete positive part of a
+   projected vorticity-source budget, if bounded uniformly across every
+   cutoff by a finite function of initial data, viscosity and elapsed
+   time, implies continuation. Establishing such a bound is the open
+   mathematical task. The condition is a sufficient restatement of the
+   missing a priori control, not a proven new regularity theorem.
+4. **NS-2:** incompressibility replaces the large input frequency in a
+   hidden pair by its small returned frequency. A fixed cut is Lipschitz
+   controlled by initial energy, even if high gradients grow. Two high
+   modes can produce a nonzero low-mode derivative from zero visible
+   velocity and zero instantaneous flux; its low energy grows quadratically.
+5. **NS-3:** viscous dissipation bounds the time-integrated return of
+   arbitrarily distant hidden pairs to each *fixed* observed mode.
+   A scaled smooth family shows why initial energy alone cannot give
+   a pointwise source bound uniform over every cut.
+6. **NS-4:** the exact vorticity source at a finite cut equals a
+   weighted integral of lower-cut kinetic fluxes **minus its boundary
+   flux**. The complete signed scale moment equals the full stretching
+   source and the classical strain-determinant integral. A
+   three-coordinate-dependent smooth family has either sign of
+   stretching and a nonzero dynamic third-coordinate coupling.
+   The identity does not bound its own positive part.
+7. **NS-5:** each noncollinear cubic Fourier triad has its own
+   wavevector plane; its integrated stretching contribution needs
+   two out-of-plane polarizations and one in-plane polarization.
+   Equal-radius normal-polarization pairs cancel exactly in that
+   triad's cubic source.
+   Different triad planes share modes and couple dynamically, so
+   fixed-plane regularity cannot be summed into a 3D theorem.
+8. **NS-6:** a whole plane observer has no mixed plane/complement
+   source; only two off-plane modes can return to it. An explicit
+   smooth 3D datum has zero initial plane source but a nonzero
+   source derivative and a quadratic change in the plane reading.
+   This witness has an exact global smooth reduction in a *tilted*
+   invariant plane; it tests memory, not a rank-three singularity.
+
+This is a **resolution-operator scaffold**: all cut levels, source
+channels and ordered evolution histories are retained before any
+single-level readout. The cut depth `N` is neither elapsed time nor the
+thermodynamic `lambda` in the existing TVSP tower. A faithful lift into
+that full native operator/compass carrier, with typed specialization and
+calibration, is an explicit future obligation.
+
+## Reading order
+
+- [THEOREM.md](THEOREM.md): definitions, derivations, exact negative
+  controls and conditional continuation statement.
+- [NS2_RETURN_AND_ZERO_READING.md](NS2_RETURN_AND_ZERO_READING.md):
+  return-frequency cancellation, complete source bounds, bounded fixed
+  observers, active zero reading and exact composition between cuts.
+- [NS3_DISSIPATIVE_RETURN_GATE.md](NS3_DISSIPATIVE_RETURN_GATE.md):
+  time-integrated fixed-mode return, a scaled negative control and
+  the remaining collective all-scale source question.
+- [NS4_SCALE_MOMENT_AND_STRAIN.md](NS4_SCALE_MOMENT_AND_STRAIN.md):
+  finite-cut boundary correction, all-scale flux/strain identity,
+  planar audit and signed 3D-dependent initial witness.
+- [NS5_TRIAD_PLANES_AND_COUPLING.md](NS5_TRIAD_PLANES_AND_COUPLING.md):
+  fixed-plane equations, triad-polarization and radius selection, and
+  the dynamic cross-plane coupling gate.
+- [NS6_PLANE_RETURN_MEMORY.md](NS6_PLANE_RETURN_MEMORY.md):
+  exact plane/complement source, no mixed return and a calculated
+  second-order memory witness, with its global special-family solution.
+- [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
+  current 2026 Navier–Stokes claims, provenance and next proof gates.
+- [check_triad.py](check_triad.py): an independent numerical quadrature
+  sanity check for the displayed triad; its result is **not** a proof.
+
+Run the single changed-claim check with `python3.12 check_triad.py`.
+No predecessor certificate, theorem packet, or CI suite is modified.
