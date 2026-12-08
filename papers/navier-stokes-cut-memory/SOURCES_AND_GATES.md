@@ -54,7 +54,8 @@ settle it or establish a Clay alternative.
 
 NS-5 decomposes one invariant wavevector plane into a 2D velocity
 and an advected scalar, yielding an exact per-triad polarization
-selection rule; [read the derivation](NS5_TRIAD_PLANES_AND_COUPLING.md).
+selection rule and equal-radius cancellation;
+[read the derivation](NS5_TRIAD_PLANES_AND_COUPLING.md).
 It also records a nonzero interaction between different wavevector
 planes. Standard smooth 2D regularity applies only while the
 support remains in one fixed plane; it does not control the coupled
