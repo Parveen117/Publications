@@ -107,7 +107,7 @@ Because `L>=2`, `e_3` is not in the integer span of these
 initial waves. Solving the unimodular planar relation gives
 
 \[
- e_1=q-Mp,qquad
+ e_1=q-Mp,\qquad
  e_2=(M^2+1)p-Mq.                            \tag{9}
 \]
 
