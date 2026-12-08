@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–14: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–15: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -35,6 +35,10 @@ assuming that the actual nonlinear coefficient is nonzero.
 NS-14 builds a typed classical time-jet adapter and proves that
 no finite visible jet plus energy and viscosity predicts its
 next layer for every smooth datum; a full native lift remains open.
+NS-15 carries the compact positive-source example over a common
+rescaled smooth interval. At fixed energy, its integrated positive
+stretching minus any fixed multiple of viscous enstrophy loss
+becomes arbitrarily large on shrinking time intervals.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
