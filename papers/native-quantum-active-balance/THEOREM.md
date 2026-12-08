@@ -31,14 +31,14 @@ The plus/minus notation labels the sign of volume momentum; positive ADM lapse m
 
 ## 2. H79-T1: a sharp nonempty balance floor
 
-For either Cartesian TT coordinate, \(b_i=-i\partial_{a_i}\) and \([a_i,b_i]=i\). On Schwartz functions let \(L_i=b_i-i\Omega a_i\). Direct multiplication gives
+In the **auxiliary full two-phase oscillator space**, for either Cartesian TT coordinate \(b_i=-i\partial_{a_i}\) and \([a_i,b_i]=i\). On full Schwartz functions let \(L_i=b_i-i\Omega a_i\). Direct multiplication gives
 
 \[
 L_i^*L_i=b_i^2+\Omega^2a_i^2-\Omega,
 \qquad h_2=L_c^*L_c+L_s^*L_s+2\Omega I.                 \tag{H79.4}
 \]
 
-The equality extends in quadratic-form sense to the oscillator form domain. Thus every normalized physical state with finite \(\rho\)-expectation satisfies
+Each \(L_i\) can take a rotation-invariant state out of the \(m=0\) subspace. Nevertheless their summed squared norms are a well-defined quadratic form on radial Schwartz states, and the sum equals the radial restriction of \(h_2-2\Omega I\). The equality extends in form sense to the radial oscillator domain; it does **not** make the individual \(a_i,b_i,L_i\) Dirac operators on the projected physical space. Thus every normalized physical state with finite \(\rho\)-expectation satisfies
 
 \[
 \boxed{\langle\beta_\pm\rangle=0,
@@ -58,7 +58,7 @@ H_2=-3\kappa_gs^2+2\kappa_g|\mathbf b|^2
 \qquad P_0=\sqrt{3/2}\,s .                                \tag{H79.6}
 \]
 
-Here the last term originates in H60's spatial-curvature gradient calculation. The first is the negative homogeneous volume-momentum contribution; it is not material fluid pressure. In the minimum physical Gaussian, elementary Gaussian integration yields
+Here the last term originates in H60's spatial-curvature gradient calculation. The first is the negative homogeneous volume-momentum contribution; it is not material fluid pressure. In the minimum physical Gaussian, elementary Gaussian integration in the auxiliary two-phase chart yields
 
 \[
 \langle|\mathbf a|^2\rangle_0=\Omega^{-1},\qquad
@@ -67,7 +67,7 @@ Here the last term originates in H60's spatial-curvature gradient calculation. T
                                                                \tag{H79.7}
 \]
 
-Consequently, **with all three terms expressed in the same H62 tangent normalization**,
+The individual vector means in (H79.7) are auxiliary chart moments; \(|\mathbf a|^2\), \(|\mathbf b|^2\) and their expectation values are rotation invariant and descend to the projected sector. Consequently, **with all three terms expressed in the same H62 tangent normalization**,
 
 \[
 \boxed{3\kappa_g\langle s^2\rangle_0
