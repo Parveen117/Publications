@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: conserved boundary rate–area balance
+
+[QG-H118](papers/native-null-boundary-rate-area-balance/THEOREM.md) derives \(I_\partial=(\Gamma/A)B^{3/4}\) as a weak first integral of the homogeneous vacuum ADM end system, with bracket proportional to its Hamiltonian constraint. On H93's exact null-wave spacetime \(I_\pm(t)=\kappa_gP_\pm\) throughout the positive short-time slab even though \(\Gamma/A\) and \(B\) each evolve. Their difference is \(\kappa_g\int u_0^2/(2e^2)>0\) in H93's chosen orientation. This supplies a classical dynamic reference for H117's flat compact-support gate, but boundary generators, corrected nonflat and full quantum algebra remain open. [Source map](papers/native-null-boundary-rate-area-balance/SOURCE_MAP.md).
+
 ## 8 December 2026: H93 null-wave seed passes the anchored first H–H test
 
 [QG-H117](papers/native-boundary-null-first-hh-gate/THEOREM.md) replaces the circle response by the local line Schwarzian and uses the left asymptotic normal rate \(g_-=\kappa_gP_0\), preserved under compact-support lapse/shift variations. The projective, momentum-frame, cubic and transverse responses cancel their first-order H–H cross terms on H93's nonzero full classical Einstein–Maxwell null-wave initial constraints; at arbitrary flat reduced data the residual is \(a\kappa_gH_a[NM''-MN'']/(3g_-)+O(a^2)\). The line mixed anomaly coefficient and \(D\)–\(H\), nonflat evolution, boundary charges, higher orders and operator states are unproved. [Source map](papers/native-boundary-null-first-hh-gate/SOURCE_MAP.md).
