@@ -100,7 +100,31 @@ The H82 order-five classical padding condition is met for \(K=j=2\) by **any \(L
 
 The bracket notation on the left means **evaluate the Weyl symbol at this phase-space datum**; it is not an instruction to set high quantum operators to zero. Because the correction is a nonzero linear polynomial in \(P,R\), it is also a nonzero operator on the finite common domain. Its coefficient on this low-frequency witness does not shrink merely by increasing the sharp Fourier pad. A normalized finite-mode Gaussian with mean momentum \(P=\cos(2\pi x)\), \(R=0\) gives the same expectation for the *difference operator*, since that operator is linear.
 
-## 4. Recognition meaning and remaining gates
+## 4. H83-T3: local form and a classical constraint-surface control
+
+On *admitted* lapse modes \(\mathcal E_j\subseteq\mathcal E_L\), (H83.7) gives
+\[
+C_LF=\big[3L(L+1)+1\big]F+\frac{F''}{4\pi^2}.
+\]
+The common scalar multiple cancels in \(M(C_LN)-N(C_LM)\). With \(V=NM'-MN'\), its derivative is \(V'=NM''-MN''\), so (H83.6)'s additional symbol simplifies to the exact, cutoff-independent **fixed-chart** expression
+\[
+\boxed{\mathfrak M^{(5)}(N,M)
+=\frac{\kappa_g^2\hbar_{\rm eff}^2}{64\pi^2}
+ \left\langle(19P+6R)V'\right\rangle,\quad
+ N,M\in\mathcal E_j,\ L\ge j.}                       \tag{H83.10}
+\]
+Here \(\mathfrak M^{(5)}\) denotes only the extra Moyal symbol, not a new physical diffeomorphism generator. The unit-circle coordinate and sharp spectral cutoff determine its coefficient; fixed-chart locality does not make it a generally covariant law.
+
+There is a stronger control on the **classical constraint surface**. In (H83.8), replace the momentum datum by \(P=0,\ R=\cos(2\pi x)\), while keeping \(u=t=0\). The spatial metric is exactly flat and \(\pi^{ij}=\epsilon\operatorname{diag}(0,R,R)\). The ADM Hamiltonian density vanishes *pointwise* because
+\(\pi^{ij}\pi_{ij}-\pi^2/2=2\epsilon^2R^2-(2\epsilon R)^2/2=0\); all momentum constraints vanish because \(\partial_j\pi^{ij}=0\). Thus every **classical** \(H[N]\) and \(D[\xi]\) is zero at this datum. But (H83.6) gives
+\[
+\boxed{\mathfrak M^{(5)}(N,M)\big|_{P=0,\ R=\cos(2\pi x)}
+=-\frac{9}{32}\kappa_g^2\hbar_{\rm eff}^2\ne0,
+\qquad L\ge6.}                                       \tag{H83.11}
+\]
+The full classical order-five bracket is zero here and H82 padding restores its finite-chart coefficient. Equation (H83.11) shows that the chosen bare-Weyl contact symbol is not simply a multiple of the **classical** diffeomorphism constraint on this chart. A point on the classical constraint surface does **not** supply a quantum state annihilated by constraint operators, so this is not a physical on-shell quantum anomaly theorem.
+
+## 5. Recognition meaning and remaining gates
 
 The term counts three canonical contraction paths through the retained band. The two lapse frequencies have different path multiplicities: their difference is \(2^2-1^2=3\), independent of the pad once the low modes fit. H82's **classical** memory rule retains enough variation channels to repair the ordinary Poisson bracket; H83 shows that this alone does not fix the selected Weyl ordering. One must specify and verify an ordering counterterm, a different regulator/representation, or a compatible source-derived operator law before calling the local quantum algebra closed. The frequency-square count does **not** derive a prime cycle, a universal vacuum structure or a new gravitational force.
 
