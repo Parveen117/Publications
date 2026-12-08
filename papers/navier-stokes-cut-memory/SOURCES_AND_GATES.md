@@ -61,4 +61,11 @@ planes. Standard smooth 2D regularity applies only while the
 support remains in one fixed plane; it does not control the coupled
 3D sum.
 
+NS-6 isolates an exact whole-plane return channel: mixed
+plane/complement terms cannot return to the plane, but two
+off-plane waves can; [read the proof and delayed-source witness](NS6_PLANE_RETURN_MEMORY.md).
+The witness has zero initial plane source and a calculated nonzero
+first derivative. Neither its finite-mode coefficient nor its
+second-order local expansion is an all-scale bound.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
