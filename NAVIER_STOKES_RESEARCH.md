@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–12: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–13: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -29,6 +29,9 @@ the generated modes' frequency displacement.
 NS-12 derives the established small-critical-data global regime
 with the complete source, as a positive calibration for any
 proposed all-data extension.
+NS-13 gives a source-marked arithmetic recognition depth: it
+predicts the earliest possible distinguishing low jet without
+assuming that the actual nonlinear coefficient is nonzero.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
