@@ -147,6 +147,13 @@ norm allowance needs at least ninth-power growth along this family;
 the uniform-horizon integrated compensated allowance needs at least
 fourth-power growth along it. No matching upper estimate is supplied.
 
+NS-18 compares two globally smooth initial unit-shell states with
+identical kinetic energy, enstrophy, dissipation, helicity and zero
+stretching, but distinct first stretching-source derivatives;
+[read the active-zero calculation](NS18_ACTIVE_ZERO_FULL_SOURCE.md).
+This discriminates a source-free shear from an active balanced zero.
+It does not make positive stretching a singularity criterion.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
