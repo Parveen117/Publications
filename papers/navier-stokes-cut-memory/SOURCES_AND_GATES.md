@@ -182,6 +182,15 @@ The matched initial scalar record and opposite stretching-source
 derivatives persist. Only local smoothness is asserted after
 this perturbation; no planar global theorem is imported.
 
+NS-23 splits the complete high/high contribution into low returned
+and high-output enstrophy channels; [read its fixed-cut budget and
+remaining source gate](NS23_UNRESOLVED_SELF_SOURCE_GATE.md). The low
+return has a finite absolute time integral from energy. A
+hypothetical finite smooth breakdown requires divergent positive
+high-output source for every fixed cut. NS-15's concentration
+family shows that this isolated channel has no energy-only
+uniform-horizon budget across different initial data.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
