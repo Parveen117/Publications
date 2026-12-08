@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: first nonlinear Fourier bracket cancellation restored
+
+[QG-H67](papers/native-fourier-bracket-mode-repair/THEOREM.md) augments H64's one-cosine canonical chart by zero and double-frequency diagonal metric/momentum modes. At the same flat off-shell datum, their exact bracket contributions are \(+(10/8)\kappa_g^2\epsilon^3p^3\) and \(+(5/8)\kappa_g^2\epsilon^3p^3\), cancelling H64's spurious cubic term and reproducing the full H59 value \(-\epsilon k^2p\). This is a constructive first nonlinear **classical** regulator control for one datum and lapse pair, not an invariant finite Fourier subalgebra or a nonlinear quantum anomaly proof. H63's leading operator check, H66's global physical readout, arbitrary local smearing/continuum and the EMK typed map remain distinct gates. [Sources and limits](papers/native-fourier-bracket-mode-repair/SOURCE_MAP.md).
+
 ## 8 December 2026: radial TT measurement after compact translation projection
 
 [QG-H66](papers/native-radial-tt-physical-readout/THEOREM.md) upgrades H65's fixed-cosine measurement to H62's translation-invariant positive physical branch. The weighted Laguerre space maps unitarily to the radial plane and then by \(y=\log(r/r_*)\) to \(L^2(\mathbb R)\); the phase-invariant symmetric dilation \(-i(r\partial_r+1)\) becomes the self-adjoint full-line momentum \(-i\partial_y\). A normalized coherent POVM/instrument reads log radius and dilation with finite noise, and separates equal radial geometry distributions with opposite dilation. This closes a selected **global-sector** gauge-compatible readout, not general diffeomorphism invariance, H63/H64 local bracket closure or an EMK-derived apparatus. [Sources and limits](papers/native-radial-tt-physical-readout/SOURCE_MAP.md).
