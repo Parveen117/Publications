@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: all-smear linear transverse repair, branch coefficient open
+
+[QG-H120](papers/native-linear-transverse-curl-repair/THEOREM.md) derives H119's leading nonflat curl as a single functional \(-C\epsilon\int c(NM''-MN'')\) for arbitrary smooth periodic \(c,N,M\) on a constrained reduced family. The spatial density \(\sqrt A(B-1)\Delta_A B\) is silent in value and first normal response whenever \(B=1\); with \(\lambda_*=-(\kappa_gp_0^2+6p_0-4r_0)/[12(p_0-2r_0)]\) it cancels that linear curl on a fixed homogeneous branch. Different admissible branches demand different coefficients, and the simple local extrapolation does not repair H93's actual nonflat null wave. Full nonflat, quantum mixed, higher-order and physical-state gates remain open. [Source map](papers/native-linear-transverse-curl-repair/SOURCE_MAP.md).
+
 ## 8 December 2026: nonflat reduced constraint datum defeats the current correction
 
 [QG-H119](papers/native-nonflat-transverse-hh-obstruction/THEOREM.md) constructs smooth positive \(A=1,B=1+\epsilon\cos2x\) reduced constraint data and derives \(188\pi a\epsilon/75+O(a\epsilon^2,a^2)\) for the first-order H–H defect of H117's four-term local correction. A positive electric momentum adjustment restores the trial Hamiltonian constraint without changing \(D=0\), so the defect persists on the corrected reduced surface. This closes the **nonflat gate negatively for this ansatz**; the family is nonnull and does not establish a full four-dimensional null-wave obstruction. Additional curvature response, quantum mixed algebra and physical states remain open. [Source map](papers/native-nonflat-transverse-hh-obstruction/SOURCE_MAP.md).
