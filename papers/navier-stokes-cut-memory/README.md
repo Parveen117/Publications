@@ -1,10 +1,12 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
-**Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
+**Status (9 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
 [NS-3](NS3_DISSIPATIVE_RETURN_GATE.md),
 [NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md),
-[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md) and
-[NS-6](NS6_PLANE_RETURN_MEMORY.md) are written stages for
+[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md),
+[NS-6](NS6_PLANE_RETURN_MEMORY.md),
+[NS-7](NS7_RANK_THREE_QUARTET.md) and
+[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -76,6 +78,16 @@ derived spacetime is asserted.
    source derivative and a quadratic change in the plane reading.
    This witness has an exact global smooth reduction in a *tilted*
    invariant plane; it tests memory, not a rank-three singularity.
+9. **NS-7:** a noncoplanar four-wave initial state gives identical
+   low velocity and first derivative for two hidden signs, yet
+   different second low derivatives and different first derivatives
+   of the full signed stretching source. The mixed coefficient is
+   isolated from all two-wave contributions by exact Fourier algebra.
+10. **NS-8:** for each specified finite `J`, smooth rank-three data
+    can have identical low derivatives through `J` and opposite
+    first nonzero low derivatives at `J+1`, with the return order
+    fixed by a unimodular frequency relation. This is a finite-jet
+    nonclosure result, not a uniform all-scale bound.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -103,6 +115,12 @@ calibration, is an explicit future obligation.
 - [NS6_PLANE_RETURN_MEMORY.md](NS6_PLANE_RETURN_MEMORY.md):
   exact plane/complement source, no mixed return and a calculated
   second-order memory witness, with its global special-family solution.
+- [NS7_RANK_THREE_QUARTET.md](NS7_RANK_THREE_QUARTET.md):
+  a rank-three four-wave relation, exact mixed stretching response,
+  and the next visible derivative after an identical first jet.
+- [NS8_ARBITRARY_FINITE_JET_DELAY.md](NS8_ARBITRARY_FINITE_JET_DELAY.md):
+  a frequency-leaf theorem and an arbitrarily delayed low reading
+  from a separate smooth rank-three pair at each finite depth.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
