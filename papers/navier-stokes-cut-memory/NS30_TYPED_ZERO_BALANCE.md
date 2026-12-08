@@ -106,6 +106,12 @@ driver and positive first source derivative. The NS-21
 matched pair can also share an initial zero source and
 opposite later source responses. None permits the
 inference that a scalar zero reading stays zero.
+For the sublattice example (2)–(4), the particular low
+observer remains exactly `P_Nu(t)=0` and `R_N(t)=0`
+throughout its smooth interval, even though the hidden
+field evolves. This is a special invariant frequency
+class; NS-1's high/high pair shows that generic hidden
+states can return to the low cut.
 
 If one fixed cut satisfies `Gamma_N(t)<=0` for every
 time up to a finite proposed maximal endpoint, the
