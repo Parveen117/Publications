@@ -10,7 +10,7 @@ manuscript, computer certificate or external proof claim.
 - [Clay announcement, 11 September 2026](https://www.claymath.org/news/navier-stokes-announcement/) and [Millennium update, 4 December 2026](https://www.claymath.org/news/millennium-prize-problems-update/): Clay acknowledges an *apparently settled* problem and says evaluation/understanding take time. Do not describe the problem as untouched by the 2026 claims or as having received a prize decision.
 - OpenAI, [*Finite Time Blowup for Navier–Stokes*](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf), Theorem 1.1: a **claimed** smooth compactly supported force and bounded-energy finite-time blowup from rest, addressing C/D; [research announcement](https://openai.com/index/navier-stokes-solution/). NS-1 does not repeat that construction.
 - L. Alpöge and T. Buckmaster, [2026 unforced-blowup preprint and Lean repository](https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546): an unforced blowup **claim**, with the repository explicitly reporting that its finite-data certificate is not included and the patched Lean package was not rebuilt when assembled. This is a specific evaluation gate, not a reason to ignore the preprint.
-- E. Miller, [strain eigenvalue criterion](https://arxiv.org/abs/1710.05569): prior source for strain geometry and continuation criteria. NS-1 makes no novelty claim for vorticity stretching or `H¹` continuation. See also T. Tao's [periodic `H¹` formulation](https://terrytao.wordpress.com/2007/10/09/a-quantitative-formulation-of-the-global-regularity-problem-for-the-periodic-navier-stokes-equation/) for the distinction between finite-energy and a uniform `H¹` bound.
+- E. Miller, [strain eigenvalue criterion](https://arxiv.org/abs/1710.05569): prior source for strain geometry, the enstrophy/determinant identity (4.23)–(4.35), and continuation criteria. NS-4 adapts the determinant identity to smooth periodic data by periodic integration by parts; it makes no novelty claim for this strain formula. See also T. Tao's [periodic `H¹` formulation](https://terrytao.wordpress.com/2007/10/09/a-quantitative-formulation-of-the-global-regularity-problem-for-the-periodic-navier-stokes-equation/) for the distinction between finite-energy and a uniform `H¹` bound.
 
 ## Internal source chain and exact transfer decision
 
@@ -41,5 +41,15 @@ NS-3 adds a time-integrated `N^-2` bound for return to each fixed
 nonzero observed mode and a scaled, fixed-energy counterfamily to a
 pointwise source bound independent of cut depth; [read the proof](NS3_DISSIPATIVE_RETURN_GATE.md).
 The all-scale signed budget in NS-1 (13) is still open.
+
+NS-4 derives the exact finite-cut relation between the *complete*
+vorticity source and the signed lower-cut kinetic-flux moment, with a
+necessary boundary term, and its full strain/determinant limit;
+[read the proof](NS4_SCALE_MOMENT_AND_STRAIN.md). Its explicit
+three-coordinate-dependent initial family exhibits both signs of
+stretching and nonzero third-coordinate coupling. It also audits why
+NS-1's planar visibility example has zero vortex stretching. These
+identities isolate the positive time-budget question; they do not
+settle it or establish a Clay alternative.
 
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
