@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: two-current Maxwell algebra narrows the coupled gate
+
+[QG-H108](papers/native-two-chirality-mixed-return/THEOREM.md) computes both \(c=1\) Maxwell chiralities in the selected flat full-Fock regulator. Their opposite spatial orientations cancel central terms in pure matter \(D\)-\(D\) and \(H\)-\(H\), but add to a \((m^3-m)/6\) term in matter \(D\)-\(H\) (\(m=2\): \(1\)). This corrects any inference from H107's one-chirality toy to the sourced ADM spatial algebra. Coupled metric/matter ordering, full local constraint closure and a physical state remain open. [Source map](papers/native-two-chirality-mixed-return/SOURCE_MAP.md).
+
 ## 8 December 2026: simple projective shift fails a chiral toy bracket
 
 [QG-H107](papers/native-projective-counterterm-no-go/THEOREM.md) proves a conditional obstruction for \(G_b=D_X+T+b\mathfrak S[A]\) with **one** Maxwell chirality and a commuting anomaly-free metric factor: its bracket defect is \(bS[h]+(a+2b)C\), and no constant \(b\) removes both terms. The actual Maxwell spatial \(D\) has the opposite chirality too, so this is no coupled \(D\)-\(D\) anomaly claim. That full two-chirality and mixed gravity algebra remains the next gate. [Source map](papers/native-projective-counterterm-no-go/SOURCE_MAP.md).
