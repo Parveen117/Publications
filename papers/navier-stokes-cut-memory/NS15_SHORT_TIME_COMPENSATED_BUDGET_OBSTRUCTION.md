@@ -63,6 +63,8 @@ in `H^4` for sufficiently small `s`. The cubic functional
 derivatives in the viscous source are controlled by `H^6`.
 Shrink `delta` once to obtain (2). No Euler blowup,
 vanishing-viscosity limit or global flow assumption is used.
+Choose `delta` strictly inside the common existence interval,
+so every physical endpoint used below is `<T_max`.
 
 ## 2. NS15-T1 — the integrated comparison fails at fixed energy
 
