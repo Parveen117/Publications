@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: variable-P transport curl closes on reduced flat data
+
+[QG-H114](papers/native-transverse-response-frame/THEOREM.md) adds the spatial \(q_0=2\kappa_g^2P(x)^2\) normal-rate channel missing from H113's constant-\(P\) family. Its cross functional is \(\mathcal E_{q_0}=\int(M L[Nq_0]-N L[Mq_0])dx\). A positive momentum/transverse-metric frame \(C_{\rm tr}=A\exp[-\kappa_g(\Pi\sqrt A)(B-1)]\) has identical first normal-response functional at flat \(A=B=1\), giving first-order H–H cancellation for all smooth periodic lapses on the reduced constrained family at fixed nonzero branch label. The explicit nonconstant \(P\) datum is generally nonnull and not a preserved full four-dimensional transverse-symmetric sector; the periodic null flat case has a topological flux obstruction. This is an engineered response match, not action selection or full quantum closure. [Source map](papers/native-transverse-response-frame/SOURCE_MAP.md).
+
 ## 8 December 2026: cubic response resolves H112's cross-mode curl on one family
 
 [QG-H113](papers/native-cubic-normal-rate-curl/THEOREM.md) finds H112's arbitrary-smear residual \(\int(\gamma-\gamma_0)\gamma'(NM'-MN')/(2\gamma_0)\) on the flat constrained electric family. A homogeneous cubic of the ADM normal-rate deviation has the same cross functional, yielding first-order \(H\)-\(H\) cancellation for all smooth periodic lapses on that family. This is not a full quantum constraint: fixed nonzero branch label, missing action selection, higher orders, other backgrounds, domain and physical states remain open. [Source map](papers/native-cubic-normal-rate-curl/SOURCE_MAP.md).
