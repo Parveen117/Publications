@@ -78,7 +78,8 @@ singular solution with all problem hypotheses verified.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
-   and the zero-driver Beltrami/shear controls.
+   NS-30's active instantaneous net zero, and the zero-driver
+   Beltrami/shear controls.
 4. If no such estimate survives, identify an actual
    repeatable scale-transfer mechanism along **one** smooth
    trajectory and prove its endpoint and admissibility. A
