@@ -2,8 +2,9 @@
 
 **Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
 [NS-3](NS3_DISSIPATIVE_RETURN_GATE.md),
-[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md) and
-[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md) are written stages for
+[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md),
+[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md) and
+[NS-6](NS6_PLANE_RETURN_MEMORY.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -69,6 +70,10 @@ derived spacetime is asserted.
    triad's cubic source.
    Different triad planes share modes and couple dynamically, so
    fixed-plane regularity cannot be summed into a 3D theorem.
+8. **NS-6:** a whole plane observer has no mixed plane/complement
+   source; only two off-plane modes can return to it. An explicit
+   smooth 3D datum has zero initial plane source but a nonzero
+   source derivative and a quadratic change in the plane reading.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -93,6 +98,9 @@ calibration, is an explicit future obligation.
 - [NS5_TRIAD_PLANES_AND_COUPLING.md](NS5_TRIAD_PLANES_AND_COUPLING.md):
   fixed-plane equations, triad-polarization and radius selection, and
   the dynamic cross-plane coupling gate.
+- [NS6_PLANE_RETURN_MEMORY.md](NS6_PLANE_RETURN_MEMORY.md):
+  exact plane/complement source, no mixed return and a calculated
+  second-order memory witness.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
