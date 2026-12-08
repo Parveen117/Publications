@@ -169,6 +169,13 @@ Lamb vector and gives two source-specific continuation conditions;
 The NS-15 family makes the time-integrated driver square unbounded
 at fixed energy, so this criterion needs scale-sensitive information.
 
+NS-21 derives an exact angle and normal-polarization selector for
+the two-wave equal-shell source derivative; [read its complete
+driver calculation](NS21_EQUAL_SHELL_SIGN_SELECTOR.md). It
+generalizes NS-11's signed pair, while the entire example class
+has a globally smooth 2D/advected-scalar reduction. An all-data
+rank-three estimate cannot take the sign rule as a singularity test.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
