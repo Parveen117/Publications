@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–15: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–17: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -39,6 +39,11 @@ NS-15 carries the compact positive-source example over a common
 rescaled smooth interval. At fixed energy, its integrated positive
 stretching minus any fixed multiple of viscous enstrophy loss
 becomes arbitrarily large on shrinking time intervals.
+NS-16 derives a conditional fixed-cut continuation criterion from
+smallness of the unresolved critical tail, allowing large low modes.
+NS-17 quantifies the critical-size cost of NS-15's concentration:
+a candidate compensated allowance depending on the initial
+critical norm must grow at least quartically along this family.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
