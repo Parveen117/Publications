@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: local projective response found; canonical closure open
+
+[QG-H103](papers/native-moving-projective-frame/THEOREM.md) proves an all-reparametrization composition law for a candidate moving longitudinal frame. Its variation has the same \(m^3-m\) pattern as H97's regulated chiral current and conditionally restores spatial tensor covariance for \(T_m-a_{\rm mat}\mathfrak S[X]\). The dynamical frame, mixed brackets, \(H\)-\(H\) closure and physical quantum state are **not derived**. The local quantum-gravity gate stays open. [Source map](papers/native-moving-projective-frame/SOURCE_MAP.md).
+
 ## 8 December 2026: a nontrivial fixed-end quantum shape space
 
 [QG-H102](papers/native-fixed-end-quantum-shape/THEOREM.md) selects a fixed-energy sector of the chiral regulator derived from H100/H101's balanced family. For weight \(N\) it has dimension \(p(N)\) and satisfies the chosen **integrated** H and D comparators strongly at end momenta \(P_0,P_0-\hbar_*k_0N/2>0\). At \(N=2\), two basis states with the same energy and complete H94 end histories are distinguished by a translation-invariant, energy-preserving two-mode shape operator. This is a concrete nonempty relational quantum readout beyond a bare field mean. It does not satisfy all local Einstein–Maxwell quantum constraints, construct an operator metric, select a physical boundary action or establish quantum gravity.
