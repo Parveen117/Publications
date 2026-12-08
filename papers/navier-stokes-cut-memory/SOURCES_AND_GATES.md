@@ -96,4 +96,10 @@ any fixed multiple of viscous enstrophy dissipation. This
 disproves only an energy-only pointwise excess bound, not a
 time-history estimate with the complete scale profile.
 
+NS-11 uses the exact energy orthogonality and the differentiated
+nonlinearity to compute the first stretching-source response of
+one Fourier shell; [read the derivation](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md).
+The unit-shell sign concerns the first derivative at the initial
+time, not a global sign or regularity claim.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
