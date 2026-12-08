@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: no fixed sharp Fourier band for the next ADM coefficient
+
+[QG-H75](papers/native-finite-band-cascade/THEOREM.md) supplies, for every \(K>j\ge1\), a top-field-frequency datum within \(\mathcal E_K\) and a fixed nonzero lapse pair in \(\mathcal E_j\) where H70's projected next coefficient differs from the continuum ADM expression by \((2\pi K)^2TS/4\). The omitted \(K+j\) mode contributes the exact negative. Four retained and four omitted contractions prove the all-integer family; exact Fourier checks cover six separated choices. This is a sharp-cutoff obstruction in a restricted perturbative chart, not a global anomaly or continuum no-go. [Review map](papers/native-finite-band-cascade/SOURCE_MAP.md).
+
 ## 8 December 2026: promoted all-pair high return and nested-band control
 
 [QG-H74](papers/native-promoted-normal-bundle-return/THEOREM.md) decomposes the promoted high-linear \(H_2\) commutator exactly into H72's Weyl-ordered fibrewise return and the additional low-CCR/high-quadratic term, for every low lapse pair in the finite band. A complete \(H_2\) Fourier differentiation then verifies \(+\ell^2t_cp_s\) at \(\mathcal E_{2J}\) and zero at \(\mathcal E_{3J}\) for a specified top-frequency datum, with a nonzero operator action hidden by a centered scalar expectation. Pinned Pāṇinian proof replay and exact SymPy checks pass. This is one restricted dynamical high-mode control; complete gravitational constraints, native action/clock, physical quotient and continuum remain open. [Review map](papers/native-promoted-normal-bundle-return/SOURCE_MAP.md).
