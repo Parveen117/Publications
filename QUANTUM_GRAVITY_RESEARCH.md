@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: positive finite-resolution readout on the physical TT clock branch
+
+[QG-H65](papers/native-tt-clock-physical-readout/THEOREM.md) uses H61's exact group-averaged shell weight to transport a normalized coherent-state amplitude/momentum POVM and rank-one instrument onto its **selected expanding physical Hilbert space**. The added marginal noise variances are \(1/(2\Omega)\) and \(\Omega/2\). Two physical preparations with identical amplitude distributions but opposite momenta have distinct outcome laws, with a positive sign-readout difference given by an error function. This supplies a concrete finite-resolution probability law for the fixed-cosine global sector. It is not an H62 translation-invariant observable, a 3+1 local Dirac detector, or an EMK-derived apparatus; H63/H64 local bracket and mode-product gates remain. [Sources and limits](papers/native-tt-clock-physical-readout/SOURCE_MAP.md).
+
 ## 8 December 2026: the one-mode local bracket fails at cubic order
 
 [QG-H64](papers/native-fourier-bracket-projection-gate/THEOREM.md) stress-tests H63's leading quantum commutator by pulling the **exact** ADM functionals onto its one-cosine symplectic chart before bracketing. At an exactly flat metric with a cosine longitudinal momentum, the restricted bracket is \(-\epsilon k^2p-(15/8)\kappa_g^2\epsilon^3p^3\), while H59's full bracket is exactly \(-\epsilon k^2p\). The cubic term is a projection artifact: products generate zero and double-frequency variations whose full kinetic-kinetic contributions cancel before projection. Thus H63's success is genuinely leading-order; a local regulator must retain or validly replace these mode-product directions. This is a classical nonclosure gate for that chart, not a universal no-go for native EMK or a proof of quantum anomaly. [Sources and limits](papers/native-fourier-bracket-projection-gate/SOURCE_MAP.md).
