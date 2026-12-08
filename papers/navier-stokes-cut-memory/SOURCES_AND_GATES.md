@@ -133,6 +133,20 @@ viscosity-compensated, all-data budget cannot close the NS-1 gate.
 This does not exclude a budget depending on the complete initial
 scale profile or prove blowup for any member of the family.
 
+NS-16 keeps the entire high/high advective source while bounding
+the interactions with one finite observer by Bernstein and energy;
+[read the conditional high-tail continuation proof](NS16_CRITICAL_TAIL_CONTINUATION.md).
+A finite maximal smooth time would require a positive critical tail
+beyond every fixed cut. The unresolved all-data gate is proving
+uniform tail control, not restating the criterion.
+
+NS-17 computes the critical norm of NS-15's concentration family
+without a Fourier-sampling limit; [read the necessary growth
+calibration](NS17_CRITICAL_SIZE_COST.md). A pointwise energy-and-critical-
+norm allowance needs at least ninth-power growth along this family;
+the uniform-horizon integrated compensated allowance needs at least
+fourth-power growth along it. No matching upper estimate is supplied.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
