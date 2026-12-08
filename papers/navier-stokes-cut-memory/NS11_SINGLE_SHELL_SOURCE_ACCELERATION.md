@@ -144,6 +144,30 @@ compatible with global smoothness. The cancellation of the
 high output uses the **Leray projection**; omitting it would
 give the wrong sign ledger.
 
+There is a sharper matched pair at the *same* shell and with
+the *same horizontal velocity*. Keep `p,q,a` in (6), and change
+only `b` to `b_+=(1,-2,+1)`; denote the field in (6) by
+`u_-` and the changed field by `u_+`. At `p+q`, the normal
+part of `b_+-a` vanishes, while at `q-p` the normal part of
+`b_++a` is `2e_3`. The same projection calculation gives
+
+\[
+ \boxed{B(u_+,u_+)
+   =-6\pi\sin[2\pi(q-p)\cdot x]e_3,
+ \quad\mathcal M_+'(0)
+   =4\pi^2(18-5)(18\pi^2)=936\pi^4>0.}       \tag{10}
+\]
+
+The two data `u_-,u_+` have the same wavevector support,
+initial energy `6`, enstrophy `W=60*pi²`, dissipation
+`V=2400*pi⁴`, integrated helicity `H=0`, and stretching
+`M=0`; both have `W'=-nu*V`. Yet their **next complete
+source derivatives have opposite signs**, `-216*pi⁴` and
+`+936*pi⁴`. They are both globally smooth 2D/advected-scalar
+solutions. The normal-polarization relation, which the scalar
+record loses, sends the nonlinear driver below or above the
+initial shell after Leray projection.
+
 ## 4. What this does not decide
 
 For a general shell `K`, generated modes can lie on both sides
@@ -160,4 +184,5 @@ singularity. Those remain the all-scale gate from NS-1.
 | Single-shell source acceleration (2) | Exact smooth periodic identity |
 | Unit-shell sign (5) | Exact support geometry |
 | Negative higher-shell response (6)–(9) | Explicit polarization and Leray calculation |
+| Matched opposite-response pair (9)–(10) | Same energy, enstrophy, dissipation, helicity and support; signed exact derivatives |
 | All-scale continuation or admissible blowup | Open |
