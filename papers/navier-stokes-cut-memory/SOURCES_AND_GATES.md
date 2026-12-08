@@ -1,6 +1,6 @@
 # NS-1 — Source decisions and research gates
 
-Checked 8 December 2026. Research inputs are pinned below. This document
+Checked 9 December 2026. Research inputs are pinned below. This document
 records their **scope**, not independent re-verification of every cited
 manuscript, computer certificate or external proof claim.
 
@@ -69,5 +69,15 @@ first derivative. Neither its finite-mode coefficient nor its
 second-order local expansion is an all-scale bound. It also has an
 exact global smooth linear reduction on a *tilted* invariant plane;
 that special solution is not a rank-three Fourier-support model.
+
+NS-7 supplies an exact four-wave rank-three witness with an isolated
+mixed stretching coefficient and a second low derivative that
+distinguishes equal first jets; [read its finite algebra](NS7_RANK_THREE_QUARTET.md).
+NS-8 uses a frequency-leaf induction and a unimodular high-mode
+pair to make the first low return occur at any chosen finite
+derivative order; [read the proof](NS8_ARBITRARY_FINITE_JET_DELAY.md).
+The additional rank-three wave does not enter that earliest
+return's coefficient. Neither result controls the later complete
+positive time budget.
 
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
