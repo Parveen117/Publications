@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–10: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–11: cut memory, rank-three return and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -23,6 +23,9 @@ positive stretching source using fixed-energy smooth scaled data.
 NS-10 also rules out an energy-only pointwise estimate that subtracts
 a fixed multiple of enstrophy dissipation, using a compactly
 supported positive-source field and spatial concentration.
+NS-11 gives an exact single-shell source-acceleration identity:
+the initial zero source is followed by a signed response set by
+the generated modes' frequency displacement.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
