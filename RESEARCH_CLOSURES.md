@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: two-frame spatial relation distinguishes the balanced wave
+
+[QG-H106](papers/native-two-frame-wave-reading/THEOREM.md) uses the difference of metric and Maxwell-augmented projective frames to cancel the inhomogeneous spatial transformation exactly. The scalar \(\mathcal J_\beta\) and positive integrated \(\mathscr V_\beta\) distinguish H93's nonzero Maxwell wave on its flat initial metric from an empty-wave datum, under the admitted spatial diffeomorphisms and Maxwell gauge. The probe parameter and interval are chosen; refoliation invariance, a joint quantum operator and all local constraints remain open. [Source map](papers/native-two-frame-wave-reading/SOURCE_MAP.md).
+
 ## 8 December 2026: nonperiodic exact wave has a balanced, active frame reading
 
 [QG-H105](papers/native-wave-projective-balance/THEOREM.md) bridges H104's metric frame to H93's actual nonperiodic exact solution on a finite interval. Its first projective response has exactly zero integral but end contrast \(-\kappa_g\mathcal I/4\), and the finite-time contrast and net variance/gradient relation are explicit. This is a conditional frame-dependent classical reading. H97's periodic chiral anomaly and the full quantum constraints remain separate, open gates. [Source map](papers/native-wave-projective-balance/SOURCE_MAP.md).
