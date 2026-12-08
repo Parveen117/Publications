@@ -15,7 +15,8 @@
 [NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) and
 [NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md),
 [NS-16](NS16_CRITICAL_TAIL_CONTINUATION.md) and
-[NS-17](NS17_CRITICAL_SIZE_COST.md) are written stages for
+[NS-17](NS17_CRITICAL_SIZE_COST.md) and
+[NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -140,6 +141,11 @@ derived spacetime is asserted.
     any pointwise or uniform-horizon compensated allowance expressed
     through that norm needs at least ninth or fourth-power growth,
     respectively, along this family.
+20. **NS-18:** two globally smooth shear-based flows match initial
+    energy, enstrophy, viscous loss, helicity and zero stretching,
+    yet one has an active nonlinear source and a strictly positive
+    first stretching derivative. The scalar zero reading does not
+    specify the next source response.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -200,6 +206,9 @@ calibration, is an explicit future obligation.
 - [NS17_CRITICAL_SIZE_COST.md](NS17_CRITICAL_SIZE_COST.md):
   a critical-norm audit of the concentration family and lower-growth
   calibration for candidate source allowances.
+- [NS18_ACTIVE_ZERO_FULL_SOURCE.md](NS18_ACTIVE_ZERO_FULL_SOURCE.md):
+  a matched-scalar inactive/active zero pair, distinct source
+  derivative and two exact globally smooth reductions.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
