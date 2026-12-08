@@ -171,6 +171,48 @@ If one insists on a common raw bound \(\mathcal M_{f,s_f}\le M\) at each cutoff,
 
 Such a scaling is a semiclassical choice and does not keep a fixed quantum theory. A vacuum-subtracted covariance, compatible Hilbert-space embeddings, or a different state topology might evade the *raw-moment premise*, but each would need a new positive pairing, operator-domain and local-bracket calculation. Neither (H81.11) nor (H81.14) licenses subtracting the complementary return by fiat. There is no \(K\)-independent physical state space, operator-norm bound, full Hamiltonian commutator limit, Dirac quotient, or all-mode observable in this packet.
 
-## 6. Recognition and source obligation
+## 6. H81-T5: a Gaussian vacuum-value subtraction does not remove the return
 
-H80 shows that a cut can keep an exact zero balance while returning information through a complementary channel. H81 places a quantitative constraint on doing that in H70's *local* canonical Fourier chart: at fixed low lapses, dropping high canonical directions is uniformly harmless for this **classical** next bracket coefficient on precisely the regularity region (H81.5), and not on weaker full product balls. The fixed-action raw quantum moments required to apply this sufficient bound cannot stay uniformly finite by (H81.13). This does not identify H80's radial \(\phi_N\) return with the ADM Fourier return. A source-derived EMK/coframe map would have to transport its cut, pairing and retained histories to \(u,t,P,R\), satisfy the same zero-specialization contract, and construct a viable quantum state/renormalization contract before the finite-form estimate could support physical quantum gravity. The active prime-cut choices in H80 supply neither these budgets nor a new gravitational energy law. [Source and review map](SOURCE_MAP.md).
+The raw-moment obstruction does not, by itself, exclude a more refined Fock or renormalized state contract. Test a particularly simple one **exactly**, still in the finite H70 chart. Fix \(N=\cos(2\pi x)\), \(M=\sin(2\pi x)\). Because a lapse has only frequencies \(\pm1\), every \(Q_K\) pairing in H81.2 can only involve the top field frequency \(K\) when \(K\ge2\). Write its real field coefficients as
+
+\[
+\begin{split}
+u_K&=u_c\cos(2\pi Kx)+u_s\sin(2\pi Kx),&
+t_K&=t_c\cos(2\pi Kx)+t_s\sin(2\pi Kx),\\
+P_K&=p_c\cos(2\pi Kx)+p_s\sin(2\pi Kx),&
+R_K&=r_c\cos(2\pi Kx)+r_s\sin(2\pi Kx).
+\end{split}                                                \tag{H81.15}
+\]
+
+Substitution into the **complete** H70.7 defect, including both \(A/B\) and \(C/D\) terms, gives the exact polynomial on the entire \(\mathcal E_K\) phase space
+
+\[
+\boxed{\begin{aligned}
+\mathcal A_K^{(2)}={}&\pi^2K^2(t_cp_s-t_sp_c)
+  +2\pi^2K(t_cr_s-t_sr_c)\\
+ &-2\pi^3K(K+1)(u_cp_c+u_sp_s).
+\end{aligned}}                                             \tag{H81.16}
+\]
+
+The last term is easy to miss by testing only \(u=\cos K\omega x,\ P=\sin K\omega x\), which makes its dot product zero. The formula is a finite Fourier identity for this **single fixed lapse pair**, not a statement about arbitrary lapses. The raw cosine/sine coefficients have \([\hat u_c,\hat p_c]=[\hat u_s,\hat p_s]=2i\hbar_{\rm eff}\) and \([\hat t_c,\hat r_c]=[\hat t_s,\hat r_s]=i\hbar_{\rm eff}\), by H68's orthonormal basis and its \(1/2\) transverse bracket. Weyl quantization replaces \(u_ap_a\) by \((\hat u_a\hat p_a+\hat p_a\hat u_a)/2\); the other displayed cross-channel products commute.
+
+In each finite chart choose the centered **product Gaussian** \(\Omega_K\) for all \(u,t\) real modes, with equal cosine/sine widths within each species and independent canonical pairs. Tensoring with the new Gaussian modes gives a specified reference-vector embedding when \(K\) grows. Let \(\hat D_u\) be the Weyl-ordered sum of \(u_cp_c+u_sp_s\). For any positive Gaussian width, the one-mode symmetric dilation with commutator \(2i\hbar_{\rm eff}\) has zero vacuum mean and squared vacuum norm \(2\hbar_{\rm eff}^2\). The two modes create orthogonal second-excitation vectors; therefore
+
+\[
+\langle\Omega_K,\hat D_u\Omega_K\rangle=0,\qquad
+\|\hat D_u\Omega_K\|=2\hbar_{\rm eff}.                   \tag{H81.17}
+\]
+
+The \(t,R\) angular expression in H81.16 annihilates the equal-width \(t\) Gaussian. The \(t,P\) term creates a vector with one \(t\) excitation and one \(u\) excitation; it is orthogonal to \(\hat D_u\Omega_K\), which has no \(t\) excitation. Hence for **every** \(K\ge2\), irrespective of the positive widths,
+
+\[
+\boxed{\langle\Omega_K,\widehat{\mathcal A}_K^{(2)}\Omega_K\rangle=0,\qquad
+\|\widehat{\mathcal A}_K^{(2)}\Omega_K\|
+\ge4\pi^3\hbar_{\rm eff}K(K+1).}                      \tag{H81.18}
+\]
+
+The two nonzero creation channels have zero vacuum contractions, and the symmetric dilation has no scalar contraction. Subtracting a vacuum expectation or normally ordering this quadratic expression therefore cannot remove (H81.18). At fixed \(\hbar_{\rm eff}>0\) the defect does **not** approach zero strongly on this explicitly chosen product-Gaussian reference vector under those tensor embeddings. This rules out a **naive Gaussian vacuum-value subtraction for the sharp cutoff and chosen tangent ordering**. It does not exclude an interacting/entangled physical state, a soft regulator, a counterterm justified by a source action, or a different representation. In particular, a vanishing scalar expectation is not an operator closure test.
+
+## 7. Recognition and source obligation
+
+H80 shows that a cut can keep an exact zero balance while returning information through a complementary channel. H81 places a quantitative constraint on doing that in H70's *local* canonical Fourier chart: at fixed low lapses, dropping high canonical directions is uniformly harmless for this **classical** next bracket coefficient on precisely the regularity region (H81.5), and not on weaker full product balls. The fixed-action raw quantum moments required to apply this sufficient bound cannot stay uniformly finite by (H81.13), and the specified product Gaussian still has a growing **operator** return by (H81.18) despite zero mean. This does not identify H80's radial \(\phi_N\) return with the ADM Fourier return. A source-derived EMK/coframe map would have to transport its cut, pairing and retained histories to \(u,t,P,R\), satisfy the same zero-specialization contract, and construct a viable quantum state/renormalization contract before the finite-form estimate could support physical quantum gravity. The active prime-cut choices in H80 supply neither these budgets nor a new gravitational energy law. [Source and review map](SOURCE_MAP.md).
