@@ -66,6 +66,8 @@ plane/complement terms cannot return to the plane, but two
 off-plane waves can; [read the proof and delayed-source witness](NS6_PLANE_RETURN_MEMORY.md).
 The witness has zero initial plane source and a calculated nonzero
 first derivative. Neither its finite-mode coefficient nor its
-second-order local expansion is an all-scale bound.
+second-order local expansion is an all-scale bound. It also has an
+exact global smooth linear reduction on a *tilted* invariant plane;
+that special solution is not a rank-three Fourier-support model.
 
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
