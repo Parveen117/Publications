@@ -95,6 +95,20 @@ The construction does
 not say that (4) persists for a positive time or that
 its flow is globally smooth.
 
+There is also a **globally smooth calibration** of the same
+instantaneous active balance: in NS-4 (6), set its third-
+direction wave amplitude `D=0` while keeping
+`A=B=1,C=-1`. The positive source in NS-4 (8) is
+unchanged. Repeat (2)–(4) with this planar-wavevector
+seed. Its horizontal velocity is a two-dimensional
+shear and its vertical component is an advected-diffused
+scalar, so the exact invariant reduction is smooth for
+all finite times. This planar variant has the same
+active net zero at `t=0`; it is not a rank-three
+global-regularity theorem. The rank-three seed above
+establishes the zero reading with genuine coupled 3D
+initial support but only local smoothness is asserted.
+
 ## 3. Existing counter-readings and the continuation boundary
 
 The nonzero shear in NS-1 and Beltrami base in NS-25
@@ -203,6 +217,7 @@ a theorem that a two-shell net-zero example exists.
 | Typed implications in (1) | Exact projected Lamb and enstrophy identities |
 | Zero-intersection rule (1a) | Positive viscosity and high-pass Poincare |
 | Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
+| Globally smooth active net-zero variant | NS-4 positive planar triad and 2D/passive-scalar reduction |
 | Relative shell source (5)–(6) | Energy orthogonality and Laplacian spectral decomposition |
 | Finite-band necessary transfer (7) | Midpoint choice in the exact relative-shell identity |
 | Two-shell direction if active net zero (8) | Energy orthogonality and distinct shell weights |
