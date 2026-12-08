@@ -1,0 +1,269 @@
+\section{Normed linear and Banach specialization}
+
+The preceding theory permits nonlinear source state spaces. The reconstruction results of the precursor papers belong to a linear specialization, which we now declare explicitly rather than treating as foundational.
+
+\begin{definition}[Linear recognition-transport system]
+A linear recognition-transport system is a substrate-independent recognition-transport system in which
+\[
+\State_x=E_x,
+\qquad
+\RecGroup_x=Y_x
+\]
+are normed vector spaces, and the actual transports, recognition maps, recognized transports, and ledgers are bounded linear maps.
+\end{definition}
+
+\begin{definition}[Linear seam operator]
+For an arrow $a:x\to y$, define
+\[
+\boxed{
+\dseam(a)
+:=
+\Rec_y\Tran_a
+-
+\RTran_a\Rec_x
+-
+\Ledger_a
+\in\mathcal L(E_x,Y_y).
+}
+\]
+Then
+\[
+\deltaSeam(a;u)=\dseam(a)u
+\qquad(u\in E_x).
+\]
+\end{definition}
+
+\begin{corollary}[Operator composition identity]\label{cor:linear-composition}
+In the linear specialization, define
+\[
+\curv^{\mathrm{lin}}(b,a)
+:=
+\Ledger_b\Tran_a
++
+\RTran_b\Ledger_a
+-
+\Ledger_{ba}.
+\]
+Then
+\[
+\boxed{
+\dseam(ba)
+=
+\dseam(b)\Tran_a
++
+\RTran_b\dseam(a)
++
+\curv^{\mathrm{lin}}(b,a).
+}
+\]
+\end{corollary}
+
+\begin{proof}
+Apply \Cref{thm:composition} to every $u\in E_x$ and use linearity.
+\end{proof}
+
+\section{Optional clocks and classical recovery}
+
+\begin{definition}[Additive clock]
+An additive clock on a subcategory $\mathcal C_+$ is a map
+\[
+\tau:\operatorname{Arr}(\mathcal C_+)\to[0,\infty)
+\]
+such that $\tau(\id_x)=0$, $\tau(a)>0$ for every nonidentity arrow, and
+\[
+\tau(ba)=\tau(b)+\tau(a)
+\]
+for composable arrows.
+\end{definition}
+
+\begin{definition}[Clock-normalized seam rate]
+For every nonidentity arrow $a\in\mathcal C_+$ in the linear sector, define
+\[
+\nabla^{\Sigma,\tau}(a):=\frac{\dseam(a)}{\tau(a)}.
+\]
+The unnormalized statewise differential $\deltaSeam(a;u)$ remains the primitive object.
+\end{definition}
+
+\begin{proposition}[Change-of-clock law]
+Let $\tau$ and $g$ be positive clocks on the same nonidentity arrow $a$. Then
+\[
+\nabla^{\Sigma,g}(a)
+=
+\frac{\tau(a)}{g(a)}
+\nabla^{\Sigma,\tau}(a).
+\]
+Thus the seam differential is clock-independent, while its normalized rate transforms by the reciprocal clock factor.
+\end{proposition}
+
+\subsection{Path-space realization of the ordinary derivative}
+
+Let $I=[a,b]\subset\R$ be a nondegenerate compact interval, let $E$ be a Banach space, and equip
+\[
+\mathcal P:=C^1(I,E)
+\]
+with its usual $C^1$ norm. For $t\in I$, let
+\[
+\operatorname{ev}_t:\mathcal P\to E,
+\qquad
+\operatorname{ev}_t(X)=X(t),
+\]
+be the bounded evaluation map.
+
+\begin{definition}[Path-space recognition system]
+For a sufficiently small increment $h$ with $t,t+h\in I$, let $a_{t,h}:t\to t+h$. Set
+\[
+E_t=\mathcal P,
+\qquad
+Y_t=E,
+\qquad
+\Tran_{a_{t,h}}=\id_{\mathcal P},
+\qquad
+\Rec_t=\operatorname{ev}_t,
+\qquad
+\RTran_{a_{t,h}}=\id_E,
+\qquad
+\Ledger_{a_{t,h}}=0.
+\]
+\end{definition}
+
+\begin{proposition}[Path-space seam increment]\label{prop:path-increment}
+For every $X\in\mathcal P$,
+\[
+\dseam(a_{t,h})X=X(t+h)-X(t).
+\]
+\end{proposition}
+
+\begin{proof}
+By definition,
+\[
+\dseam(a_{t,h})X
+=
+\operatorname{ev}_{t+h}(\id_{\mathcal P}X)
+-
+\id_E(\operatorname{ev}_tX)
+=
+X(t+h)-X(t).
+\]
+\end{proof}
+
+\begin{theorem}[Classical derivative recovery]\label{thm:classical-recovery}
+For every $X\in C^1(I,E)$ and every $t$ in the interior of $I$,
+\[
+\lim_{h\to0}\frac{\dseam(a_{t,h})X}{h}
+=
+X'(t).
+\]
+\end{theorem}
+
+\begin{proof}
+The claim follows from \Cref{prop:path-increment} and the definition of the Banach-space derivative of a $C^1$ curve.
+\end{proof}
+
+\begin{remark}
+The theorem does not claim that time is unreal or unnecessary in physical modeling. It says that the recognition defect of an admissible transition is defined before a duration is attached, and that classical differentiation appears after a continuous clock and a Banach path-space realization are supplied.
+\end{remark}
+
+\section{Blindness as non-faithful recognition}
+
+\begin{definition}[Target faithfulness]
+Let $A:X\to Y$ be a linear recognition map and let $\PiTarget:X\to Z$ be a declared target. The recognition map is target-faithful when
+\[
+\kerop A\subseteq\kerop\PiTarget.
+\]
+\end{definition}
+
+\begin{definition}[Target-blind quotient]
+Let $K=\kerop A$. Define
+\[
+\TargetBlind(A,\PiTarget)
+:=
+K/(K\cap\kerop\PiTarget).
+\]
+This quotient identifies blind source directions that are indistinguishable to the declared target.
+\end{definition}
+
+\begin{proposition}[Target-blind quotient representation]\label{prop:target-quotient}
+The map
+\[
+\widetilde{\PiTarget}:\TargetBlind(A,\PiTarget)\to\PiTarget(K),
+\qquad
+[k]\mapsto\PiTarget k,
+\]
+is a linear isomorphism. In finite dimensions,
+\[
+\dim\TargetBlind(A,\PiTarget)
+=
+\rank(\PiTarget|_K).
+\]
+\end{proposition}
+
+\begin{proof}
+The map is well defined because $k-k'\in K\cap\kerop\PiTarget$ implies $\PiTarget k=\PiTarget k'$. It is surjective by construction. Its kernel consists of classes $[k]$ with $k\in K\cap\kerop\PiTarget$, hence only the zero class. The dimension identity follows.
+\end{proof}
+
+\begin{proposition}[Algebraic factorization criterion]\label{prop:factorization}
+The map $A$ is target-faithful if and only if there exists a linear decoder
+\[
+D:\ran A\to Z
+\]
+such that $\PiTarget=DA$.
+\end{proposition}
+
+\begin{proof}
+If $\PiTarget=DA$, then $Ax=0$ implies $\PiTarget x=0$. Conversely, if $\kerop A\subseteq\kerop\PiTarget$, define $D(Ax)=\PiTarget x$. The kernel inclusion makes this definition independent of the representative $x$.
+\end{proof}
+
+\begin{definition}[Supplemental seam repair]
+A supplemental observation bank is a linear map $G:X\to W$. The repaired recognition map is
+\[
+F=(A,G):X\to Y\oplus W.
+\]
+It is target-complete when $\kerop F\subseteq\kerop\PiTarget$.
+\end{definition}
+
+\begin{theorem}[Exact target-relative scalar repair count]\label{thm:repair-count}
+Assume $X,Y,Z$ are vector spaces over the same field $\mathbb F\in\{\R,\C\}$,
+$X$ is finite dimensional, and arbitrary $\mathbb F$-linear scalar
+supplemental probes are permitted. The minimum number of scalar channels required to make $(A,G)$ target-complete is
+\[
+\boxed{
+\dim\TargetBlind(A,\PiTarget)
+=
+\rank(\PiTarget|_{\kerop A}).
+}
+\]
+\end{theorem}
+
+\begin{proof}
+Let $K=\kerop A$ and let
+\[
+r=\dim K/(K\cap\kerop\PiTarget).
+\]
+If $G:X\to\mathbb F^m$ is target-complete, then
+\[
+\kerop(G|_K)\subseteq K\cap\kerop\PiTarget.
+\]
+Therefore
+\[
+\operatorname{rank}(G|_K)
+=\dim K-\dim\kerop(G|_K)
+\ge\dim K-\dim(K\cap\kerop\PiTarget)=r.
+\]
+Since $\operatorname{rank}(G|_K)\le m$, it follows that $m\ge r$.
+There is no need to assume that $G$ vanishes on the target-null subspace;
+without that assumption it would not induce a map on the displayed quotient.
+
+Conversely, choose a linear map $G_K:K\to\mathbb F^r$ with
+\[
+\kerop G_K=K\cap\kerop\PiTarget,
+\]
+and extend $G_K$ linearly to $G:X\to\mathbb F^r$. If $Ax=Gx=0$, then $x\in K$ and
+\[
+x\in\kerop G_K=K\cap\kerop\PiTarget.
+\]
+Hence $\PiTarget x=0$, so $(A,G)$ is target-complete.
+\end{proof}
+
+\begin{remark}
+This is the seam-repair form of the exact lift theorem developed in the second precursor paper \cite{DabasStableRecovery2026}. Full state recovery is the special case $\PiTarget=\id_X$.
+\end{remark}

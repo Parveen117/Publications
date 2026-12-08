@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Exponential change operator: a finite seam generator}
+\author{Monty Dabas}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Scope.} This note extracts the finite, scalar-coefficient
+operator identity behind the Vault's UGD algebraic-operators appendix and
+the rotational cut manuscript. It is a statement about an admitted finite
+dimensional real operator representation. Recognition closure and physical
+time evolution require their own declared data. The completed, possibly
+unbounded phase generator has a separate domain theorem in
+\texttt{papers/generalized-euler-evolution/THEOREM.md} (GE1-T1--T3).
+
+\begin{theorem}[Exact exponential change]\label{thm:exponential}
+Let $V$ be a finite dimensional real vector space, and let
+$R,K\in\operatorname{End}_{\mathbb R}(V)$ obey
+\[
+R^2=-I,\qquad K^2=I,\qquad RK=-KR.
+\]
+For real central scalars $a,b$, put $X=aR+bK$ and
+$\delta=b^2-a^2$. Define the entire scalar functions
+\[
+C_\delta(t)=\sum_{n=0}^\infty
+  \frac{\delta^n t^{2n}}{(2n)!},\qquad
+S_\delta(t)=\sum_{n=0}^\infty
+  \frac{\delta^n t^{2n+1}}{(2n+1)!}.
+\]
+Then for every real $t$,
+\[
+\boxed{\exp(tX)=C_\delta(t)I+S_\delta(t)X},
+\qquad
+\exp(tX)^{-1}=\exp(-tX),
+\qquad
+C_\delta(t)^2-\delta S_\delta(t)^2=1.
+\]
+For $\delta>0$ these functions are $\cosh(\sqrt{\delta}t)$ and
+$\sinh(\sqrt{\delta}t)/\sqrt{\delta}$; for $\delta<0$ they are
+$\cos(\sqrt{-\delta}t)$ and
+$\sin(\sqrt{-\delta}t)/\sqrt{-\delta}$; for $\delta=0$
+the operator is $I+tX$. These three regimes include the nilpotent
+transition without division by zero.
+\end{theorem}
+
+\begin{proof}
+Anticommutation removes the cross term:
+\[
+X^2=a^2R^2+ab(RK+KR)+b^2K^2
+    =(b^2-a^2)I=\delta I.
+\]
+Hence $X^{2n}=\delta^n I$ and $X^{2n+1}=\delta^n X$.
+Separating the even and odd terms in the absolutely convergent
+finite dimensional exponential series proves the boxed identity.
+The exponential addition law gives its inverse. Equivalently,
+$C'_\delta=\delta S_\delta$, $S'_\delta=C_\delta$,
+$C_\delta(0)=1$ and $S_\delta(0)=0$, so the derivative of
+$C_\delta^2-\delta S_\delta^2$ is zero and its value is one.
+The trigonometric and hyperbolic formulas follow by comparing their
+power series. If $\delta=0$, the same series terminates after $I+tX$.
+\end{proof}
+
+\noindent A concrete representation is
+\[
+R=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+K=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+In this representation $\operatorname{tr}X=0$, and thus
+$\det\exp(tX)=1$. No determinant-one statement is asserted for
+representations with a nonzero scalar part $cI$.
+The identity establishes an exact finite flow; it does not imply
+zero seam residue, a globally defined logarithm, a unique physical
+generator, or a statement about unbounded operators.
+\end{document}

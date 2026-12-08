@@ -1,0 +1,39 @@
+\section{Embedding of the precursor blindness and repair theory}
+
+The two precursor papers are not external motivation appended to the calculus.  Their objects occur as an exact linear sector of the present definitions.
+
+\begin{theorem}[Blindness--repair realization]\label{thm:precursor-embedding}
+Let $X$ be a finite-dimensional vector space, let $A:X\to Y$ be an observation, let $\PiTarget:X\to Z$ be a declared target, and let $G:X\to W$ be a supplemental observation bank.  Regard $A$ as the recognition map of a linear RSC object and let
+\[
+F=(A,G):X\to Y\oplus W
+\]
+be the repaired recognition.  Then:
+\begin{enumerate}[label=(\roman*)]
+\item the target-blind seam sector is
+\[
+\TargetBlind(A,\PiTarget)
+=
+\kerop A/(\kerop A\cap\kerop\PiTarget);
+\]
+\item $A$ is target-faithful if and only if this quotient is zero;
+\item $F$ is target-complete if and only if
+\[
+\kerop(A,G)\subseteq\kerop\PiTarget;
+\]
+\item the minimum number of arbitrary scalar repair channels is
+\[
+\dim\TargetBlind(A,\PiTarget)
+=
+\rank(\PiTarget|_{\kerop A});
+\]
+\item any quantitative lower bound for $F$ yields a bounded target decoder and residual-to-target error estimate through \Cref{thm:bounded-target-decoder,cor:decoder-after-repair}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Statements (i)--(iv) are \Cref{prop:target-quotient,thm:repair-count} applied to the declared recognition map $A$.  Statement (v) follows from the bounded decoder and Banach repair theorems.
+\end{proof}
+
+\begin{corollary}[Research-sequence interpretation]
+The first precursor paper supplies an exact nonzero target-blind sector and a minimal finite repair bank in the ordered-product model.  The second precursor paper supplies finite sampling, target-relative lift counts, quantitative margins, residual certificates, and completion stability.  In the present paper these become, respectively, a calibrated blind seam, a lawful seam repair, and a transport calculus for the evolution and completion of target-blind information.
+\end{corollary}

@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{example}{Example}
+\title{A corrected finite recognition-Stokes identity}
+\author{Monty Dabas}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Source and scope.}
+This is a repaired, finite abelian-cochain extract from the Vault appendix
+on discrete holonomy fabrics. It concerns a declared oriented cell mesh.
+It does not claim an additive law for non-Abelian loop holonomies, norms
+of logarithms, or physical curvature.
+
+\begin{theorem}[Oriented fabric identity]
+Let $F$ be a finite oriented collection of faces of a cell complex, $A$
+an abelian group, and $c$ an $A$-valued edge assignment with
+$c(\bar e)=-c(e)$ for the reversed orientation. Write
+\[
+\partial f=\sum_e n_{fe}e,\quad
+\partial F=\sum_{f\in F}\partial f=\sum_e b_e e,\quad
+C_f=\sum_e n_{fe}c(e).
+\]
+Then
+\[
+\boxed{\sum_{f\in F}C_f=\sum_e b_e c(e).}
+\]
+If every interior edge is shared with opposite incidence, its $b_e$
+vanishes and only the oriented boundary remains. If an interior edge
+has an unpaired or non-opposite incidence, its exact contribution is
+$b_e c(e)$ and must be recorded separately.
+\end{theorem}
+
+\begin{proof}
+The sum is finite, so the order of summation may be exchanged in $A$:
+\[
+\sum_{f\in F}C_f
+=\sum_{f\in F}\sum_e n_{fe}c(e)
+=\sum_e\left(\sum_{f\in F}n_{fe}\right)c(e)
+=\sum_e b_e c(e).
+\]
+Opposite incidences give coefficient zero on each paired interior edge.
+\end{proof}
+
+\noindent For a declared lawful face value $L_f$, the local recognition
+residue is $r_f=C_f-L_f$. Boundary agreement tests the sum of these
+residues after any lawful boundary ledger; it does not test each $r_f$.
+A local-closure policy must require its active face residues to vanish
+or be individually admitted by a prior ledger. If $A$ is normed,
+\[
+\left\|\sum_f r_f\right\|\le\sum_f\|r_f\|,
+\]
+and equality need not hold. A sum of norms is not an oriented Stokes
+quantity.
+
+\begin{example}[Boundary return with two open faces]
+Let $A=\mathbb Z$ and take two adjacent oriented faces whose shared-edge
+values produce $C_1=1$, $C_2=-1$, with zero lawful face values.
+Their oriented total and exterior boundary sum are zero, but
+$\lvert r_1\rvert+\lvert r_2\rvert=2$. Thus boundary closure can coexist
+with two open local recognition residues.
+\end{example}
+
+\noindent For non-Abelian transports, one must specify basepoints,
+parallel transport of face holonomies, and a product order before asking
+for a corresponding identity. This finite abelian statement makes no
+such identification.
+\end{document}

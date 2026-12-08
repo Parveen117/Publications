@@ -1,0 +1,138 @@
+\section{Completion-stable repair and target-blind transport}
+
+The finite and local theorems become globally meaningful only when their constants survive passage to a completed system.  We state this without silently identifying varying Banach spaces.
+
+\begin{definition}[Isometric Banach direct system]
+An isometric Banach direct system is a family $(X_n,J^X_{mn})_{n\le m}$ of Banach spaces and linear isometries
+\[
+J^X_{mn}:X_n\to X_m
+\]
+satisfying $J^X_{nn}=I$ and $J^X_{\ell m}J^X_{mn}=J^X_{\ell n}$.  Its algebraic direct limit $X_{\mathrm{alg}}$ carries the well-defined norm inherited from the stages, and its completion is denoted $X_\infty$.
+\end{definition}
+
+\begin{definition}[Compatible operator family]
+Let $(X_n,J^X_{mn})$ and $(D_n,J^D_{mn})$ be isometric Banach direct systems.  A family $F_n:X_n\to D_n$ is compatible when
+\[
+J^D_{mn}F_n=F_mJ^X_{mn}
+\qquad(n\le m).
+\]
+It is uniformly bounded when $\sup_n\opnorm{F_n}<\infty$ and uniformly bounded below when there is $\delta>0$ such that
+\[
+\opnorm{F_nx}\ge\delta\opnorm{x}
+\qquad(x\in X_n,\ n\ge1).
+\]
+\end{definition}
+
+\begin{theorem}[Completion-stable bounded-below repair]\label{thm:completion-stable-repair}
+Let $F_n:X_n\to D_n$ be a compatible, uniformly bounded family on isometric Banach direct systems.  If the family is uniformly bounded below by $\delta>0$, then it induces a bounded operator
+\[
+F_\infty:X_\infty\to D_\infty
+\]
+satisfying
+\[
+\boxed{
+\opnorm{F_\infty x}\ge\delta\opnorm{x}
+\qquad(x\in X_\infty).
+}
+\]
+Consequently, $F_\infty$ is injective, has closed range, and
+\[
+\opnorm{F_\infty^{-1}}\le\delta^{-1}
+\]
+on its range.
+\end{theorem}
+
+\begin{proof}
+Compatibility defines $F_{\mathrm{alg}}$ on the algebraic direct limit.  Uniform boundedness makes it continuous, hence it extends uniquely to $F_\infty$.  The lower bound holds on the dense subspace $X_{\mathrm{alg}}$.  Passing to limits preserves the inequality on $X_\infty$.  The remaining conclusions follow from the standard bounded-below argument in Banach spaces.
+\end{proof}
+
+\begin{corollary}[Uniform Banach repair survives completion]\label{cor:banach-repair-completion}
+At stage $n$, let
+\[
+F_n=(A_n,G_n):X_n\to Y_n\oplus_1W_n
+\]
+satisfy the hypotheses of \Cref{thm:banach-stable-repair} with constants $\sigma,\gamma>0$ and $L\ge0$ independent of $n$.  Assume the state and data spaces form isometric direct systems, the repaired maps are compatible, and $\sup_n\opnorm{F_n}<\infty$.  Then the completed repaired observation satisfies
+\[
+\opnorm{F_\infty x}_1
+\ge
+\delta_B(\sigma,\gamma,L)\opnorm{x}.
+\]
+\end{corollary}
+
+\begin{proof}
+The stagewise repair theorem supplies the common lower bound displayed
+above. Apply \Cref{thm:completion-stable-repair}.
+\end{proof}
+
+\begin{theorem}[Completion-stable target decoder]\label{thm:completion-stable-decoder}
+Let $(Z_n,J^Z_{mn})$ be an isometric Banach direct system and let $\PiTarget_n:X_n\to Z_n$ be compatible with $\sup_n\opnorm{\PiTarget_n}\le P$.  Under the hypotheses of \Cref{thm:completion-stable-repair}, the limit target $\PiTarget_\infty:X_\infty\to Z_\infty$ factors through $F_\infty$ by a unique bounded decoder
+\[
+D_\infty:\ran F_\infty\to Z_\infty,
+\qquad
+D_\infty(F_\infty x)=\PiTarget_\infty x,
+\]
+with
+\[
+\boxed{
+\opnorm{D_\infty}\le P/\delta.
+}
+\]
+\end{theorem}
+
+\begin{proof}
+The lower bound makes $F_\infty$ injective.  For $x\in X_\infty$,
+\[
+\opnorm{\PiTarget_\infty x}
+\le P\opnorm{x}
+\le(P/\delta)\opnorm{F_\infty x}.
+\]
+The bounded decoder criterion, \Cref{thm:bounded-target-decoder}, gives the result.
+\end{proof}
+
+\subsection{Completion of target-blind quotient transport}
+
+\begin{definition}[Quotient-exact approximation system]
+For each $n$, let
+\[
+\mathcal B_{\Pi,n}
+=
+\kerop A_n/(\kerop A_n\cap\kerop\PiTarget_n).
+\]
+A family of state bonding maps $J^X_{mn}:X_n\to X_m$ is \emph{quotient-exact} when it preserves the numerator and denominator subspaces and the induced map
+\[
+\overline J_{mn}:\mathcal B_{\Pi,n}\to\mathcal B_{\Pi,m},
+\qquad
+[k]\mapsto[J^X_{mn}k],
+\]
+is an isometry.  The completion of the resulting direct limit is denoted $\mathcal B_{\Pi,\infty}$.
+\end{definition}
+
+\begin{theorem}[Completion-stable target-blind transport]\label{thm:completion-blind-transport}
+Let $(\mathcal B_{\Pi,x,n},\overline J^x_{mn})$ and $(\mathcal B_{\Pi,y,n},\overline J^y_{mn})$ be quotient-exact approximation systems.  Suppose quotient-compatible state transports induce maps
+\[
+\overline\Tran_{a,n}:\mathcal B_{\Pi,x,n}\to\mathcal B_{\Pi,y,n}
+\]
+satisfying
+\[
+\overline J^y_{mn}\overline\Tran_{a,n}
+=
+\overline\Tran_{a,m}\overline J^x_{mn}
+\]
+and
+\[
+\sup_n\opnorm{\overline\Tran_{a,n}}<\infty.
+\]
+Then there is a unique bounded completed transport
+\[
+\overline\Tran_{a,\infty}:\mathcal B_{\Pi,x,\infty}\to\mathcal B_{\Pi,y,\infty}.
+\]
+If every stage map is bounded below by the same $c>0$, then so is $\overline\Tran_{a,\infty}$.  If every stage map is an isometric isomorphism and the inverse family is compatible, then the completed map is an isometric isomorphism.
+\end{theorem}
+
+\begin{proof}
+Compatibility defines a bounded map on the algebraic direct limit, and the uniform norm bound permits extension to the completion.  A uniform lower bound passes by density exactly as in \Cref{thm:completion-stable-repair}.  Under the final hypotheses, the compatible inverse family extends and is inverse to the completed map.
+\end{proof}
+
+\begin{remark}[No hidden identification]
+Quotient exactness is a substantive hypothesis.  Intertwining $A_n$ and $\PiTarget_n$ with state embeddings does not by itself guarantee that quotient norms are preserved.  The theorem therefore records the required seam compatibility rather than silently treating all finite sections as the same space.
+\end{remark}

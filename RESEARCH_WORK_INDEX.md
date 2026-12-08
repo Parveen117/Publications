@@ -1,0 +1,62 @@
+# Publications: work index
+
+An entry map to substantial mathematics, physics, and evidence in this
+repository. Updated 8 December 2026 from the public main source at
+34767236da8b6f321365620d3806e5766c375955 plus the Vault review in
+this branch. Use each linked source's own assumptions and claim ledger.
+The [cross-repository archive index](PUBLIC_RESEARCH_INDEX.md) serves a
+different purpose: dated provenance for public repositories and Zenodo.
+
+## Foundations and operator tools
+
+| # | Work | Starting point | Current scope |
+| ---: | --- | --- | --- |
+| 1 | Morphic operator algebra and native calculus | [Mathematical foundation](MATHEMATICAL_FOUNDATION.md) | Source map for operator, calculus, geometry and completion layers; separate gates for universal claims. |
+| 2 | EMK/UGD determinant seam algebra | [EMK/UGD algebra](papers/emk-ugd-algebra/README.md) | Exact finite algebra/certificates; the strict numeral carry is nonassociative under its recorded equality. |
+| 3 | EMK rotational seam geometry | [EMK geometry](papers/emk-recognition-geometry/README.md) | Warped seam metric, global quotient, helical memory and UGD geometry in scoped certified models. |
+| 4 | Recognition-seam topology | [RST-1/2](papers/recognition-seam-topology/README.md) | Exact finite and circle-operator spine; some analytic source claims remain outside its certificate. |
+| 5 | Clock-free recognition-seam calculus | [Reviewed 16-file LaTeX manuscript](verified/vault-latex/clock_free/main.tex) · [audit](verified/vault-latex/clock_free/REVIEW.md) | Corrected target-repair proof, categorical differential, nonlinear holonomy and conditional Banach completion; final PDF and external review pending. |
+| 6 | **Exponential change operator** | [Exact finite R/K theorem](verified/vault-latex/operator_exponential/main.tex) | Circular, hyperbolic and nilpotent regimes of exp(t(aR+bK)); no universal physical generator inferred. |
+| 7 | Completed exponential evolution and heat dock | [GE1](papers/generalized-euler-evolution/README.md) | Character-carrier generator domains, stable approximation and a separate YM heat dock under their stated hypotheses. |
+| 8 | TVSP lambda/Jacobian layered matrices | [TLM-1](papers/native-tvsp-lambda-matrices/README.md) | Exact source-generated response layers and observer readings; not a quantum observable. |
+| 9 | TVSP exponential observer transport | [TET-1](papers/native-tvsp-exponential-transport/README.md) | Ordered transport, moving observer and positive cut in a selected TVSP source. |
+| 10 | Moving zero and common equilibrium | [MZC-1/2/3](papers/native-moving-zero-covariance/README.md) | Transported balance sets and sector-relative positivity; a coordinate change alone cannot close RH sign. |
+
+Two additional corrected Vault extracts sit with the operator tools:
+[finite recognition-Stokes](verified/vault-latex/discrete_stokes/main.tex)
+and [seam-aware normal forms](verified/vault-latex/seam_confluence/main.tex).
+They state the additive-orientation and quotient-termination hypotheses
+that their older source appendices lacked.
+
+## Thermodynamics, information and measurement
+
+| # | Work | Starting point | Current scope |
+| ---: | --- | --- | --- |
+| 11 | TVSP response geometry | [Thermo-compass foundations](papers/thermo-compass-foundations/README.md) | Hessian response, native rotation and local connection for a supplied constitutive potential. |
+| 12 | Lambda seam calibration | [LAM-1/2/3](papers/lambda-seam-calibration/README.md) | Finite arithmetic/phase certification and explicit boundaries for older lambda-analytic proposals. |
+| 13 | Curvature–information duality | [CID-1](papers/curvature-information-duality/README.md) | Selected response models separate metric-dependent decomposition from metric-free loop obstruction. |
+| 14 | Information invariance | [Paper and ledger](papers/information-invariance/README.md) | Working manuscript with proved finite structure and explicitly open dynamics. |
+| 15 | Nonlinear spectral blindness | [NSB1](papers/nonlinear-spectral-blindness/README.md) | Convex and electromagnetic examples show what unmarked spectra omit under stated models. |
+| 16 | Uncut ground, measurement and lawful continuation | [Physics from Cuts](papers/uncut-cut-measurement/README.md) | Conditional geometry/measurement development with named apparatus and empirical gates. |
+| 17 | Corrected thermodynamic response manuscript | [Correction edition](papers/thermodynamic-response-corrections/README.md) | Independent skew-entry test repairs a measurement contract; no experimental confirmation asserted. |
+
+## Open-problem programmes and applications
+
+| # | Work | Starting point | Current scope |
+| ---: | --- | --- | --- |
+| 18 | Riemann Hypothesis positivity programme | [Boundary regular trial](RH_BOUNDARY_REGULAR_TRIAL.md) · [closure audit](RH_CLOSURE_AUDIT.md) | Working computer-assisted result for the stated admitted family through L=1, pending external review; all-width positivity and full RH open. |
+| 19 | Yang–Mills gap programme | [Certified benchmark and continuations](papers/yang-mills-certified-benchmark/README.md) | Finite and selected uniform bounds with explicit physical/continuum gates; no full mass-gap theorem claimed here. |
+| 20 | Quantum gravity research programme | [Research record](QUANTUM_GRAVITY_RESEARCH.md) | Native cut, metric, response and constraint interfaces with stated unresolved physical-sector obligations. |
+| 21 | Quantum consistency of a cut response | [QGC-1](papers/native-quantum-gravity-consistency/README.md) | Exact finite ensemble obstruction, a selected instrument and bounded readout claims. |
+| 22 | Relational event clocks | [REC-1](papers/native-relational-event-clock/README.md) | Homogeneous classical reduction with potential-identification limits. |
+| 23 | Low/high operator mixing | [QG-H73](papers/native-operator-mixed-mode-return/README.md) | Mixed commutator in an actual quadratic ADM coefficient; full anomaly question remains open. |
+| 24 | Quantum evidence verdicts | [RNKE-Q](papers/quantum-certified-verdicts/README.md) | Preregistered finite hardware/emulator verdicts with their source and outcome ledgers. |
+
+## Vault transfer status
+
+The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
+which 16-file manuscript was reviewed and transferred, where related work
+already lives, and why the legacy appendices and filing package were not
+declared verified as a group. A source that typesets is not automatically
+a proved theorem. Publication and arXiv release require the gates listed
+with the actual manuscript.

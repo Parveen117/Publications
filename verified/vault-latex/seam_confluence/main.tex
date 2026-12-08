@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Seam-aware normal forms on a terminating quotient}
+\author{Monty Dabas}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Source and scope.}
+The Vault's seam-compensated normal-form appendix proposed that
+critical-pair checks and ledgered cycles suffice for confluence.
+The statement below supplies the missing termination and compatibility
+assumptions. It is a rewriting theorem, not a claim about every grammar,
+solver, or physical transition.
+
+Let $W$ be a set of seam-aware states (visible term, recognition
+coordinate, and ledger). Fix a \emph{prior} equivalence relation
+$\sim_L$ that preserves the active target. Suppose the rewrite relation
+$\to$ respects this equivalence: if $u\sim_L u'$ and $u\to v$, there is
+$v'$ with $u'\to v'$ and $v\sim_L v'$. Write $[u]$ for the class of $u$.
+This condition makes one-step rewriting on $W/{\sim_L}$ independent
+of the representative. A ledger chosen after an observed mismatch is
+outside this fixed relation.
+
+\begin{theorem}[Recognized normal-form uniqueness]
+Assume the induced rewrite relation $\Rightarrow$ on $W/{\sim_L}$
+terminates (there is no infinite chain of classes) and is locally
+confluent: every one-step peak
+\[
+[v]\ \Leftarrow\ [u]\ \Rightarrow\ [w]
+\]
+admits reductions $[v]\Rightarrow^*[z]$ and
+$[w]\Rightarrow^*[z]$ to one common class.
+Then any two normal forms reachable from the same initial class
+are equal as classes. Equivalently, their representatives are
+ledger-equivalent under the declared $\sim_L$.
+\end{theorem}
+
+\begin{proof}
+Termination permits well-founded induction on the source class.
+For two reductions from $[u]$, consider their first steps to
+$[v]$ and $[w]$. Local confluence gives a common descendant $[z]$.
+The induction hypotheses for $[v]$ and $[w]$ join each chosen
+continuation to a continuation through $[z]$; the hypothesis for
+$[z]$ joins the two resulting descendants. Thus all reductions
+from $[u]$ can be joined. Two normal forms have no outgoing step,
+so joinability forces them to be the same class.
+\end{proof}
+
+\noindent A critical-pair table is a way to check local confluence
+only when the rewrite syntax and its context/variable-overlap rules
+make that table exhaustive. A cycle that changes the ledger is not
+made terminating merely by recording it; the quotient must actually
+exclude infinite reduction chains. Equality of visible terms alone
+does not imply equality of the classes used in this theorem.
+\end{document}

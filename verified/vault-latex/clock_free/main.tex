@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{aliascnt}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Recognition-Seam Calculus Without an External Clock},
+  pdfauthor={Monty Dabas},
+  pdfsubject={Clock-free seam calculus, phase-seam holonomy, completion-stable repair, and target-blind transport}
+}
+
+\allowdisplaybreaks
+\emergencystretch=2em
+
+\newtheorem{definition}{Definition}[section]
+\newaliascnt{theorem}{definition}
+\newtheorem{theorem}[theorem]{Theorem}
+\aliascntresetthe{theorem}
+\newaliascnt{proposition}{definition}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\newaliascnt{lemma}{definition}
+\newtheorem{lemma}[lemma]{Lemma}
+\aliascntresetthe{lemma}
+\newaliascnt{corollary}{definition}
+\newtheorem{corollary}[corollary]{Corollary}
+\aliascntresetthe{corollary}
+\newaliascnt{example}{definition}
+\newtheorem{example}[example]{Example}
+\aliascntresetthe{example}
+\newaliascnt{remark}{definition}
+\newtheorem{remark}[remark]{Remark}
+\aliascntresetthe{remark}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\kerop}{\operatorname{ker}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Rec}{\mathcal R}
+\newcommand{\Tran}{\mathcal T}
+\newcommand{\RTran}{\widehat{\mathcal T}}
+\newcommand{\Ledger}{\mathcal L}
+\newcommand{\dseam}{\mathbf d_{\Sigma}}
+\newcommand{\curv}{\boldsymbol\Omega_{\Sigma}}
+\newcommand{\Hol}{\operatorname{Hol}_{\Sigma}}
+\newcommand{\PiTarget}{\Pi}
+\newcommand{\TargetBlind}{\mathcal B_{\Pi}}
+\newcommand{\State}{\mathsf X}
+\newcommand{\RecGroup}{\mathsf A}
+\newcommand{\deltaSeam}{\boldsymbol\delta_{\Sigma}}
+\newcommand{\PSC}{\mathsf{PSC}}
+\newcommand{\opnorm}[1]{\left\lVert #1\right\rVert}
+
+\title{Recognition-Seam Calculus Without an External Clock:\\
+Transition Differentials, Composition Residues, and Stable Repair}
+\author{Monty Dabas}
+\date{July 2026}
+
+\begin{document}
+\maketitle
+\input{sections/00_frontmatter}
+\tableofcontents
+
+\input{sections/01_foundations}
+\input{sections/01_related_work}
+\input{sections/02_composition_and_gauge}
+\input{sections/03_phase_seam_configuration}
+\input{sections/03_phase_seam_holonomy}
+\input{sections/03_clocks_and_blindness}
+\input{sections/04_algebra_calculus}
+\input{sections/04_target_blind_transport}
+\input{sections/05_decoder_and_banach_repair}
+\input{sections/05_completion_stability}
+\input{sections/06_precursor_embedding}
+\input{sections/06_examples_and_calibration}
+\input{sections/05_boundaries_and_conclusion}
+\input{references}
+
+\end{document}

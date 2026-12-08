@@ -1,0 +1,102 @@
+\section{A nonlinear phase--seam holonomy calibration}
+
+The previous phase--seam example recorded a lawful update and therefore closed.  We now give a loop whose visible phases return while the memory coordinate does not.  The example is intentionally finite and clock-free.
+
+Let
+\[
+\State=\mathbb T^2\times\mathbb Z,
+\qquad
+\RecGroup=\mathbb T^2\times\mathbb Z,
+\]
+with recognition map the identity and every recognized transport the identity.  Represent the first circle by angles in $[0,2\pi)$ and define
+\[
+\chi(\theta_1)
+=
+\begin{cases}
+0,&0\le\theta_1<\pi,\\
+1,&\pi\le\theta_1<2\pi.
+\end{cases}
+\]
+Fix $\beta\in\mathbb T$ and define invertible state transports
+\[
+ a(\theta_1,\theta_2,k)
+ =
+ (\theta_1+\pi,\theta_2,k),
+\]
+\[
+ b(\theta_1,\theta_2,k)
+ =
+ (\theta_1,\theta_2+\beta,k+\chi(\theta_1)).
+\]
+Their inverses are
+\[
+ a^{-1}(\theta_1,\theta_2,k)
+ =
+ (\theta_1-\pi,\theta_2,k),
+\]
+\[
+ b^{-1}(\theta_1,\theta_2,k)
+ =
+ (\theta_1,\theta_2-\beta,k-\chi(\theta_1)).
+\]
+Declare the local ledgers
+\[
+\Ledger_a=(\pi,0,0),
+\qquad
+\Ledger_{a^{-1}}=(-\pi,0,0),
+\]
+and
+\[
+\Ledger_b(\theta_1,\theta_2,k)
+=(0,\beta,\chi(\theta_1)),
+\]
+\[
+\Ledger_{b^{-1}}(\theta_1,\theta_2,k)
+=(0,-\beta,-\chi(\theta_1)).
+\]
+Each elementary arrow is globally recognition-closed.
+
+\begin{theorem}[Phase return with nonzero memory holonomy]\label{thm:psc-holonomy}
+Let
+\[
+\gamma=b^{-1}a^{-1}ba
+\]
+and let $u_0=(0,0,0)$.  Then
+\[
+\Tran_\gamma u_0=(0,0,1).
+\]
+If the declared endpoint-return ledger for the loop is $\Ledger_\gamma(u_0)=0$, then
+\[
+\boxed{
+\Hol(\gamma;u_0)
+=
+\deltaSeam(\gamma;u_0)
+=(0,0,1)\neq0.
+}
+\]
+Thus phase return does not imply recognition closure.
+\end{theorem}
+
+\begin{proof}
+Successive transport gives
+\[
+(0,0,0)
+\xmapsto{a}
+(\pi,0,0)
+\xmapsto{b}
+(\pi,\beta,1)
+\xmapsto{a^{-1}}
+(0,\beta,1)
+\xmapsto{b^{-1}}
+(0,0,1).
+\]
+The phase coordinates return to their initial values, while the memory coordinate increases by one.  Since recognition and recognized loop transport are identities and the endpoint-return ledger is zero, the seam differential is exactly the displayed memory residue.
+\end{proof}
+
+\begin{corollary}[Curvature obstruction to endpoint-only ledgering]
+The four local ledgers above cannot compose coherently to the zero endpoint-return ledger on $u_0$.  Along any bracketing of the loop, the accumulated ledger curvature equals the nonzero holonomy $(0,0,1)$ after transport of the intermediate residues.
+\end{corollary}
+
+\begin{remark}
+The step function $\chi$ models a declared seam crossing.  Continuity is not needed for the substrate-independent theorem.  Smooth or piecewise-smooth crossing models may replace it in geometric applications without changing the algebraic conclusion.
+\end{remark}
