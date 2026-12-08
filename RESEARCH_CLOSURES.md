@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: positive finite-mode TT/volume clock sector; local quantum algebra open
+
+[QG-H61](papers/native-tt-volume-quantum-sector/THEOREM.md) adds TT conjugate momentum to H60's compact flat-torus test, derives its canonical normalization and positive oscillator contribution, and gives an explicit metric/momentum repair of every **classical local constraint through second order**. The selected integrated quadratic constraint has a self-adjoint product ordering, positive group-averaged physical measure and unitary expanding-volume branch. It does not represent spatially smeared quantum constraints, certify all-order Einstein solutions or supply the missing EMK/measurement map. [Review map](papers/native-tt-volume-quantum-sector/SOURCE_MAP.md).
+
 ## 8 December 2026: second-order compact-torus TT/volume compatibility gate
 
 [QG-H60](papers/native-tt-volume-integrability/THEOREM.md) computes a nonzero integrated second-order Einstein constraint for a pure first-order TT wave around flat compact vacuum, then balances it with a homogeneous negative volume momentum and solves the local constraints through second order by a specified conformal metric correction. This prevents a free TT Fock sector from being silently called a perturbative physical sector of the full compact vacuum theory. Brill–Deser linearization instability is credited; all-order integrability, a coupled positive quantum physical Hilbert space and local quantum commutators remain open. [Review map](papers/native-tt-volume-integrability/SOURCE_MAP.md).
