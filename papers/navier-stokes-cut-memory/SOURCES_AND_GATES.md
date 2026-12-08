@@ -220,7 +220,8 @@ signed estimate remains open.
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
-acceleration from the full Fourier convolution in Python 3.12
+acceleration and matched higher-shell signed pair from the full
+Fourier convolution in Python 3.12
 standard-library Gaussian rationals. It is a changed-claim
 factor/sign audit, not proof of the all-depth or all-data
 statements.
