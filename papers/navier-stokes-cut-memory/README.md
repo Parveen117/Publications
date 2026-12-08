@@ -6,8 +6,9 @@
 [NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md),
 [NS-6](NS6_PLANE_RETURN_MEMORY.md),
 [NS-7](NS7_RANK_THREE_QUARTET.md),
-[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md) and
-[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md) are written stages for
+[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md),
+[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md) and
+[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -95,6 +96,11 @@ derived spacetime is asserted.
     positive-source estimate cannot depend only on energy,
     viscosity and the observation horizon; the full-datum
     continuation gate of NS-1 remains open.
+12. **NS-10:** a compactly supported positive-strain field can be
+    concentrated while keeping its initial energy fixed. Its
+    instantaneous stretching grows faster than any fixed multiple
+    of enstrophy dissipation. This rules out a stronger energy-only
+    pointwise viscous estimate, not a dynamic scale-sensitive one.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -131,6 +137,9 @@ calibration, is an explicit future obligation.
 - [NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md):
   an exact fixed-energy scaling family that defeats an energy-only
   time-integrated positive stretching bound.
+- [NS10_CONCENTRATION_VISCOSITY_CONTROL.md](NS10_CONCENTRATION_VISCOSITY_CONTROL.md):
+  divergence-free localization and a fixed-energy concentration
+  family that defeats energy-only pointwise viscous domination.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
