@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: exact cubic Fourier projection failure
+
+[QG-H64](papers/native-fourier-bracket-projection-gate/THEOREM.md) computes the first failure of H63's one-cosine ADM pullback: the restricted bracket has a spurious \(-(15/8)\kappa_g^2\epsilon^3p^3\) term absent from the exact full off-shell ADM bracket at the same flat-metric datum. Missing zero and \(2k\) canonical variations explain the cancellation loss. The packet constrains local regulator design; it neither closes a larger Fourier system nor disproves a separately derived native local algebra. [Review map](papers/native-fourier-bracket-projection-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: nonzero leading local quantum bracket; full algebra open
 
 [QG-H63](papers/native-leading-quantum-adm-bracket/THEOREM.md) quantizes two explicitly normalized off-shell Fourier coefficients of MG/H59's 3+1 Hamiltonian on a common Schwartz domain. Their nonzero commutator reproduces the first-order spatial diffeomorphism term for one constant/nonconstant lapse pair; an omitted mixed kinetic term gives zero and fails this witness. The perturbative lapse/action scaling and the lack of a physical scalar state are stated. Higher orders, all smearings, field-dependent structure functions, physical quotient, EMK detector and continuum remain open. [Review map](papers/native-leading-quantum-adm-bracket/SOURCE_MAP.md).
