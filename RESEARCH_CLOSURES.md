@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: zero constraint with a nonzero physical shell
+
+[QG-H78](papers/native-nonempty-quantum-zero-shell/THEOREM.md) extracts an exact H61 corollary: \(\ker_{L^2}\widehat C=\{0\}\) but the positive group-averaged expanding branch contains a normalized \(n=0\) shell amplitude. There \(p_0^2=\Omega=\langle h_{\rm osc}\rangle_0\), and the oscillator's auxiliary Gaussian has nonzero position/momentum fluctuations. This is a selected-model relational balance witness; group averaging is an analytic adapter, the floor depends on ordering, and the full local gravity operator algebra and native zero-specialization remain open. [Review map](papers/native-nonempty-quantum-zero-shell/SOURCE_MAP.md).
+
 ## 8 December 2026: nonempty relational zero and cross-branch coherence boundary
 
 [QG-H77](papers/native-relational-zero-coherence/THEOREM.md) defines a conditional full-carrier balance/return/record signature and proves an exact two-leg minimum **relative to a selected observer and deletion rule**. Both classical null Maxwell waves and H60's order-two compact gravitational balance have an isomorphic normalized \((1,1)\) quadratic form with nonzero retained magnitude; their field equations and vacua are not identified. R9's odd/odd return gives an exact finite native countercontrol to erasing balanced channels, while a commutative pair with the same zero readings has no return. RH and Yang–Mills zeros remain separately typed; full-\(\lambda\) compatibility, physical dynamics/clock map, all-mode gravity constraints and experimental readout are open. [Review map](papers/native-relational-zero-coherence/SOURCE_MAP.md).
