@@ -242,6 +242,13 @@ at fixed initial energy across smooth short intervals. The
 as a negative result. The `q=3/2` endpoint instead needs the
 NS-28 uniform-smallness gate in this argument.
 
+NS-30 separates four zero readings at a finite cut and gives
+a nonzero smooth initial field with exact zero **net**
+high-pass balance but nonzero projected nonlinear driver;
+[read the typed construction](NS30_TYPED_ZERO_BALANCE.md).
+This is an instantaneous relational balance, not an
+invariant zero manifold or a global solution criterion.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
