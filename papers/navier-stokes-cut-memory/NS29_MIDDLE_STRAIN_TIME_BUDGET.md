@@ -98,7 +98,7 @@ change of variables then yields
 \[
  \int_0^{\delta\ell^{-5/2}}
   \|\lambda_2^+(S(u_\ell(t)))\|_{L^q}^{p}dt
- \ \gtrsim_{U,q,\delta}\
+ \gtrsim_{U,q,\delta}
  \ell^{p(5/2-3/q)-5/2}
  =\ell^{3/[2(2q-3)]}\longrightarrow\infty.
                                                         \tag{6}
@@ -169,7 +169,7 @@ law imply, on any smooth interval and for every cut,
  \int_0^T\|\lambda_2^+(S(Q_Nu))\|_2^2dt
  &\le\int_0^T\|S(Q_Nu)\|_2^2dt\\
  &=\tfrac12\int_0^T\|\nabla Q_Nu\|_2^2dt
- \le {E\over4\nu}.
+ &\le {E\over4\nu}.
  \end{split}                                           \tag{9}
 \]
 
