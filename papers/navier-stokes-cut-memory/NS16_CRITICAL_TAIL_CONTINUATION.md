@@ -60,22 +60,28 @@ claim that every individual triad has a favorable sign.
 Bernstein and the energy law on the unit torus give
 
 \[
- \|v(t)\|_\infty\le C(1+N)^{3/2}\sqrt E,
- \qquad\|\nabla v(t)\|_\infty
- \le C(1+N)^{5/2}\sqrt E.                  \tag{5}
+ \|\nabla v(t)\|_\infty
+ \le C(1+N)^{5/2}\sqrt E,\qquad
+ \|\nabla^2v(t)\|_\infty
+ \le C(1+N)^{7/2}\sqrt E.                  \tag{5}
 \]
 
-The remaining two terms of (3), followed by Young's inequality,
-obey
+Integrate by parts against the divergence-free transport
+fields v,w. The leading transport derivative of
+|grad u|² vanishes for the v term. For the w term one
+derivative lands either on w or on the low field v.
+The high-mode Poincare estimate
+||w||_2<=(2*pi*N)^(-1)||grad w||_2 gives
 
 \[
  \begin{split}
  |\langle-\Delta u,(v\cdot\nabla)u\rangle|
- &\le C(1+N)^{3/2}\sqrt E\sqrt{2W}\sqrt V
- \le\tfrac\nu8V+\frac{C(1+N)^3 E}{\nu}W,\\
+ &\le\|\nabla v\|_\infty\|\nabla u\|_2^2,\\
  |\langle-\Delta u,(w\cdot\nabla)v\rangle|
- &\le C(1+N)^{5/2}E\sqrt V
- \le\tfrac\nu8V+\frac{C(1+N)^5 E^2}{\nu}.
+ &\le\|\nabla u\|_2
+   \bigl(\|\nabla w\|_2\|\nabla v\|_\infty
+          +\|w\|_2\|\nabla^2v\|_\infty\bigr)\\
+ &\le C(1+N)^{5/2}\sqrt E\,\|\nabla u\|_2^2.
  \end{split}                                         \tag{6}
 \]
 
@@ -84,10 +90,12 @@ constants; they do not depend on the evolving high frequency.
 Combining (2)–(6) proves the complete-source inequality
 
 \[
- \boxed{W'+\bigl(\tfrac{3\nu}{4}-C K_N(t)\bigr)V
- \le\frac{C(1+N)^3 E}{\nu}W
-      +\frac{C(1+N)^5 E^2}{\nu}.}             \tag{7}
+ \boxed{W'+\bigl(\nu-C K_N(t)\bigr)V
+ \le C(1+N)^{5/2}\sqrt E\,W.}               \tag{7}
 \]
+
+The finite-cut terms need no viscosity tax or additive
+forcing in this sharper transport-commutator form.
 
 ## 3. NS16-T1 — fixed-cut critical-tail continuation
 
