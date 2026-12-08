@@ -1,0 +1,35 @@
+# NS-1 — Source decisions and research gates
+
+Checked 8 December 2026. Research inputs are pinned below. This document
+records their **scope**, not independent re-verification of every cited
+manuscript, computer certificate or external proof claim.
+
+## External target and 2026 developments
+
+- C. L. Fefferman, [official Clay problem description](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf): alternatives A/B concern unforced global smoothness on `R³`/`T³`; C/D permit smooth forcing for a breakdown example. NS-1 treats the periodic unforced equation, not a forced proof.
+- [Clay announcement, 11 September 2026](https://www.claymath.org/news/navier-stokes-announcement/) and [Millennium update, 4 December 2026](https://www.claymath.org/news/millennium-prize-problems-update/): Clay acknowledges an *apparently settled* problem and says evaluation/understanding take time. Do not describe the problem as untouched by the 2026 claims or as having received a prize decision.
+- OpenAI, [*Finite Time Blowup for Navier–Stokes*](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf), Theorem 1.1: a **claimed** smooth compactly supported force and bounded-energy finite-time blowup from rest, addressing C/D; [research announcement](https://openai.com/index/navier-stokes-solution/). NS-1 does not repeat that construction.
+- L. Alpöge and T. Buckmaster, [2026 unforced-blowup preprint and Lean repository](https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546): an unforced blowup **claim**, with the repository explicitly reporting that its finite-data certificate is not included and the patched Lean package was not rebuilt when assembled. This is a specific evaluation gate, not a reason to ignore the preprint.
+- E. Miller, [strain eigenvalue criterion](https://arxiv.org/abs/1710.05569): prior source for strain geometry and continuation criteria. NS-1 makes no novelty claim for vorticity stretching or `H¹` continuation. See also T. Tao's [periodic `H¹` formulation](https://terrytao.wordpress.com/2007/10/09/a-quantitative-formulation-of-the-global-regularity-problem-for-the-periodic-navier-stokes-equation/) for the distinction between finite-energy and a uniform `H¹` bound.
+
+## Internal source chain and exact transfer decision
+
+| Source at inspected commit | Lesson used | What is not imported |
+| --- | --- | --- |
+| Private `Parveen117/MP/adapters/navier_stokes/README.md@e5daed4f9fecd83da54945848715aa8088af281d` and `MP/ROADMAP.md` | Demand a native continuation criterion, sound and complete obstruction, and scale/compactness control. | No claim that the MP adapter already proves any Clay alternative. This private file is not published here. |
+| `Parveen117/Publications/RH_BOUNDARY_REGULAR_TRIAL.md@34767236da8b6f321365620d3806e5766c375955`, T64–T74; `RH_CLOSURE_AUDIT.md` | A fixed window with controlled remainder is not all widths; finite observer data can hide a negative source direction. | RH's prime weights, positivity constants, and equivalence theorem have no Navier–Stokes meaning. |
+| `Parveen117/Publications/papers/yang-mills-certified-benchmark/YM91_CONDITIONAL_MEMORY_FLUX.md`, `YM92_WILSON_FLUX_CORRECTOR.md`, `YM93_BOCHNER_CONTINUATION.md@34767236da8b6f321365620d3806e5766c375955` | Bound a source with the complete omitted response; separate finite model, source-specific estimate and continuum claim. | No Yang–Mills spectral gap, vacuum, coupling threshold or positive operator order is transplanted into the advective term. |
+| `Parveen117/Publications/RH_YM_WEIGHTED_MEMORY_TRANSFER.md@34767236da8b6f321365620d3806e5766c375955` | The same residual *method* can cross domains only after auditing the actual new source and its sign. | Its finite-volume constants are not fluid bounds. |
+| `Parveen117/Publications/papers/generalized-euler-evolution/THEOREM.md@34767236da8b6f321365620d3806e5766c375955` | Joint cutoff/time limits need stable bounds, not just pointwise finite-mode evolution. | Its phase heat carrier is not the nonlinear fluid equation. |
+| `Parveen117/Publications/papers/native-cut-record-completeness/THEOREM.md@34767236da8b6f321365620d3806e5766c375955` | Equal visible records with different later readings disprove source-free prediction on that observer class. | The finite algebra theorem is not by itself a global PDE theorem. |
+| `Parveen117/Publications/papers/native-tvsp-lambda-matrices/THEOREM.md@34767236da8b6f321365620d3806e5766c375955`; `Recognition-Kernel-Framework/AGENTS.md@744ec1882d65a32f15fb732109c9f8c42350640b` | Retain typed source, complement and history; an operator-tower layer is not simply another scalar cutoff or clock tick. | No thermodynamic TVSP `lambda` has yet been identified with Fourier resolution, fluid strain or a physical observer. |
+
+## Next decisive work
+
+1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
+2. **Actual all-scale source:** use the explicit velocity triad sum (NS-1, (5a)) to derive the corresponding complete `G_N` vorticity source, separating retained/hidden stretch and transport. Bound all omitted triads in a stated function class; do not truncate the source and call it positive.
+3. **Discriminating control:** test any proposed sign, monotonicity or uniform-bound lemma against NS-T2, the high-frequency shear and the publicly available blowup constructions. If one fails, preserve the counterexample and narrow the lemma.
+4. **Possible closure route:** establish a new, source-specific uniform estimate strong enough for (13), **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present exact finite-cut observations supply neither result.
+5. **Native bridge:** specify the full operator/compass carrier, typed source-to-fluid map, admissible domains and clock calibration, then prove an actual zero-specialization identity with all memory channels retained. Until then this is a classical PDE adapter with a relational reading.
+
+No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
