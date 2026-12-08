@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: chiral balance is stable but second-class
+
+[QG-H89](papers/native-chiral-balance-quantum-gate/THEOREM.md) computes the Maxwell null-balance current algebra in H87/H88's admitted classical chart. The condition is preserved by \(H_{\rm tot},D_{\rm tot}\), yet a nonzero sine/cosine pair has Poisson bracket \(2\sigma e^2k\) and cannot both annihilate a nonzero vector in a canonical quantum representation. A finite-mode Robertson bound quantifies the selected balance fluctuations. Dirac reduction retains a chiral canonical pair and rotating Hamiltonian; bare quadratic cost and reduced oscillator spectra are distinguished, with no physical vacuum-energy prediction. This is not a quantum-gravity anomaly calculation. Global zero mode, boundary prescription, gauge-compatible quantum reduction and H84's full gravitational constraint covariance stay open.
+
 ## 8 December 2026: exact moving balanced wave and response-layer test
 
 [QG-H88](papers/native-maxwell-thermo-wave/THEOREM.md) adds a known-form but directly verified Einstein–Maxwell Rosen plane wave to H87's conditional classical balance sector. A cosine/sine profile solves the full equations, carries positive null stress with vanishing \(F^2\), \(F{}^\star F\), scalar \(R\) and Weyl, and gives nonzero Ricci \(R_{uu}\). Its H86 ADM/thermo pullback matches canonical evolution and cancels all classical constraint densities pointwise. The selected thermo pressure coordinate obeys an exact curvature/Maxwell source identity; at a symmetric reference its first derivative vanishes and second is \(54\kappa_g\alpha_u^2/e^2>0\). A positive compact pulse cannot restore its initial transverse slope in the positive Rosen patch. This different solution does not evolve H87's flat-spatial-slice seed; the native-to-Maxwell map, boundary selection and quantum Gauss/ADM closure remain open.
