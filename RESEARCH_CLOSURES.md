@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: silent and active light-direction constraints
+
+[QG-H91](papers/native-null-constraint-balance/THEOREM.md) provides the exact positive Maxwell squares in the two null combinations of H87's Einstein–Maxwell constraints. A nonzero null field vanishes in one matter branch, carries twice its energy in the other, and is balanced by gravity on both H87's initial seed and H88's evolving solution. An exact finite three-point thermo observation detects a positive second layer where the first odd contrast is silent; no prime-specific effect is inferred. H89's one-mode bare quantum square has a nonzero floor, so the classical silent branch cannot be promoted to a literal unreduced operator zero without an explicit reduction, polarization or ordering choice. Null smears depend on the metric; no new quantum constraint closure is claimed.
+
 ## 8 December 2026: moving Maxwell observer transport
 
 [QG-H90](papers/native-moving-balance-observer/THEOREM.md) gives an exact dual-flow rule for H87/H89's balance density on a prescribed smooth ADM background. Co-moving test functions conserve both their balance readings and the chiral current-area pairing, retaining H89's finite-mode commutator under a c-number frame. A selected inhomogeneous H86 thermo longitudinal profile mixes Fourier \(k\) into \(k\pm K\) already at first order; fixed-mode quantum truncation is not invariant. The result neither supplies a solved gravitational source profile nor resolves operator-valued observer brackets, global Fock implementation or H84's full quantum constraint covariance.
