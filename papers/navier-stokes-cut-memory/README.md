@@ -16,7 +16,9 @@
 [NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md),
 [NS-16](NS16_CRITICAL_TAIL_CONTINUATION.md) and
 [NS-17](NS17_CRITICAL_SIZE_COST.md) and
-[NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md) are written stages for
+[NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md),
+[NS-19](NS19_SPARSE_TAIL_ACTIVATION.md) and
+[NS-20](NS20_PROJECTED_LAMB_BALANCE.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -146,6 +148,16 @@ derived spacetime is asserted.
     yet one has an active nonlinear source and a strictly positive
     first stretching derivative. The scalar zero reading does not
     specify the next source response.
+21. **NS-19:** the energy law bounds the time spent above a fixed
+    high-tail critical threshold by a constant proportional to
+    `1/N`. A hypothetical finite breakdown would still require
+    threshold crossings arbitrarily close to its endpoint beyond
+    every finite cut; brief bursts are the missing gate.
+22. **NS-20:** the complete projected Lamb driver identifies the
+    active part behind a zero scalar source. Its finite time-
+    integrated square, or a critical vorticity-misalignment
+    condition, suffices for continuation. NS-15 shows that energy
+    alone cannot bound the driver integral across all data.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -209,6 +221,12 @@ calibration, is an explicit future obligation.
 - [NS18_ACTIVE_ZERO_FULL_SOURCE.md](NS18_ACTIVE_ZERO_FULL_SOURCE.md):
   a matched-scalar inactive/active zero pair, distinct source
   derivative and two exact globally smooth reductions.
+- [NS19_SPARSE_TAIL_ACTIVATION.md](NS19_SPARSE_TAIL_ACTIVATION.md):
+  exact energy-time occupation bound for high critical tails and
+  the unresolved intermittent-burst gate.
+- [NS20_PROJECTED_LAMB_BALANCE.md](NS20_PROJECTED_LAMB_BALANCE.md):
+  the complete projected nonlinear driver, geometric defect
+  continuation and a fixed-energy driver-integral obstruction.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
