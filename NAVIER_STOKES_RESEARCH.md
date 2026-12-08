@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–26: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–27: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -78,6 +78,11 @@ NS-26 narrows the remaining cut gate to positive **net** high-pass
 self-stretching after subtracting the high-pass viscous loss.
 An integrable net excess at one fixed cut gives continuation,
 but its energy-only uniform bound fails under NS-15 concentration.
+NS-27 proves the universal instantaneous interpolation bound
+`|M|<=C*E^(3/8)*V^(9/8)` and shows its `9/8` dissipation
+exponent is sharp among energy-only power-law controls through
+the NS-10 concentrated family. This upper bound does not close
+the signed time budget.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
