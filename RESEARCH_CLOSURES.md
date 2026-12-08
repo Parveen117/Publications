@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: clock-free finite transport gate closed; physical selection open
+
+[QG-H127](papers/native-clockfree-balance-transport/THEOREM.md) closes a finite-dimensional algebraic equivalence: `A(ker C_x) ⊆ ker C_y` if and only if `C_y A = L C_x` for some factor on the declared cut-field face, with exact composition. It supplies explicit moving-balance, path-inequivalence and nonconstant event-residue witnesses, plus the finite classical-characteristic form of H87's existing chiral propagation. Balance preservation alone cannot choose the action or decide which routes are gauge, even when the balance is nonempty and active. The physical law, full lambda/history selection, all-mode local constraints, positive quantum state and spacetime/clock correspondence are **not closed**. [Source map](papers/native-clockfree-balance-transport/SOURCE_MAP.md).
+
 ## 9 December 2026: scope correction — clock-free origin, conditional four-dimensional correspondence
 
 The framework starts from ordered recognition relations and retained history; a clock and spacetime dimension require an adapter. [H80](papers/native-clockfree-recognition-return/THEOREM.md) gives a selected finite active-balance example. In [H126 §4](papers/native-cubic-relation-time-tower/THEOREM.md), the `t` series is explicitly the time coordinate of H93's admitted classical Einstein–Maxwell test, not the native lambda-tower depth or a fundamental clock. Full four-dimensional ADM closure is an open **GR correspondence** gate, while a native clock-free transition/constraint rule, invariant readouts, quantum physical states and an explicit adapter are separately open. Earlier entries about “full four-dimensional” gates should be read in that conditional sense; the reduced calculations are unchanged.
