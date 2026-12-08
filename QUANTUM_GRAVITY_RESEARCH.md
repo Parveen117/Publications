@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 9 December 2026: active positive wave energy as a changing area relation
+
+[QG-H135](papers/native-positive-area-relation/THEOREM.md) constructs `E_g=∫g(u/√A) h_EM dx`, a finite active positive matter reading selected by a moving field-strength ratio. In H87's classical reduced chart it is exactly invariant under x-diffeomorphisms and its two-normal commutator vanishes even for the field-dependent shift, because `{E_g,A}=0`. On H93's nonzero balanced wave `E_1=∫u²/e²>0`, while its single normal derivative is strictly negative for sufficiently large positive `P_0`; passing the square is **not** full Dirac observability. H93's exact trajectory also gives a finite `E_1(b)` formula against changing far-left transverse torus area `b=1-2κ_gP_0t`, eliminating the chosen coordinate time from the final relation while retaining its gauge and boundary assumptions. Native source selection, all refoliations, full measurement and quantum closure remain open. [Source map](papers/native-positive-area-relation/SOURCE_MAP.md).
+
 ## 9 December 2026: active chiral current detects classical normal-deformation square
 
 [QG-H134](papers/native-active-chiral-gauge-square/THEOREM.md) varies H87's Maxwell chiral transport while moving the longitudinal metric by H119's exact normal flow. With `δ_N F={F,H_0[N]}` it obtains `[δ_N,δ_M]s_σ=-∂_x(βs_σ)`, `β=(NM'-MN')/A`, for arbitrary smooth positive admitted data. Metric-rate terms cancel antisymmetrically; the field-dependent shift has no extra Poisson action on the matter current because `{s_σ,A}=0`. On H93's nonzero exact null wave, balanced `s_-=0` stays zero while `s_+=-2u` generically reads a nonzero shift. This is a necessary **classical infinitesimal** adapter target, not a native finite gauge square or quantum-gravity constraint closure. [Source map](papers/native-active-chiral-gauge-square/SOURCE_MAP.md).
