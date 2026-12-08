@@ -123,6 +123,16 @@ It compares formal jet mechanics with TLM-1 while explicitly
 leaving the TVSP constitutive-source map and native
 zero-specialization unconstructed.
 
+NS-15 evolves the NS-10 compact seed on expanding tori for a common
+short rescaled smooth interval; [read the uniform local estimate and
+scaling](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md).
+At fixed initial energy its integrated positive stretching minus any
+fixed multiple of viscous enstrophy loss diverges along a sequence
+of shrinking physical intervals. Thus an energy-only, even
+viscosity-compensated, all-data budget cannot close the NS-1 gate.
+This does not exclude a budget depending on the complete initial
+scale profile or prove blowup for any member of the family.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
