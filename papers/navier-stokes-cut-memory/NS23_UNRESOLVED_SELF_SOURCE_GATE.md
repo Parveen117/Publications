@@ -103,11 +103,28 @@ This is a necessary condition on the actual complete
 high/high-to-high source. It says neither that T_* exists
 nor that the converse is sufficient.
 
-The energy pairing <w,B(w,w)> vanishes, whereas the
-weighted gradient pairing defining H_N^high need not.
-This is the unresolved internal enstrophy redistribution
-left by the cut. The low returned source has the
-energy-paid budget (5).
+The high-output source has two further **exact** readings.
+For the high-pass field alone put
+`S(w)=(grad w+grad w^T)/2` and
+`Pi_r[w]=<P_r w,B(w,w)>`. The NS-4 algebra applies to
+any smooth divergence-free field, regardless of whether it
+separately solves the equation. Thus
+
+\[
+ \boxed{H_N^{\rm high}=\mathcal M(w)
+   =-4\int_{\mathbb T^3}\det S(w)\,dx
+   =4\pi^2\int_N^\infty2r\,\Pi_r[w]\,dr.}   \tag{8a}
+\]
+
+There is no contribution below `N`, since `P_r w=0` there.
+The boundary at infinity vanishes for smooth `w`. The energy
+pairing `<w,B(w,w)>=0` does not force its weighted gradient
+pairing, determinant or signed scale moment to vanish. The
+high-pass field is **not** claimed to evolve autonomously:
+the mixed source remains in `C_N`. Equation (8) consequently
+requires divergent positive high-pass strain source at every
+fixed cut if a finite breakdown occurs. The low returned
+channel still has the energy-paid budget (5).
 
 ## 4. Fixed-energy stress test of the remaining channel
 
@@ -149,5 +166,6 @@ dynamic information.
 | Complete cut decomposition (1) | Exact bilinear expansion |
 | Low-output budget (2)–(5) | Full convolution, Poincare and energy |
 | Necessary high-output divergence (7)–(8) | Conditional H1 continuation |
+| High-pass strain/flux readings (8a) | Exact NS-4 identity applied to Q_Nu |
 | Fixed-energy high-output stress test (9) | NS-15 scaling and fixed-cut estimates |
 | Universal high-output bound or admissible blowup | Open |
