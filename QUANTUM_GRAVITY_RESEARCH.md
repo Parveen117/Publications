@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: Sobolev regularity gate for uniform sharp-cutoff control
+
+[QG-H76](papers/native-sobolev-cutoff-gate/THEOREM.md) normalizes H75's every-cutoff witness to unit \(H^{s_t}\times H^{s_P}\) balls. Its exact classical defect is \(\Delta_K=b^2[2(1+b^2)^{(s_t+s_P)/2}]^{-1}\), \(b=2\pi K\). It grows for \(s_t+s_P<2\) and tends to \(1/2\) at equality, so \(s_t+s_P>2\) is **necessary** for uniform vanishing over those balls at fixed lapses. Above two, only this witness decays; no sufficiency, operator-norm convergence, all-mode Hilbert space or native physical map is proved. [Sources and limits](papers/native-sobolev-cutoff-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: every finite top cutoff has a next-mode bracket witness
 
 [QG-H75](papers/native-finite-band-cascade/THEOREM.md) proves a uniform failure of **plain finite Fourier projection** for the next diagonal ADM normal–normal coefficient. Keep any nonzero lapse frequency \(j\) fixed and choose any cutoff \(K>j\): fields \(t=T\cos(2\pi Kx)\), \(P=S\sin(2\pi Kx)\) lie inside \(\mathcal E_K\), but its formal bracket has the exact spurious term \((2\pi K)^2TS/4\); the \(K+j\) canonical directions return its negative and restore this fixture. The analytic four-contraction proof covers every \(K>j\), with exact symbolic checks at six choices. Weyl quadratic operators inherit the same finite-chart defect on Schwartz. This does not rule out a different regulator, an all-mode theory, or native EMK dynamics and measurement. [Sources and limits](papers/native-finite-band-cascade/SOURCE_MAP.md).
