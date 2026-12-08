@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: nonperiodic exact wave has a balanced, active frame reading
+
+[QG-H105](papers/native-wave-projective-balance/THEOREM.md) bridges H104's metric frame to H93's actual nonperiodic exact solution on a finite interval. Its first projective response has exactly zero integral but end contrast \(-\kappa_g\mathcal I/4\), and the finite-time contrast and net variance/gradient relation are explicit. This is a conditional frame-dependent classical reading. H97's periodic chiral anomaly and the full quantum constraints remain separate, open gates. [Source map](papers/native-wave-projective-balance/SOURCE_MAP.md).
+
 ## 8 December 2026: H103's moving frame sourced by the ADM metric
 
 [QG-H104](papers/native-metric-sourced-projective-frame/THEOREM.md) obtains the projective frame from normalized longitudinal proper length and its conjugate from H86's existing cotangent one-form. Finite spatial covariance is exact on a new joint periodic kinematic regulator, so no extra scalar is required. This does **not** cancel the \(c=1\) matter central term: the connection is multiplicative and its self/matter commutators vanish in the naive tensor-product chart. The joint local Dirac algebra, regulator/ordering and H93 nonperiodic bridge are open. [Source map](papers/native-metric-sourced-projective-frame/SOURCE_MAP.md).
