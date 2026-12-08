@@ -1,7 +1,8 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) are written
+[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) and
+[NS-28](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -182,6 +183,10 @@ derived spacetime is asserted.
     `|M|<=C*E^(3/8)*V^(9/8)` has a scaling-sharp dissipation
     exponent in the energy-only power-law class: NS-10's
     fixed-energy concentration attains that exponent.
+30. **NS-28:** the positive middle eigenvalue of high-pass strain
+    gives a sign-sensitive, scale-critical sufficient condition
+    for the net source to be viscously absorbed. Fixed energy
+    does not certify that condition on NS-10's concentration.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -274,6 +279,9 @@ calibration, is an explicit future obligation.
 - [NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md):
   a full-source Sobolev upper bound and an exact concentration
   lower test for its energy-only dissipation exponent.
+- [NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md):
+  the positive middle-strain geometry of the high-pass net
+  source and a fixed-energy concentration check.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
