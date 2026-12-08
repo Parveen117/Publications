@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: every finite top cutoff has a next-mode bracket witness
+
+[QG-H75](papers/native-finite-band-cascade/THEOREM.md) proves a uniform failure of **plain finite Fourier projection** for the next diagonal ADM normal–normal coefficient. Keep any nonzero lapse frequency \(j\) fixed and choose any cutoff \(K>j\): fields \(t=T\cos(2\pi Kx)\), \(P=S\sin(2\pi Kx)\) lie inside \(\mathcal E_K\), but its formal bracket has the exact spurious term \((2\pi K)^2TS/4\); the \(K+j\) canonical directions return its negative and restore this fixture. The analytic four-contraction proof covers every \(K>j\), with exact symbolic checks at six choices. Weyl quadratic operators inherit the same finite-chart defect on Schwartz. This does not rule out a different regulator, an all-mode theory, or native EMK dynamics and measurement. [Sources and limits](papers/native-finite-band-cascade/SOURCE_MAP.md).
+
 ## 8 December 2026: promoted normal-bundle algebra and triple-mode return
 
 [QG-H74](papers/native-promoted-normal-bundle-return/THEOREM.md) promotes H72's low coefficients to operators and proves an **all-pair exact two-channel identity** for the bilinear high-linear \(H_2\) piece on one finite Schwartz domain: Weyl-ordered minus the H70 Fourier defect plus a high-quadratic low-CCR contraction. The pinned RKF Pāṇinian compiler replays the tensor identity. An independent full-\(H_2\) symbolic check finds a \(+\ell^2t_cp_s\) term at a dynamical doubled-frequency datum; retaining the \(3\ell\) canonical directions cancels this control, illustrating why H71's doubled-band repair at low base data is not stable under promoting added modes to arbitrary fields. The full J2/J3 formulas account for H73's selected term among other contractions. This is a restricted operator-regulator calculation, not all-mode quantum gravity closure. [Sources and limits](papers/native-promoted-normal-bundle-return/SOURCE_MAP.md).
