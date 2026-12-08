@@ -81,8 +81,49 @@ Thus the *constraint* reads zero while the selected quantum state has positive T
 
 Two exact controls locate the mechanism. Removing the normal-momentum leg gives \(C=h_2\ge2\Omega\) and cannot yield zero on a normalized state. Choosing the ground's opposite clock branch preserves its entire radial amplitude law and \(\rho=2\Omega\), but changes \(P_0\) from \(-\sqrt{2\Omega}\) to \(+\sqrt{2\Omega}\). An amplitude-only reading cannot distinguish the branches; a signed normal-rate or two-slice coframe reading would need H69's independently admitted clock, foliation and dynamics. The branch sign is a relational orientation in this chosen model, not calibrated seconds.
 
-## 4. H79-T3: the native recognition obligation
+## 4. H79-T3: an exact finite-step exchange law inside zero
+
+The ground shell in H79-T2 has a stationary radial probability law. A balanced **relation** need not be stationary. Let \(\psi\) be any normalized radial vector in the quadratic-form domain of \(h_2\), with its H62 weighted physical preimage on the expanding branch. Evolve it by the selected volume clock \(U(\tau)=\exp(-i\tau\sqrt{h_2})\), and define two rotation-invariant positive readings
+
+\[
+K(\tau)=\langle\psi_\tau,|\mathbf b|^2\psi_\tau\rangle,
+\quad V(\tau)=\Omega^2\langle\psi_\tau,r^2\psi_\tau\rangle,
+\quad S(\tau)=\langle\psi_\tau,P_0^2\psi_\tau\rangle,
+\quad \psi_\tau=U(\tau)\psi .                            \tag{H79.9}
+\]
+
+All three are finite on that domain. Functional calculus gives \([U(\tau),h_2]=0\), and the physical branch identifies \(P_0^2=h_2=|\mathbf b|^2+\Omega^2r^2\) in quadratic-form sense. Thus **for any two finite relational clock labels** \(\tau_1,\tau_2\),
+
+\[
+\boxed{S(\tau_1)=S(\tau_2)=K(\tau_a)+V(\tau_a)>0,
+\qquad K(\tau_2)-K(\tau_1)=-[V(\tau_2)-V(\tau_1)] .}   \tag{H79.10}
+\]
+
+The symbol \(\tau_a\) in (H79.10) means either \(\tau_1\) or \(\tau_2\). This finite-step identity needs no derivative or infinitesimal clock. It is oscillator conservation **within H62's selected physical model**, interpreted as a relational exchange under an exact zero integrated constraint. It does not select its generator from the primitive cut carrier.
+
+To prove that the exchange need not vanish, choose the normalized physical sequence with only \(j=0,1\) and coefficients \(A_j=\sqrt{2\sqrt{\lambda_j}}/\sqrt2\). H62's unitary weighted-space map sends it to \(\psi=(\phi_0+\phi_1)/\sqrt2\). For \(\phi_1(r)=\sqrt{\Omega/\pi}e^{-\Omega r^2/2}(1-\Omega r^2)\), the normalized Laguerre integral (equivalently its three-term recurrence) gives
+
+\[
+\langle\phi_0,r^2\phi_0\rangle=\Omega^{-1},\quad
+\langle\phi_1,r^2\phi_1\rangle=3\Omega^{-1},\quad
+\langle\phi_0,r^2\phi_1\rangle=-\Omega^{-1}.          \tag{H79.11}
+\]
+
+Put \(\delta=\sqrt{6\Omega}-\sqrt{2\Omega}>0\). The two shell phases in H62.11 and (H79.11) yield **exactly**
+
+\[
+\boxed{\begin{aligned}
+S(\tau)&=4\Omega,\\
+V(\tau)&=\Omega[2-\cos(\delta\tau)],\\
+K(\tau)&=\Omega[2+\cos(\delta\tau)],\\
+-S(\tau)+K(\tau)+V(\tau)&=0\quad\text{for every }\tau.
+\end{aligned}}                                             \tag{H79.12}
+\]
+
+At \(\tau=0\) and \(\tau=\pi/\delta\), the radial-size expectations are respectively \(\Omega^{-1}\) and \(3\Omega^{-1}\), while the zero constraint and total retained magnitude are identical. In H62's integrated ADM normalization the TT kinetic and gradient contributions are \(|k|[1+\cos(\delta\tau)/2]\) and \(|k|[1-\cos(\delta\tau)/2]\); the volume-momentum compensation is fixed at \(2|k|\). This is a **nonstationary balanced physical state** with a distinguishable phase-invariant radius. H66's selected finite-resolution radial measurement has different outcome laws at those labels: the log-radius distributions differ, and convolution by its Gaussian readout kernel is injective. It is an in-model observable distinction, not a measured gravitational oscillation or a claim that \(\delta\) is an SI frequency.
+
+## 5. H79-T4: the native recognition obligation
 
 H77's typed full-\(\lambda\) balance/return record can target the triple \((\beta_\pm,\rho,\operatorname{sgn}P_0)\) only if a source-derived map identifies a native retained relation with these **selected** physical operators and respects the appropriate source/target zero-specialization. In particular, it must preserve both the positive witness in (H79.5) and the branch distinction despite identical radial metric statistics. H69 gives a conditional coframe-to-normal-momentum comparison; it does not supply this operator intertwiner. H72–H76 further show that plain finite Fourier erasure loses canonical return directions even when a padded datum balances at one order. No native full-\(\lambda\) gravity action, all-mode common operator domain, local physical quotient, continuum limit or physical apparatus follows from (H79.5)–(H79.8).
 
-The testable mathematical next gate is to construct a typed native map into the two global physical branches and check **both** sign-sensitive readout and the H70 high-mode bracket defect. A map that only reproduces \(\langle C\rangle=0\), or only a same-slice metric law, fails the stated recognition target. [Source and scope](SOURCE_MAP.md).
+The testable mathematical next gate is to construct a typed native map into the two global physical branches and check the branch sign, H79.10's finite exchange, and the H70 high-mode bracket defect. A map that only reproduces \(\langle C\rangle=0\), or only a same-slice metric law, fails the stated recognition target. [Source and scope](SOURCE_MAP.md).
