@@ -12,7 +12,8 @@
 [NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md),
 [NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md),
 [NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) and
-[NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) are written stages for
+[NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) and
+[NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -123,6 +124,11 @@ derived spacetime is asserted.
     initial energy and viscosity fails to predict its next layer
     for all smooth data. This is a typed use of the programme's
     cut-record factorization test; the native TVSP lift stays open.
+17. **NS-15:** a common smooth interval for concentrated positive-source
+    data makes integrated positive stretching exceed any fixed
+    multiple of viscous enstrophy dissipation by an unbounded amount
+    at fixed energy. The interval shrinks with concentration, and
+    the initial scale profile changes; no singularity follows.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -174,6 +180,9 @@ calibration, is an explicit future obligation.
 - [NS14_TYPED_JET_FACTORIZATION_GATE.md](NS14_TYPED_JET_FACTORIZATION_GATE.md):
   a typed classical time-jet adapter, its finite-record
   factorization obstruction and the missing native bridge.
+- [NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md):
+  a uniform rescaled smooth interval and a fixed-energy obstruction
+  to any energy-only viscously compensated positive-source budget.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
