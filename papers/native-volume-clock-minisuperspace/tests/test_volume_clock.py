@@ -29,8 +29,12 @@ class VolumeClockControls(unittest.TestCase):
 
             F = math.exp(1.5 * sigma) / (4 * kappa)
             N = 1.3
-            direct_lagrangian = math.sqrt(np.linalg.det(metric)) * adm_kinetic / (8 * kappa * N)
-            reduced_lagrangian = F * (-dQ0**2 + np.dot(dQ, dQ)) / (2 * N)
+            non_null_rate = 0.8 * dsigma + dshape
+            non_null_matrix = np.diag(non_null_rate)
+            non_null_kinetic = np.trace(non_null_matrix @ non_null_matrix) - np.trace(non_null_matrix) ** 2
+            direct_lagrangian = math.sqrt(np.linalg.det(metric)) * non_null_kinetic / (8 * kappa * N)
+            reduced_lagrangian = F * (-(math.sqrt(6) * 0.8 * dsigma) ** 2 + np.dot(dQ, dQ)) / (2 * N)
+            self.assertGreater(abs(direct_lagrangian), 1e-5)
             self.assertAlmostEqual(direct_lagrangian, reduced_lagrangian, places=12)
 
             p0 = -F * dQ0 / N
