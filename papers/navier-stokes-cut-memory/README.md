@@ -5,8 +5,9 @@
 [NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md),
 [NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md),
 [NS-6](NS6_PLANE_RETURN_MEMORY.md),
-[NS-7](NS7_RANK_THREE_QUARTET.md) and
-[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md) are written stages for
+[NS-7](NS7_RANK_THREE_QUARTET.md),
+[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md) and
+[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -88,6 +89,12 @@ derived spacetime is asserted.
     first nonzero low derivatives at `J+1`, with the return order
     fixed by a unimodular frequency relation. This is a finite-jet
     nonclosure result, not a uniform all-scale bound.
+11. **NS-9:** a frequency covering keeps initial kinetic energy
+    exactly fixed while the positive stretching source integrated
+    over a short smooth interval grows without bound. An all-data
+    positive-source estimate cannot depend only on energy,
+    viscosity and the observation horizon; the full-datum
+    continuation gate of NS-1 remains open.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -121,6 +128,9 @@ calibration, is an explicit future obligation.
 - [NS8_ARBITRARY_FINITE_JET_DELAY.md](NS8_ARBITRARY_FINITE_JET_DELAY.md):
   a frequency-leaf theorem and an arbitrarily delayed low reading
   from a separate smooth rank-three pair at each finite depth.
+- [NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md):
+  an exact fixed-energy scaling family that defeats an energy-only
+  time-integrated positive stretching bound.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
