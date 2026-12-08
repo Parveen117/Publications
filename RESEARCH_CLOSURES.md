@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: compact translation charge added to the finite TT/volume sector
+
+[QG-H62](papers/native-tt-translation-charge/THEOREM.md) keeps both phases of one TT Fourier wave and finds a nonzero second-order constant-translation Killing charge whenever their amplitude and momentum vectors have nonzero planar angular momentum. A periodic local repair reduces the order-two Hamiltonian and momentum densities to the two integrated charges, so both must vanish for this explicit classical jet. The selected quantum compact-group projection and subsequent integrated-constraint group average yield positive zero-angular-momentum clock branches. This does not solve general spatial diffeomorphisms, local quantum normal–normal commutators or the EMK measurement adapter. [Review map](papers/native-tt-translation-charge/SOURCE_MAP.md).
+
 ## 8 December 2026: positive finite-mode TT/volume clock sector; local quantum algebra open
 
 [QG-H61](papers/native-tt-volume-quantum-sector/THEOREM.md) adds TT conjugate momentum to H60's compact flat-torus test, derives its canonical normalization and positive oscillator contribution, and gives an explicit metric/momentum repair of every **classical local constraint through second order**. The selected integrated quadratic constraint has a self-adjoint product ordering, positive group-averaged physical measure and unitary expanding-volume branch. It does not represent spatially smeared quantum constraints, certify all-order Einstein solutions or supply the missing EMK/measurement map. [Review map](papers/native-tt-volume-quantum-sector/SOURCE_MAP.md).
