@@ -70,6 +70,10 @@ Integrate by parts against the divergence-free transport
 fields v,w. The leading transport derivative of
 |grad u|² vanishes for the v term. For the w term one
 derivative lands either on w or on the low field v.
+In indices the first pairing reduces exactly to
+\(\int(\partial_j u_i)(\partial_j v_k)(\partial_k u_i)\);
+the remaining transport integral
+\(\int v_k\partial_k|\nabla u|^2/2\) is zero.
 The high-mode Poincare estimate
 ||w||_2<=(2*pi*N)^(-1)||grad w||_2 gives
 
