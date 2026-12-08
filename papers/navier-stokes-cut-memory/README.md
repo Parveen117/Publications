@@ -7,8 +7,9 @@
 [NS-6](NS6_PLANE_RETURN_MEMORY.md),
 [NS-7](NS7_RANK_THREE_QUARTET.md),
 [NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md),
-[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md) and
-[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md) are written stages for
+[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md),
+[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md) and
+[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -101,6 +102,11 @@ derived spacetime is asserted.
     instantaneous stretching grows faster than any fixed multiple
     of enstrophy dissipation. This rules out a stronger energy-only
     pointwise viscous estimate, not a dynamic scale-sensitive one.
+13. **NS-11:** a one-radius initial field has zero instantaneous
+    full stretching source, while its first source derivative is
+    exactly the squared-frequency displacement of the generated
+    nonlinear modes. The unit Fourier shell has a positive
+    initial source acceleration whenever its nonlinearity is nonzero.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -140,6 +146,9 @@ calibration, is an explicit future obligation.
 - [NS10_CONCENTRATION_VISCOSITY_CONTROL.md](NS10_CONCENTRATION_VISCOSITY_CONTROL.md):
   divergence-free localization and a fixed-energy concentration
   family that defeats energy-only pointwise viscous domination.
+- [NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md):
+  exact source acceleration from one Fourier shell and a
+  unit-shell positive-sign control.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
