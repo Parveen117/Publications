@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: moving response depth and prime-sampled gravity control
+
+[QG-H85](papers/native-moving-lambda-gravity-response/THEOREM.md) defines the target-relative moving minimum using \(B_r(s)=\Pi_s(\ker A_{\le r}(s))\), consistent with NJC-T7. Pure compatible frame transport preserves its dimension; changing source response can shift the least faithful layer. In the selected EGR nine-cell curvature response, one calibrated scalar reading plus its angular derivative is a full-rank orientation packet at every angle. An exact prime-labelled \(3,5,7\) controlled scan recovers that derivative by finite contrast, with a documented blind central reading and nonzero higher response. The same identity holds for equally spaced composite labels, so no prime-driven gravity law has been derived. The thermo-seed four labels, NT/TLM six-response fibre, EGR two-channel source, H82 ADM coefficient order and H84 formal Weyl correction remain separate types until a source-derived adapter passes connection/cut, action, units, covariance, state and constraint-algebra gates.
+
 ## 8 December 2026: formal order-five repair and noncovariance control
 
 [QG-H84](papers/native-formal-weyl-contact-cancellation/THEOREM.md) constructs a specific \(\hbar_{\rm eff}^2\) sixth-coefficient term whose \(H_1\) cross bracket exactly cancels H83's fifth-order Weyl contact for **all admitted lapse pairs** on a finite Schwartz chart, while leaving \(n\le4\) unchanged. A direct Lie-derivative test shows this derivative-free momentum polynomial is not a spatial scalar density: \(PR\) and \(R^2\) carry different x-density weights. Fixed-\(\hbar_{\rm phys}\) scaling also changes the formal order. The repair is therefore a cochain control, **not** a native/covariant quantum Hamiltonian or a closed full constraint algebra. A covariant completion or changed regulator, higher coefficients, all shift brackets and physical quotient remain open.
