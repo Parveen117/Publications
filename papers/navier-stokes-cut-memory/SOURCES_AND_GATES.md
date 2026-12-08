@@ -52,4 +52,12 @@ NS-1's planar visibility example has zero vortex stretching. These
 identities isolate the positive time-budget question; they do not
 settle it or establish a Clay alternative.
 
+NS-5 decomposes one invariant wavevector plane into a 2D velocity
+and an advected scalar, yielding an exact per-triad polarization
+selection rule; [read the derivation](NS5_TRIAD_PLANES_AND_COUPLING.md).
+It also records a nonzero interaction between different wavevector
+planes. Standard smooth 2D regularity applies only while the
+support remains in one fixed plane; it does not control the coupled
+3D sum.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
