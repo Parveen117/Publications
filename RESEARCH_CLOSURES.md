@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: homogeneous 3+1 positive physical sector; local constraint still open
+
+[QG-H57](papers/native-volume-clock-minisuperspace/THEOREM.md) quantizes a selected diagonal vacuum Bianchi-I reduction of MG's 3+1 Einstein action, in the H25/H56 normalized shape-volume chart. The quadratic lapse constraint is represented by a self-adjoint multiplier; group averaging and excluding its singular cone apex yield a positive physical inner product. One monotone expanding-volume branch has unitary relational shape evolution with a positive reduced generator and an explicitly weighted shape-position domain. This resolves the finite homogeneous physical-sector gate in this selected zero-`Lambda` model, not the spatially varying 3+1 constraint algebra, a native lambda-carrier quantization or a finite LR cosmological branch. The method is established Wheeler–DeWitt/Bianchi-I quantization with an audited programme-specific coefficient map. [Review map](papers/native-volume-clock-minisuperspace/SOURCE_MAP.md).
+
 ## 8 December 2026: 3+1 shape/volume compatibility, quantum constraint still open
 
 [QG-H56](papers/native-shape-volume-gravity-gate/THEOREM.md) identifies the exact common flat-torus sector of H25's positive trace-free information metric and MG/LR's conditional 3+1 Einstein action. It derives the negative conformal kinetic coefficient, the flat-slice lapse relation and LR sign control, and expresses both shape and scale in H51's SPD chart. A positive unreduced H51 metric Laplacian cannot be equated to this indefinite EH kinetic simply by rescaling. This does not disprove a positive *reduced* quantum theory. The actual 3+1 constraint representation, clock/rod selection, quantum anomalies and physical metric observable map remain open. [Cross-repository source map](papers/native-shape-volume-gravity-gate/SOURCE_MAP.md).
