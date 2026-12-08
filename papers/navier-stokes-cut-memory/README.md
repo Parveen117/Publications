@@ -1,7 +1,8 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
-**Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md)
-and [NS-3](NS3_DISSIPATIVE_RETURN_GATE.md) are written stages for
+**Status (8 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
+[NS-3](NS3_DISSIPATIVE_RETURN_GATE.md) and
+[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -19,9 +20,10 @@ fluid state, not guessed from a finite reading.
 
 The study starts from the **actual three-dimensional incompressible
 Navier–Stokes equation** with positive viscosity and zero force on
-`T³ = R³/Z³`. The examples happen to be independent of the third spatial
-coordinate; their role is to audit the observer, not to model a
-three-dimensional singularity. The physical clock and spatial torus are
+`T³ = R³/Z³`. The first examples are independent of the third spatial
+coordinate; NS-4 adds a three-coordinate-dependent witness with
+nonzero dynamic coupling. These audit the observer and the stretching
+sign, not a singularity. The physical clock and spatial torus are
 explicitly admitted classical PDE coordinates. No identification with a
 native thermodynamic TVSP response, physical measurement device, or
 derived spacetime is asserted.
@@ -52,6 +54,13 @@ derived spacetime is asserted.
    arbitrarily distant hidden pairs to each *fixed* observed mode.
    A scaled smooth family shows why initial energy alone cannot give
    a pointwise source bound uniform over every cut.
+6. **NS-4:** the exact vorticity source at a finite cut equals a
+   weighted integral of lower-cut kinetic fluxes **minus its boundary
+   flux**. The complete signed scale moment equals the full stretching
+   source and the classical strain-determinant integral. A
+   three-coordinate-dependent smooth family has either sign of
+   stretching and a nonzero dynamic third-coordinate coupling.
+   The identity does not bound its own positive part.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -70,6 +79,9 @@ calibration, is an explicit future obligation.
 - [NS3_DISSIPATIVE_RETURN_GATE.md](NS3_DISSIPATIVE_RETURN_GATE.md):
   time-integrated fixed-mode return, a scaled negative control and
   the remaining collective all-scale source question.
+- [NS4_SCALE_MOMENT_AND_STRAIN.md](NS4_SCALE_MOMENT_AND_STRAIN.md):
+  finite-cut boundary correction, all-scale flux/strain identity,
+  planar audit and signed 3D-dependent initial witness.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
