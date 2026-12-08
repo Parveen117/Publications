@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: H93 null-wave seed passes the anchored first H–H test
+
+[QG-H117](papers/native-boundary-null-first-hh-gate/THEOREM.md) replaces the circle response by the local line Schwarzian and uses the left asymptotic normal rate \(g_-=\kappa_gP_0\), preserved under compact-support lapse/shift variations. The projective, momentum-frame, cubic and transverse responses cancel their first-order H–H cross terms on H93's nonzero full classical Einstein–Maxwell null-wave initial constraints; at arbitrary flat reduced data the residual is \(a\kappa_gH_a[NM''-MN'']/(3g_-)+O(a^2)\). The line mixed anomaly coefficient and \(D\)–\(H\), nonflat evolution, boundary charges, higher orders and operator states are unproved. [Source map](papers/native-boundary-null-first-hh-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: dynamical reference promotion fails the first H–H gate
 
 [QG-H116](papers/native-moving-reference-obstruction/THEOREM.md) differentiates the spatially invariant proper-length mean \(g=(\int\Gamma/\sqrt A)/(\int\sqrt A)\). Even on the smooth H113 constraint family, \(\delta_Ng=\langle N(q_0-g\gamma/2)\rangle\) is generically nonzero. Replacing the fixed \(\gamma_0\) in H114's coefficient and cubic by this moving \(g\) creates a new antisymmetric first-order bracket; a positive-energy constrained Fourier example yields \(0.4712455739228579a\) nonzero H–H defect. The fixed-mean test leaf is not evolution invariant. A reference compensator and full coupled ordered algebra remain open. [Source map](papers/native-moving-reference-obstruction/SOURCE_MAP.md).
