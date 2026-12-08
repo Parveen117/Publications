@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1/2/3/4: cut memory and the signed scale moment](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–5: cut memory, signed scale moment and triad planes](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -11,7 +11,9 @@ an energy-only pointwise source bound uniform in cut depth. NS-4
 connects the exact finite-cut vorticity source to a weighted integral
 of kinetic fluxes **with a boundary correction**. Its complete
 signed scale moment equals the strain source; a smooth 3D-dependent
-witness realizes either sign. The all-scale positive time budget
+witness realizes either sign. NS-5 separates the locally planar
+triad contribution from dynamic coupling among different planes.
+The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
 [Source and claim boundaries](papers/navier-stokes-cut-memory/SOURCES_AND_GATES.md)
