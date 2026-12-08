@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: 3+1 shape/volume compatibility, quantum constraint still open
+
+[QG-H56](papers/native-shape-volume-gravity-gate/THEOREM.md) identifies the exact common flat-torus sector of H25's positive trace-free information metric and MG/LR's conditional 3+1 Einstein action. It derives the negative conformal kinetic coefficient, the flat-slice lapse relation and LR sign control, and expresses both shape and scale in H51's SPD chart. A positive unreduced H51 metric Laplacian cannot be equated to this indefinite EH kinetic simply by rescaling. This does not disprove a positive *reduced* quantum theory. The actual 3+1 constraint representation, clock/rod selection, quantum anomalies and physical metric observable map remain open. [Cross-repository source map](papers/native-shape-volume-gravity-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: finite local metric spectral band
 
 [QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) proves a volume-uniform minimum 35/288 spectral weight for each normalized local metric coordinate in the finite band [gamma,288 alpha/(35 r²)] of H53's selected bare joint model, under H54's variance window. The proof combines a positive spectral measure, joint gap, nonzero local variance and exact first Dirichlet moment. It also bounds connected Euclidean-time covariance above and below. Physical clock/detector calibration and continuum remain open. [Review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).

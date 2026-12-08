@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: cross-repository shape/volume gate for 3+1 gravity
+
+[QG-H56](papers/native-shape-volume-gravity-gate/THEOREM.md) reconciles the earlier native gravity work with H25 and H51. On the shared homogeneous flat-torus sector, MG's conditional Einstein action has ADM kinetic `e^(3 sigma/2)/(8 kappa_g N) * [(5/pi) G_ren(shape_rate)-6 sigma_rate^2]`. The lapse constraint sets the bracket to `-8 Lambda N^2`; a Kasner control and the positive-Lambda LR sign branch check the formula. H51's SPD chart contains both directions, but its selected positive metric kinetic cannot reproduce the indefinite unreduced Einstein kinetic or impose its constraint. The package audits RKF, extra-ideas, MG/LR, LNC/LQA/LPS and the H24–H55 metric line with source revisions; it uses no Yang–Mills result. It is a scoped adapter using established ADM physics, not 3+1 quantum constraint closure, a new cosmological prediction or a lambda-carrier construction. [Source and review map](papers/native-shape-volume-gravity-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: finite-band local quantum-metric spectral witness
 
 [QG-H55](papers/native-local-metric-spectral-band/THEOREM.md) forms the positive ground-state spectral measure of one normalized local metric coordinate in H53–H54's selected bare joint model. Its support starts above the volume-uniform joint gap gamma, its total weight is at least 35/144, and its exact first moment is alpha/r². At least 35/288 weight therefore lies in the explicit finite band [gamma,288 alpha/(35 r²)] uniformly over finite lattice volume; the same measure gives two-sided Euclidean-time covariance and the static local source susceptibility. A free metric coordinate already has signal, so this is a robust model calibration rather than a unique physical quantum-gravity signature. [Source and review map](papers/native-local-metric-spectral-band/SOURCE_MAP.md).
