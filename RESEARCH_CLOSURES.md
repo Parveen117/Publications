@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: nonflat reduced constraint datum defeats the current correction
+
+[QG-H119](papers/native-nonflat-transverse-hh-obstruction/THEOREM.md) constructs smooth positive \(A=1,B=1+\epsilon\cos2x\) reduced constraint data and derives \(188\pi a\epsilon/75+O(a\epsilon^2,a^2)\) for the first-order H–H defect of H117's four-term local correction. A positive electric momentum adjustment restores the trial Hamiltonian constraint without changing \(D=0\), so the defect persists on the corrected reduced surface. This closes the **nonflat gate negatively for this ansatz**; the family is nonnull and does not establish a full four-dimensional null-wave obstruction. Additional curvature response, quantum mixed algebra and physical states remain open. [Source map](papers/native-nonflat-transverse-hh-obstruction/SOURCE_MAP.md).
+
 ## 8 December 2026: conserved boundary rate–area balance
 
 [QG-H118](papers/native-null-boundary-rate-area-balance/THEOREM.md) derives \(I_\partial=(\Gamma/A)B^{3/4}\) as a weak first integral of the homogeneous vacuum ADM end system, with bracket proportional to its Hamiltonian constraint. On H93's exact null-wave spacetime \(I_\pm(t)=\kappa_gP_\pm\) throughout the positive short-time slab even though \(\Gamma/A\) and \(B\) each evolve. Their difference is \(\kappa_g\int u_0^2/(2e^2)>0\) in H93's chosen orientation. This supplies a classical dynamic reference for H117's flat compact-support gate, but boundary generators, corrected nonflat and full quantum algebra remain open. [Source map](papers/native-null-boundary-rate-area-balance/SOURCE_MAP.md).
