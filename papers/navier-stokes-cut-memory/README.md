@@ -291,8 +291,8 @@ calibration, is an explicit future obligation.
 - [check_source_algebra.py](check_source_algebra.py): dependency-free
   Gaussian-rational Fourier enumeration of the NS-7 quartet
   coefficients and second low jet, NS-8 delay at `M=2,3`, and
-  NS-11 unit-shell acceleration; the written proofs carry the
-  unrestricted quantifiers.
+  NS-11 unit-shell acceleration and matched NS-11/21 signed pair;
+  the written proofs carry the unrestricted quantifiers.
 
 Run the single changed-claim check with `python3.12 check_triad.py`.
 For the NS-7/8/11 algebra use `python3.12 check_source_algebra.py`.
