@@ -33,6 +33,18 @@ The implications run down from a stronger record to some
 weaker scalar records, not backward. These are *instantaneous*
 readings. The full high-pass evolution still includes mixed
 forcing and low returned interactions from NS-26 (2).
+In fact, positive viscosity and the high-pass mean-zero
+condition give the exact intersection rule
+
+\[
+ \boxed{M(w)=0\ \hbox{and}\ \Gamma_N=0
+        \quad\Longleftrightarrow\quad w=0.}          \tag{1a}
+\]
+
+Indeed subtraction gives `nu*||Delta w||_2^2=0`, and
+the only high-pass harmonic field is zero. A nontrivial
+zero of the net balance therefore has **positive** source;
+a nontrivial zero of the scalar source has **negative** net.
 
 ## 2. NS30-L1 — nontrivial net zero with an active driver
 
@@ -103,6 +115,7 @@ actual hidden/hidden and mixed source channels.
 | Claim | Status |
 | --- | --- |
 | Typed implications in (1) | Exact projected Lamb and enstrophy identities |
+| Zero-intersection rule (1a) | Positive viscosity and high-pass Poincare |
 | Active net-zero state (2)–(4) | Exact frequency and amplitude scaling |
 | Zero scalar reading can have an active next event | NS-18/21 exact witnesses |
 | Persistence of zero net balance or all-data source budget | Not established |
