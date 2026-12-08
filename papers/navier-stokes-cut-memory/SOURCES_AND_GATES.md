@@ -29,7 +29,7 @@ manuscript, computer certificate or external proof claim.
 1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
 2. **Actual all-scale source:** use the explicit velocity triad sum (NS-1, (5a)) to derive the corresponding complete `G_N` vorticity source, separating retained/hidden stretch and transport. Bound all omitted triads in a stated function class; do not truncate the source and call it positive.
 3. **Discriminating control:** test any proposed sign, monotonicity or uniform-bound lemma against NS-T2, the high-frequency shear and the publicly available blowup constructions. If one fails, preserve the counterexample and narrow the lemma.
-4. **Possible closure route:** use NS-23's exact localization to establish a new scale-sensitive, source-specific time budget for the positive high-pass strain source `M(Q_Nu)` at one fixed cut for each datum, **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present identities and concentration tests supply neither result.
+4. **Possible closure route:** use NS-26's exact localization to establish a new scale-sensitive time budget for the positive **net** high-pass source `M(Q_Nu)-nu*||Delta Q_Nu||²` at one fixed cut for each datum, **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present identities and concentration tests supply neither result.
 5. **Native bridge:** specify the full operator/compass carrier, typed source-to-fluid map, admissible domains and clock calibration, then prove an actual zero-specialization identity with all memory channels retained. Until then this is a classical PDE adapter with a relational reading.
 
 NS-2 now supplies exact return-frequency cancellation, a fixed-cut
@@ -207,6 +207,14 @@ H1 perturbation neighborhood is globally smooth;
 [read its structured-data bootstrap](NS25_LARGE_BELTRAMI_BALANCE.md).
 This is a standard perturbative mechanism around a special base,
 not a claim about generic large data or a novel universal theorem.
+
+NS-26 subtracts the high-pass field's own viscous enstrophy loss
+from NS-23's remaining source; [read the compensated balance
+criterion](NS26_COMPENSATED_HIGH_PASS_GATE.md). A finite positive
+net excess at one fixed cut suffices for continuation. The fixed-
+energy concentration family defeats any energy-only universal
+budget even for this compensated channel. A complete-data,
+signed estimate remains open.
 
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
