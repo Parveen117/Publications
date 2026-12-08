@@ -22,7 +22,8 @@
 [NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) and
 [NS-22](NS22_RANK_THREE_SIGN_ROBUSTNESS.md) and
 [NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) and
-[NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) are written stages for
+[NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) and
+[NS-25](NS25_LARGE_BELTRAMI_BALANCE.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -185,6 +186,11 @@ derived spacetime is asserted.
     moment of that cut suffices for continuation, whereas energy
     provides only a weak-`L1` occupation law. This is the current
     quantitative gap in the moving-observer route.
+27. **NS-25:** an explicit fully three-dimensional Beltrami field
+    has zero projected nonlinear driver and an arbitrary-amplitude
+    global heat evolution. A quantified small H1 perturbation
+    neighborhood around each large base is also globally smooth
+    by a standard enstrophy bootstrap.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -266,6 +272,9 @@ calibration, is an explicit future obligation.
 - [NS24_MOVING_OBSERVER_FRONTIER.md](NS24_MOVING_OBSERVER_FRONTIER.md):
   a measurable minimal critical-tail cut, its conditional
   continuation moment and the energy-paid weak-time law.
+- [NS25_LARGE_BELTRAMI_BALANCE.md](NS25_LARGE_BELTRAMI_BALANCE.md):
+  a large three-dimensional zero-driver base and a written
+  perturbative global-smoothness neighborhood.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
