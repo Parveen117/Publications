@@ -80,4 +80,12 @@ The additional rank-three wave does not enter that earliest
 return's coefficient. Neither result controls the later complete
 positive time budget.
 
+NS-9 uses the explicit NS-4 positive-strain datum and a torus
+frequency covering to rule out a universal positive stretching
+time budget based only on initial L2 energy, viscosity and time;
+[read the scaling proof](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md).
+It does not contradict the NS-1 conditional gate, whose constant
+may depend on the complete initial datum, and it does not defeat
+viscosity-compensated or scale-sensitive estimates.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
