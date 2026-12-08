@@ -97,8 +97,43 @@ def main():
     # An excluded Vault appendix claim: norms of two opposite face
     # circulations need not cancel, although the oriented edge cochains do.
     assert abs(1) + abs(-1) == 2 and 1 + (-1) == 0
-    print(f"PASS: {len(tex)} LaTeX files; {cases} exact R/K cases; "
-          "phase holonomy, repair determinant, and two negative controls")
+
+    # Exact Stokes cancellation on a nonconstant 2-by-2 oriented mesh.
+    def h(x, y):
+        return Fraction(2 * x - y + 1, 3)
+
+    def v(x, y):
+        return Fraction(x + 2 * y + 1, 5)
+
+    faces = sum(
+        h(x, y) + v(x + 1, y) - h(x, y + 1) - v(x, y)
+        for x in range(2) for y in range(2)
+    )
+    boundary = (
+        sum(h(x, 0) for x in range(2))
+        + sum(v(2, y) for y in range(2))
+        - sum(h(x, 2) for x in range(2))
+        - sum(v(0, y) for y in range(2))
+    )
+    assert faces == boundary
+
+    # A terminating seam-aware diamond has the same class at both ends;
+    # the classes include the visible word and the declared parity ledger.
+    edges = {
+        ("a", 0): (("b", 2), ("c", 0)),
+        ("b", 2): (("d", 0),),
+        ("c", 0): (("d", 0),),
+    }
+
+    def normal_classes(state):
+        if state not in edges:
+            return {(state[0], state[1] % 2)}
+        return set().union(*(normal_classes(next_state) for next_state in edges[state]))
+
+    assert normal_classes(("a", 0)) == {("d", 0)}
+    print(f"PASS: {len(tex)} manuscript LaTeX files; {cases} exact R/K cases; "
+          "phase holonomy, repair determinant, mesh Stokes, seam diamond, "
+          "and two negative controls")
 
 
 if __name__ == "__main__":

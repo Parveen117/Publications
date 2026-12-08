@@ -20,6 +20,10 @@ or verification of every draft in the Vault.
   finite-dimensional theorem for the mixed circular/seam generator. The
   completed carrier and generator-domain treatment remains in the existing
   [GE1 theorem](../../papers/generalized-euler-evolution/THEOREM.md).
+- [Corrected finite recognition-Stokes identity](discrete_stokes/main.tex):
+  oriented additive edge cochains with local/boundary closure separated.
+- [Seam-aware normal forms](seam_confluence/main.tex): confluence on a
+  terminating, locally confluent quotient under a prior ledger equivalence.
 - [Vault inventory and disposition](SOURCE_AUDIT.md): all 52 arXiv-style
   LaTeX files by manuscript group, the 9 filing-package LaTeX files, and
   an itemized review of the 15-file legacy seam-calculus package.
@@ -39,5 +43,7 @@ with no undefined references or citations. It lacked the system font map
 needed to emit a PDF in that host. A fresh PDF build and rendered-page
 inspection remain publication release gates.
 
-The original private files remain at their pinned Vault commit. The public
-files here are reviewed derivatives; the changes are itemized in the audit.
+The 16-file manuscript and three single-file corrected extracts make 19
+LaTeX files in this review packet. The original private files remain at
+their pinned Vault commit. The public files are reviewed derivatives; the
+changes are itemized in the audit.
