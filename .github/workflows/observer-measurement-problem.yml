@@ -1,0 +1,25 @@
+name: Observer measurement exact controls
+
+on:
+  push:
+    paths:
+      - 'papers/observer-measurement-problem/**'
+      - '.github/workflows/observer-measurement-problem.yml'
+  pull_request:
+    paths:
+      - 'papers/observer-measurement-problem/**'
+      - '.github/workflows/observer-measurement-problem.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check finite observer record gates
+        run: python3.12 -B papers/observer-measurement-problem/verify_exact.py
