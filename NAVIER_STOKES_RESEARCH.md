@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–21: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–22: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -60,6 +60,9 @@ NS-21 generalizes NS-11's opposite-source pair: an exact
 angle/polarization formula determines whether the nonlinear
 output falls below or above the initial shell. This entire
 two-dimensional/advected-scalar family is globally smooth.
+NS-22 retains both signs after adding a nonzero third-direction
+wave: the initial scalar budgets stay matched, and an explicit
+cross-direction nonlinear coefficient confirms rank-three coupling.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
