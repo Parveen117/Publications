@@ -88,6 +88,12 @@ NS-28 gives a prior-theory geometric dock: if the positive
 middle eigenvalue of a fixed high-pass strain stays small in
 critical `L^(3/2)`, viscosity absorbs its net source. NS-10
 concentration shows energy alone cannot guarantee that size.
+NS-29 extends this fixed-cut geometric dock along the classical
+critical time line `2/p+3/q=2`, `q>3/2`: an integrable positive
+middle-strain `L^q` norm to power `p` suffices for continuation.
+At each finite `q` an energy-only time budget fails under the
+NS-15 concentration stress test. This is a scoped use of
+prior middle-strain regularity theory, not an all-data closure.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
