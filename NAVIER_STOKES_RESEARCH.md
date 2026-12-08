@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–20: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–21: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -56,6 +56,10 @@ finite breakdown. NS-20 retains the complete projected Lamb
 driver; its time-integrated square or a critical misalignment
 integral suffices for continuation, and NS-15 rules out an
 energy-only universal bound for the driver integral.
+NS-21 generalizes NS-11's opposite-source pair: an exact
+angle/polarization formula determines whether the nonlinear
+output falls below or above the initial shell. This entire
+two-dimensional/advected-scalar family is globally smooth.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
