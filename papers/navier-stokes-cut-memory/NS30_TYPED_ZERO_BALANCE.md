@@ -69,9 +69,13 @@ high-pass net source of this smooth, nonzero datum is
 Moreover `L(u_0)` cannot vanish, because its pairing
 with `-Delta u_0` is nonzero in (4). Standard local
 smooth theory supplies a genuine unforced solution
-through this initial reading. Thus a *balanced net zero*
-can be an active relation of production to dissipation,
-not an empty or inactive state. The construction does
+through this initial reading. Its **full enstrophy derivative**
+is exactly zero at that instant, `W'(0)=Gamma_N(0)=0`,
+because initially `P_Nu_0=0`. Yet the kinetic-energy law gives
+`E'(0)=-2nu*||grad u_0||_2^2<0`; the field is evolving.
+Thus a *balanced net zero* can be an active relation of
+production to dissipation, not an empty or inactive state.
+The construction does
 not say that (4) persists for a positive time or that
 its flow is globally smooth.
 
