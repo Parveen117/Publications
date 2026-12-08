@@ -232,6 +232,16 @@ This is a scoped use of Miller's prior strain geometry. NS-10's
 fixed-energy concentration makes the full field's critical
 middle-strain norm grow, so energy alone cannot certify the dock.
 
+NS-29 derives a fixed-cut time-integrated middle-strain criterion
+on the classical critical line `2/p+3/q=2`, `q>3/2`;
+[read its interpolation and Young proof](NS29_MIDDLE_STRAIN_TIME_BUDGET.md).
+The full-field criterion is prior work by Miller. For each fixed
+finite `q`, NS-15 concentration makes this time norm unbounded
+at fixed initial energy across smooth short intervals. The
+`q=infinity` concentration exponent is zero and is not claimed
+as a negative result. The `q=3/2` endpoint instead needs the
+NS-28 uniform-smallness gate in this argument.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
