@@ -101,6 +101,13 @@ the smooth solution through T_*. Equivalently,
 This is a necessary condition on the actual complete
 high/high-to-high source. It says neither that T_* exists
 nor that the converse is sufficient.
+For the universal smooth-data class, proving a finite
+positive high-output time budget at one fixed cut per datum
+and finite horizon would therefore be as hard as the
+global-continuation problem: global smoothness itself makes
+each such integral finite on compact time intervals. The
+value of (8) is **source localization**, not a reduction
+of the theorem's logical difficulty.
 
 The high-output source has two further **exact** readings.
 For the high-pass field alone put
