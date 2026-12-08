@@ -31,7 +31,7 @@ explicitly admitted classical PDE coordinates. No identification with a
 native thermodynamic TVSP response, physical measurement device, or
 derived spacetime is asserted.
 
-## What has been established in this stage
+## What the written stages establish
 
 1. **Exact source-preserving cut:** for every Fourier cutoff `N`, the
    projected equation includes an explicit source `R_N` made of every
