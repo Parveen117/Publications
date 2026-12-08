@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: dynamical reference promotion fails the first H–H gate
+
+[QG-H116](papers/native-moving-reference-obstruction/THEOREM.md) differentiates the spatially invariant proper-length mean \(g=(\int\Gamma/\sqrt A)/(\int\sqrt A)\). Even on the smooth H113 constraint family, \(\delta_Ng=\langle N(q_0-g\gamma/2)\rangle\) is generically nonzero. Replacing the fixed \(\gamma_0\) in H114's coefficient and cubic by this moving \(g\) creates a new antisymmetric first-order bracket; a positive-energy constrained Fourier example yields \(0.4712455739228579a\) nonzero H–H defect. The fixed-mean test leaf is not evolution invariant. A reference compensator and full coupled ordered algebra remain open. [Source map](papers/native-moving-reference-obstruction/SOURCE_MAP.md).
+
 ## 8 December 2026: off-constraint flat H–H remainder is weakly zero
 
 [QG-H115](papers/native-flat-offshell-constraint/THEOREM.md) shows that H114's extra flat off-constraint normal response is \(\kappa_gN\mathcal H_0\). Its projective H–H residual is \(a\kappa_gH_a[NM''-MN''-\langle M\rangle N+\langle N\rangle M]/(3\gamma_0)+O(a^2)\), so it lies in the Hamiltonian constraint ideal on a fixed nonzero-mean flat reduced-system leaf. This extends the H–H algebraic check beyond constrained data, but the leaf is not dynamically invariant, \(D\)–\(H\) remains a mixed quantum gate, and nonflat/higher-order/operator/physical-state closure remains open. [Source map](papers/native-flat-offshell-constraint/SOURCE_MAP.md).
