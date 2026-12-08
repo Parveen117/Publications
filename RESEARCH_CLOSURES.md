@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: physical finite-resolution TT amplitude/momentum readout
+
+[QG-H65](papers/native-tt-clock-physical-readout/THEOREM.md) constructs a normalized positive joint POVM and completely positive instrument on H61's weighted expanding-volume physical branch, transported by its exact unitary map to oscillator wavefunctions and by relational clock evolution. It resolves opposite momentum preparations with identical amplitude distributions and quantifies finite noise. The direct effects are tied to H61's marked cosine chart, not H62's translation quotient or a full local/EMK detector. [Review map](papers/native-tt-clock-physical-readout/SOURCE_MAP.md).
+
 ## 8 December 2026: exact cubic Fourier projection failure
 
 [QG-H64](papers/native-fourier-bracket-projection-gate/THEOREM.md) computes the first failure of H63's one-cosine ADM pullback: the restricted bracket has a spurious \(-(15/8)\kappa_g^2\epsilon^3p^3\) term absent from the exact full off-shell ADM bracket at the same flat-metric datum. Missing zero and \(2k\) canonical variations explain the cancellation loss. The packet constrains local regulator design; it neither closes a larger Fourier system nor disproves a separately derived native local algebra. [Review map](papers/native-fourier-bracket-projection-gate/SOURCE_MAP.md).
