@@ -158,6 +158,32 @@ Energy gives an integral of `||grad u||_2^2`, not the
 weighted high-pass `V_w` in (8). Neither (7) nor (8)
 is a proof that such an exposure can actually persist.
 
+## 5. What the kinetic-energy law pays at `q=2`
+
+The `q=2` entry makes the remaining time-exponent gap
+transparent. The periodic strain isometry and the energy
+law imply, on any smooth interval and for every cut,
+
+\[
+ \begin{split}
+ \int_0^T\|\lambda_2^+(S(Q_Nu))\|_2^2dt
+ &\le\int_0^T\|S(Q_Nu)\|_2^2dt\\
+ &=\tfrac12\int_0^T\|\nabla Q_Nu\|_2^2dt
+ \le {E\over4\nu}.
+ \end{split}                                           \tag{9}
+\]
+
+NS29-T1 at this spatial exponent requires the **fourth**
+time power, `int ||lambda_2^+||_2^4 dt`. The second-power
+energy budget gives only the occupation bound
+`|{t:||lambda_2^+||_2>a}|<=E/(4nu*a^2)`.
+NS-15's smooth concentration family has an interval of
+length `ell^(-5/2)` with the norm of order `ell`;
+its paid second-power contribution is order `ell^(-1/2)`
+while its fourth-power contribution is order `ell^(3/2)`.
+This demonstrates the precise burst gap in this example;
+it is not a trajectory with infinitely many such events.
+
 Prior source: [E. Miller, middle-eigenvalue regularity
 criterion](https://arxiv.org/abs/1710.05569).
 
@@ -167,4 +193,5 @@ criterion](https://arxiv.org/abs/1710.05569).
 | Conditional continuation (5) | Fixed-cut source ledger and Gronwall |
 | Finite-`q` concentration obstruction (6) | NS-15 scaling with bounded low strain |
 | Necessary weighted endpoint exposure (7)–(8) | NS-28 upper bound and NS-26 divergence |
+| Energy-paid `q=2` second power versus required fourth (9) | Exact energy and strain identity, with NS-15 stress test |
 | All-data time-integrated geometry budget | Open |
