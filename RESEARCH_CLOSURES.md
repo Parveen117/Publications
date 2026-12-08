@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: compact-translation-invariant physical TT readout
+
+[QG-H66](papers/native-radial-tt-physical-readout/THEOREM.md) transports H62's weighted radial physical space to a full-line log-radius chart, proves the symmetric dilation self-adjoint there, and defines a positive normalized finite-resolution POVM/instrument for both invariant variables. Same radial distributions with opposite dilation have distinct outcome probabilities. The selected reference amplitude/resolution, single global translation quotient and absence of a local/EMK detector remain explicit. [Review map](papers/native-radial-tt-physical-readout/SOURCE_MAP.md).
+
 ## 8 December 2026: physical finite-resolution TT amplitude/momentum readout
 
 [QG-H65](papers/native-tt-clock-physical-readout/THEOREM.md) constructs a normalized positive joint POVM and completely positive instrument on H61's weighted expanding-volume physical branch, transported by its exact unitary map to oscillator wavefunctions and by relational clock evolution. It resolves opposite momentum preparations with identical amplitude distributions and quantifies finite noise. The direct effects are tied to H61's marked cosine chart, not H62's translation quotient or a full local/EMK detector. [Review map](papers/native-tt-clock-physical-readout/SOURCE_MAP.md).

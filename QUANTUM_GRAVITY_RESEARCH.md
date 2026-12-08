@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: radial TT measurement after compact translation projection
+
+[QG-H66](papers/native-radial-tt-physical-readout/THEOREM.md) upgrades H65's fixed-cosine measurement to H62's translation-invariant positive physical branch. The weighted Laguerre space maps unitarily to the radial plane and then by \(y=\log(r/r_*)\) to \(L^2(\mathbb R)\); the phase-invariant symmetric dilation \(-i(r\partial_r+1)\) becomes the self-adjoint full-line momentum \(-i\partial_y\). A normalized coherent POVM/instrument reads log radius and dilation with finite noise, and separates equal radial geometry distributions with opposite dilation. This closes a selected **global-sector** gauge-compatible readout, not general diffeomorphism invariance, H63/H64 local bracket closure or an EMK-derived apparatus. [Sources and limits](papers/native-radial-tt-physical-readout/SOURCE_MAP.md).
+
 ## 8 December 2026: positive finite-resolution readout on the physical TT clock branch
 
 [QG-H65](papers/native-tt-clock-physical-readout/THEOREM.md) uses H61's exact group-averaged shell weight to transport a normalized coherent-state amplitude/momentum POVM and rank-one instrument onto its **selected expanding physical Hilbert space**. The added marginal noise variances are \(1/(2\Omega)\) and \(\Omega/2\). Two physical preparations with identical amplitude distributions but opposite momenta have distinct outcome laws, with a positive sign-readout difference given by an error function. This supplies a concrete finite-resolution probability law for the fixed-cosine global sector. It is not an H62 translation-invariant observable, a 3+1 local Dirac detector, or an EMK-derived apparatus; H63/H64 local bracket and mode-product gates remain. [Sources and limits](papers/native-tt-clock-physical-readout/SOURCE_MAP.md).
