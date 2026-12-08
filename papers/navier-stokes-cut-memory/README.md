@@ -1,36 +1,16 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
-**Status (9 December 2026):** NS-1, [NS-2](NS2_RETURN_AND_ZERO_READING.md),
-[NS-3](NS3_DISSIPATIVE_RETURN_GATE.md),
-[NS-4](NS4_SCALE_MOMENT_AND_STRAIN.md),
-[NS-5](NS5_TRIAD_PLANES_AND_COUPLING.md),
-[NS-6](NS6_PLANE_RETURN_MEMORY.md),
-[NS-7](NS7_RANK_THREE_QUARTET.md),
-[NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md),
-[NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md),
-[NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md),
-[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md),
-[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md),
-[NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) and
-[NS-14](NS14_TYPED_JET_FACTORIZATION_GATE.md) and
-[NS-15](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md),
-[NS-16](NS16_CRITICAL_TAIL_CONTINUATION.md) and
-[NS-17](NS17_CRITICAL_SIZE_COST.md) and
-[NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md),
-[NS-19](NS19_SPARSE_TAIL_ACTIVATION.md) and
-[NS-20](NS20_PROJECTED_LAMB_BALANCE.md) and
-[NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) and
-[NS-22](NS22_RANK_THREE_SIGN_ROBUSTNESS.md) and
-[NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) and
-[NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) and
-[NS-25](NS25_LARGE_BELTRAMI_BALANCE.md) and
-[NS-26](NS26_COMPENSATED_HIGH_PASS_GATE.md) and
-[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) are written stages for
-smooth solutions on the periodic three-torus.
+**Status (9 December 2026):** [NS-1](THEOREM.md) through
+[NS-27](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md) are written
+stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
 global regularity, an admissible blowup, or a solution of a Clay
 alternative. The proposed all-scale bound remains open.
+
+[Read the session research ledger](SESSION_PROGRESS_2026-12-09.md)
+for grouped results, verification status and the precise
+compensated high-pass source gate.
 
 ## Why begin here?
 
@@ -212,6 +192,8 @@ calibration, is an explicit future obligation.
 
 ## Reading order
 
+- [SESSION_PROGRESS_2026-12-09.md](SESSION_PROGRESS_2026-12-09.md):
+  concise result table, remaining net-source gate and next proof tests.
 - [THEOREM.md](THEOREM.md): definitions, derivations, exact negative
   controls and conditional continuation statement.
 - [NS2_RETURN_AND_ZERO_READING.md](NS2_RETURN_AND_ZERO_READING.md):
