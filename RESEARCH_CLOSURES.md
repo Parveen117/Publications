@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: a nontrivial fixed-end quantum shape space
+
+[QG-H102](papers/native-fixed-end-quantum-shape/THEOREM.md) selects a fixed-energy sector of the chiral regulator derived from H100/H101's balanced family. For weight \(N\) it has dimension \(p(N)\) and satisfies the chosen **integrated** H and D comparators strongly at end momenta \(P_0,P_0-\hbar_*k_0N/2>0\). At \(N=2\), two basis states with the same energy and complete H94 end histories are distinguished by a translation-invariant, energy-preserving two-mode shape operator. This is a concrete nonempty relational quantum readout beyond a bare field mean. It does not satisfy all local Einstein–Maxwell quantum constraints, construct an operator metric, select a physical boundary action or establish quantum gravity.
+
 ## 8 December 2026: source-derived moving end action
 
 [QG-H101](papers/native-end-momentum-wave-translation/THEOREM.md) extends H100's symplectic conservation from fixed end momenta to moving ends on H93's exact local solution. The t,x formulas \(Q=1-\kappa_g\int_{x-t}^{x+t}P\) and \(E=P(x+t)/[P(x-t)\sqrt Q]\) make each tail a one-parameter family, giving zero antisymmetric bulk symplectic flux there. The reduced outgoing momentum \(P_+=P_0-\mathcal I/2\) generates half a spatial translation of the wave and has the same mode action as H99's declared dressed edge, although its independent conjugate phase remains unproved. All finite-time two-end response depths are blind to a translation of the compact wave; an interior reference is required to read its position. No quantum metric, local ADM/Gauss state or universal prime/response law follows.
