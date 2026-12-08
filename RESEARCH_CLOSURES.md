@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: nonzero leading local quantum bracket; full algebra open
+
+[QG-H63](papers/native-leading-quantum-adm-bracket/THEOREM.md) quantizes two explicitly normalized off-shell Fourier coefficients of MG/H59's 3+1 Hamiltonian on a common Schwartz domain. Their nonzero commutator reproduces the first-order spatial diffeomorphism term for one constant/nonconstant lapse pair; an omitted mixed kinetic term gives zero and fails this witness. The perturbative lapse/action scaling and the lack of a physical scalar state are stated. Higher orders, all smearings, field-dependent structure functions, physical quotient, EMK detector and continuum remain open. [Review map](papers/native-leading-quantum-adm-bracket/SOURCE_MAP.md).
+
 ## 8 December 2026: compact translation charge added to the finite TT/volume sector
 
 [QG-H62](papers/native-tt-translation-charge/THEOREM.md) keeps both phases of one TT Fourier wave and finds a nonzero second-order constant-translation Killing charge whenever their amplitude and momentum vectors have nonzero planar angular momentum. A periodic local repair reduces the order-two Hamiltonian and momentum densities to the two integrated charges, so both must vanish for this explicit classical jet. The selected quantum compact-group projection and subsequent integrated-constraint group average yield positive zero-angular-momentum clock branches. This does not solve general spatial diffeomorphisms, local quantum normal–normal commutators or the EMK measurement adapter. [Review map](papers/native-tt-translation-charge/SOURCE_MAP.md).
