@@ -18,7 +18,8 @@
 [NS-17](NS17_CRITICAL_SIZE_COST.md) and
 [NS-18](NS18_ACTIVE_ZERO_FULL_SOURCE.md),
 [NS-19](NS19_SPARSE_TAIL_ACTIVATION.md) and
-[NS-20](NS20_PROJECTED_LAMB_BALANCE.md) are written stages for
+[NS-20](NS20_PROJECTED_LAMB_BALANCE.md) and
+[NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -161,6 +162,11 @@ derived spacetime is asserted.
     integrated square, or a critical vorticity-misalignment
     condition, suffices for continuation. NS-15 shows that energy
     alone cannot bound the driver integral across all data.
+23. **NS-21:** a two-wave equal-shell formula selects positive or
+    negative initial source acceleration by wavevector angle and
+    normal polarization. Opposite signs can have identical initial
+    energy, enstrophy, helicity, source and frequency support;
+    the whole family evolves globally smoothly.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -230,6 +236,9 @@ calibration, is an explicit future obligation.
 - [NS20_PROJECTED_LAMB_BALANCE.md](NS20_PROJECTED_LAMB_BALANCE.md):
   the complete projected nonlinear driver, geometric defect
   continuation and a fixed-energy driver-integral obstruction.
+- [NS21_EQUAL_SHELL_SIGN_SELECTOR.md](NS21_EQUAL_SHELL_SIGN_SELECTOR.md):
+  an exact angle/polarization sign law for the complete two-wave
+  projected source and its globally smooth family.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
