@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: sharp doubled-band completion of the next ADM bracket jet
+
+[QG-H71](papers/native-doubled-band-adm-jet/THEOREM.md) turns H70's finite-band failure into a uniform one-step repair: for **every** lapse pair and base datum in \(\mathcal E_J\), including the field-dependent structure function, canonical variation modes through \(\mathcal E_{2J}\) restore the entire next classical normal–normal bracket coefficient at that padded datum. The top-frequency cosine/sine control proves that every smaller contiguous cutoff fails, so doubling is sharp for this declared gate. A multi-mode all-pair spectral check and the sharpness controls pass. This is a perturbative classical jet and quantum-symbol diagnostic only; no invariant finite quantum subspace, all-order operator identity, physical quotient or continuum follows. [Sources and limits](papers/native-doubled-band-adm-jet/SOURCE_MAP.md).
+
 ## 8 December 2026: next-order finite-band quantum bracket obstruction
 
 [QG-H70](papers/native-next-order-fourier-quantum-bracket/THEOREM.md) computes the cubic ADM coefficient and the exact projector defect at the **next** local normal–normal bracket order beyond H68. Two in-band lapse/field controls in the diagonal 3+1 chart give nonzero missing contractions: at a constant-shift witness the full coefficient is \(2k^2\) while the \(\mathcal E_2\)-projected coefficient is zero; a nonconstant-shift witness has residual \(-ap k^2/8\). The omitted \(4k\) or \(3k\) modes repair the individual controls. Weyl coefficient operators carry this same defect on one Schwartz domain without an \(\hbar_{\rm eff}^3\) correction. This is a precise finite Fourier regulator failure, not a universal quantum anomaly or a native EMK no-go; a product-compatible local regulator, physical quotient and continuum remain open. [Sources and limits](papers/native-next-order-fourier-quantum-bracket/SOURCE_MAP.md).
