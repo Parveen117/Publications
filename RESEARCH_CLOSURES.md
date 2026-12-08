@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: H109's mixed repair has an unmatched H–H cross term
+
+[QG-H110](papers/native-projective-hh-cross-gate/THEOREM.md) differentiates the metric-sourced projective correction through the full ADM Hamiltonian flow. Even though its value is zero at flat \(A=1\), a smooth constraint-satisfying electric datum gives a nonzero added H–H bracket \(-3\pi a\epsilon/2\) for explicit lapses. Therefore the H109 correction cannot stand alone as a first-class Hamiltonian. The full quantum commutator may contain compensating terms; deriving them, positive geometry and common physical states remains open. [Source map](papers/native-projective-hh-cross-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: conditional mixed Hamiltonian transformation repair
 
 [QG-H109](papers/native-mixed-projective-hamiltonian/THEOREM.md) places a projective response in the **two-current Hamiltonian stress** while leaving the spatial generator unchanged. At H104's flat marked metric, matched H108 matter and metric cocycles cancel in the \(D\)-\(H\) transformation. This is a kinematic common-convention lemma, not an ordered coupled Hamiltonian constraint: off-flat stress, \(H\)-\(H\), positive operator geometry, Gauss, nonperiodic boundary and physical states remain open. [Source map](papers/native-mixed-projective-hamiltonian/SOURCE_MAP.md).
