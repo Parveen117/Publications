@@ -21,7 +21,8 @@
 [NS-20](NS20_PROJECTED_LAMB_BALANCE.md) and
 [NS-21](NS21_EQUAL_SHELL_SIGN_SELECTOR.md) and
 [NS-22](NS22_RANK_THREE_SIGN_ROBUSTNESS.md) and
-[NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) are written stages for
+[NS-23](NS23_UNRESOLVED_SELF_SOURCE_GATE.md) and
+[NS-24](NS24_MOVING_OBSERVER_FRONTIER.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -179,6 +180,11 @@ derived spacetime is asserted.
     smooth breakdown would require divergent positive high/high-
     to-high source at every fixed cut. The NS-15 fixed-energy family
     makes that high-output budget unbounded across data.
+26. **NS-24:** the smallest cut with a viscosity-absorbable
+    critical tail may move in time. A finite `5/2`-power time
+    moment of that cut suffices for continuation, whereas energy
+    provides only a weak-`L1` occupation law. This is the current
+    quantitative gap in the moving-observer route.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -257,6 +263,9 @@ calibration, is an explicit future obligation.
 - [NS23_UNRESOLVED_SELF_SOURCE_GATE.md](NS23_UNRESOLVED_SELF_SOURCE_GATE.md):
   an exact low-return/high-output enstrophy-source split,
   a fixed-cut paid return bound, and the remaining high-output gate.
+- [NS24_MOVING_OBSERVER_FRONTIER.md](NS24_MOVING_OBSERVER_FRONTIER.md):
+  a measurable minimal critical-tail cut, its conditional
+  continuation moment and the energy-paid weak-time law.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
