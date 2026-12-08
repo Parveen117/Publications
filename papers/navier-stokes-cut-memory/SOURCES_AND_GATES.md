@@ -32,4 +32,9 @@ manuscript, computer certificate or external proof claim.
 4. **Possible closure route:** establish a new, source-specific uniform estimate strong enough for (13), **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present exact finite-cut observations supply neither result.
 5. **Native bridge:** specify the full operator/compass carrier, typed source-to-fluid map, admissible domains and clock calibration, then prove an actual zero-specialization identity with all memory channels retained. Until then this is a classical PDE adapter with a relational reading.
 
+NS-2 now supplies exact return-frequency cancellation, a fixed-cut
+time-Lipschitz bound, an active zero-reading witness, and a composition
+identity between cuts; [read its scoped proofs](NS2_RETURN_AND_ZERO_READING.md).
+Its constants depend on cut depth, so the all-scale gate above remains.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
