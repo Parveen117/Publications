@@ -114,9 +114,20 @@ energy-only upper budget for (5) at any fixed finite `q`.
 
 The stress test changes the datum with `ell`; it is not
 a single blowup solution. At `q=infinity`, the concentration
-exponent in (6) equals zero, so this test does **not** rule
-out an energy-only bound for that endpoint. Nothing here
-certifies (5) for arbitrary smooth data.
+exponent equals zero. The uniform rescaled `H^6` upper
+bound and initial positive middle strain give an order-one
+integral, also after any fixed high-pass cut. This test
+does **not** rule out an energy-only bound for that endpoint.
+Nothing here certifies (5) for arbitrary smooth data.
+
+| Spatial norm `q` | Required time power `p` | Concentrated time integral at fixed energy |
+| ---: | ---: | ---: |
+| `2` | `4` | At least `c*ell^(3/2)` |
+| `3` | `2` | At least `c*ell^(1/2)` |
+| `infinity` | `1` | Bounded above and below by positive constants along this family |
+
+The endpoint's scale neutrality makes it a precise **open
+stress-test target**; it is not evidence of a universal bound.
 
 Prior source: [E. Miller, middle-eigenvalue regularity
 criterion](https://arxiv.org/abs/1710.05569).
