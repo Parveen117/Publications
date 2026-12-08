@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: selected Weyl order-five contact witness
+
+[QG-H83](papers/native-fifth-order-weyl-contact/THEOREM.md) closes H82's first unresolved Moyal candidate with an exact finite-chart formula. The order-five cubic/quartic kinetic commutator carries a nonzero \(\hbar_{\rm eff}^2\) correction determined by the triple Fourier-kernel convolution. Its two-low-frequency witness is \(-57\kappa_g^2\hbar_{\rm eff}^2/64\), independent of any sharp pad \(L\ge6\), while the classical padded bracket is zero at that base. Symbolic local differentiation and separate direct kernel convolution check the coefficient. This rules out **bare Weyl plus classical padding** as a complete formal coefficient solution for this regulator. It neither rules out alternative orderings and regulators nor establishes a physical continuum quantum anomaly. Fixed-action scaling, source-derived action, all constraints, Dirac quotient, states and measurement remain open.
+
 ## 8 December 2026: all-finite-order classical padding and early Weyl coefficient gate
 
 [QG-H82](papers/native-finite-order-canonical-padding/THEOREM.md) proves a sufficient \(\mathcal E_{j+\lfloor n/2\rfloor K}\) canonical variation band for the order-\(n\ge2\) **classical** local ADM bracket at every padded \(\mathcal E_K\) base, for lapses in \(\mathcal E_j\) and \(K\ge j\ge1\). H81 proves sharpness only at \(n=2\); higher minimal bands remain open. For selected finite-chart Weyl polynomial coefficients, third and higher Moyal contractions vanish through \(n=4\); a degree-only protection is unavailable at \(n=5\). The literal fixed-action full quantum commutator, all-order local constraint algebra, native source map, physical quotient and state/readout remain unresolved.
