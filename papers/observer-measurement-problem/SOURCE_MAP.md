@@ -31,6 +31,8 @@ Links below refer to that baseline unless an external source is named.
 
 The written proof of OMP-T1/T2 uses a supplied finite Hilbert adapter,
 partial trace and quantum effects. `verify_exact.py` independently checks
-selected rational instances and one blind single-setting pair. No measured
+selected rational instances and one blind single-setting pair. OMP-T3 is an
+elementary equivariance/fixed-point argument on a native relation space,
+conditional on an actually symmetric complete input. No measured
 observer, novel collapse law, full physical measurement solution, experimental
 confirmation or new worldwide priority is asserted.

@@ -5,6 +5,8 @@ account of how an observer obtains a definite, shareable record from a native
 relational process. The first result is an exact finite quantum-adapter gate:
 which distinctions a pointer observer loses, how two phase settings recover
 the missing coherence, and how a persistent second record limits that recovery.
+It also proves a native symmetry gate: a label-free deterministic rule cannot
+select one of two outcomes from a completely symmetric balanced relation.
 It does **not** select an individual outcome or solve the full measurement
 problem.
 
@@ -39,6 +41,7 @@ problem.
 | Can an enlarged observer recover the missing complex coherence? | Yes, with two calibrated phase settings on the system-plus-pointer branch space, if a nonzero coherence reaches that observer. |
 | Can a perfectly distinct, inaccessible second record coexist with local interference on the first observer's system-plus-pointer sector? | No in this ideal pure-record model; the exact overlap gate makes that interference zero. |
 | Is a unique realized outcome, its probability law, or the pointer basis derived from an uncut relation? | Open. The adapter assumes a Hilbert representation, apparatus coupling and quantum effects after a cut. |
+| Can a symmetric balance select one label under a deterministic relabelling-covariant law? | No, by OMP-T3. A complete symmetry-breaking source, stochastic event law or different outcome ontology must be specified. |
 
 **Next step:** propose a native event/record law with independently specified
 source, admissible cuts and dynamics; test it against OMP-1's two-setting and

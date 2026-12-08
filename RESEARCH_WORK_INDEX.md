@@ -39,7 +39,7 @@ that their older source appendices lacked.
 | 14 | Information invariance | [Paper and ledger](papers/information-invariance/README.md) | Working manuscript with proved finite structure and explicitly open dynamics. |
 | 15 | Nonlinear spectral blindness | [NSB1](papers/nonlinear-spectral-blindness/README.md) | Convex and electromagnetic examples show what unmarked spectra omit under stated models. |
 | 16 | Uncut ground, measurement and lawful continuation | [Physics from Cuts](papers/uncut-cut-measurement/README.md) | Conditional geometry/measurement development with named apparatus and empirical gates. |
-| 17 | Observer and quantum measurement problem | [OMP-1](papers/observer-measurement-problem/README.md) | Two-phase coherence recovery and persistent-record gate in a declared finite quantum adapter; physical outcome selection remains open. |
+| 17 | Observer and quantum measurement problem | [OMP-1](papers/observer-measurement-problem/README.md) | Coherence recovery, persistent-record tradeoff and symmetric-balance selection gate; physical event law remains open. |
 | 18 | Corrected thermodynamic response manuscript | [Correction edition](papers/thermodynamic-response-corrections/README.md) | Independent skew-entry test repairs a measurement contract; no experimental confirmation asserted. |
 
 ## Open-problem programmes and applications

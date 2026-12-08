@@ -121,7 +121,40 @@ Equation (4) is the standard which-way/interference complementarity in
 this special record model, adapted here to an explicit observer-access
 ledger. It is not a derived collapse mechanism or an original inequality.
 
-## 4. Exact controls and the unresolved measurement problem
+## 4. Balanced-zero event-selection obstruction
+
+The native framework treats zero or balance as a relation with active
+channels, not an empty state. That choice makes the event-selection
+question sharper. Let `X` be a set of admissible native relations and
+`tau:X->X` a relabelling involution that exchanges two possible event
+labels `L,R`. Suppose a balanced relation `x_0` is fixed by this
+involution: `tau(x_0)=x_0`. The fixed-point condition refers to the
+*complete input actually supplied to a proposed selector*, not merely
+to equal pointer populations; an unobserved source bias could break it.
+
+**OMP-T3 (no deterministic label-free selection at a symmetric balance).**
+There is no total deterministic map `s:X->{L,R}` satisfying
+`s(tau x)=tau s(x)` at `x_0`, where `tau` swaps `L` and `R`.
+If an equivariant probability kernel `K_x` is used instead, its
+distribution at `x_0` must give `K_(x_0)(L)=K_(x_0)(R)=1/2`.
+That equal distribution alone does not produce or identify an individual
+realized event.
+
+*Proof.* Equivariance and `tau x_0=x_0` imply
+`s(x_0)=s(tau x_0)=tau s(x_0)`. Neither `L` nor `R` is fixed
+by `tau`, a contradiction. For a kernel, invariance gives
+`K_(x_0)(L)=K_(x_0)(R)`; normalization fixes both to `1/2`. □
+
+This elementary symmetry fact does **not** rule out a physical
+single-outcome theory. It says what extra structure it must expose:
+a source that breaks the balanced symmetry in the *complete* relation,
+a stochastic event variable with a declared frequency law, or an account
+in which the requested single global label is not the physical target.
+It cannot derive the Born weights for unequal branches. Nor may a
+balanced native relation simply be identified with a particular
+quantum state without an adapter.
+
+## 5. Exact controls and the unresolved measurement problem
 
 For balanced amplitudes take `|f_L>=|0>` and
 `|f_R>=(3|0>+4|1>)/5`. Then `gamma=3/5`,
@@ -145,9 +178,10 @@ source. Neither document derives the dynamics of a physical event.
 
 1. Derive a stable physical pointer basis, apparatus coupling, observer
    access algebra and event condition from native relational laws.
-2. Specify whether there is a unique outcome, an added stochastic law,
-   additional physical variables or a relational/branch account. Derive
-   the experimental frequencies instead of assuming (1)'s Born rule.
+2. Use OMP-T3 to locate any symmetry-breaking source or explicit random
+   event law. Specify whether there is a unique outcome, additional
+   physical variables or a relational/branch account. Derive experimental
+   frequencies instead of assuming (1)'s Born rule.
 3. Prove compatibility for nested observers with an explicit history and
    conditioning rule. Never use a friend's conditioned state and Wigner's
    unconditioned state as though they were the same information state.
