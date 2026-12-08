@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: active spatial readout passes square but fails individual normal invariance
+
+[QG-H135](papers/native-positive-area-relation/THEOREM.md) closes exact reduced classical spatial invariance and the zero two-normal commutator for a family of field-windowed Maxwell energy readings. An exact H93 balanced null wave gives positive integrated energy and a strictly nonzero single-normal derivative on a positive `P_0` branch, so this family is not a complete Dirac observable. Eliminating H93's chosen time gives an exact energy-versus-boundary-area relation on that selected trajectory. It is not a native clock law or arbitrary-refoliation invariant; all-dimensional/quantum physical readouts remain open. [Source map](papers/native-positive-area-relation/SOURCE_MAP.md).
+
 ## 9 December 2026: classical chiral normal-square adapter target
 
 [QG-H134](papers/native-active-chiral-gauge-square/THEOREM.md) closes the exact current-level commutator of two normal deformations in H87's coupled classical reduced chart, including the moving `A`: `[δ_N,δ_M]s_σ=-[βs_σ]'` for `β=(NM'-MN')/A`. H93's nonempty null wave has a balanced zero current and an active complementary current that detects the shift. Field-dependent-smearing terms are absent for this current, not for arbitrary metric observables. A native finite arrow square, selected gravitational action, quantum mixed closure and physical readouts remain open. [Source map](papers/native-active-chiral-gauge-square/SOURCE_MAP.md).
