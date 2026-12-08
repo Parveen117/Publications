@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: scope correction — clock-free origin, conditional four-dimensional correspondence
+
+The framework starts from ordered recognition relations and retained history; a clock and spacetime dimension require an adapter. [H80](papers/native-clockfree-recognition-return/THEOREM.md) gives a selected finite active-balance example. In [H126 §4](papers/native-cubic-relation-time-tower/THEOREM.md), the `t` series is explicitly the time coordinate of H93's admitted classical Einstein–Maxwell test, not the native lambda-tower depth or a fundamental clock. Full four-dimensional ADM closure is an open **GR correspondence** gate, while a native clock-free transition/constraint rule, invariant readouts, quantum physical states and an explicit adapter are separately open. Earlier entries about “full four-dimensional” gates should be read in that conditional sense; the reduced calculations are unchanged.
+
 ## 8 December 2026: third-time reduced null-wave gate repaired at selected order
 
 [QG-H126](papers/native-cubic-relation-time-tower/THEOREM.md) derives H125's arbitrary-profile \(O(a\eta t^3)\) residual on H93's exact classical null wave and cancels its five independent spatial-gradient coefficients with five regular cubic-in-\((B-1)\) energy/flux densities. Exact symbolic normal-flow algebra fixes \(\nu_0=-2113/768,\nu_1=-\lambda/8-149/96,\nu_2=-\lambda/6-13/48,\nu_3=1/16,\nu_4=-1/16\) for a held-fixed branch \(\lambda\); the functional vanishes for every smooth local wave and compact lapse. The earlier reduced mixed, flat, lower null-time and first transverse all-smear gates remain at their stated orders. No convergence of the tower, higher time/intensity/coupling closure, full four-dimensional action/algebra or nonzero quantum physical state is established. [Source map](papers/native-cubic-relation-time-tower/SOURCE_MAP.md).
