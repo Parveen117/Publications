@@ -167,6 +167,11 @@ source derivatives have opposite signs**, `-216*pi⁴` and
 solutions. The normal-polarization relation, which the scalar
 record loses, sends the nonlinear driver below or above the
 initial shell after Leray projection.
+An independent exact Gaussian-rational Fourier convolution
+in [check_source_algebra.py](check_source_algebra.py) also returns
+`-216` and `+936` in units of `pi^4`, both at zero and at
+positive viscosity. This checks factors and signs for the
+displayed pair; the algebra above establishes its formula.
 
 ## 4. What this does not decide
 
