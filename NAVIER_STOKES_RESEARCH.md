@@ -1,10 +1,12 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1: exact cut memory and finite-observer nonclosure](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1/NS-2: cut memory and hidden-pair return](papers/navier-stokes-cut-memory/README.md).
 
-This first stage proves a source-preserving finite-cut identity and an
+This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
-next derivatives. It isolates an all-scale vorticity-source bound as a
-**conditional** continuation gate. It proves neither global regularity
-nor blowup. [Sources and current 2026 claims](papers/navier-stokes-cut-memory/SOURCES_AND_GATES.md)
+next derivatives. NS-2 shows that zero visible velocity can have a
+nonzero hidden source, while every fixed cut stays time controlled.
+The all-scale vorticity-source bound remains a **conditional** gate.
+It proves neither global regularity nor blowup.
+[Source and claim boundaries](papers/navier-stokes-cut-memory/SOURCES_AND_GATES.md)
 separate this programme from the announced external blowup results.
