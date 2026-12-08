@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: intrinsic geometry alone misses the H–H spectrum
+
+[QG-H111](papers/native-intrinsic-hh-spectrum-gate/THEOREM.md) proves a scoped Fourier obstruction: H110's constrained family has projective cross responses \(\pi\epsilon(1-m^2)/2\), while any smooth flat-zero, homogeneous and translation-equivariant intrinsic \(W[A,B]\) contributes only a mode-independent mean coefficient on that family. One \(W\) cannot cancel both \(m=2\) and \(m=3\). This is a gate for intrinsic metric-only corrections, not for full quantum gravity; momentum, matter and quantum mixed terms remain open. [Source map](papers/native-intrinsic-hh-spectrum-gate/SOURCE_MAP.md).
+
 ## 8 December 2026: H109's mixed repair has an unmatched H–H cross term
 
 [QG-H110](papers/native-projective-hh-cross-gate/THEOREM.md) differentiates the metric-sourced projective correction through the full ADM Hamiltonian flow. Even though its value is zero at flat \(A=1\), a smooth constraint-satisfying electric datum gives a nonzero added H–H bracket \(-3\pi a\epsilon/2\) for explicit lapses. Therefore the H109 correction cannot stand alone as a first-class Hamiltonian. The full quantum commutator may contain compensating terms; deriving them, positive geometry and common physical states remains open. [Source map](papers/native-projective-hh-cross-gate/SOURCE_MAP.md).
