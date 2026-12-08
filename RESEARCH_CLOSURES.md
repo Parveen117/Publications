@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: physical null-wave time curl closes this reduced trial negatively
+
+[QG-H121](papers/native-null-wave-time-curl/THEOREM.md) derives an exact analytic first nonflat time coefficient for H117's local four-term H–H curl on H93's evolving smooth compact classical null wave. With \(u_0^2=2\eta v\) locally and \(p'=-v\), the local response is \(-\int M(11v'+2v''/3)\) at order \(\eta t\), independently of the fixed end-label shift. The witness \(v=1+x,M\ge0\) makes it strictly nonzero, while a local perturbative momentum adjustment solves the **reduced** corrected constraints. The published symbolic reproduction asserts the functional identity; a separate grid probe checks scaling. The result rules out this specific reduced four-term correction for evolving null-wave first-order H–H closure. A full four-dimensional off-shell extension, wave-gradient repair, mixed brackets, higher orders and positive-domain physical states remain unresolved. [Source map](papers/native-null-wave-time-curl/SOURCE_MAP.md).
+
 ## 8 December 2026: all-smear linear transverse repair, branch coefficient open
 
 [QG-H120](papers/native-linear-transverse-curl-repair/THEOREM.md) derives H119's leading nonflat curl as a single functional \(-C\epsilon\int c(NM''-MN'')\) for arbitrary smooth periodic \(c,N,M\) on a constrained reduced family. The spatial density \(\sqrt A(B-1)\Delta_A B\) is silent in value and first normal response whenever \(B=1\); with \(\lambda_*=-(\kappa_gp_0^2+6p_0-4r_0)/[12(p_0-2r_0)]\) it cancels that linear curl on a fixed homogeneous branch. Different admissible branches demand different coefficients, and the simple local extrapolation does not repair H93's actual nonflat null wave. Full nonflat, quantum mixed, higher-order and physical-state gates remain open. [Source map](papers/native-linear-transverse-curl-repair/SOURCE_MAP.md).
