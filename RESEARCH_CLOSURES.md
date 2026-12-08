@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: finite-time classical development of H87-T4
+
+[QG-H93](papers/native-balanced-seed-exact-development/THEOREM.md) constructs an explicit double-null Einstein–Maxwell solution matching H87-T4's **complete** \(\sigma=-1\) flat-spatial initial datum. A direct Ricci calculation leaves only \(R_{UU}=-2W''/Q\), the Maxwell field has only \(T_{UU}=\alpha_U^2/(e^2Q)\), and the source momentum constraint gives the exact Einstein equation. The metric, both ADM momenta and Maxwell momentum match at \(t=0\); the null balance remains exact later. A uniform-in-x short-time positive patch and closed thermo-coordinate responses are proved. H92's finite-time development gate is closed in this scope. Global time/boundaries, physical selection and joint quantum Gauss/ADM closure are not established.
+
 ## 8 December 2026: first time jet of the flat balanced seed
 
 [QG-H92](papers/native-balanced-seed-first-motion/THEOREM.md) computes H87-T4's actual first canonical motion: a positive lapse and positive \(P\) force \(\dot B=-2\kappa_gNP<0\), while the selected thermo coordinate rate is \(\dot{\mathcal P}_\perp=108\kappa_gNP\). With common lapse one, its two-end rate difference equals \(54\sigma\kappa_g\int u^2dx/e^2\) by the integrated momentum constraint; the nonzero baseline momentum cancels from this comparison. The Maxwell null-balance condition remains zero at first order. This first-jet and end-ledger result neither supplies finite-time evolution of H87's noncompact datum nor a physical pressure/stress law or quantum closure.
