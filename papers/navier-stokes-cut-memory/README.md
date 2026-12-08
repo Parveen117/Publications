@@ -74,6 +74,8 @@ derived spacetime is asserted.
    source; only two off-plane modes can return to it. An explicit
    smooth 3D datum has zero initial plane source but a nonzero
    source derivative and a quadratic change in the plane reading.
+   This witness has an exact global smooth reduction in a *tilted*
+   invariant plane; it tests memory, not a rank-three singularity.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -100,7 +102,7 @@ calibration, is an explicit future obligation.
   the dynamic cross-plane coupling gate.
 - [NS6_PLANE_RETURN_MEMORY.md](NS6_PLANE_RETURN_MEMORY.md):
   exact plane/complement source, no mixed return and a calculated
-  second-order memory witness.
+  second-order memory witness, with its global special-family solution.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
