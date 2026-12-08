@@ -88,4 +88,12 @@ It does not contradict the NS-1 conditional gate, whose constant
 may depend on the complete initial datum, and it does not defeat
 viscosity-compensated or scale-sensitive estimates.
 
+NS-10 constructs a compactly supported positive-source seed from
+NS-4 by a divergence-free vector-potential cutoff and concentrates
+it inside a torus cell; [read the proof](NS10_CONCENTRATION_VISCOSITY_CONTROL.md).
+At fixed initial energy, its instantaneous stretching dominates
+any fixed multiple of viscous enstrophy dissipation. This
+disproves only an energy-only pointwise excess bound, not a
+time-history estimate with the complete scale profile.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
