@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 8 December 2026: promoted all-pair high return and nested-band control
+
+[QG-H74](papers/native-promoted-normal-bundle-return/THEOREM.md) decomposes the promoted high-linear \(H_2\) commutator exactly into H72's Weyl-ordered fibrewise return and the additional low-CCR/high-quadratic term, for every low lapse pair in the finite band. A complete \(H_2\) Fourier differentiation then verifies \(+\ell^2t_cp_s\) at \(\mathcal E_{2J}\) and zero at \(\mathcal E_{3J}\) for a specified top-frequency datum, with a nonzero operator action hidden by a centered scalar expectation. Pinned Pāṇinian proof replay and exact SymPy checks pass. This is one restricted dynamical high-mode control; complete gravitational constraints, native action/clock, physical quotient and continuum remain open. [Review map](papers/native-promoted-normal-bundle-return/SOURCE_MAP.md).
+
 ## 8 December 2026: operator-valued low coefficients expose mixed return
 
 [QG-H73](papers/native-operator-mixed-mode-return/THEOREM.md) derives a nonzero \(u/P\) low-to-high commutator from actual \(H_2\) gradients at a selected Fourier datum. The exact ten-token compiler control and frozen-coefficient countercontrol separate it from H72's fibrewise high-mode return. It is nonzero on a shared Schwartz domain but has zero centered-Gaussian expectation. No claim of a full quantum anomaly or physical measurement follows: remaining \(H_2\) terms, \(H_1\)-\(H_3\), ordering, structure functions, quotient and continuum still need a common calculation. [Review map](papers/native-operator-mixed-mode-return/SOURCE_MAP.md).

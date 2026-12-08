@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 8 December 2026: promoted normal-bundle algebra and triple-mode return
+
+[QG-H74](papers/native-promoted-normal-bundle-return/THEOREM.md) promotes H72's low coefficients to operators and proves an **all-pair exact two-channel identity** for the bilinear high-linear \(H_2\) piece on one finite Schwartz domain: Weyl-ordered minus the H70 Fourier defect plus a high-quadratic low-CCR contraction. The pinned RKF Pāṇinian compiler replays the tensor identity. An independent full-\(H_2\) symbolic check finds a \(+\ell^2t_cp_s\) term at a dynamical doubled-frequency datum; retaining the \(3\ell\) canonical directions cancels this control, illustrating why H71's doubled-band repair at low base data is not stable under promoting added modes to arbitrary fields. The full J2/J3 formulas account for H73's selected term among other contractions. This is a restricted operator-regulator calculation, not all-mode quantum gravity closure. [Sources and limits](papers/native-promoted-normal-bundle-return/SOURCE_MAP.md).
+
 ## 8 December 2026: low/high CCR mixing at an actual ADM coefficient
 
 [QG-H73](papers/native-operator-mixed-mode-return/THEOREM.md) tests the next operator step after H72's frozen-base return. In an \(\mathcal E_1\) diagonal 3+1 ADM datum, the high-linear parts of \(H_2[\cos kx]\) and \(H_2[\sin kx]\) commute when their low \(u,P\) amplitudes are numbers, but acquire a nonzero low/high mixed commutator when those amplitudes obey their exact CCR. A source-pinned RKF Pāṇinian ten-token presentation joins 120 critical pairs, proves dagger descent and replays the explicit mixed polynomial; a centered Gaussian has zero expectation even though the operator is nonzero on Schwartz. This is a necessary accounting term for any all-mode construction, **not** an anomaly claim for the complete constraints. [Sources and limits](papers/native-operator-mixed-mode-return/SOURCE_MAP.md).
