@@ -99,8 +99,10 @@ time-history estimate with the complete scale profile.
 NS-11 uses the exact energy orthogonality and the differentiated
 nonlinearity to compute the first stretching-source response of
 one Fourier shell; [read the derivation](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md).
-The unit-shell sign concerns the first derivative at the initial
-time, not a global sign or regularity claim.
+The unit-shell sign is nonnegative, while an explicit higher-shell
+two-wave datum has a negative first derivative after Leray removes
+its high output. Both concern the initial response, not a global
+sign or regularity claim.
 
 NS-12 gives a self-contained periodic derivation of the known
 small-`Hdot^(1/2)` global-smoothness result by absorbing the
