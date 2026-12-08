@@ -9,8 +9,9 @@
 [NS-8](NS8_ARBITRARY_FINITE_JET_DELAY.md),
 [NS-9](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md),
 [NS-10](NS10_CONCENTRATION_VISCOSITY_CONTROL.md),
-[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md) and
-[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md) are written stages for
+[NS-11](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md),
+[NS-12](NS12_CRITICAL_SMALL_DATA_DOCK.md) and
+[NS-13](NS13_MARKED_RECOGNITION_DEPTH.md) are written stages for
 smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -112,6 +113,10 @@ derived spacetime is asserted.
     absorption bound; sufficiently small smooth critical data
     remain globally smooth. This is an established small-data
     theorem derived here as a calibration, not an all-data result.
+15. **NS-13:** a source-marked frequency distance bounds the first
+    derivative order at which a sign-flipped hidden input can be
+    observed. NS-1, NS-7 and NS-8 attain the bound in distinct
+    finite-cut examples; the distance says nothing about signal size.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -157,6 +162,9 @@ calibration, is an explicit future obligation.
 - [NS12_CRITICAL_SMALL_DATA_DOCK.md](NS12_CRITICAL_SMALL_DATA_DOCK.md):
   a self-contained periodic proof of the known small-critical-data
   absorption estimate for the complete source.
+- [NS13_MARKED_RECOGNITION_DEPTH.md](NS13_MARKED_RECOGNITION_DEPTH.md):
+  a tagged Fourier-tree lower bound for finite observer delay,
+  attained by the previous distinguishing examples.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
