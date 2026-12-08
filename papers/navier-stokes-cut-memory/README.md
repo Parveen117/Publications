@@ -312,4 +312,5 @@ calibration, is an explicit future obligation.
 
 Run the single changed-claim check with `python3.12 check_triad.py`.
 For the NS-7/8/11 algebra use `python3.12 check_source_algebra.py`.
-No predecessor certificate, theorem packet, or CI suite is modified.
+No predecessor certificate or CI suite is modified. The
+preexisting NS-4 display has one TeX spacing correction.
