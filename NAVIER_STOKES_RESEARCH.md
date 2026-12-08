@@ -11,4 +11,4 @@ an energy-only pointwise source bound uniform in cut depth. The
 all-scale vorticity-source bound remains a **conditional** gate.
 It proves neither global regularity nor blowup.
 [Source and claim boundaries](papers/navier-stokes-cut-memory/SOURCES_AND_GATES.md)
-separate this programme from the announced external blowup results.
+record the exact assumptions and open gates.
