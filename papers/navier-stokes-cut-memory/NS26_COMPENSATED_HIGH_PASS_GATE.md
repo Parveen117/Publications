@@ -108,14 +108,57 @@ signed cancellation, remains available as a route.
 Every member of the family is smooth on its stated
 interval; (6) proves no singular trajectory.
 
-## 4. Exact open task
+## 4. NS26-L1 — exact dyadic balance with a top-cut boundary
+
+For a dyadic observer N_j=2^j, let
+a_j=(P_{2^(j+1)}-P_{2^j})u and w_j=Q_{2^j}u.
+Then w_j=a_j+w_(j+1). Define the trilinear signed
+source \(\mathfrak T(f,g,h)=-\langle-\Delta f,B(g,h)\rangle\)
+and the rung
+increment
+
+\[
+ D_j=\mathcal M(w_j)-\mathcal M(w_{j+1})
+    =\sum_{\substack{\alpha,\beta,\gamma\in
+             \{a_j,w_{j+1}\}\\
+             (\alpha,\beta,\gamma)\ne
+              (w_{j+1},w_{j+1},w_{j+1})}}
+       \mathfrak T(\alpha,\beta,\gamma).
+                                                        \tag{7}
+\]
+
+The seven displayed trilinear choices include every
+band/high combination; B is not assumed symmetric.
+Orthogonality also gives
+V(w_j)=V(a_j)+V(w_(j+1)).
+Therefore every finite dyadic tower has the **exact**
+compensated identity
+
+\[
+ \boxed{\Gamma_{2^J}
+  =\sum_{j=J}^{K-1}
+       \bigl[D_j-\nu\|\Delta a_j\|_2^2\bigr]
+       +\Gamma_{2^K}\qquad(K>J).}            \tag{8}
+\]
+
+The last term is the top-cut boundary and cannot be
+silently omitted at finite K. At a smooth time, high
+Fourier tails decay rapidly; it tends to zero, and
+the infinite sum is absolutely convergent. This is a
+resolution ledger, not a TVSP lambda identification.
+The increments D_j have no universal sign and need not
+be individually bounded by their rung's dissipation.
+The positive part of the **complete signed sum** in
+(8), with its ordered time history, is the gate (4).
+
+## 5. Exact open task
 
 Prove (4) for each smooth datum and each finite
 horizon by a new source-specific estimate, or find a
 single admissible datum where (5)'s divergence and
 the required PDE breakdown are rigorously certified.
 For the universal data class this is equivalent in
-difficulty to global continuation; (1)–(6) isolate
+difficulty to global continuation; (1)–(8) isolate
 the unresolved **net high-pass source** without
 claiming that it has been bounded.
 
@@ -124,4 +167,5 @@ claiming that it has been bounded.
 | Net high-pass ledger (1)–(3) | Exact NS-23 decomposition and Fourier orthogonality |
 | Conditional continuation (4)–(5) | Fixed-cut Gronwall plus H1 continuation |
 | Energy-only obstruction (6) | NS-15 concentration with paid low/mixed channels |
+| Dyadic ledger and top boundary (7)–(8) | Trilinear expansion and orthogonal viscosity split |
 | Universal signed estimate or singularity | Open |
