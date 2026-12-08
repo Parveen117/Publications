@@ -116,4 +116,11 @@ It is a finite-support classical adapter. It does not derive
 the native operator tower, a physical clock or the all-scale
 positive source estimate.
 
+NS-14 applies the source-pinned CRC-1 record-fibre criterion to
+an admitted finite physical-time jet module and NS-8's
+distinguishing pairs; [read the typed obstruction](NS14_TYPED_JET_FACTORIZATION_GATE.md).
+It compares formal jet mechanics with TLM-1 while explicitly
+leaving the TVSP constitutive-source map and native
+zero-specialization unconstructed.
+
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.
