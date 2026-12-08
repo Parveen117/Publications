@@ -1,5 +1,13 @@
 # Research closure ledger
 
+## 9 December 2026: two-direction observer has an exact transverse blind family
+
+[QG-H131](papers/native-transverse-area-observer-blindness/THEOREM.md) constructs a continuous `B=b` family of nonzero Einstein–Maxwell **initial constraint data** with identical `A,N,ξ,u,π` and both initial longitudinal characteristic velocities, but distinct fixed-torus transverse area and normal stress. All classical initial constraints cancel in the stated positive patch. The equal initial readings do not establish equivalent future coupled spacetimes; a covariant transverse observer and full quantum geometry remain open. [Source map](papers/native-transverse-area-observer-blindness/SOURCE_MAP.md).
+
+## 9 December 2026: smooth squared-defect-only repair gate closed negatively
+
+[QG-H130](papers/native-squared-balance-first-variation/THEOREM.md) proves `q+σj=Z_σ/sqrt(A)` and zero first variation for any regular local correction in the differential ideal of `Z_σ` along an identically balanced H93 wave. Such a correction leaves H121's nonzero reduced first-order H–H witness unchanged. The result does not constrain signed `s_σ`, separate `q,j`, independent geometry or other branches; a source-selected native action and all-mode quantum constraint closure remain open. [Source map](papers/native-squared-balance-first-variation/SOURCE_MAP.md).
+
 ## 9 December 2026: two directional displacements identified in a fixed chart
 
 [QG-H129](papers/native-two-direction-observer/THEOREM.md) closes the rank-one blindness and rank-two recovery of `(N/sqrt(A),ξ)` for two tagged H87 Maxwell characteristics, plus the exact finite constant-background displacement identities and clock-scale degeneracy. The result is conditional on a prepared two-direction probe and a fixed classical chart. It does not reconstruct `A`, `B`, backreaction, dimensionful lapse without calibration, refoliation-invariant observables or quantum gravity. [Source map](papers/native-two-direction-observer/SOURCE_MAP.md).
