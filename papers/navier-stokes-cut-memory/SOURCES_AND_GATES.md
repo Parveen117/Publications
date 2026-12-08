@@ -176,6 +176,12 @@ generalizes NS-11's signed pair, while the entire example class
 has a globally smooth 2D/advected-scalar reduction. An all-data
 rank-three estimate cannot take the sign rule as a singularity test.
 
+NS-22 adds a small but dynamically coupled third-direction wave;
+[read its rank-three sign-robustness proof](NS22_RANK_THREE_SIGN_ROBUSTNESS.md).
+The matched initial scalar record and opposite stretching-source
+derivatives persist. Only local smoothness is asserted after
+this perturbation; no planar global theorem is imported.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
