@@ -41,7 +41,7 @@ A collection of ENC packets for finitely many cases is not an ALG or DOMAIN theo
 
 **Domain-coverage rule.** From proofs on a family of domains D_K and a theorem that their union contains every input in D, infer a D-wide statement only if the local proof has the required quantifiers for every K, respects overlaps, and handles changes of source/domain at their boundaries. A tested list K=1,...,K_0 is not a proof of the generator for all K.
 
-**Zero-adapter rule.** A native theorem may be read in the zero chart only if the zero specialization is typed and compatible with the construction and lawful transport. A zero-chart theorem lifts back only with a faithful lifting theorem; a non-injective projection cannot create one.
+**Zero-adapter rule.** A native theorem may be read in the zero chart only if the zero specialization is typed, compatible with the construction and lawful transport, and the particular claim is preserved: prove P_lambda(x) implies P_0(pi_0 x), or an explicitly typed target-interpretation square. A zero-chart theorem lifts back only with a faithful lifting theorem; a non-injective projection cannot create one.
 
 ## 3. Soundness theorem for finite proof DAGs
 
