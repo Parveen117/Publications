@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–42: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–43: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -167,6 +167,12 @@ mixed estimate absorbs half the off-plane viscous loss;
 its leftover planar enstrophy coefficient has an
 energy-paid time integral, leaving a two-part conditional
 continuation test.
+NS-43 takes the packet family to one finite-energy
+non-H1 initial datum. Its unforced planar solution is
+smooth at every positive time yet has an infinite
+initial-layer positive-middle-strain endpoint integral.
+This single-trajectory statement lies outside the
+smooth-initial-data Clay alternatives.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
