@@ -14,6 +14,9 @@ opens a controlled leading rest gap but changes the continuation. Its
 finite memory correction is explicit. A chosen nonlinear chart puts the
 exact scalar phase bands on a bounded null shell; that chart is neither a
 physical momentum nor an exact source boost.
+The selected complementary-reading control has equal channel intensities
+and leading frequency for a rest turn and a transverse translation, but
+their real and imaginary overlaps distinguish the two histories.
 
 This is a source-scoped mathematical separation of current, translation
 charges and rest frequency. The physical energy–momentum, rest mass,

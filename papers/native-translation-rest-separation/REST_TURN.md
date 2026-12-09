@@ -185,6 +185,37 @@ whose norm is \(\sqrt{|k|^2/2+g^2}\). Finally
 bound. These are modewise completed phase estimates, not convergence of
 an arbitrary finite-energy field. \(\square\)
 
+### A complementary-reading control
+
+The supplied turn can be confused with transverse propagation if only
+the two channel intensities and a leading frequency are retained. Start
+from \((a,b)=(e,0)\) with \(\|e\|=1\) in the earned complex adapter.
+Compare the **selected** pair turns \(e^{\theta J}\) and
+\(e^{\iota\theta K}\) at \(\cos\theta=3/5\),
+\(\sin\theta=4/5\). The second is the massless leading transverse
+generator with \(k_u=0,k_v=1\), not the changed rest continuation.
+They give, respectively,
+
+\[
+(a_R,b_R)=(3e/5,4e/5),\qquad
+(a_T,b_T)=(3e/5,4\iota e/5).
+\tag{RTR.13}
+\]
+
+Both have \(\rho=1\), \((r_a,r_b)=(9/25,16/25)\), and the same
+leading angular frequency. Yet the signed real overlap reading
+\(t=j_x-j_y=2\operatorname{Re}\langle a,b\rangle\) is
+\(24/25\) for the rest turn and zero for the transverse one; the
+conditional imaginary quadrature \(w=2\operatorname{Im}\langle a,b\rangle\)
+is zero and \(24/25\), respectively, under the declared pairing
+orientation. Consequently the **real** Gram deficits are \(0\) and
+\(576/625\), while both **complex** Gram determinants vanish. Two
+complementary phase-referenced readings distinguish these histories;
+intensity or frequency alone does not. These are algebraic selected
+leading preparations, not an apparatus, a direct mass measurement or a
+finite-\(Z\) replay. The [NTR1 rational certificate](certificates/NTR1_rest_turn.py)
+checks this control.
+
 ## 4. Why an older identity-relative gap does not select mass
 
 R35.0–R35.1's original block \(B\) has
