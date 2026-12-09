@@ -230,8 +230,10 @@ fixed-energy actual smooth 3D solutions for which the
 squared `L²_tL²_h` norm of the projected quadratic return
 is at least `c ell^(3/2)` on shrinking intervals. The
 stress itself remains energy-paid in `L²_tL²_h`, and the
-return is energy-paid only in `L²_tH^-1_h`. Thus an
-energy-only forced-planar gradient estimate cannot follow
+return is energy-paid only in `L²_tH^-1_h`. The same
+family also has pure off-plane positive net-source integral
+at least `c ell²-O_N(ell^(3/2))` after every fixed cut.
+Thus an energy-only forced-planar gradient estimate cannot follow
 by silently gaining a spatial derivative; a profile-aware
 mechanism remains possible.
 [Dynamic plane-return witness: NS-44](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md).
