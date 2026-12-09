@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-35](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md) are written
+[NS-36](NS36_ENDPOINT_PROFILE_COST.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -235,6 +235,12 @@ derived spacetime is asserted.
     signal. The **actual nonlinear** endpoint integral grows
     at least as `c log n` across globally smooth data.
     No individual blowup or 3D all-data theorem follows.
+38. **NS-36:** the NS-35 family's initial gradient norm grows
+    as `rho*2^m/m`, with `m` its last scale index. Any proposed
+    profile-dependent endpoint allowance must grow at least
+    `c log log K` along this family when `K=1+||grad u_0||_2`.
+    The `1/j` weights are the divergent threshold within this
+    quadratic-tail perturbation method, not a universal limit.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -353,6 +359,9 @@ calibration, is an explicit future obligation.
 - [NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md):
   exact passive-energy bookkeeping and logarithmic nonlinear
   endpoint growth at any prescribed fixed energy.
+- [NS36_ENDPOINT_PROFILE_COST.md](NS36_ENDPOINT_PROFILE_COST.md):
+  explicit initial gradient cost, necessary profile growth and
+  the weight threshold of this perturbation estimate.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
