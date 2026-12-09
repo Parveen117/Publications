@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–39: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–40: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -141,6 +141,12 @@ NS-39 adds an explicit cross-plane 3D wave and uses
 finite-time stability to retain the fixed-energy endpoint
 negative test. Its perturbed solutions are certified smooth
 through the stated horizon only, with no 3D blowup claim.
+NS-40 proves a cut-uniform positive net-source time budget
+for the full planar 2D-plus-passive-scalar class, using the
+pointwise strain identity and an allowance depending on the
+initial scalar gradient. It separates the divergent endpoint
+strain reading from viscously compensated source control;
+the closed 2D vorticity equation is essential.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
