@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–30: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–31: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -99,6 +99,11 @@ field, absent projected nonlinear driver, zero scalar
 stretching, and zero production-minus-viscosity are distinct.
 It constructs a nonzero field with exact instantaneous net
 balance and active source, without inferring persistent balance.
+NS-31 stress-tests NS-29's `q=infinity` endpoint:
+a fixed-energy multiscale **Stokes** family has an unbounded
+positive-middle-strain time integral. Its nonlinear Navier–Stokes
+lift has a separately stated open transport-error gate;
+the Stokes result is not asserted for the nonlinear flow.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
