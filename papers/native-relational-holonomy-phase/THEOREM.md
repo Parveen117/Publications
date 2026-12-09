@@ -85,9 +85,9 @@ holonomy reading, not automatically failed packet algebra.
 ## 3. H147-T2: curvature relation on an admitted smooth base
 
 If the oriented plane bundle and its SO(2) connection are smooth
-over a simply connected two-dimensional patch containing the
-triangle, choose a local oriented frame and a real connection
-one-form \(a\) with the convention
+over a contractible two-dimensional patch containing a spanning
+surface for the triangle, choose a single oriented frame
+and a real connection one-form \(a\) with the convention
 \(u_{ij}=\exp(\mathrm i\int_{j\to i}a)\).
 For the oriented loop \(\partial\Sigma\) formed by the three
 chosen paths, Stokes' theorem gives
