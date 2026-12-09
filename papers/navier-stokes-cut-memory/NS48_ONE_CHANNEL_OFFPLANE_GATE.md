@@ -111,7 +111,17 @@ time `T_*` existed and for **one** fixed `N`
                                                         \tag{8}
 \]
 
-then `sup_(t<T_*)W(t)<infinity`, and standard periodic
+then the precise Gronwall bound on every `t<T_*` is
+
+\[
+ W(t)\le
+ \left[W(0)+C_N\frac{E^{3/2}}{\nu}
+       +\int_0^{T_*}\Xi_N^{\rm off}(s)ds\right]
+ \exp\!\left(A_NT_*+\frac{C_*E}{2\nu^2}\right).
+                                                        \tag{8a}
+\]
+
+Hence `sup_(t<T_*)W(t)<infinity`, and standard periodic
 `H¹` continuation would extend `u` past `T_*`.
 Equivalently, any hypothetical finite smooth breakdown
 requires
