@@ -136,48 +136,59 @@ the terms linear in `b`.
 
 ## 4. The part of the plane return already paid by energy
 
-The quadratic forcing in (2) does possess a genuine
-energy-class time budget. Put
-`R=P_0(z tensor z)`, a tensor on the horizontal
-two-torus. Jensen's inequality in the vertical variable
-and the three-dimensional Gagliardo–Nirenberg inequality
-for the mean-zero `z` give
+The quadratic forcing in (2) has a stronger energy-class
+time budget than a direct three-dimensional interpolation
+would suggest. Put `R=P_0(z tensor z)` on the horizontal
+two-torus and define
+`F(x_h)=(int_0^1 |z(x_h,x_3)|^2 dx_3)^(1/2)`.
+Cauchy–Schwarz in the vertical variable gives
+`|R(x_h)|<=C F(x_h)^2`. The scalar function `F` lies in
+`H^1(T^2)` with `||F||_2=||z||_2` and
+`||grad_h F||_2<=||grad_h z||_2` (use a smooth
+regularization at its zeros). The **two-dimensional**
+Ladyzhenskaya inequality, with its torus lower-order term,
+therefore gives
 
 \[
  \|R(t)\|_{L^2(\mathbb T^2)}
- \le\|z(t)\|_{L^4(\mathbb T^3)}^2
- \le C\|z(t)\|_2^{1/2}
-        \|\nabla z(t)\|_2^{3/2}.
+ \le C\|F(t)\|_4^2
+ \le C\|z(t)\|_2
+       (\|z(t)\|_2+\|\nabla_hz(t)\|_2)
+ \le C\|z(t)\|_2\|\nabla z(t)\|_2.
                                                         \tag{8}
 \]
 
-The full energy law and orthogonal projection imply
+The last step uses the vertical Poincare inequality,
+valid because `P_0 z=0`. The full kinetic-energy law
+and orthogonal projection imply
 `sup_t||z(t)||_2^2<=E=||u(0)||_2^2` and
-`int_0^T||grad z||_2^2dt<=E/(2nu)`. Raising (8) to
-the power `4/3` and integrating yields the uniform
-energy-paid bound
+`int_0^T||grad z||_2^2dt<=E/(2nu)`. Squaring (8) and
+integrating now yields the **whole-plane** bound
 
 \[
  \boxed{\displaystyle
- \int_0^T\|P_0(z\otimes z)(t)\|_2^{4/3}dt
- \le C\frac{E^{4/3}}{\nu}.}                  \tag{9}
+ \int_0^T\|P_0(z\otimes z)(t)\|_2^2dt
+ \le C\frac{E^2}{\nu}.}                     \tag{9}
 \]
 
 Since the plane forcing is `-P_0 P div(z tensor z)`,
-(9) pays it in `L_t^(4/3) H_h^(-1)` with norm at most
-`C E*nu^(-3/4)`. This is a positive estimate for the
-**whole plane** return, not merely one fixed retained
-mode. It falls short of the `L_t^2 L_h^2` forcing level
-that would pair directly with `-Delta_h theta` in the
-NS-40 scalar-gradient balance; there is both a spatial
-derivative loss and a time-integrability gap. The mixed
-source (6) and pure off-plane cubic term remain separately
-unpaid. Equation (9) is not an all-data regularity proof.
+(9) pays it in `L_t^2 H_h^(-1)` with norm at most
+`C E/sqrt(nu)`. Vertical averaging improves the time
+exponent from the naive three-dimensional estimate
+`L_t^(4/3)L_h^2` to `L_t^2L_h^2`. It is a positive
+estimate for the **whole plane** return, not merely
+one retained mode. The remaining obstruction is **one
+spatial derivative**: the stress is in `L_t^2L_h^2`,
+but its divergence is only in `L_t^2H_h^(-1)` and cannot
+be paired directly with `-Delta_h theta` in the NS-40
+scalar-gradient balance. The mixed source (6) and pure
+off-plane cubic term remain separately unpaid. Equation
+(9) is not an all-data regularity proof.
 
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
 | Source decomposition (3)–(5) | Curl/strain expansion and orthogonality |
 | Mixed quadratic bound (6)–(7) | Cauchy–Schwarz and planar Lipschitz rate |
-| Energy-class plane stress (8)–(9) | Jensen, 3D interpolation and energy law |
+| Energy-class plane stress (8)–(9) | Vertical averaging, 2D Ladyzhenskaya and energy law |
 | All-data bound for pure off-plane source or forcing | Not established |
