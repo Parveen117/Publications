@@ -96,7 +96,7 @@ planar part `a` is forced by (2), so NS-40's autonomous
 planar time budget cannot simply be applied to `a` for
 arbitrary `u`.
 
-## 3. NS42-L2 — a quadratic defect estimate
+## 3. NS42-L2 — a quadratic defect with an energy-paid coefficient
 
 Since `a` is planar, `||Omega||_infinity` and
 `||S(a)||_infinity` are at most
@@ -122,14 +122,75 @@ coefficient. In particular
                                                         \tag{7}
 \]
 
+There is a stronger **time-useful** estimate. For any
+zero-vertical-average vector or tensor `g`, the same
+two-dimensional Hilbert-valued Ladyzhenskaya argument
+used in Section 4 gives
+
+\[
+ \|g\|_{L^4_{x_h}L^2_{x_3}}^2
+ \le C\|g\|_2\|\nabla g\|_2.
+                                                        \tag{7a}
+\]
+
+Apply this to `eta` and `S(b)`. Cauchy–Schwarz in the
+vertical variable, Holder in the horizontal variables,
+`||Omega||_(L²_h)<=C||grad a||_2`, and (7a) give
+
+\[
+ |\mathcal D(a,b)|
+ \le C\|\nabla a\|_2
+        \|\nabla b\|_2\|\Delta b\|_2
+ \le\tfrac\nu2\|\Delta b\|_2^2
+       +\frac C\nu\|\nabla a\|_2^2
+                     \|\nabla b\|_2^2.
+                                                        \tag{7b}
+\]
+
+The full kinetic-energy law pays this planar coefficient
+uniformly over the Fourier cut:
+
+\[
+ \int_0^T\|\nabla a(t)\|_2^2dt
+ \le\frac{E}{2\nu}.
+                                                        \tag{7c}
+\]
+
+Thus the mixed defect is **not** an independent unpaid
+time coefficient in the continuation ledger. Define
+`Xi_pl=(Gamma(a))_+` and
+`Xi_off=[M(b)-(nu/2)*||Delta b||_2^2]_+`. Combining
+(5), (7b), `||grad b||_2^2<=2W`, and NS-26's exact
+low/mixed ledger yields, at any one fixed cut `N`,
+
+\[
+ W'(t)\le |H_N^{\rm low}(t)|
+  +\left(A_N+\frac{2C}{\nu}\|\nabla a(t)\|_2^2\right)W(t)
+  +\Xi_{\rm pl}(t)+\Xi_{\rm off}(t).
+                                                        \tag{7d}
+\]
+
+Here `A_N` and the absolute integral of `H_N^low`
+are finite by NS-26, while (7c) pays the new
+coefficient. **Conditional split continuation:** if
+`int_0^(T_*) (Xi_pl+Xi_off)dt<infinity` for one fixed
+`N` toward a proposed finite maximal smooth time,
+Gronwall bounds `W` and the `H^1` criterion extends
+the solution. Conversely any finite breakdown would
+force at least one of these two source integrals to
+diverge for every fixed cut. This is a sufficient
+reorganization of the still open NS-26 gate, not an
+estimate of either remaining source.
+
 On the exactly planar manifold `b=z=0`, (2) is
 unforced and (5) reduces to the NS-40 source allowance.
 For a general three-dimensional datum, (7) requires
 new control of the **pure off-plane cubic source**
-`Gamma(b)`, the full-plane forcing `P_0B(z,z)`, and
-the time integral of the mixed product in (6).
-Kinetic energy alone does not pay those quantities at
-the derivatives displayed. NS-26's complete signed
+`Gamma(b)` and the full-plane forcing `P_0B(z,z)`;
+(7b)–(7c) pay the mixed product as an enstrophy
+coefficient. Kinetic energy alone does not pay the two
+remaining sources at the derivatives displayed.
+NS-26's complete signed
 all-data gate therefore remains open; no sign or
 smallness is inferred from the exact cancellation of
 the terms linear in `b`.
@@ -181,9 +242,10 @@ one retained mode. The remaining obstruction is **one
 spatial derivative**: the stress is in `L_t^2L_h^2`,
 but its divergence is only in `L_t^2H_h^(-1)` and cannot
 be paired directly with `-Delta_h theta` in the NS-40
-scalar-gradient balance. The mixed source (6) and pure
-off-plane cubic term remain separately unpaid. Equation
-(9) is not an all-data regularity proof.
+scalar-gradient balance. The mixed source is paid only
+as a Gronwall coefficient in (7b)–(7d), while the pure
+off-plane cubic term remains unpaid. Equation (9) is
+not an all-data regularity proof.
 
 ## 5. A two-wave audit of the missing spatial derivative
 
@@ -248,6 +310,7 @@ the missing all-data step.
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
 | Source decomposition (3)–(5) | Curl/strain expansion and orthogonality |
 | Mixed quadratic bound (6)–(7) | Cauchy–Schwarz and planar Lipschitz rate |
+| Energy-paid mixed coefficient and split continuation (7a)–(7d) | 2D Hilbert-valued interpolation, Young and NS-26 Gronwall |
 | Energy-class plane stress (8)–(9) | Vertical averaging, 2D Ladyzhenskaya and energy law |
 | Instantaneous derivative-loss witness (10)–(13) | Exact two-wave Fourier coefficient and nonzero Leray projection |
 | All-data bound for pure off-plane source or forcing | Not established |
