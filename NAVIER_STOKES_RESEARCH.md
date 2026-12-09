@@ -169,7 +169,10 @@ source and forced planar dynamics remain. A sharper
 mixed estimate absorbs half the off-plane viscous loss;
 its leftover planar enstrophy coefficient has an
 energy-paid time integral, leaving a two-part conditional
-continuation test.
+continuation test. NS-15's real short-time concentrated
+solutions make the *pure off-plane* compensated source
+integral grow like `ell²` at fixed energy after the
+planar and mixed costs are only `O(ell^(3/2))`.
 NS-43 takes the packet family to one finite-energy
 non-H1 initial datum. Its unforced planar solution is
 smooth at every positive time yet has an infinite
