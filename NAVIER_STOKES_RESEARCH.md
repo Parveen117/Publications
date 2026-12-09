@@ -134,8 +134,9 @@ cut; one has zero middle strain, while the other's endpoint
 integral grows as `c log n`. The future low histories differ.
 NS-38 strengthens the pair by periodic covering: at any one
 prescribed finite cut the **whole future** low-mode histories
-are identically zero, yet the reference endpoint stays zero
-and the active endpoint grows as `c log n` across smooth data.
+and their projected low sources are identically zero, yet
+the reference endpoint stays zero and the active endpoint
+grows as `c log n` across smooth data.
 NS-39 adds an explicit cross-plane 3D wave and uses
 finite-time stability to retain the fixed-energy endpoint
 negative test. Its perturbed solutions are certified smooth
