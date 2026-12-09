@@ -22,7 +22,7 @@ attempted here) · **RETRACTED** (present in v1, removed in v2 with reason).
 | T | **Conditional direct-identification no-go.** If a proposed source law both admits an active H137 packet and imposes strict information invariance on its associated response chart, then `Ω=0` and every supplied `X*Ω=0`, while the packet has `R_UU=κ_g|α_U|²/(e²Q)>0`. A zero-at-zero law identifying Ricci solely with this pullback fails under those joint assumptions. Written proof in v4 from Theorem A and exact H137; a separate finite algebraic positive-source/flat-response control in CM1 | same |
 | U | **Common local velocity, dimensionless source form.** On H137's selected `t=0` slice, a longitudinal rapidity shared and spatially constant on the two H145 packet supports gives `J_j^(ρ)=exp(-2ρ)K_j`, hence the electric intensity ratio `r=a²/b²` and signed phase `χ=e^{iϑ}` are preserved. The chosen global `β_rel=log(r)·χ⁻¹dχ/i` has `dβ_rel=(2/a)da∧dϑ` on a local angular arc, unchanged by common rapidity. This is control-space observer invariance, not the flat `δ𝓘=0` thermodynamic principle. Written proof in v4; finite exact-rational common/unequal scaling and orientation controls in CM2 | `certificates/CM2_detector_ratio.py` → `CM2_RESULT.json` |
 
-Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256` and `EXPECTED_CC1.sha256` (in `certificates/`). MF1, CM1, CM2 and CC1 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
+Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256`, `EXPECTED_CC1.sha256` and `EXPECTED_CC2.sha256` (in `certificates/`). MF1, CM1, CM2, CC1 and CC2 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
 
 ## PROVED in the v5 finite cut extension
 
@@ -34,6 +34,19 @@ Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECT
 
 The CC1 pin is recomputed in the Information Invariance CI gate. Earlier
 MF1, CM1 and CM2 pins and source evidence remain unchanged.
+
+## PROVED in the CC2 complementary-cut companion note
+
+| id | scoped result | evidence |
+|---|---|---|
+| CC2-T1 | For a finite binary first pinching, the optimal binary second-cut contrast between intact and first-erased preparations equals half the trace norm of the hidden cut-odd state block. Its nonzero spectral directions are balanced across the first cut. The second effect can depend on the state; no physical selection rule is inferred. | Written spectral proof in CROSS_CUT_COST.md; CC2 qubit fixture |
+| CC2-T2 | For a Z qubit cut and equatorial rotated second cut, contrast is (r_x cos φ + r_y sin φ)/2; X and Y settings together recover both hidden quadratures. Fixed X misses Y. One bit of exact target repair need not have a fixed positive contrast. | Written Pauli proof; exact CC2_RESULT.json and EXPECTED_CC2.sha256 |
+| CC2-T3 | A catalogue of second readouts is injective on the admitted hidden difference space exactly when its common kernel meets that space only at zero. Common state/apparatus frame transport preserves the contrast. Physical first-cut dephasing with discarded record prevents any later system-only recovery of equal pinched states. | Written finite linear proof and data-processing argument; selected CC2 controls |
+
+CC2's optimal binary discrimination and complementary basis algebra
+are established quantum mathematics, used here as a typed cross-paper
+bridge. The certificate checks selected finite cases, not the full
+lambda/compass or physical gravitational map.
 
 ## OPEN (named obligations, v2 §V)
 The v3 observer extension and v4 exact source probe leave these separate physical gates. The local detector result R resolves only its stated velocity test, not general apparatus equivariance:
@@ -58,6 +71,7 @@ The earlier v2 obligations and verdicts follow unchanged.
 | CC-2 | Supply clock, ruler and action calibrations and a physical map from CCL-1's free rest-turn parameter to the v5 dimensionless parameter, including an apparatus protocol that survives the limit. |
 | CC-3 | Calibrate any map intended to relate T42's operator commutator to thermodynamic response, gravitational curvature and joint quantum constraints. The v5 counterexample excludes a universal positive mixed commutator from cut cost alone. |
 | CC-4 | Predeclare a physical preparation, phase-erasure intervention, detector and source/reference controls, and test a new gravitational prediction against standard coherence and Einstein–Maxwell theory. |
+| CC-5 | Construct a native rule selecting the complementary second-cut direction without using the unknown source state, and show which phase history survives the first physical measurement. A fixed second setting can miss a whole hidden quadrature; a discarded erased record cannot be recovered. |
 
 | id | obligation |
 |---|---|

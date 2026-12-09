@@ -42,3 +42,5 @@ jobs:
         run: python papers/information-invariance-corrected/certificates/CM2_detector_ratio.py
       - name: Corrected cut-cost coherence certificate
         run: python papers/information-invariance-corrected/certificates/CC1_cut_cost_coherence.py
+      - name: Complementary-cut cost witness certificate
+        run: python papers/information-invariance-corrected/certificates/CC2_cut_pair.py
