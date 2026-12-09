@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-40](NS40_PLANAR_COMPENSATED_SOURCE.md) are written
+[NS-41](NS41_GLOBAL_RANK_THREE_HANDOFF.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -398,6 +398,9 @@ calibration, is an explicit future obligation.
 - [NS40_PLANAR_COMPENSATED_SOURCE.md](NS40_PLANAR_COMPENSATED_SOURCE.md):
   pointwise planar stretching identity and a complete-datum,
   cut-uniform time budget for the viscously compensated source.
+- [NS41_GLOBAL_RANK_THREE_HANDOFF.md](NS41_GLOBAL_RANK_THREE_HANDOFF.md):
+  late-time small-data handoff upgrades the coupled rank-three
+  endpoint family to global smoothness and all-time observer blindness.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
