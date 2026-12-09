@@ -365,7 +365,7 @@ linear off-plane terms vanish after vertical averaging.
 The plane receives a quadratic complementary-pair force,
 while mixed enstrophy stretching is bounded by
 `C*||grad a||_infinity*||grad b||_2²`. The full-plane
-Reynolds tensor has an energy-paid `L^(4/3)_t L²` budget;
+Reynolds tensor has an energy-paid `L²_t L²` budget;
 its divergence loses a derivative and pure off-plane
 cubic stretching remains. The planar projection is forced,
 so the NS-40 budget does not transfer to arbitrary 3D
