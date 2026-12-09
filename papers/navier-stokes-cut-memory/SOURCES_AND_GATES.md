@@ -406,6 +406,16 @@ grows like `ell^(3/2)` at fixed energy. NS-42's positive
 `L²_tH^-1_h` energy bound survives; no single blowup or
 complete-profile estimate is inferred.
 
+NS-45 gives the [paired plane/off-plane exchange ledger](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md).
+The whole-plane kinetic exchange has an absolute `L¹_t`
+budget `C E^(3/2)/nu` from the NS-42 stress estimate and
+energy law. The higher enstrophy transfer enters the planar
+and off-plane equations with exactly opposite signs. Finite
+positive transfer into the plane controls only its H1
+component; its unconditional payment and the off-plane
+source remain open. NS-44's large force norm alone does
+not imply that the signed enstrophy exchange is large.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
