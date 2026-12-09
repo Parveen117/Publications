@@ -360,6 +360,15 @@ stability mechanism applied to this family, not an all-data
 3D regularity theorem. Prior periodic near-planar stability:
 [Zajączkowski–Zadrzyńska](https://arxiv.org/abs/1406.0693).
 
+NS-42 [splits the exact vertical-plane defect](NS42_VERTICAL_PLANE_DEFECT.md):
+linear off-plane terms vanish after vertical averaging.
+The plane receives a quadratic complementary-pair force,
+while mixed enstrophy stretching is bounded by
+`C*||grad a||_infinity*||grad b||_2²`; pure off-plane
+cubic stretching remains. The planar projection is forced,
+so the NS-40 budget does not transfer to arbitrary 3D
+data without these missing bounds.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
