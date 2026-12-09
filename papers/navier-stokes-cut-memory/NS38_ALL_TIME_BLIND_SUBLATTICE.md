@@ -111,6 +111,14 @@ advection term all vanish. Nevertheless (3)–(5) give
  \longrightarrow\infty.                           \tag{7}
 \]
 
+Therefore, for this fixed `N`, **no finite-valued bound**
+depending only on `E_0,nu,T` and the complete time records
+`{(P_Nu(t),R_N(t)):0<=t<=T}` can upper-bound the endpoint
+integral across all smooth data. Every such record in this
+pair is the same zero record, but the endpoint costs in
+(7) are unbounded. A bound that reads the full initial
+profile or higher modes is outside this no-go statement.
+
 The conclusion is about a **fixed finite cutoff** and
 an endpoint cost of the unresolved field. It does not
 say the full states, high-pass sources, or histories
