@@ -15,6 +15,7 @@ does not construct a native TVSP constitutive map.
 | Energy-only negative controls, NS-9–10, NS-15, NS-17, NS-20, NS-23, NS-26–27, NS-29 | Fixed-energy concentrated data make positive stretching, its viscously compensated short-time excess, the complete projected-driver integral, and each finite-q critical middle-strain time norm arbitrarily large across a smooth family. The universal instantaneous energy/dissipation upper bound has the concentration-sharp V^(9/8) exponent. | These are different smooth data and shrinking local intervals, not a blowup trajectory. The q=infinity time-norm test is neutral. A bound depending on full initial scale data remains possible. |
 | Positive docks, NS-12, NS-16, NS-19, NS-24–25, NS-28–29 | Known small critical data are globally smooth. A fixed small high critical tail, uniformly small endpoint middle strain, or integrable critical middle-strain time norm implies continuation even with large low modes. Energy gives a weak-L1 time occupation law for the smallest absorbable cut; its 5/2-power time moment would suffice. An arbitrarily large fully 3D Beltrami base and a quantified small perturbation neighborhood are globally smooth. | The high-tail/geometry/frontier conditions are not certified for every large datum. Beltrami stability and middle-strain estimates are prior-theory mechanisms. |
 | Typed zero balance, NS-18, NS-21, NS-25, NS-30 | Four zero readings are inequivalent. An exact nonzero high-pass state has zero net production-minus-viscosity, stationary initial enstrophy, decaying kinetic energy, and an active nonlinear driver. Its source is a relative weighted transfer across distinct Laplacian shells. A planar-wavevector variant is globally smooth. | The rank-three example has only local smoothness asserted; a one-shell field cannot have this active net zero, and persistence and all-data continuation do not follow. |
+| Linear endpoint stress test, NS-31 | A fixed-energy globally smooth Stokes family accumulates an unbounded positive-middle-strain `L^1_tL^infinity_x` reading across nested heat scales. | This is not a nonlinear Navier–Stokes estimate; the nonlinear transport error remains open even though the associated 2D-plus-passive-scalar flows are globally smooth. |
 
 ## The exact remaining net-source gate
 
@@ -74,7 +75,9 @@ singular solution with all problem hypotheses verified.
    NS-29's critical middle-strain line identifies two sharp
    stress tests: finite-`q` energy-only allowances fail under
    concentration, while the `q=infinity` integral remains
-   order one on that particular short-time family.
+   order one on that particular short-time family. NS-31
+   shows an accumulating multiscale obstruction for the
+   **linear Stokes** endpoint; its nonlinear lift is open.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
