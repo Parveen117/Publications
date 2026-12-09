@@ -122,6 +122,27 @@ requires
  \quad\text{for every fixed finite }N\ge1.}    \tag{9}
 \]
 
+**Whole-plane version without a radial cut.** Take `U=P_0u`
+and `z=(I-P_0)u` directly in the full enstrophy identity,
+instead of applying `Q_N`. The same instantaneous planar
+bound and mixed Young estimate give
+
+\[
+ W'(t)
+ \le\frac C\nu\|\nabla U(t)\|_2^2W(t)
+   +\left[\mathcal M(z(t))
+       -\tfrac\nu2\|\Delta z(t)\|_2^2\right]_+.
+                                                        \tag{10}
+\]
+
+Since `int ||grad U||²<=E/(2nu)`, finiteness of the
+single bracket's time integral up to a proposed finite
+maximal time also suffices for **full** `H¹` continuation.
+This is the direct `P_0` plane/complement criterion; it
+does not assert any bound on the bracket for all data.
+The radial-cut version (8) additionally locates the
+residual behind every prescribed finite spatial observer.
+
 This is a sufficient **one-channel** criterion. The
 off-plane field `b` is not autonomous, and (5) is a
 signed part of the *full* solution's ledger, not a
@@ -154,5 +175,6 @@ energy-only bound across changing data.
 | One-channel inequality (2)–(6) | NS-42 exact split and mixed bound plus NS-40 instantaneous planar identity |
 | Energy-paid coefficient (7) | Full kinetic energy and orthogonal projections |
 | Conditional continuation (8)–(9) | NS-26 low/mixed budgets and H1 Gronwall |
+| Whole-plane corollary (10) | Direct NS-42 plane split and energy-paid coefficient |
 | Energy-only allowance for the residual | Refuted across smooth data by NS-42 short-time family |
 | Complete-profile all-data bound or singularity | Not established |
