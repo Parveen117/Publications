@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: relational polarization determinant opens an observer channel
+
+[QG-H141](papers/native-relational-polarization-matrix/THEOREM.md) closes the selected **classical** spatial-invariance/positive-matrix calculation and its exact finite boundary-area graph on H137's wave. The frame-independent matrix determinant is `K_φ(b)K_ψ(b) sin²θ` for disjoint packets with identical complete metrics and equal trace; an independent symbolic matrix check confirms the determinant and common-frame invariance. This measures a source relation missed by area-only geometry while still losing θ's oriented sign. A physical polarization instrument, source-selected native operator map, individual normal gauge invariance and all coupled quantum constraints remain **open**. [Review map](papers/native-relational-polarization-matrix/SOURCE_MAP.md).
+
 ## 9 December 2026: two-flavor one-term projective incompatibility
 
 [QG-H140](papers/native-two-flavor-projective-cross-gate/THEOREM.md) closes a **conditional no-go for the unchanged ADM generator plus one metric projective term**. Under a common normalization, matching H139's two-flavor flat D–H central coefficient requires nonzero `a₂=2a₁`; H110's constraint-satisfying periodic nonnull datum then has normal-bracket residual `−3πa₁ε`. A focused integral check includes H104's normalized mean term. Setting `a=0` removes this cross but misses the mixed target. This does **not** disprove other operator/counterterm choices or claim H137's noncompact null metric is periodized. Full coupled quantum algebra, source-selected lambda/compass dynamics and physical states remain **open**. [Review map](papers/native-two-flavor-projective-cross-gate/SOURCE_MAP.md).
