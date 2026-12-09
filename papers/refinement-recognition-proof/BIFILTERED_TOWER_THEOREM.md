@@ -44,7 +44,7 @@ A declared graded accumulator j_(n,r):X_(n,r)->Z sends whole packets to one comp
 
     d_Z(z_(n,r),z_(n',r')) <= eta_k                     (3)
 
-for all n,n'>=N(k), r,r'>=R(k). This is a **joint** full-record Cauchy modulus. Let F:Z->Y be continuous into a normed space and target-faithful for the claim. If for the same eventual quadrant a sound source-specific estimate satisfies
+for all n,n'>=N(k), r,r'>=R(k). This is a **joint** full-record Cauchy modulus. Let F:Z->Y be continuous into a normed space. For a desired predicate P on Z, call F target-faithful when F^(-1)({0}) is contained in {z:P(z)}; for a claimed unique identity z=z_*, this demands F^(-1)({0})={z_*}. If for the same eventual quadrant a sound source-specific estimate satisfies
 
     ||F(z_(n,r))|| <= epsilon_k,  epsilon_k->0,           (4)
 
