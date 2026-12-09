@@ -1,4 +1,4 @@
-# Refinement-recognition proof (RRP-1–4)
+# Refinement-recognition proof (RRP-1–5)
 
 [Foundation, theorems, examples and open obligations](FOUNDATION.md).
 
@@ -9,6 +9,8 @@
 [Typed proof rules and a conditional soundness theorem](PROOF_RULES.md) give exact algebra, tail, sign, path, zero-adapter and domain-coverage inference gates.
 
 [Bifiltered tower transport and analytic identity](BIFILTERED_TOWER_THEOREM.md) prove grid-path coherence iff all full-record squares close, a finite linear target decoder iff its readings have no target-blind kernel, and analytic identity iff every typed covariant jet agrees under analytic hypotheses. A joint metric-completion rule requires source-specific Cauchy and residual bounds.
+
+[Ordered evidence and derived equality](ORDERED_EQUALITY_THEOREM.md) distinguishes refinement order, sound error bounds and completed target identity. It proves rational-hull and joint metric equality criteria, adds compositional error and transport rules, and preserves observer/full-record separation.
 
 [Application audit](APPLICATIONS.md) maps these gates onto TVSP, the selected moving-observer model, RH arithmetic, finite-volume Yang–Mills and Navier–Stokes. It lists each source's established scope and the obligations still open.
 
@@ -24,4 +26,4 @@ Run the exact selected-instance contract with Python 3.12:
 
     python3.12 papers/refinement-recognition-proof/verify.py --check
 
-The read-only checker compares deterministic rational fixtures with [the committed finite certificate](CERTIFICATE.json). It tests bracket and square-residual bounds for sqrt(2), a symmetric Pythagorean reading and a deliberately asymmetric counterexample, co-transport of a sheared metric, cocycle versus inconsistent chosen memory labels, distinct memory behind equal shadows, order-dependent nested limits, a toy finite moment-prefix trap, commuting versus memory-defective grid paths, target-blind versus stacked readings, a joint rational tail, a finite analytic-jet trap and a nonreciprocal skew response. The certificate status is COMPUTATIONALLY_CALIBRATED for those finite instances. The universal categorical and completion statements have written proofs under their stated assumptions; the full native construction and all-width arithmetic sign remain INCOMPLETE. CI passing is not formal-assistant verification or an RH proof.
+The read-only checker compares deterministic rational fixtures with [the committed finite certificate](CERTIFICATE.json). It tests bracket and square-residual bounds for sqrt(2), a symmetric Pythagorean reading and a deliberately asymmetric counterexample, co-transport of a sheared metric, cocycle versus inconsistent chosen memory labels, distinct memory behind equal shadows, order-dependent nested limits, a toy finite moment-prefix trap, commuting versus memory-defective grid paths, target-blind versus stacked readings, a joint rational tail, a finite analytic-jet trap, a nonreciprocal skew response, rational hull/order controls, observer quotient and moving-frame traps, and a two-depth cross-distance budget. The v3 certificate status is COMPUTATIONALLY_CALIBRATED for those finite instances. The universal categorical and completion statements have written proofs under their stated assumptions; the full native construction and all-width arithmetic sign remain INCOMPLETE. CI passing is not formal-assistant verification or an RH proof.
