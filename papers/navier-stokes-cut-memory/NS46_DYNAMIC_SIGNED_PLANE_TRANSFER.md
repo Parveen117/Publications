@@ -249,10 +249,41 @@ field. NS-46 rules out a proposed energy-only payment
 of (10), while leaving its useful conditional conclusion
 and the full coupled cancellation (7) intact.
 
+## 5. Finite-observer version of the signed burst
+
+Fix any finite Fourier cut `N` and prescribed `E,nu,T>0`.
+Choose integer `M>N`, run Sections 1–4 with base energy
+`E/M²` and viscosity `nu`, and apply the exact NS-38
+covering `C_Mu(x,t)=M*u(Mx,M²t)` to each solution.
+Vertical averaging commutes with this map. The plane
+Laplacian and quadratic return each scale by `M³`, so
+the plane enstrophy transfer and its time integral obey
+
+\[
+ \mathcal T_W[\mathcal C_Mu](t)
+   =M^6\mathcal T_W[u](M^2t),\qquad
+ \int_0^{t_\ell/M^2}
+    (\mathcal T_W[\mathcal C_Mu_\ell])_+dt
+   =M^4\int_0^{t_\ell}(\mathcal T_W[u_\ell])_+dt
+   \ge c_M\ell.                               \tag{17}
+\]
+
+The compact solenoidal seed is mean zero, and the covered
+flow remains in the invariant nonzero Fourier sublattice
+`M*Z³`. Thus `P_Nu=0` and its projected low nonlinear
+source is zero at every time of this certified interval.
+A covered pure vertical heat-flow reference with the same
+energy has the identical zero low record and `T_W=0`.
+The active flows have only local smoothness established;
+the reference is global. This paired finite-observer
+statement does not extend the active solution beyond its
+known interval or turn the transfer burst into blowup.
+
 | Claim | Status |
 | --- | --- |
 | Positive compact two-profile seed (1)–(3) | Exact planar curl and streamfunction pairing |
 | Initial positive signed transfer (5)–(9) | Vertical integration and 2D self-source cancellation |
 | Period-uniform sign persistence (10)–(13) | NS-15 local H6, integrated stress bounds and planar equation for `A_ell` |
 | Fixed-energy dynamic excess (14)–(16) | Exact NS-15 scaling and 2D spatial conversion |
+| Finite-observer signed burst (17) | NS-38 covering and invariant Fourier sublattice |
 | Single-datum singularity or global all-data bound | Not established |
