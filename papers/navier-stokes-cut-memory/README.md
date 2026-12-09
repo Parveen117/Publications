@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-47](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md) are written
+[NS-48](NS48_ONE_CHANNEL_OFFPLANE_GATE.md) are written
 research stages on the periodic three-torus; NS-43 alone
 uses an L² initial trace that is smooth only at positive time.
 They prove exact cut identities, a distinguishing example, fixed-cut
@@ -299,6 +299,13 @@ derived spacetime is asserted.
     NS-46's positive burst escapes every such fixed cut;
     capturing half requires `K>=c sqrt(ell)` along the family.
 
+50. **NS-48:** NS-40's instantaneous planar source inequality
+    and NS-42's mixed estimate make their coefficients
+    energy-integrable in Gronwall. One fixed-cut *pure
+    off-plane* half-viscosity compensated integral suffices
+    for full H1 continuation; its all-data finiteness
+    remains unproved.
+
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
 single-level readout. The cut depth `N` is neither elapsed time nor the
@@ -463,6 +470,9 @@ calibration, is an explicit future obligation.
 - [NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md):
   an energy-paid finite-plane transfer budget and a
   quantitative lower resolution for the NS-46 burst.
+- [NS48_ONE_CHANNEL_OFFPLANE_GATE.md](NS48_ONE_CHANNEL_OFFPLANE_GATE.md):
+  a sharpened one-channel conditional continuation proof
+  and the exact remaining pure off-plane source.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
