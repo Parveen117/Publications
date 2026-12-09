@@ -15,6 +15,9 @@ This is an internal mathematical bridge and a negative physical gate,
 not a measured Lorentz law, an energy–momentum identification or quantum
 gravity. Prior IN1/CCL-1 determinant and free mass-shell records and the
 known Stokes/spinor algebra are explicitly compared in the theorem.
+The [translation/rest follow-up](../native-translation-rest-separation/README.md)
+proves that even the *total* R36 current can change in one exact finite
+source step while native shift charges stay fixed.
 
 ## Exact selected certificate
 

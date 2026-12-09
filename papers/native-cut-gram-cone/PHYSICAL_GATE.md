@@ -105,6 +105,10 @@ Conservation of a measured energy-momentum tensor and its gravitational
 source requires a separate compatible action or field equation with
 \(\nabla_\mu T^{\mu\nu}=0\). The exact finite transport \(Z\) and
 the controlled leading flow cannot be silently interchanged.
+The [NTR-1 exact finite-support packet](../native-translation-rest-separation/THEOREM.md)
+now proves that even \(\int(j_x+j_y)\) changes after one source step,
+while native shift-overlap charges remain conserved. Thus replacing the
+local Gram deficit by a total current does not close this gate.
 
 ## 2. Negative controls that can kill the interpretation
 
