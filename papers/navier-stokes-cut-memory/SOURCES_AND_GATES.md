@@ -274,7 +274,18 @@ scale gate](NS33_CORNER_KERNEL_AND_TRANSPORT.md).
 The local hyperbolic transport diagnostic changes sign across
 the quadrant diagonal. Positivity alone cannot give the
 nonlinear logarithmic time lower bound, and the passive
-scalar derivative requires a separate magnitude bound.
+scalar derivative requires a separate magnitude bound for
+those original weights.
+
+NS-34 uses slower divergent weights and a period-uniform
+positive-time perturbation estimate to establish an
+[actual nonlinear endpoint obstruction](NS34_NONLINEAR_ENDPOINT_LACUNARY.md)
+across globally smooth 2D-plus-passive-scalar Navier–Stokes
+solutions at exactly fixed energy. Its time integral grows
+at least like the divergent sum of `1/[j log(j+1)]`.
+This closes the **energy-only endpoint negative test** left by
+NS-31; it does not close the complete-datum NS-26
+compensated-source gate or establish a 3D Clay alternative.
 
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
