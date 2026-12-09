@@ -97,6 +97,16 @@ Onsager readout require declared maps; physical curvature remains open.
 | 24 | Low/high operator mixing | [QG-H73](papers/native-operator-mixed-mode-return/README.md) | Mixed commutator in an actual quadratic ADM coefficient; full anomaly question remains open. |
 | 25 | Quantum evidence verdicts | [RNKE-Q](papers/quantum-certified-verdicts/README.md) | Preregistered finite hardware/emulator verdicts with their source and outcome ledgers. |
 
+
+[QG-H148–H151](papers/native-metric-transverse-holonomy/README.md)
+continue item 21: a derived Levi-Civita SO(2) connection and exact
+loop alias; [an on-shell Ricci-flat vacuum example](papers/native-vacuum-holonomy-witness/README.md)
+with nonunit H147 phase; [a two-mode quantum constraint gate](papers/native-holonomy-quantum-constraint-gate/README.md);
+and a [complementary-cut operator representation](papers/native-vacuum-cut-holonomy/README.md)
+with a flat negative control. These are scoped classical/finite
+operator results; no full quantum gravity or physical detector is
+claimed.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

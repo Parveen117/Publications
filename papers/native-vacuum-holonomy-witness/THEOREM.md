@@ -1,0 +1,203 @@
+# QG-H149 — An on-shell vacuum bridge for relational holonomy
+
+9 December 2026. H148 derives H147's transverse SO(2) connection
+from the Levi-Civita connection of a block metric, but its simple
+disk metric is not shown to obey a field equation. Here an
+**explicit Ricci-flat four-dimensional metric** carries a nonzero
+transverse phase around a selected base loop. Its curvature flux
+and loop angle have an elementary rational witness. Together with
+H137's exact sourced wave, this exposes two different recognition
+channels: the transverse rotation loop can see vacuum Weyl
+curvature and can miss a nonzero sourced Ricci curvature. This is
+a scoped classical GR/observer result, not a quantum-gravity
+solution or a novel Einstein vacuum family.
+
+Its spatial invariant forms \(dx,dz,dy+x\,dz\) obey
+\(d(dy+x\,dz)=dx\wedge dz\). This identifies it locally with
+the established Bianchi II (Nil/Taub) vacuum family. The point
+here is the exact bridge from that family to the H147 observer.
+
+## 1. Exact local solution of the vacuum equations
+
+On \(t>0\), with \(x,y,z\) in an oriented local chart, set
+
+\[
+ \boxed{ds^2=\frac{1+t^2}{\sqrt t}(-dt^2+dx^2)
+  +t\left[\frac{2}{1+t^2}(dy+x\,dz)^2
+       +\frac{1+t^2}{2}dz^2\right].}       \tag{H149.1}
+\]
+
+This is smooth Lorentzian and its transverse block \(G\) is
+positive definite: \(\det G=t^2>0\) and
+\(G_{yy}=2t/(1+t^2)>0\). The metric is independent of \(y,z\)
+and satisfies H148.1–2. **Local \(x\)** is sufficient for the
+loop below; \(Q=x\) is not an ordinary periodic \(T^3\)
+Gowdy datum, so no untwisted global \(T^3\) assertion follows.
+
+The vacuum assertion can be checked without guessing from the
+finite phase. In the conventional Gowdy reduction, write
+
+\[
+ \tau=-\log t,\qquad P=\log\frac{2}{1+t^2},\qquad
+ Q=x,\qquad\lambda=-2\log(1+t^2).
+                                                   \tag{H149.2}
+\]
+
+Then (H149.1) is exactly
+
+\[
+ ds^2=e^{(\tau-\lambda)/2}
+ (-e^{-2\tau}d\tau^2+dx^2)
+ +e^{-\tau}\{e^P(dy+Qdz)^2+e^{-P}dz^2\}.
+                                                   \tag{H149.3}
+\]
+
+With dots denoting \(\partial_\tau\), the vacuum evolution and
+constraint equations in this convention are
+
+\[
+ \ddot P-e^{-2\tau}P_{xx}
+  =e^{2P}(\dot Q^2-e^{-2\tau}Q_x^2),\quad
+ \ddot Q-e^{-2\tau}Q_{xx}
+  =-2(\dot P\dot Q-e^{-2\tau}P_xQ_x),
+                                                   \tag{H149.4}
+\]
+
+\[
+ \dot\lambda=\dot P^2+e^{-2\tau}P_x^2
+  +e^{2P}(\dot Q^2+e^{-2\tau}Q_x^2),\quad
+ \lambda_x=2(\dot P P_x+e^{2P}\dot Q Q_x).
+                                                   \tag{H149.5}
+\]
+
+For (H149.2), \(\dot P=2t^2/(1+t^2)\) and
+\(\ddot P=-4t^2/(1+t^2)^2\). The right side of the first
+equation is \(-4t^2/(1+t^2)^2\); the second equation is
+\(0=0\). Both sides of the first constraint are
+\(4t^2/(1+t^2)\); the second is \(0=0\). Therefore the
+reduced field equations imply
+
+\[
+ \boxed{R_{\alpha\beta}[g]=0\quad(t>0).}       \tag{H149.6}
+\]
+
+A separate direct full-four-metric Christoffel/Ricci check gives
+all sixteen zero components, as recorded in the source map.
+
+## 2. H149-T1: nontrivial Levi-Civita transport on shell
+
+For a general positive block written in the same Iwasawa form,
+\(G=t\begin{psmallmatrix}e^P&e^P Q\\e^P Q&e^P Q^2+e^{-P}\end{psmallmatrix}\),
+the positively oriented Gram–Schmidt frame of H148 has spin
+connection
+
+\[
+ \Omega=\omega J,\quad J=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+ \qquad \omega=\tfrac12e^P dQ,\qquad
+ d\omega=\tfrac12e^P dP\wedge dQ.
+                                                   \tag{H149.7}
+\]
+
+**Proof.** Put \(A=G_{yy}=te^P\),
+\(B=G_{yz}=te^P Q\) and \(\sqrt{\det G}=t\).
+The explicit frame calculation gives
+\(\omega=[dB-(B/A)dA]/(2\sqrt{\det G})\).
+The \(dA\) terms cancel and leave \(\tfrac12e^P dQ\).
+This is a pullback of one half the oriented area form of the
+hyperbolic shape metric \(dP^2+e^{2P}dQ^2\), a standard
+two-polarization gravity geometry; it does not posit a new
+gravitational equation. \(\square\)
+
+For the actual vacuum solution (H149.2),
+
+\[
+ \boxed{\omega=\frac{dx}{1+t^2},\qquad
+ d\omega=-\frac{2t}{(1+t^2)^2}\,dt\wedge dx.}
+                                                   \tag{H149.8}
+\]
+
+At \((t,x)=(1,0)\), \(G=I\) and
+\(F_{tx}^{\rm orth}=-J/2\ne0\). By H148.3 this is an actual
+four-dimensional Riemann component. Since the Ricci tensor
+vanishes, it is also a vacuum Weyl component, not a matter-stress
+artifact.
+
+Let \(C\) traverse counterclockwise the rectangle
+\(1\le t\le2\), \(0\le x\le1\), with the orientation
+\(dt\wedge dx\). Its exact frame curvature flux is
+
+\[
+ \int_C\omega=\int_{[1,2]\times[0,1]}d\omega
+  =\frac1{1+2^2}-\frac1{1+1^2}
+  =-\frac3{10}.                                 \tag{H149.9}
+\]
+
+Number the positively oriented vertices as
+\(p_0=(1,0)\), \(p_1=(2,0)\), \(p_2=(2,1)\),
+\(p_3=(1,1)\), followed by \(p_0\). Choose **any nonzero
+geometric test vector** in the transverse plane at each vertex.
+These supply H147's typed
+endpoint inputs in vacuum; they are not Maxwell source packets
+generated by this metric. The cycle cancels their normalized
+components exactly. H147's pair phases use transport of
+**parallel vector components**,
+which obey \(dc+\Omega c=0\), hence \(a_{H147}=-\omega\).
+Because H147's \(\chi_{ij}\) transports from \(j\) to \(i\),
+the cycle product along this positive orientation is
+
+\[
+ \boxed{\chi_{p_1p_0}\chi_{p_2p_1}
+        \chi_{p_3p_2}\chi_{p_0p_3}
+       =\exp(-i\!\oint_C\omega)
+       =\exp(3i/10)\ne1.}                      \tag{H149.10}
+\]
+
+Equivalently triangulate the rectangle and multiply its two
+H147 triangle phases; the internal edge cancels. Reversing its
+orientation conjugates (H149.10). A *finite rational sign check*
+already distinguishes the phase from unity:
+
+\[
+ \operatorname{Im}\operatorname{Hol}_{H147}
+ =\sin(3/10)
+ \ge \frac3{10}-\frac{(3/10)^3}{6}
+ =\frac{591}{2000}>0.                          \tag{H149.11}
+\]
+
+The sine bound is an elementary alternating-series enclosure on
+this interval, so it requires no floating-point angle oracle.
+It certifies a selected classical loop value, not a measured signal.
+
+## 3. Separation of Ricci source and loop channels
+
+The comparison uses exact GR solutions with distinct matter
+content and local domains:
+
+| Exact solution | Ricci channel | Transverse base SO(2) channel |
+| --- | --- | --- |
+| Flat vacuum, \(G=I\) | \(R_{\alpha\beta}=0\) and full Riemann \(0\) | \(\Omega=0\); contractible loop phase \(1\) |
+| H137's active Einstein–Maxwell wave, \(G=QI\) | \(R_{UU}=\kappa_gT_{UU}>0\) on the active packet | \(\Omega=0\) along base (H146); contractible loop phase \(1\) |
+| H149.1's local vacuum, anisotropic \(G\) | \(R_{\alpha\beta}=0\) | \(d\omega\ne0\), selected loop phase \(e^{3i/10}\) |
+
+The flat-vacuum/H137 pair is a precise **non-injectivity** result
+for a holonomy-only gravitational observer. A trivial loop need not
+mean flat spacetime; a nontrivial loop need not require matter
+stress. Pair phases retain source-vector information, but their
+cycle cancels all endpoint vectors (H147.3). A candidate complete
+observer must separately represent area/focusing, shear/shape,
+transport and source channels, and prove any coupling between them.
+The table is not a universal decomposition of all spacetime
+curvature.
+
+## 4. Quantum-gravity boundary
+
+This new adapter is **on shell for the classical vacuum Einstein
+equations** and fixes the sign, domain and finite phase in H147.
+It does not select a native lambda/compass metric from a full
+cut carrier, show an exact dynamical coupling to H145's separated
+Maxwell packets, construct an instrument capable of traversing the
+selected base loop, or pass arbitrary refoliation. H139's
+two-polarization matter mixed central term and H140's failed
+one-term compensation remain unresolved in the joint metric–matter
+quantum constraints; there is no derived physical Hilbert space.
+[Source and review map](SOURCE_MAP.md).
