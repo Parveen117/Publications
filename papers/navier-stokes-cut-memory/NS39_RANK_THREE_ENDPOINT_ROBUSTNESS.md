@@ -6,9 +6,10 @@ wavevector plane. Here each datum receives a nonzero
 third-direction wave. Standard finite-interval smooth
 stability preserves the endpoint lower bound, and an
 isolated Fourier coefficient shows actual cross-plane
-nonlinear coupling. The resulting solutions are proved
-smooth only through the specified finite horizon, not
-globally. No 3D singularity follows.
+nonlinear coupling. This stage proves smoothness through the specified finite
+horizon. NS-41 subsequently upgrades each perturbed member
+to global smoothness by a late-time small-data handoff.
+No 3D singularity follows.
 
 ## 1. A transverse wave with a nonzero projected interaction
 
