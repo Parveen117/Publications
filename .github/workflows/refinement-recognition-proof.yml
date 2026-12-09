@@ -1,0 +1,31 @@
+name: Refinement recognition proof
+
+on:
+  pull_request:
+    paths:
+      - 'papers/refinement-recognition-proof/**'
+      - '.github/workflows/refinement-recognition-proof.yml'
+      - 'RESEARCH_WORK_INDEX.md'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/refinement-recognition-proof/**'
+      - '.github/workflows/refinement-recognition-proof.yml'
+      - 'RESEARCH_WORK_INDEX.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-finite-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check selected exact rational fixtures and negative controls
+        run: python3.12 -B papers/refinement-recognition-proof/verify.py --check
+      - name: Ensure proof packet stays unchanged
+        run: git diff --exit-code -- papers/refinement-recognition-proof

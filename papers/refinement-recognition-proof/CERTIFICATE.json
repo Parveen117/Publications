@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "cocycle_and_memory_controls": {
+      "bad_triple": [
+        -2,
+        -2,
+        -2
+      ],
+      "chosen_direct_label": 0,
+      "good_triples": 125,
+      "required_composite_label": 2
+    },
+    "finite_moment_prefix_control": {
+      "negative_square": "-1/20",
+      "scope": "toy signed finite source; not the actual zeta source",
+      "shared_degrees": [
+        0,
+        1,
+        2
+      ]
+    },
+    "nested_limit_negative_control": {
+      "diagonal": 1,
+      "m_then_n": 1,
+      "n_then_m": 0,
+      "second_cofinal_schedule": 0
+    },
+    "pairing_and_asymmetry": {
+      "asymmetric_defect": "1",
+      "symmetric_defect": "0"
+    },
+    "path_negative_controls": {
+      "disjoint_refinement_intervals": true,
+      "equal_shadows_distinct_memory": true
+    },
+    "reference_metric_transport": {
+      "fixed_metric_overlap": "1",
+      "transported_overlap": "0"
+    },
+    "sqrt2_rational_refinement": {
+      "depth": 25,
+      "left": "94906265/67108864",
+      "right": "47453133/33554432",
+      "square_residual_upper": "3/67108864",
+      "width": "1/67108864"
+    }
+  },
+  "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
+  "schema": "rrp.exact-finite-contract.v1",
+  "status": "COMPUTATIONALLY_CALIBRATED"
+}
