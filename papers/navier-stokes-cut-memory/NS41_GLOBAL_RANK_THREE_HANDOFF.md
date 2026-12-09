@@ -69,6 +69,14 @@ Holder give
 where the last step uses `B>=lambda_1 A`. Choose
 `kappa_nu>0` so that
 `C lambda_1^(-1/4) sqrt(kappa_nu)<=nu/2`.
+Reduce this threshold further if needed so the standard
+NS-26 critical interpolation also gives
+`|M(Q_Na)|<=nu*||Delta Q_Na||_2^2/2` whenever
+`||grad a||_2^2<=kappa_nu`, simultaneously for every
+Fourier cut `N`. Indeed
+`||Q_Na||_(Hdot^(1/2))<=C||grad a||_2`, and
+NS-26 (before its equation (4)) bounds
+`|M(w)|<=C||w||_(Hdot^(1/2))*||Delta w||_2^2`.
 If `A(t_*)<kappa_nu`, a first-exit bootstrap in (4)
 implies
 
@@ -173,6 +181,50 @@ the reference endpoint cost is zero, and the rank-three
 endpoint cost tends to infinity across the family on `[0,T]`.
 The covariance (NS-38 (3)) preserves the integral exactly.
 
+## 4. The complete compensated source is finite for each member
+
+For each constructed global rank-three datum, choose its
+handoff time `t_n` as above. Equation (5) and the smaller
+choice of `kappa_nu` imply, **for every cut at once**,
+
+\[
+ \Gamma_N(u_{n,\epsilon_n}(t))
+ =\mathcal M(Q_Nu_{n,\epsilon_n}(t))
+       -\nu\|\Delta Q_Nu_{n,\epsilon_n}(t)\|_2^2
+ \le0\quad(t\ge t_n).                         \tag{8}
+\]
+
+On the finite interval `[0,t_n]`, the solution is smooth
+in `H^m`, `m>=4`. Orthogonal Fourier projection and the
+Sobolev/Fourier bound
+`||grad Q_Nu||_infinity<=C_m||u||_(H^m)` give
+
+\[
+ (\Gamma_N(u(t)))_+
+ \le |\mathcal M(Q_Nu(t))|
+ \le C_m\|u(t)\|_{H^m}\|\nabla u(t)\|_2^2
+ \quad\text{uniformly in }N.                       \tag{9}
+\]
+
+The last quantity has a finite integral on `[0,t_n]`.
+Combining (8)–(9) yields
+
+\[
+ \sup_{N\ge1}\int_0^\infty
+   (\Gamma_N(u_{n,\epsilon_n}(t)))_+dt<\infty
+ \qquad\text{for each fixed }n.                 \tag{10}
+\]
+
+The bound depends on that member's full smooth profile
+and handoff time. It is **not** uniform over the growing
+endpoint family. The endpoint integral in (7) can be
+large across these globally smooth 3D flows while their
+complete compensated-source budget (10) stays finite
+for every individual datum. This distinguishes an
+unsigned pointwise-strain diagnostic from NS-26's signed
+source and viscous balance without proving an all-data
+continuation estimate.
+
 This global stability mechanism has prior theory: see
 Zajączkowski–Zadrzyńska, [*Stability of two-dimensional
 Navier–Stokes motions in the periodic case*](https://arxiv.org/abs/1406.0693),
@@ -190,4 +242,5 @@ regularity or blowup proof.
 | Small 3D `H^1` continuation (4)–(5) | Written Sobolev and first-exit proof |
 | Global rank-three counterfamily (6)–(7) | Finite-interval stability plus small-data handoff |
 | All-time zero finite observer | Exact NS-38 covering and mean conservation |
+| Each member's all-cut net-source budget (8)–(10) | Small-H1 absorption after handoff and smooth compact interval |
 | Any all-data Clay alternative | Not established |
