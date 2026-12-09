@@ -401,7 +401,8 @@ calibration, is an explicit future obligation.
   cut-uniform time budget for the viscously compensated source.
 - [NS41_GLOBAL_RANK_THREE_HANDOFF.md](NS41_GLOBAL_RANK_THREE_HANDOFF.md):
   late-time small-data handoff upgrades the coupled rank-three
-  endpoint family to global smoothness and all-time observer blindness.
+  endpoint family to global smoothness and all-time observer blindness;
+  each member has a finite all-cut compensated-source budget.
 - [NS42_VERTICAL_PLANE_DEFECT.md](NS42_VERTICAL_PLANE_DEFECT.md):
   exact vertical-average return, an energy-paid quadratic
   mixed-source coefficient, L²_t L² plane stress, and a
