@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–43: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–44: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 [Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
@@ -180,6 +180,14 @@ smooth at every positive time yet has an infinite
 initial-layer positive-middle-strain endpoint integral.
 This single-trajectory statement lies outside the
 smooth-initial-data Clay alternatives.
+NS-44 strengthens the NS-42 derivative-loss witness: a compact
+positive-source seed with an explicit disjoint off-plane wave gives
+fixed-energy actual 3D solutions whose quadratic planar return
+has `L²_t L²_h` norm squared at least `c ell^(3/2)` on
+shrinking certified smooth intervals. Energy still pays the
+return in `L²_t H^-1_h`; this dynamic gap rules out an
+energy-only spatial-derivative upgrade, not a
+complete-profile continuation law.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
