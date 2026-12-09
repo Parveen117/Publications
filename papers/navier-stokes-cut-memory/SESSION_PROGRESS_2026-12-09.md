@@ -30,6 +30,8 @@ does not construct a native TVSP constitutive map.
 | Single rough endpoint trace, NS-43 | The `1/j` packets converge in L² to one non-H¹ datum. Its actual 2D-plus-scalar flow is smooth for `t>0` and has infinite endpoint integral on every `(0,T)`. | Divergence occurs at the nonsmooth initial trace, not at positive time from Clay smooth data. |
 | Dynamic plane-return derivative loss, NS-44 | A fixed-energy genuine smooth 3D concentration family has projected off-plane-to-plane force with squared `L²_tL²_h` budget at least `c ell^(3/2)` on a shrinking interval. The full Reynolds stress is energy-controlled in `L²_tL²_h`, its divergence in `L²_tH^-1_h`. | The same family carries pure off-plane positive net-source excess at least `c ell²-O_N(ell^(3/2))` after every fixed cut. This rules out energy-only allowances for both residual diagnostics across data; a full-profile time-history estimate and all-data continuation remain open. |
 
+| Whole-plane exchange, NS-45 | Exact kinetic and enstrophy transfer pairs cancel between plane and off-plane components. The full-plane kinetic exchange has absolute time integral `<=C E^(3/2)/nu`; integrable positive enstrophy transfer into the plane gives a planar H1 bound. | The enstrophy transfer is not energy-paid by this argument; the remaining off-plane source and complete 3D continuation are open. |
+
 [Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
 states the fixed-energy global rank-three observer pair
 and its exact limits in one place.
@@ -134,7 +136,10 @@ singular solution with all problem hypotheses verified.
    is outside H1. NS-44 shows that the missing derivative
    in the planar return persists over a genuine smooth
    interval; any forced-planar estimate must use more
-   than kinetic energy alone.
+   than kinetic energy alone. NS-45 identifies the
+   signed enstrophy exchange that cancels between
+   channels, while energy already pays their absolute
+   kinetic exchange.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
