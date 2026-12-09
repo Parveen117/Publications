@@ -34,3 +34,5 @@ jobs:
         run: python -m pip install pytest
       - name: Tests
         run: python -m pytest papers/information-invariance/tests -v
+      - name: Corrected moving-frame observer certificate
+        run: python papers/information-invariance-corrected/certificates/moving_frame_pullback.py

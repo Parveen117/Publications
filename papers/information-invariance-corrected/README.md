@@ -1,7 +1,8 @@
 # Information Invariance — paper under development
 
 `paper/information_invariance_v1_original.tex` — the original draft (kept for provenance).
-`paper/information_invariance_v2.tex` — the working paper: proved finite structure separated from conjectured dynamics.
+`paper/information_invariance_v2.tex` and its PDF — preserved corrected edition and certificate lineage.
+`paper/information_invariance_v3.tex` — current working paper with a conditional moving-inertial-frame observer section; v2's negative gravity and quantum verdicts remain in force.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -18,12 +19,14 @@
 | `d4_decoherence_audit.py` | H (printed rate is not a rate; repair is Diósi–Penrose) |
 | `d1_selection_principle.py` | I (invariance selects nothing), J (minimal scale usage selects n=2) |
 | `micro_chi_characterisation.py` | N (full correlation symmetry ⟺ χ≡1), O (χ≡1 ⇒ Ω=0; converse requires faithful observation) |
+| `moving_frame_pullback.py` | P (passive Lorentz pullback covariance and rank-two local gate); exact rational affine controls including a closed one-path holonomy counterexample. General smooth identity has a written proof in v3 |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
 ```bash
-python papers/information-invariance-corrected/certificates/l1_certificates.py
-python -m pytest papers/information-invariance-corrected/tests
+python3.12 papers/information-invariance-corrected/certificates/l1_certificates.py
+python3.12 papers/information-invariance-corrected/certificates/moving_frame_pullback.py
+python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
 ## Correction, 2026-09-25
@@ -33,3 +36,27 @@ to coarse information invariance reverses only for a faithful observer on the
 admissible antisymmetric response space. Theorem O supplies the cancellation
 counterexample. The MICRO certificate now reports PASS_FINITE_CHECKS; the
 general indicator-observable proof is written in the corrected paper.
+
+## Moving-frame extension, 2026-12-09
+
+Theorem P in v3 starts with a **supplied** smooth response-to-event map
+`X`, response one-form `ω`, and a passive Lorentz coordinate change on an
+admitted classical Minkowski chart. Its pullback `K=X* dω` transforms as a
+two-form. Local recovery of a two-dimensional response curvature requires
+rank two in `dX`; rank one can hide nonzero curvature. A closed path can
+still traverse a two-control loop and have nonzero holonomy, so this is a
+local rank gate rather than a ban on one observer measuring loops.
+
+The `MF1_RESULT.json`/`EXPECTED_MF1.sha256` pair records exact affine
+controls, a rational boost and the same geometric loop transported between
+frames. The certificate is not a general proof or physical Lorentz test;
+the general smooth statement is proved in the manuscript. The matched
+source/reference difference is a comparison protocol under common units,
+not an equation of motion. Theorem A's flatness definition, Theorem B's
+limited two-witness cycle test, Theorem O's coarse-observer limitation,
+and the D3′ emergent-Einstein retraction are preserved. Native
+[QG-R1](../native-relative-curvature/THEOREM.md) unitary frame
+invariance, [H147](../native-relational-holonomy-phase/THEOREM.md)
+transverse `SO(2)` transport and [H103](../native-moving-projective-frame/THEOREM.md)
+projective reparametrisation have
+different domains and are not identified with this Lorentz chart.
