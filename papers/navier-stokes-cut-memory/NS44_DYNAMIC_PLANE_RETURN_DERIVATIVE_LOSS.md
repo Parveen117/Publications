@@ -169,6 +169,21 @@ Integrating (12) through its certified smooth interval proves
                                                         \tag{13}
 \]
 
+There is a precise initial-profile cost. At `t=0`, the compact seed
+and the same change of variables give
+
+\[
+ K_\ell:=1+\|\nabla u_\ell(0)\|_2
+ =1+\ell\|\nabla G\|_{L^2(\mathbb R^3)}\asymp\ell.
+                                                        \tag{14}
+\]
+
+Accordingly an all-data allowance for the squared `L²_tL²_h` force
+budget that depends on `(E,nu,T,K)` must permit growth of at least
+`c*K^(3/2)` **along this family**. This is a necessary lower growth
+calibration, not a matching upper estimate or a claim about every
+profile having that size.
+
 For every fixed horizon `T>0`, eventually `t_ell<T`. Therefore no
 finite function of only `(E,nu,T)` can bound the full-plane return in
 `L^2(0,t;L^2_h)` for all smooth periodic unforced initial data and
@@ -192,5 +207,6 @@ This observer statement is local in time, as is (13).
 | Compact seed with positive stretching and visible plane return | NS-10 seed plus disjoint explicit solenoidal perturbation (1)–(4) |
 | Common nonlinear interval and return lower bound | NS-15 period-uniform `H^6` estimate and test pairing (5)–(10) |
 | Fixed-energy dynamic derivative-loss witness (11)–(13) | Exact NS-15 scaling and two-dimensional norm conversion |
+| Necessary initial-gradient allowance (14) | Exact compact-seed scaling and (13) |
 | Energy-only `L^2_tH^{-1}_h` stress return | Available by NS-42 (9) |
 | Full-data or singularity theorem | Not established |
