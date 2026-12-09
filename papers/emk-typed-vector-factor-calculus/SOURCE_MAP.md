@@ -1,4 +1,4 @@
-# Typed vector and factor calculus source map
+# Typed vector and admissible factorization source map
 
 | Source | Pin | What is used | Boundary |
 | --- | --- | --- | --- |
@@ -9,3 +9,5 @@
 | [Publications thermodynamic curvature](../native-thermodynamic-curvature/README.md) | Parveen117/Publications @ 4d7c40d61a1fea0d0ccc9844f82eff6171a17c3f | Existing comparison for supplied response Hessian and connection | The selected response model does not identify all EMK tensor carriers with physical response. |
 
 The present paper is a compact finite proof audit of the specified typed sector. Its certificate checks exact examples and rejection controls; the written universal finite identities are proved in THEOREM.md.
+
+This paper is a finite audit of the public EMK tensor carrier and RKF admissible sector factorization. It does not import, reproduce, verify or certify the separate private Vault Morphic Algebra or Morphic Calculus manuscripts, including any closed-product operation or matrix definitions there. A transfer would require pinned Vault source versions and a proved map preserving carriers, product, transport, memory and target readings.
