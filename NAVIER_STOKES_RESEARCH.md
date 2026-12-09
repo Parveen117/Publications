@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–46: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–47: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 [Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
@@ -204,6 +204,12 @@ the positive transfer integral grows at least `c ell`
 on shrinking physical intervals. An energy-only payment
 for this separate signed channel fails, while a full
 joint balance remains open.
+NS-47 pays the signed plane enstrophy transfer at each
+fixed horizontal Fourier cut absolutely:
+`int |T_(W,K)| <= C K² E^(3/2)/nu`. NS-46's smooth
+fixed-energy burst therefore lies above every fixed
+observer; a cut capturing half its integrated transfer
+must grow at least as `ell^(1/2)` along that family.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
