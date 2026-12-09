@@ -438,6 +438,17 @@ A cut capturing half the integrated burst must be at
 least order `sqrt(ell)` along that family. No single-datum
 unbounded resolution or full all-scale bound is inferred.
 
+NS-48 [sharpens the fixed-cut continuation criterion](NS48_ONE_CHANNEL_OFFPLANE_GATE.md).
+The planar net source is bounded instantaneously by a
+coefficient `C||grad a||²/nu` times full enstrophy;
+energy pays that coefficient in time even though the plane
+is forced. NS-42 pays the mixed defect the same way.
+Consequently only the pure off-plane half-viscosity
+compensated source needs a finite positive time integral
+at one fixed cut for full H1 continuation. Its energy-only
+budget fails across NS-42's short smooth family; its
+complete-profile all-data budget remains open.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
