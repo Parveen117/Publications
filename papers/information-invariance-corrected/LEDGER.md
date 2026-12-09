@@ -15,10 +15,22 @@ attempted here) · **RETRACTED** (present in v1, removed in v2 with reason).
 
 | N | Microscopic characterisation: with χ(Γ)=W(ΘΓ)/W(Γ), the weighted correlation obeys C_W(f,g)−C_W(g,f)=Σ W(1−χ) f·(g∘Θ) exactly, and χ≡1 ⟺ symmetry for all observables ⟺ vanishing antisymmetric response. This implies δ𝓘 = 0 under Theorem A; the converse requires injectivity of the coarse observer on admissible antisymmetric responses | `certificates/micro_chi_characterisation.py` → `MICRO_certificate.json` |
 | O | Nonzero curvature witnesses microscopic asymmetry: χ≡1 ⇒ Ω=0 always, but an explicit two-orbit weight with χ≠1 has opposite orbit contributions whose coarse-grained total vanishes. A null curvature measurement is therefore uninformative about microscopic reversibility | same |
+| P | **Conditional classical observer bridge.** For a supplied C² response-to-event map `X` into a two-dimensional C¹ response chart, `K=X* dω` is covariant under a passive constant Lorentz change `X^Λ=X∘Λ⁻¹`; `K` vanishes at rank `dX<2`, while rank two makes `K=0` equivalent to `dω=0` at the sampled point. Written general pullback proof in v3; exact rational affine Lorentz, rank-one, closed-loop and matched-reference controls in `MF1_RESULT.json`. The finite certificate does not prove all smooth cases or a physical boost law | `certificates/moving_frame_pullback.py` → `MF1_RESULT.json` |
 
-Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256` (in `certificates/`) — regenerated in CI on every push.
+Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, and `EXPECTED_MF1.sha256` (in `certificates/`). MF1 is recomputed and checked by the CI gate; prior pins and evidence are unchanged.
 
 ## OPEN (named obligations, v2 §V)
+The v3 observer extension adds these separate physical gates; none is discharged by passive coordinate covariance:
+
+| id | obligation |
+|---|---|
+| MF-1 | Construct the full native lambda/compass carrier, source-to-event map and its typed zero-reading; `X` is currently supplied as a classical adapter. |
+| MF-2 | Derive the physical boost action on source, apparatus, reference and response chart and prove equivariance. Passive coordinate change alone is not this action. |
+| MF-3 | Calibrate a common source/reference connection, units and closed-loop protocol; distinguish drift with controls beyond the two specific Theorem B witnesses. |
+| MF-4 | Derive a conserved source, metric/connection identification and joint quantum constraint representation before any gravitational conclusion. `K=X*dω` is response curvature, not Riemann curvature. |
+
+The earlier v2 obligations and verdicts follow unchanged.
+
 | id | obligation |
 |---|---|
 | D1 | Derive the null-coordinate energy dynamics *from* Definition 1, rather than positing it; show why α_G ℰ² is the unique quadratic term under δ𝓘 = 0. |

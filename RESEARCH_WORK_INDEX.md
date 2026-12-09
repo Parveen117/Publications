@@ -42,7 +42,7 @@ that their older source appendices lacked.
 | 11 | TVSP response geometry | [Thermo-compass foundations](papers/thermo-compass-foundations/README.md) | Hessian response, native rotation and local connection for a supplied constitutive potential. |
 | 12 | Lambda seam calibration | [LAM-1/2/3](papers/lambda-seam-calibration/README.md) | Finite arithmetic/phase certification and explicit boundaries for older lambda-analytic proposals. |
 | 13 | Curvature–information duality | [CID-1](papers/curvature-information-duality/README.md) | Selected response models separate metric-dependent decomposition from metric-free loop obstruction. |
-| 14 | Information invariance | [Paper and ledger](papers/information-invariance/README.md) | Working manuscript with proved finite structure and explicitly open dynamics. |
+| 14 | Information invariance | [Corrected paper and ledger](papers/information-invariance-corrected/README.md) | v3 adds a conditional passive-inertial observer pullback and rank-two gate with exact affine controls; the native source, physical boost and gravity links remain open. |
 | 15 | Nonlinear spectral blindness | [NSB1](papers/nonlinear-spectral-blindness/README.md) | Convex and electromagnetic examples show what unmarked spectra omit under stated models. |
 | 16 | Uncut ground, measurement and lawful continuation | [Physics from Cuts](papers/uncut-cut-measurement/README.md) | Conditional geometry/measurement development with named apparatus and empirical gates. |
 | 17 | Observer and quantum measurement problem | [OMP-1/OMP-2](papers/observer-measurement-problem/README.md) | Coherence recovery, native reversible record bridge and a fixed-step hidden-memory witness; physical event law remains open. |
