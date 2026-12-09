@@ -1,7 +1,7 @@
 # The finite-observer endpoint theorem: exact statement and proof chain
 
 9 December 2026. This is a concise entry point to the written
-proofs NS-32–43, with signed-ledger supplements NS-44–46. The result is about the limits of a finite
+proofs NS-32–43, with signed-ledger supplements NS-44–47. The result is about the limits of a finite
 Fourier observer and of an energy-only strain allowance for
 **actual, unforced, globally smooth** three-dimensional
 periodic Navier–Stokes flows. It is **not** a solution of
@@ -256,6 +256,15 @@ fails across data. This does not rule out a bound depending
 on the complete profile and the *joint* signed plane/off-plane
 history.
 [Dynamic signed-transfer witness: NS-46](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md).
+
+At any fixed horizontal cut `K`, NS-47 pays the absolute
+plane transfer by `C K² E^(3/2)/nu`. Subtracting that
+payment from NS-46's positive short burst leaves at
+least `c ell-C K² E^(3/2)/nu` above the cut; capturing
+half requires `K>=c sqrt(ell)` along this family. The
+resolution moves across data, not along one certified
+singular trajectory.
+[Finite plane-transfer payment: NS-47](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md).
 
 Finally, the infinite packet sum produces one `L²` datum
 outside `H¹` with infinite endpoint integral at its
