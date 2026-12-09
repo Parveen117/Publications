@@ -339,6 +339,14 @@ claim or singularity construction is made. The NS-38
 covering also preserves this rank-three negative test behind
 an all-time zero finite-cut record on the certified horizon.
 
+NS-40 [proves the planar compensated-source allowance](NS40_PLANAR_COMPENSATED_SOURCE.md)
+with a pointwise two-dimensional stretching identity and a
+cut-uniform time integral bound depending on the full initial
+passive-scalar gradient. It holds for arbitrary 2D-plus-passive-scalar
+data, including NS-35/38's endpoint counterfamily. The bound cannot
+be transferred to general 3D data, where vorticity stretches in the
+horizontal equation as well.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
