@@ -52,11 +52,21 @@ At fixed n, any two nonzero signal vectors, including different phases and ampli
 
 A relation among sampling, thermodynamic response and EMK transport requires a typed source map that sends actual measurements into the three carriers, a common target, error transfer under reference changes, and an empirical or constitutive calibration. The [RRP-5 equality rule](../refinement-recognition-proof/ORDERED_EQUALITY_THEOREM.md) cannot lift a zero reading through a nonseparating observer. The public [EMK tensor calculus R7](https://github.com/Parveen117/extra-ideas/blob/9b1eaed871e158ad867e6e35bf89ec7744e8ccf7/02-relational-response/EMK_TENSOR_CALCULUS_R7.md) supplies typed vector/dual transport, and [RKF factorization 12](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/744ec1882d65a32f15fb732109c9f8c42350640b/theorum/thermodynamics/lambda_geometry/12_admissible_factorization_and_primitivity.md) supplies complete-state ordered product and memory. Neither source identifies the signal matrix M with a thermodynamic L.
 
-## 6. Certification and next measurements
+## 6. Stress test of the Vault winding and one-form claims
+
+The original private Vault Nyquist–Onsager manuscript at `Parveen117/EMK-UGD-Provisional-Vault@55294a55e9bad98c3c8e4a6b9ec86be3d6c5b478` motivates two additional exact tests. The full [source audit](VAULT_AUDIT.md) records the claim map without transferring that private LaTeX or PCT material.
+
+**Theorem N5 (polar winding and diagonalizability counterexample).** In the manuscript's monic degree-three example `p(z)=z^3+9/10`, all three roots lie strictly inside the unit circle, so the argument-principle winding is `W=3`. At the three cube roots of unity every sample is `19/10`; hence `M=(19/10)S`, and its polar unitary is the three-cycle `U=S`. The eigenvalues of `S` are `1,exp(2πi/3),exp(-2πi/3)`; their principal logarithms sum to zero. Therefore `(2πi)^(-1)Tr(log U)=0`, not `W=3`. Other logarithm branches require an independently specified path. Moreover `S` is unitarily diagonalizable even though `n=3<2W+1=7`. This refutes the stated polar trace-log formula and count/diagonalizability equivalence in their admitted example.
+
+The constant polynomial `q(z)=19/10` produces the same three samples but has winding zero. It is **outside** the monic degree-three class, so it witnesses only the missing prior in a broader claim that `M` alone recovers winding. If monic degree `n` is known, `n` distinct samples determine the lower `n` coefficients by interpolation; that prior can permit a different recovery algorithm, but cannot rescue the proposed trace-log formula.
+
+**Theorem N6 (one-form domain obstruction).** On a one-dimensional phase base, the later proposed sampling form `f(θ)dθ` is always closed because `d(f(θ)dθ)=f'(θ)dθ∧dθ=0`. Equal samples of the distinct modes `1` and `exp(iNθ)` at `N` equally spaced phases show that closedness does not test aliasing. For a variable response matrix, even pointwise symmetry need not close its response form: with `X=(x,y)`, `L(X)=diag(y,0)`, the form is `xy dx` and its exterior derivative is `-x dx∧dy`. The equivalence between closed response form and symmetric `L` holds for constant `L` on the declared force chart, not for every variable constitutive law. These counterexamples block a universal closed-form Nyquist–Onsager equivalence without a new typed construction.
+
+## 7. Certification and next measurements
 
 | Claim | Status |
 | --- | --- |
-| N1 count-gap algebra; N2 symmetric/skew identity; N3 exact commutator formula; N4 definitional independence | Written proofs under displayed finite hypotheses |
+| N1–N4 scoped count, response and matrix results; N5–N6 Vault stress tests | Written proofs and counterexamples under displayed hypotheses |
 | Exact finite examples, scale/frame and aliasing controls | Computationally calibrated by verify.py and CERTIFICATE.json |
 | Root prototype engine test coverage | Its root engine is not included in its package pytest tests at the pinned source commit; no inherited CI certificate |
 | Universal reconstruction from finite count; physical Onsager–Casimir violation; signal-sensitive K_C; cross-carrier curvature identity | Not established |
@@ -64,4 +74,4 @@ A relation among sampling, thermodynamic response and EMK transport requires a t
 
 A future physical test must preregister force/flux units and reversal parities, independently measured L and B, sampling times and noise, a signal-sensitive revised observable, target error margins and independent out-of-sample controls. The present finite certificate does not claim those observations.
 
-Source lineage: the authorized internal nyquist-provisional prototype at commit 420abca37d8f32c5ef61377397af4bc704a0b469 (THEORY.md, the root matrix engine, and its finite generated experiment reports) motivated the audit; no patent claim notes or confidential manuscript text is reproduced. Public dependencies are RKF theorem 05 at 744ec1882d65a32f15fb732109c9f8c42350640b, Extra Ideas R7 at 9b1eaed871e158ad867e6e35bf89ec7744e8ccf7 and Publications native thermodynamic curvature at 4d7c40d61a1fea0d0ccc9844f82eff6171a17c3f. The paper and verifier below are self-contained for public review.
+Source lineage: the private Vault Nyquist–Onsager manuscript at commit 55294a55e9bad98c3c8e4a6b9ec86be3d6c5b478 is audited in VAULT_AUDIT.md; the authorized internal nyquist-provisional prototype at commit 420abca37d8f32c5ef61377397af4bc704a0b469 (THEORY.md, the root matrix engine, and its finite generated experiment reports) motivated the audit; no patent claim notes or confidential manuscript text is reproduced. Public dependencies are RKF theorem 05 at 744ec1882d65a32f15fb732109c9f8c42350640b, Extra Ideas R7 at 9b1eaed871e158ad867e6e35bf89ec7744e8ccf7 and Publications native thermodynamic curvature at 4d7c40d61a1fea0d0ccc9844f82eff6171a17c3f. The paper and verifier below are self-contained for public review.
