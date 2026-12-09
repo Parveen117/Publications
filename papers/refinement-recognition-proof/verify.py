@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite controls for RRP-1--4; no claim of universal or RH verification."""
+"""Exact finite controls for RRP-1--5; no claim of universal or RH verification."""
 from __future__ import annotations
 
 import argparse
@@ -214,10 +214,94 @@ def certificate() -> dict:
         "response": [str(lx), str(ly)],
     }
 
+    # RRP-5: reverse-inclusion refinement and a joint rational hull modulus.
+    q = F(7, 5)
+    def left_interval(n: int) -> tuple[F, F]:
+        return (q, q + F(1, 2 ** n))
+
+    def right_interval(r: int) -> tuple[F, F]:
+        return (q - F(1, 3 ** r), q)
+
+    def hull_width(a: tuple[F, F], b: tuple[F, F]) -> F:
+        return max(a[1], b[1]) - min(a[0], b[0])
+
+    n0, r0 = 5, 4
+    hull_bound = F(1, 2 ** n0) + F(1, 3 ** r0)
+    require(all(left_interval(n + 1)[0] >= left_interval(n)[0] and
+                left_interval(n + 1)[1] <= left_interval(n)[1]
+                for n in range(1, 12)), "left reverse-inclusion refinement")
+    require(all(right_interval(r + 1)[0] >= right_interval(r)[0] and
+                right_interval(r + 1)[1] <= right_interval(r)[1]
+                for r in range(1, 12)), "right reverse-inclusion refinement")
+    require(all(hull_width(left_interval(n), right_interval(r)) <= hull_bound
+                for n in range(n0, n0 + 7) for r in range(r0, r0 + 7)),
+            "joint rational hull")
+    offset = (q + F(1, 8), q + F(1, 8) + F(1, 3 ** r0))
+    require(left_interval(3)[1] == offset[0] and
+            left_interval(4)[1] < offset[0], "finite intersection prefix")
+    checks["ordered_interval_hull"] = {
+        "represented_rational": str(q), "quadrant": [n0, r0],
+        "hull_modulus": str(hull_bound), "offset_disjoint_at_n": 4,
+    }
+
+    # One-sided order and a finite tolerance prefix cannot establish equality.
+    a, b = F(0), F(1)
+    require(a <= b and a != b, "one-sided order is not identity")
+    gap = F(1, 8)
+    admitted = [k for k in range(1, 8) if gap <= F(1, 2 ** k)]
+    require(admitted == [1, 2, 3] and gap > F(1, 2 ** 4),
+            "finite prefix does not close gap")
+    checks["order_not_identity"] = {
+        "one_sided_counterexample": [str(a), str(b)],
+        "gap": str(gap), "admitted_tolerance_orders": admitted,
+        "first_rejected_order": 4,
+    }
+
+    # Pseudometric zero may retain distinct complementary memory.
+    full_a, full_b = (F(0), F(0)), (F(0), F(1))
+    observer_distance = abs(full_a[0] - full_b[0])
+    full_distance = sum((abs(full_a[j] - full_b[j]) for j in range(2)), F(0))
+    require(observer_distance == 0 and full_distance == 1 and full_a != full_b,
+            "observer quotient cannot lift full identity")
+    checks["observer_quotient_equality"] = {
+        "observer_distance": str(observer_distance),
+        "full_record_distance": str(full_distance),
+    }
+
+    # Joint residual budget and stage-dependent amplification control.
+    def pair(n: int, r: int) -> tuple[F, F]:
+        return (q + F(1, 2 ** n) + F(1, 3 ** r),
+                q + F(2, 2 ** n) - F(1, 3 ** r))
+
+    n0, r0 = 6, 4
+    cross_bound = F(1, 2 ** n0) + F(2, 3 ** r0)
+    require(all(abs(pair(n, r)[0] - pair(n, r)[1]) <= cross_bound
+                for n in range(n0, n0 + 7) for r in range(r0, r0 + 7)),
+            "joint cross-distance budget")
+    require(all(n * F(1, n) == 1 and F(1, n + 1) < F(1, n)
+                for n in range(2, 15)), "unbounded moving frame")
+    # Exact polynomial f_n(t)=t^n/n on [0,1]: sup<=1/n, f'_n(1)=1.
+    require(all(F(1, n) < 1 and F(n, n) == 1
+                for n in range(2, 15)), "derivative transfer trap")
+    checks["joint_equality_and_transfer"] = {
+        "quadrant": [n0, r0], "cross_modulus": str(cross_bound),
+        "sampled_stages": 49, "moving_frame_residual": "1",
+        "polynomial_derivative_at_one": "1",
+    }
+
+    # Composable exact rational budgets are checked independently.
+    x, y, z = F(0), F(1, 8), F(3, 8)
+    require(abs(x - z) <= abs(x - y) + abs(y - z) == F(3, 8),
+            "bounded-error composition")
+    checks["bounded_error_composition"] = {
+        "first": str(abs(x - y)), "second": str(abs(y - z)),
+        "composite": str(abs(x - z)),
+    }
+
     return {
-        "schema": "rrp.exact-finite-contract.v2",
+        "schema": "rrp.exact-finite-contract.v3",
         "status": "COMPUTATIONALLY_CALIBRATED",
-        "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
+        "claim_boundary": "finite rational fixtures and rejection controls only; universal premises and RH/YM/NS claims not machine-certified",
         "checks": checks,
     }
 

@@ -42,12 +42,13 @@ and [seam-aware normal forms](verified/vault-latex/seam_confluence/main.tex).
 They state the additive-orientation and quotient-termination hypotheses
 that their older source appendices lacked.
 
-[RRP-1–4 — Refinement-recognition proof](papers/refinement-recognition-proof/README.md)
+[RRP-1–5 — Refinement-recognition proof](papers/refinement-recognition-proof/README.md)
 develops rational enclosures, typed path coherence, sound proof rules,
-a bifiltered tower theorem, and an RH all-width proof gate. Its application
-audit separates the TVSP/observer, RH, Yang–Mills and Navier–Stokes source
-gates. Algebraic and conditional results have written proofs; full-carrier
-completion and the open-problem source bridges remain unproved.
+a bifiltered tower theorem, and ordered evidence with derived equality.
+The RH all-width gate and application audit distinguish sign, limit,
+observer and full-record claims across TVSP, RH, Yang–Mills and
+Navier–Stokes. Algebraic and conditional results have written proofs;
+full-carrier completion and the open-problem source bridges remain unproved.
 
 ## Thermodynamics, information and measurement
 
