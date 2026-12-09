@@ -127,7 +127,12 @@ Nothing here certifies (5) for arbitrary smooth data.
 | `infinity` | `1` | Bounded above and below by positive constants along this family |
 
 The endpoint's scale neutrality makes it a precise **open
-stress-test target**; it is not evidence of a universal bound.
+stress-test target within this concentration family**; it is not
+evidence of a universal bound. Later NS-35/38/41 supply a
+different multiscale family of actual nonlinear smooth flows
+which **does** rule out an energy-only bound at `q=infinity`,
+`p=1`, for every preassigned fixed high-pass cut. The
+conditional continuation implication (5) remains valid.
 
 ## 4. The exact geometric exposure demanded by a putative breakdown
 

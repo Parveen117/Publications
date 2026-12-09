@@ -25,6 +25,11 @@ manuscript, computer certificate or external proof claim.
 | `Parveen117/Publications/papers/native-cut-record-completeness/THEOREM.md@34767236da8b6f321365620d3806e5766c375955` | Equal visible records with different later readings disprove source-free prediction on that observer class. | The finite algebra theorem is not by itself a global PDE theorem. |
 | `Parveen117/Publications/papers/native-tvsp-lambda-matrices/THEOREM.md@34767236da8b6f321365620d3806e5766c375955`; `Recognition-Kernel-Framework/AGENTS.md@744ec1882d65a32f15fb732109c9f8c42350640b` | Retain typed source, complement and history; an operator-tower layer is not simply another scalar cutoff or clock tick. | No thermodynamic TVSP `lambda` has yet been identified with Fourier resolution, fluid strain or a physical observer. |
 
+The consolidated [finite-observer endpoint theorem](MAIN_ENDPOINT_THEOREM.md)
+states the globally smooth rank-three, all-time blind pair
+and lists the exact dependencies NS-32–43. Its novelty and
++proof details await independent mathematical review.
+
 ## Next decisive work
 
 1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
@@ -274,7 +279,175 @@ scale gate](NS33_CORNER_KERNEL_AND_TRANSPORT.md).
 The local hyperbolic transport diagnostic changes sign across
 the quadrant diagonal. Positivity alone cannot give the
 nonlinear logarithmic time lower bound, and the passive
-scalar derivative requires a separate magnitude bound.
+scalar derivative requires a separate magnitude bound for
+the original packet-only normalization.
+
+NS-34 uses slower divergent weights and a period-uniform
+positive-time perturbation estimate to establish an
+[actual nonlinear endpoint obstruction](NS34_NONLINEAR_ENDPOINT_LACUNARY.md)
+across globally smooth 2D-plus-passive-scalar Navier–Stokes
+solutions at exactly fixed energy. Its time integral grows
+at least like the divergent sum of `1/[j log(j+1)]`.
+This closes the **energy-only endpoint negative test** left by
+NS-31; it does not close the complete-datum NS-26
+compensated-source gate or establish a 3D Clay alternative.
+
+NS-35 strengthens the nonlinear negative test: keep `1/j`
+active weights at a small fixed amplitude and add a smooth
+orthogonal passive scalar reservoir to fix **any** given
+energy. The reservoir's Stokes origin strain is zero; the
+NS-34 microscopic error is a small multiple of the packet
+signal, so the [actual nonlinear integral](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md)
+grows at least as `c log n`. Each solution remains globally
+smooth. This still gives no complete-datum bound or Clay
+alternative.
+
+NS-36 computes the [initial gradient cost and weight threshold](NS36_ENDPOINT_PROFILE_COST.md):
+for the NS-35 family `||grad f_n||_2` grows like `rho*2^m/m`,
+so any universal allowance depending also on this initial
+norm needs at least `c log log(1+||grad f_n||_2)` growth
+along the family. This is a necessary lower calibration,
+not a new profile-dependent upper bound. Heavier power
+weights defeat this particular quadratic-tail estimate;
+that does not rule out another mechanism.
+
+NS-37 places the active packets wholly above any one fixed
+Fourier cut; [read the equal-energy observer pair](NS37_INVISIBLE_ENDPOINT_PAIR.md).
+A pure vertical reference flow has the same zero initial
+low-mode velocity and exactly the same total energy, while
+its middle eigenvalue stays zero everywhere. The active
+flow's nonlinear endpoint integral grows as `c log n`.
+This is an initial-readout nonclosure result; future low
+histories are not matched, and no all-data 3D theorem follows.
+
+NS-38 uses [exact periodic covering covariance](NS38_ALL_TIME_BLIND_SUBLATTICE.md)
+to strengthen this observer example: after scaling both
+flows into a Fourier sublattice above the fixed cut,
+**all** retained velocity histories are identically zero,
+not just their initial values. The positive-middle-strain
+endpoint integral is invariant under the covering's space-
+time scaling; the reference remains zero and the active
+family remains logarithmically unbounded. Their complete
+high fields differ, and no 3D continuation gate closes.
+No finite-valued endpoint bound can depend only on energy,
+viscosity, horizon and that one fixed cut's complete zero
+velocity/source record.
+
+NS-39 adds a genuinely coupled third-direction Fourier
+wave to NS-35 while retaining exact energy;
+[read its explicit Leray coefficient and finite-time argument](NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md).
+For each datum a sufficiently small **nonzero** perturbation
+keeps the endpoint integral large on the fixed horizon by
+smooth solution-map stability. Only that finite horizon is
+certified for the 3D perturbations; no global-smoothness
+claim or singularity construction is made. The NS-38
+covering also preserves this rank-three negative test behind
+an all-time zero finite-cut record on the certified horizon.
+
+NS-40 [proves the planar compensated-source allowance](NS40_PLANAR_COMPENSATED_SOURCE.md)
+with a pointwise two-dimensional stretching identity and a
+cut-uniform time integral bound depending on the full initial
+passive-scalar gradient. It holds for arbitrary 2D-plus-passive-scalar
+data, including NS-35/38's endpoint counterfamily. The bound cannot
+be transferred to general 3D data, where vorticity stretches in the
+horizontal equation as well.
+
+NS-41 [upgrades the rank-three family to global smoothness](NS41_GLOBAL_RANK_THREE_HANDOFF.md).
+Each mean-zero planar base decays in H1 by NS-40; finite-horizon
+continuous dependence carries a sufficiently small **nonzero**
+third-direction perturbation until the base enters the classical
+small-H1 global regime. For every fixed energy and finite
+observer, the resulting genuinely coupled global flows still
+have endpoint integrals growing as `c log n`, even though
+all retained histories vanish after exact covering. The
+perturbation threshold can depend on `n`. After handoff,
+all fixed-cut compensated sources are nonpositive; before
+handoff smoothness makes their positive integrals finite
+uniformly in the cut for each member. This is a known
+stability mechanism applied to this family, not an all-data
+3D regularity theorem. Prior periodic near-planar stability:
+[Zajączkowski–Zadrzyńska](https://arxiv.org/abs/1406.0693).
+
+NS-42 [splits the exact vertical-plane defect](NS42_VERTICAL_PLANE_DEFECT.md):
+linear off-plane terms vanish after vertical averaging.
+The plane receives a quadratic complementary-pair force,
+while mixed enstrophy stretching is bounded by
+`(nu/2)*||Delta b||_2²+(C/nu)*||grad a||_2²*||grad b||_2²`;
+energy pays the planar coefficient in time. A split
+continuation test remains for the forced planar net source
+and the pure off-plane cubic source. The full-plane
+Reynolds tensor has an energy-paid `L²_t L²` budget;
+its divergence loses a derivative. NS-15's smooth
+concentration family makes the positive *pure off-plane*
+net-source time integral grow as `c ell²-O(ell^(3/2))`
+at fixed full energy and each preassigned finite cut,
+after the planar/mixed integrals
+cost only `O(ell^(3/2))`. A single-datum profile-dependent
+bound is still open. The planar projection is forced,
+so the NS-40 budget does not transfer to arbitrary 3D
+data without these missing bounds.
+
+NS-43 takes the NS-35 packet sequence to an [exact L² limit](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md).
+One finite-energy datum outside H1 gives a planar flow
+smooth for every positive time but with an infinite
+positive-middle-strain endpoint integral at the rough
+initial instant. This does not give a positive-time
+singularity from smooth initial data and cannot be used
+as a Clay counterexample.
+
+NS-44 turns NS-42's static plane-return derivative-loss witness
+into an [actual smooth-time concentration theorem](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md).
+An explicit compact solenoidal wave supplies a nonzero planar
+projected return while a disjoint NS-10 seed retains positive
+stretching. NS-15's period-uniform local solution and an exact
+test pairing keep the force size at least `c ell²` throughout
+a shrinking interval, so its squared `L²_tL²_h` integral
+grows like `ell^(3/2)` at fixed energy. NS-42's positive
+`L²_tH^-1_h` energy bound survives; no single blowup or
+complete-profile estimate is inferred.
+
+NS-45 gives the [paired plane/off-plane exchange ledger](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md).
+The whole-plane kinetic exchange has an absolute `L¹_t`
+budget `C E^(3/2)/nu` from the NS-42 stress estimate and
+energy law. The higher enstrophy transfer enters the planar
+and off-plane equations with exactly opposite signs. Finite
+positive transfer into the plane controls only its H1
+component; its unconditional payment and the off-plane
+source remain open. NS-44's large force norm alone does
+not imply that the signed enstrophy exchange is large.
+
+NS-46 [tests the positive signed plane transfer dynamically](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md).
+Two explicit horizontal streamfunctions with disjoint vertical
+profiles produce a nonzero cross-profile enstrophy pairing.
+The exact vertically integrated equation and NS-15's uniform
+H6 local control retain a positive transfer `>=c/ell²`
+on expanding tori; exact concentration makes its positive
+time integral `>=c ell` at fixed energy on a shrinking
+smooth interval. Thus NS-45's conditional plane H1 dock
+cannot receive an energy-only positive-transfer allowance.
+The kinetic exchange remains energy-paid, and a
+complete-profile joint-source law remains open.
+
+NS-47 [pays the plane transfer at finite resolution](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md).
+For any fixed horizontal Fourier cut `K`, NS-42's whole-plane
+stress budget and the full energy law give
+`int |T_(W,K)|<=C K² E^(3/2)/nu`. Subtracting this from
+NS-46's signed short-time transfer shows its positive
+unresolved part grows as `c ell-C K² E^(3/2)/nu`.
+A cut capturing half the integrated burst must be at
+least order `sqrt(ell)` along that family. No single-datum
+unbounded resolution or full all-scale bound is inferred.
+
+NS-48 [sharpens the fixed-cut continuation criterion](NS48_ONE_CHANNEL_OFFPLANE_GATE.md).
+The planar net source is bounded instantaneously by a
+coefficient `C||grad a||²/nu` times full enstrophy;
+energy pays that coefficient in time even though the plane
+is forced. NS-42 pays the mixed defect the same way.
+Consequently only the pure off-plane half-viscosity
+compensated source needs a finite positive time integral
+at one fixed cut for full H1 continuation. Its energy-only
+budget fails across NS-42's short smooth family; its
+complete-profile all-data budget remains open.
 
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
