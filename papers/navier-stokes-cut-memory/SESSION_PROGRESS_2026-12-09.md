@@ -25,6 +25,7 @@ does not construct a native TVSP constitutive map.
 | All-time blind observer, NS-38 | Exact periodic covering puts both globally smooth equal-energy flows entirely above a fixed observer cut for every time. Their retained velocity and projected-source histories are identically zero, while their endpoint costs are zero versus `c log n`. | Full high-pass fields and complete initial data differ. This is no universal 3D continuation theorem. |
 | Rank-three robustness, NS-39 | A nonzero third-direction wave has an isolated projected cross-plane coefficient; finite-horizon smooth stability preserves the fixed-energy endpoint lower bound for actual 3D-dependent flows. | The perturbation may shrink with family index; only smoothness through the chosen finite horizon is established. |
 | Planar compensated source, NS-40 | Pointwise planar stretching identity and a complete initial-profile bound on the positive net high-pass source, uniform in the cut and time horizon. | The bound uses the initial scalar gradient and the closed 2D vorticity balance; it does not cover general 3D data. |
+| Global rank-three handoff, NS-41 | Every member of a genuinely coupled 3D fixed-energy endpoint counterfamily is globally smooth; late planar H1 decay and finite-interval stability enter the small-data regime. Exact covering hides the family above every prescribed finite cut for all times. | Perturbations depend on the member, so the planar-profile dependence and all-data 3D gate remain open. |
 
 ## The exact remaining net-source gate
 
@@ -110,6 +111,9 @@ singular solution with all problem hypotheses verified.
    high-pass net source uniformly over cuts from the full
    initial scalar-gradient profile. A 3D analogue would
    need to control the newly coupled vorticity stretching.
+   NS-41 uses the resulting planar decay and a late-time
+   handoff to show the NS-39 coupled 3D counterfamily can
+   be globally smooth, still with no all-data source bound.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
