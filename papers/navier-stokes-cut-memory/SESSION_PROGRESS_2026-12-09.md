@@ -22,6 +22,7 @@ does not construct a native TVSP constitutive map.
 | Logarithmic nonlinear refinement, NS-35 | An orthogonal smooth passive scalar holds any prescribed energy while small `1/j` packets contribute `c log n` to the actual positive-middle-strain endpoint integral. | The reservoir does not affect horizontal dynamics, but the full initial profile varies with `n`; every individual flow is globally smooth. |
 | Initial profile calibration, NS-36 | Along NS-35, `||grad u_0||_2` grows like `rho*2^m/m`; any allowance depending on this norm must permit `c log log K` growth along the family. | Necessary lower growth only; no profile-dependent upper bound or all-data estimate. |
 | Zero-visible-cut pair, NS-37 | At any fixed Fourier cut, two globally smooth flows share exactly fixed initial energy and zero low-mode initial data. One has zero middle strain everywhere; the other's endpoint integral grows as `c log n`. | Their complete initial profiles and future low-mode histories differ; no 3D blowup or all-data source bound follows. |
+| All-time blind observer, NS-38 | Exact periodic covering puts both globally smooth equal-energy flows entirely above a fixed observer cut for every time. Their retained velocity histories are identically zero, while their endpoint costs are zero versus `c log n`. | Full high-pass fields and complete initial data differ. This is no universal 3D continuation theorem. |
 
 ## The exact remaining net-source gate
 
@@ -97,7 +98,10 @@ singular solution with all problem hypotheses verified.
    `1/j` threshold of this quadratic-tail proof. NS-37
    also makes the endpoint negative result invisible to
    any one fixed initial Fourier observer, while retaining
-   full source and distinct later histories.
+   full source and distinct later histories. NS-38
+   strengthens this to matching **entire** zero low-mode
+   histories via exact periodic covering, while the hidden
+   endpoint costs remain different.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
