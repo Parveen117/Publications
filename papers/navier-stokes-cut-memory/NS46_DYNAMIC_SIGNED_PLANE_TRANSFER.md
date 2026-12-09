@@ -153,8 +153,14 @@ Cauchy–Schwarz in the vertical variable give
                                                         \tag{10}
 \]
 
+The horizontal algebra constant is independent of `ell`:
+the Fourier Sobolev sum on `T_ell²` is at most `C_m ell²`,
+while the unnormalized physical `H_h^m` norm carries the
+factor `ell` from Parseval. This is the same uniform-period
+convention as NS-15's three-dimensional estimate.
 Differentiating `C_ell` and using (4) similarly gives
-`sup ||partial_s C_ell||_(H_h^2)<=C`.
+`sup ||partial_s C_ell||_(H_h^2)<=C`, by applying
+Cauchy–Schwarz in `y_3` to `w_s tensor w+w tensor w_s`.
 Integrating the full velocity equation in the vertical
 coordinate, rather than estimating `A_ell` by Cauchy–Schwarz
 over the long period, gives the **closed exact identity**
