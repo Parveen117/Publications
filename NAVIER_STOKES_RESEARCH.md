@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–44: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–45: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 [Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
@@ -188,6 +188,13 @@ shrinking certified smooth intervals. Energy still pays the
 return in `L²_t H^-1_h`; this dynamic gap rules out an
 energy-only spatial-derivative upgrade, not a
 complete-profile continuation law.
+NS-45 writes the paired plane/off-plane exchange identities:
+kinetic transfer has a uniform-in-time absolute budget
+`C E^(3/2)/nu`, while enstrophy transfer enters the two
+channels with opposite signs. Finite positive enstrophy
+transfer into the plane implies a planar H1 bound, but an
+all-data bound for that signed quantity or the off-plane
+source is still open.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
