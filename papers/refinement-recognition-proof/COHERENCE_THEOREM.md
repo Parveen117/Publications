@@ -17,9 +17,9 @@ An optional memory implementation uses the normalized MR-03 cocycle omega on the
 
 Cocycle closure makes star associative. For a *chosen refinement diagram* to satisfy (1) as lifted arrows, it additionally needs the label equation
 
-    mu_fd = mu_fe + mu_ed + omega(t_fe,t_ed)                (3)
+    mu_fd = mu_fe + mu_ed + omega(a_fe,a_ed)                (3)
 
-for every composable pair (with the appropriate base-arrow types). Equation (3) is an independent check: the general cocycle identity alone does not select coherent mu values. If memory is gauged by a coboundary, transport each label by the corresponding MR-03 gauge isomorphism and compare gauge-invariant claims.
+for every composable pair, where a_ed denotes the base arrow underlying t_ed. Equation (3) is an independent check: the general cocycle identity alone does not select coherent mu values. If memory is gauged by a coboundary, transport each label by the corresponding MR-03 gauge isomorphism and compare gauge-invariant claims.
 
 ## 2. Exact coherent-refinement theorem
 
@@ -29,7 +29,7 @@ Define finite representatives (d,x) with x in X_d. Say
 
 if there is f>=d,e with t_fd(x)=t_fe(y) as *complete typed records*, including the admitted memory, after lawful middle recovery. This equality is not merely equality of scalar shadows.
 
-**RRP-2a (path identity).** Under (1), ~ is an equivalence relation. Its classes can be called exact stabilized refinement objects.
+**RRP-2a (path identity).** Under (1), ~ is an equivalence relation. Its classes are exact refinement classes. No finite stage is claimed to stabilize permanently.
 
 Proof: reflexivity uses f=d and t_dd=id. Symmetry uses the symmetric equality. For transitivity, suppose x and y agree at f and y and z agree at h. Choose k>=f,h. Apply t_kf to the first equality and t_kh to the second. Equation (1) identifies both resulting copies of y with t_ke(y), so t_kd(x)=t_kg(z). The witness k proves transitivity.
 
