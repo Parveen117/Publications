@@ -395,6 +395,17 @@ initial instant. This does not give a positive-time
 singularity from smooth initial data and cannot be used
 as a Clay counterexample.
 
+NS-44 turns NS-42's static plane-return derivative-loss witness
+into an [actual smooth-time concentration theorem](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md).
+An explicit compact solenoidal wave supplies a nonzero planar
+projected return while a disjoint NS-10 seed retains positive
+stretching. NS-15's period-uniform local solution and an exact
+test pairing keep the force size at least `c ell²` throughout
+a shrinking interval, so its squared `L²_tL²_h` integral
+grows like `ell^(3/2)` at fixed energy. NS-42's positive
+`L²_tH^-1_h` energy bound survives; no single blowup or
+complete-profile estimate is inferred.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
