@@ -37,7 +37,7 @@ For each flavor set \(j_{+,a}=e^2\pi_a+u_a\),
 H137's exact null wave supplies the source-side comparison:
 \(\boldsymbol\pi=-\boldsymbol u/e^2\) and hence
 \(\boldsymbol j_+=0\) while
-\(\boldsymbol j_-=-2\boldsymbol u\ne0\). The compact H137
+\(\boldsymbol j_-=-2\boldsymbol u\ne0\). The noncompact H137
 spacetime itself is **not** periodic; its metric and source are not
 being turned into the quantum regulator by (H139.1).
 
@@ -49,7 +49,7 @@ the normalized full-mode currents obey
 
 \[
  [J_m^{\pm,a},J_n^{\pm,b}]
- =m\delta_{ab}\delta_{m+n,0}I,qquad
+ =m\delta_{ab}\delta_{m+n,0}I,\qquad
  [J_m^{+,a},J_n^{-,b}]=0,
  \quad J_n^{\pm,a}|0\rangle=0\ (n>0).            \tag{H139.3}
 \]
