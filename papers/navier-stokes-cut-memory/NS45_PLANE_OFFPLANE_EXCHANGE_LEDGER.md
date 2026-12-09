@@ -180,7 +180,12 @@ This is continuation of the **planar H¹ component** only.
 The off-plane field can still carry the unresolved
 three-dimensional cubic source, so (10) is neither necessary
 for whole-flow regularity nor a Clay proof. An all-data
-bound for `(T_W)_+` has not been established.
+bound for `(T_W)_+` has not been established. In fact,
+NS-46's two-profile compact family rules out an upper
+allowance based on energy alone across smooth data: its
+positive transfer integral grows at least `c ell` on
+shrinking certified intervals. A complete-profile or
+joint-source payment remains open.
 
 ## 4. The next signed problem
 
