@@ -355,7 +355,10 @@ small-H1 global regime. For every fixed energy and finite
 observer, the resulting genuinely coupled global flows still
 have endpoint integrals growing as `c log n`, even though
 all retained histories vanish after exact covering. The
-perturbation threshold can depend on `n`. This is a known
+perturbation threshold can depend on `n`. After handoff,
+all fixed-cut compensated sources are nonpositive; before
+handoff smoothness makes their positive integrals finite
+uniformly in the cut for each member. This is a known
 stability mechanism applied to this family, not an all-data
 3D regularity theorem. Prior periodic near-planar stability:
 [Zajączkowski–Zadrzyńska](https://arxiv.org/abs/1406.0693).
