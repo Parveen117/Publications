@@ -107,6 +107,28 @@ with a flat negative control. These are scoped classical/finite
 operator results; no full quantum gravity or physical detector is
 claimed.
 
+[QG-H152–H155](papers/native-relational-area-shear-loop/README.md)
+continue item 21. The known vacuum loop admits a marked area–shear
+chart; a known exact electrovac interaction has a sourced nonunit loop;
+H113's first-order classical repair fails at exact second order on its
+adjusted electric family; and an analytic Einstein–Maxwell characteristic
+development gives a fixed-incoming-geometry Maxwell polarization
+response in the selected spin loop. The source-conditioned classical
+loop and endpoint vectors are explicit. A universal native carrier
+metric, an operational detector and joint quantum constraint/state
+closure remain open.
+
+
+[QG-H156–H158](papers/native-derivative-normal-bracket-repair/README.md)
+continue item 21's constraint gate: a local derivative counterterm removes
+the differential part of H154's second-order classical normal bracket;
+a proper-mean term removes the finite-rank remainder for all lapse pairs
+on the selected flat electric family; the unchanged trial has an
+infinite-rank cubic local residual. A formal transverse-displacement
+extension demonstrates why branch-only cancellations cannot select the
+physical Hamiltonian. Full off-family and quantum closure remain open.
+
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
