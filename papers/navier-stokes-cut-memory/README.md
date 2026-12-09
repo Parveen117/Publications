@@ -2,7 +2,8 @@
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
 [NS-47](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md) are written
-stages for smooth solutions on the periodic three-torus.
+research stages on the periodic three-torus; NS-43 alone
+uses an L² initial trace that is smooth only at positive time.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
 global regularity, an admissible blowup, or a solution of a Clay
