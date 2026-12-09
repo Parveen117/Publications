@@ -36,7 +36,7 @@ does not construct a native TVSP constitutive map.
 
 | Finite plane-transfer resolution, NS-47 | Every fixed horizontal cut has absolute signed enstrophy-transfer time budget `C K² E^(3/2)/nu`. NS-46's positive burst leaves at least `c ell-C K² E^(3/2)/nu` above that cut; capturing half needs `K>=c sqrt(ell)`. | This is across changing smooth data and shrinking intervals. The complete all-scale one-datum gate is open. |
 
-| One-channel off-plane gate, NS-48 | At one fixed Fourier cut the planar self-source and mixed defect are each bounded by full enstrophy times an energy-integrable planar coefficient. Finite positive time integral of only the pure off-plane source minus half its viscous loss suffices for full H1 continuation. | NS-42's smooth concentrated family defeats an energy-only budget across data; all-data profile-dependent finiteness and single-datum blowup remain open. |
+| One-channel off-plane gate, NS-48 | At one fixed Fourier cut the planar self-source and mixed defect are each bounded by full enstrophy times an energy-integrable planar coefficient. Finite positive time integral of only the pure off-plane source minus half its viscous loss suffices for full H1 continuation at one fixed radial cut or directly for the whole vertical-plane complement. | NS-42's smooth concentrated family defeats an energy-only budget across data; all-data profile-dependent finiteness and single-datum blowup remain open. |
 
 [Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
 states the fixed-energy global rank-three observer pair
