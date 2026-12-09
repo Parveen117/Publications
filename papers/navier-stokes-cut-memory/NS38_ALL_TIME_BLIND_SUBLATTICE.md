@@ -111,6 +111,14 @@ advection term all vanish. Nevertheless (3)–(5) give
  \longrightarrow\infty.                           \tag{7}
 \]
 
+Since `P_Nw_n=P_Nbar w=0` throughout, their high-pass
+fields satisfy `Q_Nw_n=w_n` and `Q_Nbar w=bar w`.
+Thus (7) is also the zero-versus-unbounded negative test
+for the **fixed-high-pass** `q=infinity, p=1` endpoint
+in NS-29, at every preassigned finite `N`, for actual
+nonlinear solutions. It does not contradict that endpoint
+as a *conditional* continuation criterion for one datum.
+
 Therefore, for this fixed `N`, **no finite-valued bound**
 depending only on `E_0,nu,T` and the complete time records
 `{(P_Nu(t),R_N(t)):0<=t<=T}` can upper-bound the endpoint
