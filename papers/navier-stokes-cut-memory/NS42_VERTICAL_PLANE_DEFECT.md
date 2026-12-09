@@ -466,6 +466,10 @@ Indeed the integrated difference in (21) is only
 `O_(N,E,nu)(ell^(-1/2))`, while (18) costs
 `O(ell^(3/2))`. Formula (22) targets exactly the
 pure off-plane part of the fixed-cut NS42 split.
+Its half-viscosity diagnostic `Xi_off` in (7d) is
+pointwise at least the full-viscosity positive part
+in (22), so that sufficient split gate also has no
+energy-only upper allowance across smooth data.
 It excludes an **energy-only** time allowance for
 that part, while leaving a complete-profile dynamic
 allowance and the one-datum blowup question open.
