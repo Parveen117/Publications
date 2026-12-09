@@ -277,6 +277,10 @@ is finite toward a proposed maximal time at one fixed
 cut, full H1 continuation follows. The planar and mixed
 terms have energy-paid coefficients; the remaining
 integral has no known complete-profile all-data bound.
+The direct whole-plane version needs no radial cut:
+`int [M((I-P_0)u)-(nu/2)||Delta(I-P_0)u||²]_+dt`
+finite toward a proposed maximal time also suffices
+for full H1 continuation.
 [One-channel continuation proof: NS-48](NS48_ONE_CHANNEL_OFFPLANE_GATE.md).
 
 Finally, the infinite packet sum produces one `L²` datum
