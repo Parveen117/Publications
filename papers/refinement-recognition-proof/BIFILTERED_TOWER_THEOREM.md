@@ -6,7 +6,7 @@
 
 The TVSP lambda/Jacobian source T42 defines a response section Lambda and covariant layers L_1=Lambda, L_(r+1)=nabla L_r, with L_r in E tensor (T*M)^(tensor (r-1)). The integer r is derivative order; it is neither elapsed time nor approximation precision. A different integer n can label rational enclosure precision, partition refinement or observer resolution. Raw L_r belong to different tensor types and need not converge or even have bounded norms. A common value must be constructed through declared graded observations and typed normalization.
 
-Let D=N_0 x N_0 with coordinatewise order. For each (n,r), let X_(n,r) contain a complete typed packet: source, target, observer, complementary record, any phase/scale and lawful memory. Declare horizontal resolution arrows H_(n,r):X_(n,r)->X_(n+1,r), vertical tower arrows V_(n,r):X_(n,r)->X_(n,r+1), including their actions on the whole packet. Noninvertible arrows are allowed. Their indices are formal stages, not physical time. Actual response derivatives enter only through an explicit map from T42's tensor bundle to the chosen X_(n,r).
+Let D=N_0 x N_0 with coordinatewise order. For each (n,r), let X_(n,r) contain a complete typed packet: source, target, observer, complementary record, any phase/scale and lawful memory. Declare horizontal resolution arrows H_(n,r):X_(n,r)->X_(n+1,r), vertical tower arrows V_(n,r):X_(n,r)->X_(n,r+1), including their actions on the whole packet. Noninvertible arrows are allowed. Their indices are formal stages, not physical time. Actual response derivatives enter only through an explicit map from T42's tensor bundle to the chosen X_(n,r). Iterating the tensor-valued covariant derivative requires a declared tangent connection as well as the response-bundle connection; §5 supplies both in its analytic setting.
 
 ## 2. RRP-4a: exact path independence iff every elementary square closes
 
@@ -56,7 +56,7 @@ A cofinal diagonal schedule and its modulus alone prove that schedule's value on
 
 ## 5. RRP-4d: a genuine restricted analytic if-and-only-if theorem
 
-Let M be a connected real-analytic manifold, E a finite-rank real-analytic bundle, nabla an analytic connection on E, and Lambda_1,Lambda_2 analytic sections. Let x_0 be an interior point. Then
+Let M be a connected real-analytic manifold, E a finite-rank real-analytic bundle, and Lambda_1,Lambda_2 analytic sections. Choose analytic connections on E and on TM; let nabla denote their induced tensor-product connection on every E tensor (T*M)^(tensor r). Let x_0 be an interior point. Then
 
     Lambda_1 = Lambda_2 on M
     iff nabla^r(Lambda_1-Lambda_2)(x_0)=0 for every r>=0. (5)
