@@ -2,6 +2,7 @@
 
 Start with [NS-1–43: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
+[Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
