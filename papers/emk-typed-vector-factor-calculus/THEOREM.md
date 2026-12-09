@@ -52,7 +52,7 @@ The empty downstream product is identity. Equation (3) is finite ordered integra
 
 ## 5. What a closed product must retain
 
-The RKF factorization source describes a hierarchy-resolved sector Sigma with increments A_j, winding and memory. Its ordered holonomy is U_Sigma=exp(A_n)...exp(A_1). At an **admissible complete-state return cut**, U_Sigma=U_right U_left; winding adds; memory concatenates in order; the curvature ledger has left, right and cross-factor terms. These conditions are part of the source's admitted finite-word category.
+The RKF factorization source describes a hierarchy-resolved sector Sigma with increments A_j, winding and memory. Its ordered holonomy is U_Sigma=exp(A_n)...exp(A_1). At an **admissible complete-state return cut**, U_Sigma=U_right U_left; winding adds; memory concatenates in order; the curvature ledger has left, right and cross-factor terms. These conditions are part of the source's admitted finite-word category. Here “closed ordered product” means this RKF12 finite holonomy together with complete-state winding, memory and curvature ledgers; no identification with a separate Vault Morphic closed product is asserted.
 
 **Theorem V3 (endpoint no-go).** Equality of the endpoint product does not imply equality of the full ordered factor record, and metric return does not imply vector or sheet return.
 
