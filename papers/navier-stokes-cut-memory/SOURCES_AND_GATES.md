@@ -416,6 +416,18 @@ component; its unconditional payment and the off-plane
 source remain open. NS-44's large force norm alone does
 not imply that the signed enstrophy exchange is large.
 
+NS-46 [tests the positive signed plane transfer dynamically](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md).
+Two explicit horizontal streamfunctions with disjoint vertical
+profiles produce a nonzero cross-profile enstrophy pairing.
+The exact vertically integrated equation and NS-15's uniform
+H6 local control retain a positive transfer `>=c/ell²`
+on expanding tori; exact concentration makes its positive
+time integral `>=c ell` at fixed energy on a shrinking
+smooth interval. Thus NS-45's conditional plane H1 dock
+cannot receive an energy-only positive-transfer allowance.
+The kinetic exchange remains energy-paid, and a
+complete-profile joint-source law remains open.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
