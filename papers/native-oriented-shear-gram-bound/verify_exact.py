@@ -54,6 +54,13 @@ assert matzero(R * K * R.T - L)
 F_rot = -(R.T * An * R * R.T * As * R
           - R.T * As * R * R.T * An * R) / 4
 assert matzero(F_rot - f * J)
+phi = sp.symbols("phi", real=True)
+Q = sp.Matrix([[sp.cos(phi), -sp.sin(phi)], [sp.sin(phi), sp.cos(phi)]])
+passive = Q.T * (a * K + b * L) * Q
+assert sp.trigsimp(passive[0, 0] - a * sp.cos(2 * phi)
+                  - b * sp.sin(2 * phi)) == 0
+assert sp.trigsimp(passive[0, 1] + a * sp.sin(2 * phi)
+                  - b * sp.cos(2 * phi)) == 0
 print("Nonidentity SPD frame, SO(2) covariance and 45-degree axes: passed")
 
 # Full-chart H170 constrained pair at x=0 and its pointwise extension

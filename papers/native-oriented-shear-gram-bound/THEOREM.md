@@ -83,7 +83,8 @@ axis rescaling do not follow.
 Lagrange identity
 \((ad-bc)^2=(a^2+b^2)(c^2+d^2)-(ac+bd)^2\)
 proves the determinant and bound. Under \(E\mapsto ER(\varphi)\),
-both coefficient vectors rotate through the same angle \(2\varphi\);
+both coefficient vectors rotate through the same angle \(-2\varphi\)
+for the convention \(R(\varphi)=\exp(\varphi J)\);
 their norm, dot product and signed determinant stay fixed.
 Reflection reverses the declared orientation and the sign of \(f\).
 \(\square\)
@@ -160,12 +161,16 @@ angle is \(\Theta=-\int_Dd\omega\). Since
   \qquad |e^{i\Theta}-1|\le|\Theta|.}                    \tag{H176.9}
 \]
 
-The first inequality is sharp pointwise; integrated equality also
-requires the curvature sign not to cancel across \(D\). The
-quantities depend on the selected normal and proper spatial
-directions. The formula is covariant under their ordinary
-coordinate reparametrizations, but it does not select a foliation
-or turn a fixed-coordinate phase into a Dirac observable.
+The first inequality is sharp pointwise. Integrated equality
+requires pointwise saturation almost everywhere and a common
+curvature sign wherever the curvature is nonzero. A proper
+orthochronous Lorentz boost of \((n,s)\) preserves \(f\), since
+the ordered base area is invariant. It also preserves
+\(d_{\rm full}\), the negative Lorentz contraction of the
+matrix one-form \(G^{-1}dG\) with itself under the trace, divided
+by four. The separate strengths and the bound's integrand can
+depend on the boost. Selection of a spacetime region for a
+physical measurement needs additional data.
 
 H148 already derived the spin commutator; H176 is its elementary
 two-dimensional Gram and norm reformulation with H170's exact
