@@ -225,6 +225,17 @@ this is distinct from the globally smooth endpoint
 pair in the main theorem.
 [Exact split and stress tests: NS-42](NS42_VERTICAL_PLANE_DEFECT.md).
 
+The plane-force derivative loss is dynamic: NS-44 constructs
+fixed-energy actual smooth 3D solutions for which the
+squared `L²_tL²_h` norm of the projected quadratic return
+is at least `c ell^(3/2)` on shrinking intervals. The
+stress itself remains energy-paid in `L²_tL²_h`, and the
+return is energy-paid only in `L²_tH^-1_h`. Thus an
+energy-only forced-planar gradient estimate cannot follow
+by silently gaining a spatial derivative; a profile-aware
+mechanism remains possible.
+[Dynamic plane-return witness: NS-44](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md).
+
 Finally, the infinite packet sum produces one `L²` datum
 outside `H¹` with infinite endpoint integral at its
 rough **initial** trace; its flow is smooth for `t>0`.
