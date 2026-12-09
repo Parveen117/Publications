@@ -9,6 +9,11 @@
       ],
       "commuting_paths": 10
     },
+    "bounded_error_composition": {
+      "composite": "3/8",
+      "first": "1/8",
+      "second": "1/4"
+    },
     "cocycle_and_memory_controls": {
       "bad_triple": [
         -2,
@@ -46,6 +51,16 @@
       "stacked_sample_pairs": 81,
       "stacked_target_collisions": 0
     },
+    "joint_equality_and_transfer": {
+      "cross_modulus": "209/5184",
+      "moving_frame_residual": "1",
+      "polynomial_derivative_at_one": "1",
+      "quadrant": [
+        6,
+        4
+      ],
+      "sampled_stages": 49
+    },
     "joint_tail_control": {
       "nonuniform_diagonal_trap": true,
       "quadrant": [
@@ -69,6 +84,32 @@
       ],
       "skew_parameter": "5/7"
     },
+    "observer_quotient_equality": {
+      "full_record_distance": "1",
+      "observer_distance": "0"
+    },
+    "order_not_identity": {
+      "admitted_tolerance_orders": [
+        1,
+        2,
+        3
+      ],
+      "first_rejected_order": 4,
+      "gap": "1/8",
+      "one_sided_counterexample": [
+        "0",
+        "1"
+      ]
+    },
+    "ordered_interval_hull": {
+      "hull_modulus": "113/2592",
+      "offset_disjoint_at_n": 4,
+      "quadrant": [
+        5,
+        4
+      ],
+      "represented_rational": "7/5"
+    },
     "pairing_and_asymmetry": {
       "asymmetric_defect": "1",
       "symmetric_defect": "0"
@@ -90,6 +131,6 @@
     }
   },
   "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
-  "schema": "rrp.exact-finite-contract.v2",
+  "schema": "rrp.exact-finite-contract.v3",
   "status": "COMPUTATIONALLY_CALIBRATED"
 }
