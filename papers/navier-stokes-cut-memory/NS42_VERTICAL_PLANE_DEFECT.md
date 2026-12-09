@@ -358,6 +358,79 @@ pure off-plane term in the split continuation criterion.
 It does **not** show a divergent *time-integrated* source
 along one flow; that remains the central dynamic gate.
 
+## 7. NS42-T1 — the pure off-plane net source carries a real short burst
+
+The NS-15 smooth concentration family makes the residual
+in the split gate dynamically nontrivial. Let `u_ell(t)`
+be the **actual unforced** fixed-energy solution in
+NS-15 (4) on `0<=t<=t_ell=delta*ell^(-5/2)`.
+Write `A_ell=P_0u_ell`, `B_ell=(I-P_0)u_ell` at each
+time, and define `Gamma(f)=M(f)-nu*||Delta f||_2^2`
+for any solenoidal field `f`, autonomous or not.
+The period-uniform `H^6` bound NS-15 (2)–(3) and its
+change of variables give
+
+\[
+ \sup_{0\le t\le t_\ell}\|\nabla u_\ell(t)\|_2^2
+ \le C\ell^2,
+ \qquad
+ \sup_{0\le t\le t_\ell}\|\Delta u_\ell(t)\|_2^2
+ \le C\ell^4.                                     \tag{17}
+\]
+
+The NS-40 planar algebraic estimate (5), applied to
+`A_ell` **at one time** without any autonomous-flow
+assumption, gives
+`(Gamma(A_ell))_+<=C_nu*||grad A_ell||_2^4`.
+By (7b), the mixed defect satisfies
+`|D(A_ell,B_ell)|<=nu*||Delta B_ell||_2^2/2
+ +C_nu*||grad A_ell||_2^2*||grad B_ell||_2^2`.
+Projection orthogonality and (17) therefore yield
+
+\[
+ \int_0^{t_\ell}
+   \left[(\Gamma(A_\ell))_+
+         +|\mathcal D(A_\ell,B_\ell)|\right]dt
+ \le C_\nu\ell^4t_\ell
+ \le C'_\nu\ell^{3/2}.                     \tag{18}
+\]
+
+NS-15 (2),(5)–(6) give the **signed** full-field lower
+bound
+
+\[
+ \int_0^{t_\ell}\Gamma(u_\ell(t))dt
+ \ge c\ell^2-C_\nu\ell^{3/2}.              \tag{19}
+\]
+
+The exact plane/off-plane decomposition (5), now with
+`w=u_ell`, says
+`Gamma(u_ell)=Gamma(A_ell)+Gamma(B_ell)
+ +D(A_ell,B_ell)`. Subtract (18) from (19):
+
+\[
+ \boxed{\displaystyle
+ \int_0^{t_\ell}(\Gamma(B_\ell(t)))_+dt
+ \ge\int_0^{t_\ell}\Gamma(B_\ell(t))dt
+ \ge c\ell^2-C''_\nu\ell^{3/2}
+ \longrightarrow\infty.}                        \tag{20}
+\]
+
+Every full datum `u_ell(0)` has the **same** exact
+kinetic energy, every `B_ell(t)` has zero vertical
+average, and the interval is a genuine smooth
+Navier–Stokes interval below its local lifespan.
+For any prescribed `T>0`, all sufficiently large
+`ell` have `t_ell<T`.
+Thus even after the energy-paid mixed coefficient is
+removed, the pure off-plane **net** source defeats an
+energy-only time budget across smooth data. The
+off-plane field is driven by the planar field; (20)
+does not posit an autonomous PDE for `B_ell`.
+The intervals shrink and the complete initial profiles
+vary, so (20) proves neither a single singular flow
+nor a contradiction to a profile-dependent source bound.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
@@ -367,4 +440,5 @@ along one flow; that remains the central dynamic gate.
 | Energy-class plane stress (8)–(9) | Vertical averaging, 2D Ladyzhenskaya and energy law |
 | Instantaneous derivative-loss witness (10)–(13) | Exact two-wave Fourier coefficient and nonzero Leray projection |
 | Pure off-plane pointwise stress test (14)–(16) | NS-10 concentration, exact plane split and scaling |
+| Dynamic pure off-plane excess (17)–(20) | NS-15 uniform local estimates plus the energy-paid split |
 | All-data bound for pure off-plane source or forcing | Not established |
