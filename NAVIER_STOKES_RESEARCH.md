@@ -160,7 +160,7 @@ and off-plane complement. Its low plane receives a quadratic
 Reynolds return; the mixed high-pass stretching is also
 quadratic in the off-plane field and bounded by planar
 Lipschitz rate times off-plane enstrophy. The plane Reynolds stress has an energy-paid
-`L^(4/3)_t L²` bound, whose divergence falls short of
+`L²_t L²` bound, whose divergence falls short of
 the planar gradient balance. The pure off-plane cubic
 source and forced planar dynamics remain.
 The all-scale positive time budget
