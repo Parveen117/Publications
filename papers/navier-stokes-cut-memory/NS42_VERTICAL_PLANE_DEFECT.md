@@ -134,9 +134,50 @@ all-data gate therefore remains open; no sign or
 smallness is inferred from the exact cancellation of
 the terms linear in `b`.
 
+## 4. The part of the plane return already paid by energy
+
+The quadratic forcing in (2) does possess a genuine
+energy-class time budget. Put
+`R=P_0(z tensor z)`, a tensor on the horizontal
+two-torus. Jensen's inequality in the vertical variable
+and the three-dimensional Gagliardo–Nirenberg inequality
+for the mean-zero `z` give
+
+\[
+ \|R(t)\|_{L^2(\mathbb T^2)}
+ \le\|z(t)\|_{L^4(\mathbb T^3)}^2
+ \le C\|z(t)\|_2^{1/2}
+        \|\nabla z(t)\|_2^{3/2}.
+                                                        \tag{8}
+\]
+
+The full energy law and orthogonal projection imply
+`sup_t||z(t)||_2^2<=E=||u(0)||_2^2` and
+`int_0^T||grad z||_2^2dt<=E/(2nu)`. Raising (8) to
+the power `4/3` and integrating yields the uniform
+energy-paid bound
+
+\[
+ \boxed{\displaystyle
+ \int_0^T\|P_0(z\otimes z)(t)\|_2^{4/3}dt
+ \le C\frac{E^{4/3}}{\nu}.}                  \tag{9}
+\]
+
+Since the plane forcing is `-P_0 P div(z tensor z)`,
+(9) pays it in `L_t^(4/3) H_h^(-1)` with norm at most
+`C E*nu^(-3/4)`. This is a positive estimate for the
+**whole plane** return, not merely one fixed retained
+mode. It falls short of the `L_t^2 L_h^2` forcing level
+that would pair directly with `-Delta_h theta` in the
+NS-40 scalar-gradient balance; there is both a spatial
+derivative loss and a time-integrability gap. The mixed
+source (6) and pure off-plane cubic term remain separately
+unpaid. Equation (9) is not an all-data regularity proof.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
 | Source decomposition (3)–(5) | Curl/strain expansion and orthogonality |
 | Mixed quadratic bound (6)–(7) | Cauchy–Schwarz and planar Lipschitz rate |
+| Energy-class plane stress (8)–(9) | Jensen, 3D interpolation and energy law |
 | All-data bound for pure off-plane source or forcing | Not established |
