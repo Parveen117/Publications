@@ -1,5 +1,14 @@
 {
   "checks": {
+    "bifiltered_path_control": {
+      "bad_memory_defect": "1",
+      "bad_visible_agreement": true,
+      "common_full_record": [
+        "5",
+        "1"
+      ],
+      "commuting_paths": 10
+    },
     "cocycle_and_memory_controls": {
       "bad_triple": [
         -2,
@@ -10,6 +19,19 @@
       "good_triples": 125,
       "required_composite_label": 2
     },
+    "finite_analytic_jet_control": {
+      "first_nonzero_jet": "5040",
+      "polynomial": "x^7",
+      "zero_jet_orders": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
     "finite_moment_prefix_control": {
       "negative_square": "-1/20",
       "scope": "toy signed finite source; not the actual zeta source",
@@ -19,11 +41,33 @@
         2
       ]
     },
+    "finite_target_control": {
+      "blind_pair_target_difference": "1",
+      "stacked_sample_pairs": 81,
+      "stacked_target_collisions": 0
+    },
+    "joint_tail_control": {
+      "nonuniform_diagonal_trap": true,
+      "quadrant": [
+        6,
+        4
+      ],
+      "rational_modulus": "145/5184",
+      "sampled_pair_count": 625
+    },
     "nested_limit_negative_control": {
       "diagonal": 1,
       "m_then_n": 1,
       "n_then_m": 0,
       "second_cofinal_schedule": 0
+    },
+    "nonreciprocal_entropy_control": {
+      "entropy_quadratic": "13",
+      "response": [
+        "-1/7",
+        "-31/7"
+      ],
+      "skew_parameter": "5/7"
     },
     "pairing_and_asymmetry": {
       "asymmetric_defect": "1",
@@ -46,6 +90,6 @@
     }
   },
   "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
-  "schema": "rrp.exact-finite-contract.v1",
+  "schema": "rrp.exact-finite-contract.v2",
   "status": "COMPUTATIONALLY_CALIBRATED"
 }
