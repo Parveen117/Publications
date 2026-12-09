@@ -83,7 +83,7 @@ Equations (7)–(9) are separate obligations, not consequences of the theorem al
 
 ## 5. Status and next construction gate
 
-RRP-2a and RRP-2b are PROVED_ALGEBRAICALLY for a declared coherent typed diagram. The completion result is PROVED UNDER THE STATED REPRESENTATION ASSUMPTIONS by standard metric completion; it is not a proof that the representation exists for every full native carrier. MR-03 establishes the conditional cocycle lift but its law does not construct the particular refinement labels required by (3).
+RRP-2a and RRP-2b are PROVED_ALGEBRAICALLY for a declared coherent typed diagram. The completion result is PROVED_ALGEBRAICALLY under the stated representation assumptions by standard metric completion; it is not a proof that the representation exists for every full native carrier. MR-03 establishes the conditional cocycle lift but its law does not construct the particular refinement labels required by (3).
 
 The next foundational task is a source-specific construction of Z, R and pi_0 from the full lambda/compass cuts and pairing, with recovered middle identity, complement and memory retained. One successful classical chart or finite certificate cannot discharge that construction gate.
 
