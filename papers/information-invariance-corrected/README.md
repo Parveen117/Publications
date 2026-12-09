@@ -3,7 +3,7 @@
 `paper/information_invariance_v1_original.tex` — the original draft (kept for provenance).
 `paper/information_invariance_v2.tex` and its PDF — preserved corrected edition and certificate lineage.
 `paper/information_invariance_v3.tex` — preserved conditional moving-inertial-frame edition.
-`paper/information_invariance_v4.tex` — current working paper; exact Einstein–Maxwell packet source and moving-detector probe, metric phase blindness, rank-two metric event example, and an explicit flat-response/active-Ricci no-go. The v2 negative gravity and quantum verdicts remain in force.
+`paper/information_invariance_v4.tex` — current working paper; exact Einstein–Maxwell packet source and moving-detector probe, metric phase blindness, rank-two metric event example, a scoped flat-response/active-Ricci no-go, and a dimensionless relational packet-intensity form preserved by a common local detector velocity change. The v2 negative gravity and quantum verdicts remain in force.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -22,6 +22,7 @@
 | `micro_chi_characterisation.py` | N (full correlation symmetry ⟺ χ≡1), O (χ≡1 ⇒ Ω=0; converse requires faithful observation) |
 | `moving_frame_pullback.py` | P (passive Lorentz pullback covariance and rank-two local gate); exact rational affine controls including a closed one-path holonomy counterexample. General smooth identity has a written proof in v3 |
 | `CM1_preparation_detector.py` | Q–T: rational source-rank/phase and orientation controls, positive detector-rescaling phase control, H93 metric event Jacobian leading jet, and flat-response/active-Ricci control. General restricted statements have written proofs in v4 and depend on the exact H93/H137/H145/H146 constructions |
+| `CM2_detector_ratio.py` | U: exact rational fixed-slice intensity ratio, angle and differential controls under common and unequal local detector scalings. The selected common-velocity theorem has a written proof in v4; global angular topology and general smooth statements are not finite certificates |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
@@ -29,6 +30,7 @@ Rule for this folder: a sentence may claim a result only if the ledger lists it 
 python3.12 papers/information-invariance-corrected/certificates/l1_certificates.py
 python3.12 papers/information-invariance-corrected/certificates/moving_frame_pullback.py
 python3.12 papers/information-invariance-corrected/certificates/CM1_preparation_detector.py
+python3.12 papers/information-invariance-corrected/certificates/CM2_detector_ratio.py
 python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
@@ -91,3 +93,22 @@ certificate `CM1_RESULT.json` and `EXPECTED_CM1.sha256` check selected exact
 rational controls; analytic proofs and underlying exact sector carry the
 general restricted results. Null electrovac metric/matter nonuniqueness has
 prior art (Torre, *Class. Quantum Grav.* **31**, 045022, 2014).
+
+Theorem U strengthens the moving-detector probe on the common initial slice.
+For one longitudinal velocity setting shared by two separated packet supports,
+each fixed-slice electric intensity has the same positive Doppler factor
+`exp(-2ρ)`. Their **dimensionless ratio** and signed relative polarization
+remain unchanged. The selected form `β_rel = log(J₁/J₂)·χ⁻¹dχ/i` and its two-form
+`dβ_rel = (2/a) da∧dϑ` on a local angular arc are therefore common-velocity invariant on the
+prepared family. The result does not extend automatically to unequal packet
+velocities or a new detector simultaneity slice. It is a chosen source
+diagnostic: observer preservation here does not mean the paper's strict
+information invariance `δ𝓘=0`, which would require flat response curvature.
+`CM2_RESULT.json` and its pinned SHA record finite common/unequal scaling
+controls; no new gravitational interaction is inferred.
+Equation (response-hypothesis) in v4 gives a **conditional** held-out
+rectangle test for a measured response form proportional to this source
+form, up to an exact term, with the same coefficient across compared
+velocities and calibrated units. Its coefficient and response map are not
+derived; the source invariant alone does not guarantee an invariant
+instrument response.
