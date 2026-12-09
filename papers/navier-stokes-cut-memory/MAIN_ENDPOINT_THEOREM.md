@@ -1,7 +1,7 @@
 # The finite-observer endpoint theorem: exact statement and proof chain
 
 9 December 2026. This is a concise entry point to the written
-proofs NS-32–43. The result is about the limits of a finite
+proofs NS-32–43, with signed-ledger supplements NS-44–45. The result is about the limits of a finite
 Fourier observer and of an energy-only strain allowance for
 **actual, unforced, globally smooth** three-dimensional
 periodic Navier–Stokes flows. It is **not** a solution of
@@ -237,6 +237,15 @@ Thus an energy-only forced-planar gradient estimate cannot follow
 by silently gaining a spatial derivative; a profile-aware
 mechanism remains possible.
 [Dynamic plane-return witness: NS-44](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md).
+
+The plane force is an **internal exchange**. NS-45 proves an
+absolute whole-plane kinetic-transfer budget `C E^(3/2)/nu`.
+Its enstrophy transfer occurs with opposite signs in the
+planar and off-plane balances and cancels when they are
+summed. A finite positive signed transfer into the plane
+bounds only its H1 component; an all-data bound on this
+transfer and on the coupled off-plane source is open.
+[Paired exchange ledger: NS-45](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md).
 
 Finally, the infinite packet sum produces one `L²` datum
 outside `H¹` with infinite endpoint integral at its
