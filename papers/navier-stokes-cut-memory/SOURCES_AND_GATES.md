@@ -364,7 +364,10 @@ NS-42 [splits the exact vertical-plane defect](NS42_VERTICAL_PLANE_DEFECT.md):
 linear off-plane terms vanish after vertical averaging.
 The plane receives a quadratic complementary-pair force,
 while mixed enstrophy stretching is bounded by
-`C*||grad a||_infinity*||grad b||_2²`. The full-plane
+`(nu/2)*||Delta b||_2²+(C/nu)*||grad a||_2²*||grad b||_2²`;
+energy pays the planar coefficient in time. A split
+continuation test remains for the forced planar net source
+and the pure off-plane cubic source. The full-plane
 Reynolds tensor has an energy-paid `L²_t L²` budget;
 its divergence loses a derivative and pure off-plane
 cubic stretching remains. The planar projection is forced,
