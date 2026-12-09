@@ -115,6 +115,10 @@ Y_j=CD^jc=rA^j+r^{-1}A^{-j}+kB^j+k^{-1}B^{-j},
 
 Here `Y_j=4/sqrt(χ_j)` is the positive normalized loop reading. These are
 dimensionless comparison records; `j` is **not** a physical time coordinate.
+The scan uses the continuous Cayley family **before** imposing both exact
+zero-leakage cut-preservation conditions of *Cut Quantisation*. Those two
+conditions select `q,p=±1` in the nontrivial sector and are not asserted at
+every generic scan setting.
 Put `O` for the four-row matrix with rows `C,CD,CD²,CD³` and
 `b_j=(Y_j,Y_{j+1},Y_{j+2},Y_{j+3})^T`. The source theorem proves that `O`
 is invertible exactly for positive `s,t` obeying
