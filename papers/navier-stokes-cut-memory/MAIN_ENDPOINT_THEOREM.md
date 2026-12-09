@@ -211,8 +211,11 @@ forces the **pure off-plane positive net-source integral**
 to grow at least `c*ell^2-O(ell^(3/2))` at fixed full
 initial energy: the planar and mixed contributions cost
 only `O(ell^(3/2))` on that interval. This defeats an
-energy-only allowance even after paying the mixed term;
-a complete-profile dynamic bound remains open.
+energy-only allowance **at every preassigned finite
+Fourier cut** after paying the mixed term; removing
+finitely many low off-plane modes changes the time
+integral only by a lower-order amount. A
+complete-profile dynamic bound remains open.
 [Exact split and stress tests: NS-42](NS42_VERTICAL_PLANE_DEFECT.md).
 
 Finally, the infinite packet sum produces one `L²` datum
