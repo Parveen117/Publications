@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: global-versus-local finite constraints and a clock-dressed loop
+
+[H191](papers/native-skew-derivative-local-constraint-gate/THEOREM.md) replaces H190's naive two-site forward difference by any nonzero real skew finite derivative with K1=0. Its constant shift generates an exact continuous orthogonal symmetry of the constant-lapse free-Maxwell Hamiltonian. Yet at an explicit phase-space point every chosen diagonal local shift density vanishes while a pair of local Hamiltonian densities has nonzero Poisson bracket. This defeats even finite field-dependent coefficients for that declared diagonal shift and persists under exact quadratic Weyl commutators. An enlarged homogeneous quadratic algebra closes, but it is not a local hypersurface-deformation algebra or coupled gravity regulator.
+
+[H192](papers/native-shape-spin-loop-clock-dressing/THEOREM.md) fixes nonzero electric flux and the parabolic shape-cylinder quotient. H189's cusp-loop phase is a bounded unitary multiplier there, but its commutator with the H186 counterpart shape Hamiltonian is nonzero; the raw multiplier can even fail to preserve the common form domain. At a selected null-clock slice, propagator conjugation yields a unitary family that maps solutions to solutions and preserves the negative-momentum null-flux norm. This is a relational solution-space construction in a separate homogeneous quotient Hilbert space. It is not a physical sourced spacetime loop or a spatially varying quantum constraint observable.
+
 ## 10 December 2026: clock-choice comparison, modular framing and two-site gate
 
 [H188](papers/native-volume-null-clock-solution-comparison/THEOREM.md) explicitly maps vacuum positive-volume-frequency solutions to negative-null-momentum solutions. The mass-shell Jacobian makes their Klein–Gordon completions isometric; the unweighted null packet norm gives a different completion. At nonzero electric flux, the fixed reference-slice volume graph is not invariant under null translations, whereas the negative-momentum sector is. This proves the two selected subspaces differ as spaces of the same interacting solutions; it does not rule out other choices or abstract Hilbert isomorphisms.

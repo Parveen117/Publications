@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 10 December 2026: skew finite shift and clock-dressed spin phase
+
+[H191](papers/native-skew-derivative-local-constraint-gate/THEOREM.md) closes a two-sided diagnostic for its specified free-Maxwell finite derivative: global constant shift is an exact symmetry for nonzero skew K with K1=0, while local normal–normal brackets cannot close into the chosen pointwise diagonal shifts, even using finite field-dependent coefficients. Exact Weyl commutators retain the obstruction; the larger quadratic envelope is distinct from the Dirac constraints. Other discretizations and coupled gravity remain open.
+
+[H192](papers/native-shape-spin-loop-clock-dressing/THEOREM.md) closes a selected homogeneous fixed-flux shape-loop/clock test on the parabolic cylinder. The static cusp phase is unitary but fails the constraint commutator and can fail form-domain preservation; clock propagator dressing maps the quotient solution space into itself and preserves the null-flux norm. This is a chosen configuration-loop representation, not a physical sourced spacetime detector or full field-theory Dirac observable.
+
 ## 10 December 2026: clock choices, modular framing and a finite regulator
 
 [H188](papers/native-volume-null-clock-solution-comparison/THEOREM.md) closes the vacuum KG isometry between positive volume frequency and negative null momentum, including the exact momentum Jacobian and two tails separating unweighted packet norm. With fixed nonzero electric flux, its reference volume graph fails null-translation invariance even for smooth nonzero data. Other choices and scattering identifications remain open.
