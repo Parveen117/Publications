@@ -17,6 +17,7 @@ does not construct a native TVSP constitutive map.
 | Typed zero balance, NS-18, NS-21, NS-25, NS-30 | Four zero readings are inequivalent. An exact nonzero high-pass state has zero net production-minus-viscosity, stationary initial enstrophy, decaying kinetic energy, and an active nonlinear driver. Its source is a relative weighted transfer across distinct Laplacian shells. A planar-wavevector variant is globally smooth. | The rank-three example has only local smoothness asserted; a one-shell field cannot have this active net zero, and persistence and all-data continuation do not follow. |
 | Linear endpoint stress test, NS-31 | A fixed-energy globally smooth Stokes family accumulates an unbounded positive-middle-strain `L^1_tL^infinity_x` reading across nested heat scales. | This is not a nonlinear Navier–Stokes estimate; the nonlinear transport error remains open even though the associated 2D-plus-passive-scalar flows are globally smooth. |
 | Qualitative nonlinear geometry, NS-32 | A new quadrant-positive vorticity and signed scalar heat packet keeps its signs under the actual globally smooth planar Navier–Stokes evolution; the middle strain at the origin remains strictly positive for every finite time. | The Stokes family has a logarithmic time integral at fixed energy, but no uniform nonlinear lower bound on the size or ratio of the corner derivatives has been proved. |
+| Positive corner observable, NS-33 | The origin's horizontal hyperbolic coefficient is a positive Green-kernel vorticity moment; exact Duhamel formulas keep the advective memory and the scalar boundary derivative. | Local transport of the positive moment has either sign; uniform magnitude at each scale and a scalar-to-strain ratio remain unproved. |
 
 ## The exact remaining net-source gate
 
@@ -81,7 +82,9 @@ singular solution with all problem hypotheses verified.
    **linear Stokes** endpoint. NS-32 preserves its sign geometry
    through actual nonlinear planar transport, but quantitative
    scale persistence and the nonlinear endpoint lower bound
-   remain open.
+   remain open. NS-33 identifies a positive corner kernel
+   and the signed transport and passive-scalar memories that
+   must be controlled on viscous windows.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
