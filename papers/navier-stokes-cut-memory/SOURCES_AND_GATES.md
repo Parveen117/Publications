@@ -257,6 +257,16 @@ The same datum has a globally smooth 2D-plus-passive-scalar
 Navier–Stokes evolution, but the Stokes lower bound has
 **not** been transferred through nonlinear advection.
 
+NS-32 replaces the heat packet with positive odd-odd vorticity
++ a signed passive scalar; [read the exact sign proof](NS32_NONLINEAR_QUADRANT_SIGN.md).
+A quadratic-corner comparison and the parabolic maximum
+principle prove that its actual, globally smooth Navier–Stokes
+flow has positive middle strain at the origin at each finite
+time. The proof is qualitative: it gives no uniform scale
+persistence or nonlinear logarithmic lower bound. The NIST
+DLMF [theta product](https://dlmf.nist.gov/20.5) certifies the
+initial quadrant sign.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
