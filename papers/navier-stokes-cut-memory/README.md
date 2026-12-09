@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-38](NS38_ALL_TIME_BLIND_SUBLATTICE.md) are written
+[NS-39](NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -255,6 +255,12 @@ derived spacetime is asserted.
     stays zero; the active globally smooth family's endpoint
     integral grows as `c log n`. The unresolved high fields
     and complete initial data remain distinct.
+41. **NS-39:** add a nonzero third-direction wave to each
+    NS-35 datum and adjust the passive reservoir to preserve
+    exact energy. An isolated projected Fourier coefficient
+    proves cross-plane coupling. Finite-horizon smooth
+    stability preserves the divergent endpoint lower bound;
+    global smoothness of the perturbed 3D flows is not proved.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -382,6 +388,9 @@ calibration, is an explicit future obligation.
 - [NS38_ALL_TIME_BLIND_SUBLATTICE.md](NS38_ALL_TIME_BLIND_SUBLATTICE.md):
   exact covering covariance and full-time identical zero
   low histories with zero versus logarithmic endpoint cost.
+- [NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md](NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md):
+  exact cross-plane Fourier coefficient and fixed-horizon
+  stability of the energy-only endpoint negative test.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
