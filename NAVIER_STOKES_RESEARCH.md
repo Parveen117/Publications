@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–36: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–37: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -128,6 +128,10 @@ NS-36 computes the initial gradient cost of that family;
 any profile-dependent endpoint allowance must permit at
 least `c log log K` growth along it for
 `K=1+||grad u_0||_2`. No matching upper bound follows.
+NS-37 constructs equal-energy globally smooth pairs with
+identical zero initial data at any prescribed finite Fourier
+cut; one has zero middle strain, while the other's endpoint
+integral grows as `c log n`. The future low histories differ.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
