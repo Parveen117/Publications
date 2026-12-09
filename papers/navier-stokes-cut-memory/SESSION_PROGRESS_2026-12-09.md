@@ -28,6 +28,7 @@ does not construct a native TVSP constitutive map.
 | Global rank-three handoff, NS-41 | Every member of a genuinely coupled 3D fixed-energy endpoint counterfamily is globally smooth; late planar H1 decay and finite-interval stability enter the small-data regime. Exact covering hides the family above every prescribed finite cut for all times, and each member's compensated-source time integral is finite uniformly over cuts. | Perturbations depend on the member; the bound is not uniform over data or an all-data 3D proof. |
 | Quadratic off-plane defect, NS-42 | Vertical averaging removes linear off-plane terms; 2D interpolation absorbs half the off-plane viscosity and leaves an energy-paid planar coefficient. The Reynolds tensor is energy-paid in `L²_t L²`; a split criterion isolates forced planar and pure off-plane net sources. NS-15 concentration gives `c ell²-O(ell^(3/2))` positive pure off-plane net-source integral at fixed full energy for every preassigned finite cut. | The forcing loses one derivative; no profile-dependent universal bound or single singular trajectory is proved. |
 | Single rough endpoint trace, NS-43 | The `1/j` packets converge in L² to one non-H¹ datum. Its actual 2D-plus-scalar flow is smooth for `t>0` and has infinite endpoint integral on every `(0,T)`. | Divergence occurs at the nonsmooth initial trace, not at positive time from Clay smooth data. |
+| Dynamic plane-return derivative loss, NS-44 | A fixed-energy genuine smooth 3D concentration family has projected off-plane-to-plane force with squared `L²_tL²_h` budget at least `c ell^(3/2)` on a shrinking interval. The full Reynolds stress is energy-controlled in `L²_tL²_h`, its divergence in `L²_tH^-1_h`. | This rules out an energy-only derivative upgrade across data. A full-profile time-history estimate and all-data continuation remain open. |
 
 [Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
 states the fixed-energy global rank-three observer pair
@@ -130,7 +131,10 @@ singular solution with all problem hypotheses verified.
    not a time-integrated blowup construction. NS-43
    realizes the NS-35 harmonic accumulation along one
    positive-time smooth trajectory whose initial trace
-   is outside H1.
+   is outside H1. NS-44 shows that the missing derivative
+   in the planar return persists over a genuine smooth
+   interval; any forced-planar estimate must use more
+   than kinetic energy alone.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
