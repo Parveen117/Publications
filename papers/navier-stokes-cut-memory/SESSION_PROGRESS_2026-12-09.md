@@ -26,6 +26,7 @@ does not construct a native TVSP constitutive map.
 | Rank-three robustness, NS-39 | A nonzero third-direction wave has an isolated projected cross-plane coefficient; finite-horizon smooth stability preserves the fixed-energy endpoint lower bound for actual 3D-dependent flows. | The perturbation may shrink with family index; only smoothness through the chosen finite horizon is established. |
 | Planar compensated source, NS-40 | Pointwise planar stretching identity and a complete initial-profile bound on the positive net high-pass source, uniform in the cut and time horizon. | The bound uses the initial scalar gradient and the closed 2D vorticity balance; it does not cover general 3D data. |
 | Global rank-three handoff, NS-41 | Every member of a genuinely coupled 3D fixed-energy endpoint counterfamily is globally smooth; late planar H1 decay and finite-interval stability enter the small-data regime. Exact covering hides the family above every prescribed finite cut for all times. | Perturbations depend on the member, so the planar-profile dependence and all-data 3D gate remain open. |
+| Quadratic off-plane defect, NS-42 | Vertical averaging removes all terms linear in the off-plane field; plane forcing is quadratic, and mixed high-pass stretching is bounded by planar Lipschitz rate times off-plane enstrophy. | Pure off-plane cubic source, full-plane forcing and the mixed time budget need new 3D control. |
 
 ## The exact remaining net-source gate
 
@@ -114,6 +115,10 @@ singular solution with all problem hypotheses verified.
    NS-41 uses the resulting planar decay and a late-time
    handoff to show the NS-39 coupled 3D counterfamily can
    be globally smooth, still with no all-data source bound.
+   NS-42 gives the exact vertical-plane split: mixed
+   stretching is quadratic in the off-plane field, while
+   the pure off-plane cubic term and quadratic plane
+   forcing remain unpaid in general 3D.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
