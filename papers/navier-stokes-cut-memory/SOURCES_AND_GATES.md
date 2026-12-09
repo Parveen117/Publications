@@ -297,6 +297,15 @@ grows at least as `c log n`. Each solution remains globally
 smooth. This still gives no complete-datum bound or Clay
 alternative.
 
+NS-36 computes the [initial gradient cost and weight threshold](NS36_ENDPOINT_PROFILE_COST.md):
+for the NS-35 family `||grad f_n||_2` grows like `rho*2^m/m`,
+so any universal allowance depending also on this initial
+norm needs at least `c log log(1+||grad f_n||_2)` growth
+along the family. This is a necessary lower calibration,
+not a new profile-dependent upper bound. Heavier power
+weights defeat this particular quadratic-tail estimate;
+that does not rule out another mechanism.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
