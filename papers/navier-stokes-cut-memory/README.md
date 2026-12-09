@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-30](NS30_TYPED_ZERO_BALANCE.md) are written
+[NS-31](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -201,6 +201,12 @@ derived spacetime is asserted.
     shell transfer: one occupied Laplacian shell cannot
     support this active net zero. Only a time-history
     inequality closes continuation.
+33. **NS-31:** positive middle strain from nested heat-kernel
+    packets accumulates an unbounded endpoint time integral at
+    fixed energy for **linear Stokes** flow. The associated
+    2D-plus-passive-scalar Navier–Stokes data are globally
+    smooth, but transferring the lower bound through nonlinear
+    transport remains an open gate.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -303,6 +309,9 @@ calibration, is an explicit future obligation.
   exact operator typing of four zero readings and an active
   nonzero field whose net high-pass source is zero, with
   its necessary multishell transfer relation.
+- [NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md):
+  exact fixed-energy multiscale Stokes endpoint obstruction
+  and the separately stated nonlinear transfer obligation.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
