@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: doubled two-flavor matter mixed quantum target
+
+[QG-H139](papers/native-two-polarization-mixed-quantum-return/THEOREM.md) closes the **selected flat periodic two-polarization matter algebra** by adding H97/H108's independent full-Fock current copies: each chirality has `c=2`, pure matter H–H and D–D central terms cancel, and D–H has `(m³−m)/3`. A focused first-mode finite occupation check confirms the `m=2` one-chirality norm squared `1`; the full Virasoro identity uses the full positive-energy Fock representation. H89's second-class silent-current gate applies to both flavors, with a regulator-dependent bare cost floor `2ħ_*k`. Coupled metric ordering, field-dependent structure functions, full common-domain quantum constraints, Gauss and native clock/metric selection are still **open**. [Review map](papers/native-two-polarization-mixed-quantum-return/SOURCE_MAP.md).
+
 ## 9 December 2026: limited native paired-event record and a metric-blind negative control
 
 [QG-H138](papers/native-paired-event-polarization-record/THEOREM.md) closes a finite two-event **operator/observer** construction: its ordered quadratic record preserves event residues, satisfies `π₀ Zλ=Z₀ π₀`, and intertwines predeclared common/relative rational rotations with an exactly compositional four-slot event arrow. Both source norms stay fixed under a relative turn while the complementary dot/wedge record changes; a focused noncommutative symbolic check confirms the algebra. The record cut is block compatible and has zero seam return. The classical adapter must reproduce H137's same full metric for angle-rotated separated packets while keeping the signed relation available. Event selection, full compass, coupled gravity dynamics, positive physical Hilbert space, gauge-path equivalence and local quantum ADM/Gauss closure remain **open**. [Review map](papers/native-paired-event-polarization-record/SOURCE_MAP.md).
