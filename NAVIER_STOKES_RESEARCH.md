@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–41: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–42: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -155,6 +155,13 @@ counterfamily to globally smooth 3D solutions, still with
 profile-dependent perturbation size. Exact covering also
 makes their low-mode records zero for all times at any
 prescribed finite cut.
+NS-42 decomposes a general 3D field into vertical average
+and off-plane complement. Its low plane receives a quadratic
+Reynolds return; the mixed high-pass stretching is also
+quadratic in the off-plane field and bounded by planar
+Lipschitz rate times off-plane enstrophy. The pure off-plane
+cubic source and forced planar dynamics are the remaining
+parts of this decomposition.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
