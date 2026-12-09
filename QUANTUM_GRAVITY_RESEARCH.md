@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: complementary incident cuts couple spin and current exchange
+
+[H205](papers/native-complementary-cut-spin-current-area/THEOREM.md) extends H203's special incoming pair to arbitrary one-way real cut velocities r,s at a normalized marked corner. H148's selected transverse spin is varsigma=(r·s)/2. If the imported electrovac area condition holds at that corner, the time derivative of the unmodified R36 leading-current divergence is ∂tK=-2det(r,s). Hence (2varsigma)^2+(∂tK/2)^2=||r||²||s||², and the marked current-gradient cost is at least 2|det(r,s)|. H199's r=(a,0),s=(b,b) balances dot and wedge at an unsigned 45° angle. After H195's extra directional calibration and explicit recentering to zero-carrier tangent probes, the symmetric native response coefficient matches 2varsigma and the role-commutator coefficient matches -∂tK; their operators remain distinct. The general result is a necessary corner identity, not a full electrovac existence theorem or universal root-two physical correction.
+
 ## 10 December 2026: explicit finite-tail analytic interaction patch
 
 [H204](papers/native-interacting-cut-analytic-enclosure/THEOREM.md) applies an explicit holomorphic contraction to H199's already imported Einstein–Maxwell characteristic cut and Maxwell system. On a declared complex first-jet ball, its vector right-hand side has norm at most 100 and Fréchet Lipschitz bound 12000. For |a|,|b|<=1/4 and |p|,|q|<=1, a bidisk of radius d=1/100000 has contraction factor 3/25 and a rational Picard tail. At a=b=1/4,p=1,q=-1/2, the selected real square has a direct marked-spin matrix lower bound 159/6250>1/40; a separate four-step enclosure retains a lower bound 1086969/42968750>1/40. The theorem explicitly handles complex-domain/denominator control and finite mixed-jet errors. It certifies a local analytic patch, not a native source law, global scattering or quantum gravity.

@@ -179,6 +179,8 @@ quantum state gates open.
 
 [H204](papers/native-interacting-cut-analytic-enclosure/README.md) gives explicit holomorphic Picard constants and a certified nonzero-spin real patch for H199's conditional classical interaction, with a separate finite-depth tail. It imports the field law and does not close the quantum constraints.
 
+[H205](papers/native-complementary-cut-spin-current-area/README.md) gives a typed complementary cut identity at the interaction corner: incoming dot product fixes selected spin, oriented area fixes necessary native-current exchange, and their squared readings satisfy a Pythagorean relation. H199's diagonal pair balances them at 45 degrees within its declared adapter; arbitrary pairs still face the remaining field equations.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
