@@ -124,9 +124,9 @@ singular solution with all problem hypotheses verified.
    static field whose pure off-plane net source exceeds
    viscosity pointwise by an arbitrary amount; this is
    not a time-integrated blowup construction. NS-43
-   shows that the NS-35 harmonic accumulation can occur
-   along one positive-time smooth trajectory only after
-   the initial trace leaves H1.
+   realizes the NS-35 harmonic accumulation along one
+   positive-time smooth trajectory whose initial trace
+   is outside H1.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
