@@ -53,7 +53,7 @@ This is a proof of the calculus's conditional soundness. It does not verify arbi
 
 ## 4. Worked uses and stopping points
 
-**Pythagoras.** A declared positive pairing B and two changes u,v with Re B(u,v)=0 provide an ALG derivation Q(u+v)-Q(u)-Q(v)=0. Reference transport either preserves B or co-transports it; refinement of the length reading gives sound numeric enclosures for sqrt(Q(u+v)). Deriving B from full native cuts remains a separate ADAPTER/foundation obligation.
+**Pythagoras.** A declared real symmetric or complex Hermitian positive pairing B and two changes u,v with Re B(u,v)=0 provide an ALG derivation Q(u+v)-Q(u)-Q(v)=0. Reference transport either preserves B or co-transports it; refinement of the length reading gives sound numeric enclosures for sqrt(Q(u+v)). Deriving B from full native cuts remains a separate ADAPTER/foundation obligation.
 
 **Square root of two.** An exact rational bisection invariant l_n^2<=2<=u_n^2 and width 2^(-n-1) is an ENC and TAIL proof. The resulting positive value c has |c^2-2|<=3·2^(-n-1) at every stage, so the ZERO rule establishes c^2=2.
 
@@ -63,7 +63,7 @@ This is a proof of the calculus's conditional soundness. It does not verify arbi
 
 The exact two-depth array f(n,m)=1 for m>=n and 0 otherwise defeats the nested-depth rule if only separate iterated limits are used. The MR-03 scalar-shadow/memory pair defeats the PATH rule if memory is discarded. CLA-T3 defeats any domain rule that promotes an arbitrary fixed finite moment prefix to all-degree positivity. A shear with an unchanged Euclidean form defeats a reference rule that silently treats arbitrary frames as isometries.
 
-Status: RULE SOUNDNESS PROVED UNDER DECLARED LEAF HYPOTHESES. Universal completeness of the calculus, automatic source proof discovery, full native lambda-carrier construction, arbitrary formal-assistant verification, and all-width arithmetic positivity: OPEN.
+Status: rule soundness PROVED_ALGEBRAICALLY under declared leaf hypotheses. Universal completeness of the calculus, automatic source proof discovery, full native lambda-carrier construction, arbitrary formal-assistant verification, and all-width arithmetic positivity: OPEN.
 
 Sources:
 - Publications/papers/refinement-recognition-proof/FOUNDATION.md@codex/refinement-recognition-proof-20261209 (scalar enclosure).
