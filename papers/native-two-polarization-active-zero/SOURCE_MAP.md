@@ -22,6 +22,14 @@ angle independent, while the second packet's Maxwell two-form moves.
 The \(\theta\leftrightarrow-\theta\) pair is a negative control for an
 area-plus-one-signed-channel observer.
 
+An independent focused SymPy check in Python 3.12.16 evaluated the
+four-dimensional Christoffel/Ricci component for the nontrivial local
+polynomial source \(\alpha_{y,U}=2U\), \(\alpha_{z,U}=3U^2\) with
+\(e^2=\kappa_g=1\) and a matching \(W''=-(4U^2+9U^4)/2\). It asserted
+\(R_{UU}-\kappa_gT_{UU}=0\) exactly, including both nonzero
+polarizations. This focused symbolic example corroborates the written
+general proof; it is not a certificate of the full solution family.
+
 **Boundary.** These are analytic identities in a chosen classical
 4D Einstein–Maxwell model and its marked torus. They give no native
 dimension-selection law, quantum physical Hilbert space, quantum
