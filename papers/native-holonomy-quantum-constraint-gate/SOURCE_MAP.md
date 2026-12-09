@@ -36,6 +36,9 @@ Source snapshot: `Parveen117/Publications@78baeb84e579b3d2faa831c370df2b148d31c9
    unitary preserves \(I\) on the transported common domain.
    Taking a unitary that changes one generator but not the other
    is a different representation/candidate, not H150-T2.
+   For a passive bounded holonomy \(Z\) in the matter commutant,
+   functions of one \(Z\) commute with each other; repeat the
+   mode-2/3 contradiction with \(f_0(Z)\).
 3. Check H113.3 and H113.6 have the **same** functional on
    every admitted smooth lapse pair, hence H150.7. Track
    H113.8's \(O(a_2)\) datum correction and leave the

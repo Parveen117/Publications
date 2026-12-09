@@ -106,6 +106,20 @@ vacuum chart. An *added* operator-valued geometry–matter term
 with new brackets, or an altered representation, is
 outside this proposition and must be constructed and tested.
 
+There is a slightly stronger **passive holonomy** version. Let
+\(Z\) be a bounded unitary in the commutant of all H139 matter
+modes, and let every \(f_n(Z),g_n(Z)\) be a bounded function of
+that one \(Z\), preserving the common domain. These functions
+commute with each other and with the matter modes. Replacing
+\(\mathsf H_n\mapsto\mathsf H_n+f_n(Z)\) and
+\(\mathsf D_n\mapsto\mathsf D_n+g_n(Z)\) gives exactly H150.2
+with \(h_{m+n}I\) replaced by \(f_{m+n}(Z)\). Mode 2 forces
+\(f_0(Z)=I/2\); mode 3 forces \(f_0(Z)=4I/3\) on any nonzero
+common domain. This is impossible. Merely making a
+**commuting spectator** holonomy operator-valued therefore does
+not repair the cocycle; genuine new cross brackets or a changed
+representation remain outside the test.
+
 ## 4. H150-T3: an explicit first-order classical repair target
 
 H140 tested only \(H_0-a\int NA^{-1/2}\mathfrak S[A]\) and
