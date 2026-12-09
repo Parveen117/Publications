@@ -1,5 +1,13 @@
 # Research closure ledger
 
+## 9 December 2026: two-polarization exact extension and continuous missing channel
+
+[QG-H137](papers/native-two-polarization-active-zero/THEOREM.md) closes the selected **classical two-polarization H93 extension** by checking both source-free Maxwell equations, the null stress/Einstein equation, and the balanced initial constraints. Separated compact packets with variable relative polarization angle yield identical complete metrics and curvature but different signed electromagnetic two-forms. Geometry plus one signed polarization still leaves an opposite-sign second component; both signed currents complete this particular marked source. Known null electrovacuum polarization freedom is acknowledged. The native full-carrier lift, refoliation equivalence, physical instrument and common-domain quantum H–H/D–H/Gauss closure remain **open**. [Review map](papers/native-two-polarization-active-zero/SOURCE_MAP.md).
+
+## 9 December 2026: exact finite area-memory inversion with a signed-source obstruction
+
+[QG-H136](papers/native-transverse-area-memory/THEOREM.md) closes the finite moving-window area identity and dimensionless end-area/intensity ratio **only on H93's classical noncompact null-wave family**. At a supplied calibrated finite slice, complete smooth area data determine compact positive intensity by a telescoping inverse, while two explicit compact sources with equal squares have the same exact metric and different Maxwell fields. The signed history is missing from geometry, and differentiating the area requires a separate noise analysis. Neither the parameter-free ratio nor a vanishing two-normal commutator supplies individual gauge invariance, physical measurement, native construction or quantum gravity. [Review map](papers/native-transverse-area-memory/SOURCE_MAP.md).
+
 ## 9 December 2026: active spatial readout passes square but fails individual normal invariance
 
 [QG-H135](papers/native-positive-area-relation/THEOREM.md) closes exact reduced classical spatial invariance and the zero two-normal commutator for a family of field-windowed Maxwell energy readings. An exact H93 balanced null wave gives positive integrated energy and a strictly nonzero single-normal derivative on a positive `P_0` branch, so this family is not a complete Dirac observable. Eliminating H93's chosen time gives an exact energy-versus-boundary-area relation on that selected trajectory. It is not a native clock law or arbitrary-refoliation invariant; all-dimensional/quantum physical readouts remain open. [Source map](papers/native-positive-area-relation/SOURCE_MAP.md).
