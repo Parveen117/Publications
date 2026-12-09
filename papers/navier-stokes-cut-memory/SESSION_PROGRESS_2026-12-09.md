@@ -17,7 +17,10 @@ does not construct a native TVSP constitutive map.
 | Typed zero balance, NS-18, NS-21, NS-25, NS-30 | Four zero readings are inequivalent. An exact nonzero high-pass state has zero net production-minus-viscosity, stationary initial enstrophy, decaying kinetic energy, and an active nonlinear driver. Its source is a relative weighted transfer across distinct Laplacian shells. A planar-wavevector variant is globally smooth. | The rank-three example has only local smoothness asserted; a one-shell field cannot have this active net zero, and persistence and all-data continuation do not follow. |
 | Linear endpoint stress test, NS-31 | A fixed-energy globally smooth Stokes family accumulates an unbounded positive-middle-strain `L^1_tL^infinity_x` reading across nested heat scales. | This is not a nonlinear Navier–Stokes estimate; the nonlinear transport error remains open even though the associated 2D-plus-passive-scalar flows are globally smooth. |
 | Qualitative nonlinear geometry, NS-32 | A new quadrant-positive vorticity and signed scalar heat packet keeps its signs under the actual globally smooth planar Navier–Stokes evolution; the middle strain at the origin remains strictly positive for every finite time. | The Stokes family has a logarithmic time integral at fixed energy, but no uniform nonlinear lower bound on the size or ratio of the corner derivatives has been proved. |
-| Positive corner observable, NS-33 | The origin's horizontal hyperbolic coefficient is a positive Green-kernel vorticity moment; exact Duhamel formulas keep the advective memory and the scalar boundary derivative. | Local transport of the positive moment has either sign; uniform magnitude at each scale and a scalar-to-strain ratio remain unproved. |
+| Positive corner observable, NS-33 | The origin's horizontal hyperbolic coefficient is a positive Green-kernel vorticity moment; exact Duhamel formulas keep the advective memory and the scalar boundary derivative. | Local transport of the positive moment has either sign; uniform magnitude at each scale and a scalar-to-strain ratio remain unproved for the original packet-only `1/j` normalization. |
+| Nonlinear endpoint negative control, NS-34 | Slower divergent packet weights make the microscopic nonlinear error smaller than each Stokes scale signal. The actual globally smooth planar Navier–Stokes family has exactly fixed initial energy and an unbounded positive-middle-strain `L^1_tL^infinity_x` integral. | This refutes an energy-only endpoint allowance across data; no individual blowup or complete-datum 3D net-source budget follows. |
+| Logarithmic nonlinear refinement, NS-35 | An orthogonal smooth passive scalar holds any prescribed energy while small `1/j` packets contribute `c log n` to the actual positive-middle-strain endpoint integral. | The reservoir does not affect horizontal dynamics, but the full initial profile varies with `n`; every individual flow is globally smooth. |
+| Initial profile calibration, NS-36 | Along NS-35, `||grad u_0||_2` grows like `rho*2^m/m`; any allowance depending on this norm must permit `c log log K` growth along the family. | Necessary lower growth only; no profile-dependent upper bound or all-data estimate. |
 
 ## The exact remaining net-source gate
 
@@ -81,10 +84,16 @@ singular solution with all problem hypotheses verified.
    shows an accumulating multiscale obstruction for the
    **linear Stokes** endpoint. NS-32 preserves its sign geometry
    through actual nonlinear planar transport, but quantitative
-   scale persistence and the nonlinear endpoint lower bound
-   remain open. NS-33 identifies a positive corner kernel
-   and the signed transport and passive-scalar memories that
-   must be controlled on viscous windows.
+   scale persistence for those original weights remains
+   open. NS-33 identifies a positive corner kernel and signed
+   transport and passive-scalar memories. NS-34 resolves the
+   energy-only endpoint negative test for a slower divergent
+   weight sequence by bounding microscopic nonlinear error;
+   NS-35 strengthens it to logarithmic growth at any fixed
+   energy using an orthogonal passive reservoir. Neither
+   result bounds the complete high-pass net source. NS-36
+   records the initial-gradient cost of the family and the
+   `1/j` threshold of this quadratic-tail proof.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
