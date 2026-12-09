@@ -131,6 +131,12 @@ def periodic_polynomial_grid(n):
     return tuple(c(Q(k, n) ** 2 * (1 - Q(k, n)) ** 2) for k in range(n))
 
 
+def exact_half_turn_tone(n, m):
+    """Exact samples of exp(2 pi i m k/n) when only +/-1 occur."""
+    assert (2 * m) % n == 0
+    return tuple(c((-1) ** (2 * m * k // n)) for k in range(n))
+
+
 def certificate():
     roots4 = (c(1), c(0, 1), c(-1), c(0, -1))
     constant = (I,) * 4
@@ -198,11 +204,13 @@ def certificate():
     assert transported_score(moved, edges, metrics) == 4
     assert transported_score(constant, (c(-1),) * 4, (Q(1),) * 4) == 4
 
-    # The n=4 and n=8 samples of tone m=4 agree with a constant at n=4,
-    # while m=8 still aliases a constant on both grids.
-    assert score((I,) * 4) == 0
-    assert score((I, c(-1)) * 4) == 4
-    assert score((I,) * 8) == 0
+    # A frequency m aliases iff these exact sampled phases agree.
+    assert exact_half_turn_tone(4, 4) == constant
+    assert exact_half_turn_tone(8, 4) == (I, c(-1)) * 4
+    assert all(exact_half_turn_tone(n, 8) == (I,) * n for n in (4, 8))
+    assert score(exact_half_turn_tone(4, 4)) == 0
+    assert score(exact_half_turn_tone(8, 4)) == 4
+    assert score(exact_half_turn_tone(8, 8)) == 0
     polynomial = [Q(n * n) * score(periodic_polynomial_grid(n)) for n in (4, 8, 16)]
     assert polynomial[0] == Q(2080, 209) and all(
         polynomial[i] < polynomial[i + 1] < 12 for i in range(2))
