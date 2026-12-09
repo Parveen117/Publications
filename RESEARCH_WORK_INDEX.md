@@ -29,6 +29,13 @@ minimum future-visible carrier, word-response rank, exact equivalence
 and a separately proved zero-reading contract. Its classical realization
 lineage and open full-carrier/physical gates are explicit.
 
+[RCP-1 — Coherent process and analytic return](papers/recognition-coherent-process/README.md)
+extends item 5 and the four clock-free papers: a fixed-step comparison has an
+exact co-moving four-channel relation, an explicitly summable response ledger,
+and an analytic model return with finite Taylor error. A separate rational
+holonomy example has a nonsettling raw frame but a convergent oriented
+second response. Both results carry source and physical-interpretation gates.
+
 Two additional corrected Vault extracts sit with the operator tools:
 [finite recognition-Stokes](verified/vault-latex/discrete_stokes/main.tex)
 and [seam-aware normal forms](verified/vault-latex/seam_confluence/main.tex).
