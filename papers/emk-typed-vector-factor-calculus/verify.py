@@ -139,10 +139,18 @@ def certificate() -> dict:
     require(lhs == rhs, "typed tensor product rule")
     require(sub(mul(R, K), mul(K, R)) == scale(rk, Q(2)),
             "cross-factor commutator")
+    sheet_factors = ((R, 1), (inv(R), 1))
+    sheet_product = I
+    sheet_total = 0
+    for transform, sheet_increment in sheet_factors:
+        sheet_product = mul(transform, sheet_product)
+        sheet_total += sheet_increment
+    require(sheet_product == I and sheet_total == 2,
+            "declared word returns carrier but not sheet")
     checks["ordered_product_and_cross_term"] = {
         "twisted_product_residue": rows(sub(lhs, rhs)),
         "cross_commutator": rows(sub(mul(R, K), mul(K, R))),
-        "identity_product_with_nonzero_sheet": [rows(I), 2],
+        "identity_product_with_nonzero_sheet": [rows(sheet_product), sheet_total],
     }
 
     u01, u12, u02 = R, K, I
