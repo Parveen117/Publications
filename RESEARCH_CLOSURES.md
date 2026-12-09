@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 10 December 2026: constrained inverse and sourced shape balance
+
+[H193](papers/native-constrained-cut-momentum-inverse/THEOREM.md) establishes a bounded native-probe obstruction and a conditional constrained inverse: fixed R36 phase probes cannot distinguish varying prepared coefficients, and supplied calibrated A,G, Maxwell fields, scalar normal rates and signed spin determine P on the nonzero spatial-shear locus exactly when a scalar Hamiltonian test holds. The inverse loses rank at vanishing spatial shear; an exact homogeneous positive-energy family retains a circle of momenta and different Maxwell invariant rates despite identical instantaneous spin loops. Native variable directional probes, calibration and action selection remain open.
+
+[H194](papers/native-sourced-shape-current-balance/THEOREM.md) records the classical sourced shape-current and paired null energy balances of the admitted Einstein–Maxwell chart. A bilinear null-polarization source has spin-two frame weight, while instantaneous symmetric current energies cannot determine the orientation of the H187 spin wedge; the H170 constrained pair supplies the control. This is a same-sector re-expression of known dynamics and supplies neither quantum constraint closure nor a new native field law.
+
 ## 10 December 2026: skew finite shift and clock-dressed spin phase
 
 [H191](papers/native-skew-derivative-local-constraint-gate/THEOREM.md) closes a two-sided diagnostic for its specified free-Maxwell finite derivative: global constant shift is an exact symmetry for nonzero skew K with K1=0, while local normal–normal brackets cannot close into the chosen pointwise diagonal shifts, even using finite field-dependent coefficients. Exact Weyl commutators retain the obstruction; the larger quadratic envelope is distinct from the Dirac constraints. Other discretizations and coupled gravity remain open.
