@@ -305,6 +305,59 @@ uniform time interval: viscosity can rapidly damp these
 high waves. The time-history/derivative trade remains
 the missing all-data step.
 
+## 6. A pure off-plane pointwise stress test
+
+The remaining `Gamma(b)` in (5) cannot be pointwise
+absorbed by viscosity using kinetic energy alone, even
+when `P_0b=0`. Take the compactly supported smooth
+divergence-free seed `U` with `M(U)>0` from NS-10 (2)–(3).
+For large integer `ell`, let `v_ell` be its fixed-energy
+concentration on the unit torus, as in NS-10 (4), and set
+
+\[
+ a_\ell=P_0v_\ell,
+ \qquad b_\ell=(I-P_0)v_\ell.
+                                                        \tag{14}
+\]
+
+The vertical integral of the compactly supported seed is
+a fixed smooth horizontal profile
+`A(X_h)=int_R U(X_h,X_3)dX_3`. A change of variables
+gives `a_ell(x_h)=ell^(1/2)*A(ell*(x_h-x_*h))` on its
+small horizontal support. Therefore
+
+\[
+ \|a_\ell\|_2^2=O(\ell^{-1}),
+ \quad\|\nabla a_\ell\|_\infty=O(\ell^{3/2}),
+ \quad\mathcal M(a_\ell)=O(\ell^{5/2}),
+ \quad\|\nabla b_\ell\|_2^2=O(\ell^2).
+                                                        \tag{15}
+\]
+
+NS-10 (6) gives `M(v_ell)=ell^(9/2)*M(U)>0` and
+`||Delta v_ell||_2^2=O(ell^4)`. The exact identity
+(3) and bound (6) imply
+
+\[
+ \mathcal M(b_\ell)
+ =\ell^{9/2}\mathcal M(U)
+   +O(\ell^{7/2}),
+ \quad
+ \mathcal M(b_\ell)
+      -\nu\|\Delta b_\ell\|_2^2
+ \ge c\ell^{9/2}-C_\nu\ell^4
+ \longrightarrow+\infty.                           \tag{16}
+\]
+
+The energies `||b_ell||_2^2` tend to the fixed positive
+`||U||_2^2`; multiplying each `b_ell` by its positive
+normalizing factor, which tends to one, makes the energy
+**exactly** constant without changing (16)'s conclusion.
+This is a static initial-time negative control for the
+pure off-plane term in the split continuation criterion.
+It does **not** show a divergent *time-integrated* source
+along one flow; that remains the central dynamic gate.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
@@ -313,4 +366,5 @@ the missing all-data step.
 | Energy-paid mixed coefficient and split continuation (7a)–(7d) | 2D Hilbert-valued interpolation, Young and NS-26 Gronwall |
 | Energy-class plane stress (8)–(9) | Vertical averaging, 2D Ladyzhenskaya and energy law |
 | Instantaneous derivative-loss witness (10)–(13) | Exact two-wave Fourier coefficient and nonzero Leray projection |
+| Pure off-plane pointwise stress test (14)–(16) | NS-10 concentration, exact plane split and scaling |
 | All-data bound for pure off-plane source or forcing | Not established |
