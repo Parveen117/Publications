@@ -391,7 +391,8 @@ calibration, is an explicit future obligation.
   logarithmically accumulating endpoint strain.
 - [NS38_ALL_TIME_BLIND_SUBLATTICE.md](NS38_ALL_TIME_BLIND_SUBLATTICE.md):
   exact covering covariance and full-time identical zero
-  low histories with zero versus logarithmic endpoint cost.
+  low histories with zero versus logarithmic endpoint cost;
+  the fixed-high-pass `q=infinity, p=1` energy-only test fails.
 - [NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md](NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md):
   exact cross-plane Fourier coefficient and fixed-horizon
   stability of the energy-only endpoint negative test.
