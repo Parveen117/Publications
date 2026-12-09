@@ -324,6 +324,9 @@ endpoint integral is invariant under the covering's space-
 time scaling; the reference remains zero and the active
 family remains logarithmically unbounded. Their complete
 high fields differ, and no 3D continuation gate closes.
+No finite-valued endpoint bound can depend only on energy,
+viscosity, horizon and that one fixed cut's complete zero
+velocity/source record.
 
 NS-39 adds a genuinely coupled third-direction Fourier
 wave to NS-35 while retaining exact energy;
@@ -332,7 +335,9 @@ For each datum a sufficiently small **nonzero** perturbation
 keeps the endpoint integral large on the fixed horizon by
 smooth solution-map stability. Only that finite horizon is
 certified for the 3D perturbations; no global-smoothness
-claim or singularity construction is made.
+claim or singularity construction is made. The NS-38
+covering also preserves this rank-three negative test behind
+an all-time zero finite-cut record on the certified horizon.
 
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
