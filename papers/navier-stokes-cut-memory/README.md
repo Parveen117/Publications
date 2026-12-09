@@ -8,6 +8,8 @@ control and a zero-visible-velocity return. They do not establish
 global regularity, an admissible blowup, or a solution of a Clay
 alternative. The proposed all-scale bound remains open.
 
+[Read the finite-observer endpoint theorem and proof chain](MAIN_ENDPOINT_THEOREM.md).
+
 [Read the session research ledger](SESSION_PROGRESS_2026-12-09.md)
 for grouped results, verification status and the precise
 compensated high-pass source gate.
