@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-44](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md) are written
+[NS-45](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -281,6 +281,12 @@ derived spacetime is asserted.
     planar return force unbounded in `L²_tL²_h` across shrinking
     smooth intervals, though energy controls it in `L²_tH^-1_h`.
 
+47. **NS-45:** whole-plane kinetic-energy exchange has an
+    absolute time budget `C E^(3/2)/nu`; the signed plane
+    enstrophy exchange cancels against its off-plane counterpart.
+    Finite positive plane transfer controls planar H1, leaving
+    the all-data off-plane channel open.
+
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
 single-level readout. The cut depth `N` is neither elapsed time nor the
@@ -435,6 +441,9 @@ calibration, is an explicit future obligation.
   a dynamic fixed-energy witness for the one-derivative loss in
   the off-plane-to-plane force; its authentic smooth-time
   `L²_tL²_h` return has no energy-only allowance.
+- [NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md):
+  exact opposed kinetic/enstrophy transfers, an energy-paid
+  absolute kinetic budget and a signed conditional plane H1 dock.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
