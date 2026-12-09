@@ -7,6 +7,7 @@
 `paper/information_invariance_v5.tex` — current working paper: adds finite cut repair and coherent-return Theorems V–W, a conditional rest-turn limit Theorem X, exact negative controls, and explicit native/physical adapter gates. The v2 negative gravity and quantum derivation verdicts remain in force.
 `CROSS_CUT_COST.md` — CC2 companion proof: an optimized complementary second cut reads the first cut's hidden coherence on intact preparations, while actual first-cut erasure blocks same-system recovery.
 `NATIVE_EVENT_CUT_BRIDGE.md` — CC3 companion proof: an event-indexed native polar bridge orients a relative complementary-cut family on its active matched support; rank-one is complete, while higher-rank cancellation requires additional channel-labelled settings.
+`DIAGONAL_SHADOW_LIFT.md` — DSL-1 companion proof: a declared balanced two-channel graph has a 45-degree diagonal and a \(\sqrt2\) amplitude norm from one projected component; intensity and derivatives obey distinct typed laws, with source and calibration gates.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -29,6 +30,7 @@
 | `CC1_cut_cost_coherence.py` | V–X: target-relative one-bit repair, zero mixed commutator with nonzero detector contrast, nonzero mixed commutator with zero coherence contrast for a chosen effect, and selected rational rest-turn controls. The universal finite-dimensional equivalence and uniform exponential estimate are proved in v5, beyond the selected certificate cases |
 | `CC2_cut_pair.py` | CC2-T1–T3: exact rational qubit controls for complementary cuts, two-quadrature recovery, fixed-analyzer blindness, observer co-rotation, and target-bit versus vanishing-contrast separation. General proofs and the physical erasure gate are in CROSS_CUT_COST.md |
 | `CC3_event_bridge.py` | CC3-T1–T4: exact event-bridge orientation and two-quadrature rank-one control, observer co-transport, rank-two cancellation and a channel-labelled recovery. General proofs and conditional native interface are in NATIVE_EVENT_CUT_BRIDGE.md |
+| `DS1_diagonal_shadow.py` | DS1: exact rational balanced and unbalanced two-channel controls, amplitude/intensity separation, diagonal directional derivative, observer co-transport and separate square-root reparameterization. General typed proof is in DIAGONAL_SHADOW_LIFT.md |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
@@ -40,6 +42,7 @@ python3.12 papers/information-invariance-corrected/certificates/CM2_detector_rat
 python3.12 papers/information-invariance-corrected/certificates/CC1_cut_cost_coherence.py
 python3.12 papers/information-invariance-corrected/certificates/CC2_cut_pair.py
 python3.12 papers/information-invariance-corrected/certificates/CC3_event_bridge.py
+python3.12 papers/information-invariance-corrected/certificates/DS1_diagonal_shadow.py
 python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
@@ -182,3 +185,18 @@ that ambiguity if those controls are available. The written theorem,
 counterexample and exact CC3 pin distinguish the conditional source bridge
 from a derived native apparatus. A first physical erasure with discarded
 record still cannot be reversed by a later system-only measurement.
+
+## Diagonal shadow and differentiation, 2026-12-09
+
+DSL-1 isolates the precise balanced sector of a paired cut. In a declared
+positive, equally calibrated two-channel pairing, an x-channel amplitude
+`a` with second channel `a` has full norm `sqrt(2)|a|`, while an
+x-channel **intensity** `|a|²` gives full intensity `2|a|²`. The graph
+condition and relative phase cannot be inferred from an x-only reading.
+Differentiation along a unit diagonal carries a `1/sqrt(2)` factor
+relative to the sum of two partial derivatives; differentiating a path
+parameterized by its x coordinate or by `sqrt(x)` follows different
+chain rules. R36's native paired observer supplies a relevant isometry
+in its own response target, but its separate dual count metric is not
+a second universal physical correction. See DIAGONAL_SHADOW_LIFT.md for
+the exact equations, negative controls and open physical calibration.
