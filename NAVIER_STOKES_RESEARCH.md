@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–32: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–33: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -109,6 +109,10 @@ scalar have quadrant signs preserved by the actual nonlinear
 planar Navier–Stokes flow. This proves strictly positive
 middle strain at the origin at every finite time, while the
 nonlinear logarithmic endpoint estimate is still open.
+NS-33 writes that corner coefficient as a positive vorticity
+kernel and exposes the signed nonlinear transport memory;
+scale-resolved magnitude and the scalar-gradient ratio remain
+unproved.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
