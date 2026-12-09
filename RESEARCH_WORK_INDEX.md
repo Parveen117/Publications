@@ -23,6 +23,12 @@ different purpose: dated provenance for public repositories and Zenodo.
 | 9 | TVSP exponential observer transport | [TET-1](papers/native-tvsp-exponential-transport/README.md) | Ordered transport, moving observer and positive cut in a selected TVSP source. |
 | 10 | Moving zero and common equilibrium | [MZC-1/2/3](papers/native-moving-zero-covariance/README.md) | Transported balance sets and sector-relative positivity; a coordinate change alone cannot close RH sign. |
 
+[REP-0 — Native recognition representations](papers/native-recognition-representations/README.md)
+continues item 1 with a finite prepared source/observer/target theory:
+minimum future-visible carrier, word-response rank, exact equivalence
+and a separately proved zero-reading contract. Its classical realization
+lineage and open full-carrier/physical gates are explicit.
+
 Two additional corrected Vault extracts sit with the operator tools:
 [finite recognition-Stokes](verified/vault-latex/discrete_stokes/main.tex)
 and [seam-aware normal forms](verified/vault-latex/seam_confluence/main.tex).
