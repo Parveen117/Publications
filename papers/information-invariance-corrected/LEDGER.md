@@ -22,7 +22,18 @@ attempted here) · **RETRACTED** (present in v1, removed in v2 with reason).
 | T | **Conditional direct-identification no-go.** If a proposed source law both admits an active H137 packet and imposes strict information invariance on its associated response chart, then `Ω=0` and every supplied `X*Ω=0`, while the packet has `R_UU=κ_g|α_U|²/(e²Q)>0`. A zero-at-zero law identifying Ricci solely with this pullback fails under those joint assumptions. Written proof in v4 from Theorem A and exact H137; a separate finite algebraic positive-source/flat-response control in CM1 | same |
 | U | **Common local velocity, dimensionless source form.** On H137's selected `t=0` slice, a longitudinal rapidity shared and spatially constant on the two H145 packet supports gives `J_j^(ρ)=exp(-2ρ)K_j`, hence the electric intensity ratio `r=a²/b²` and signed phase `χ=e^{iϑ}` are preserved. The chosen global `β_rel=log(r)·χ⁻¹dχ/i` has `dβ_rel=(2/a)da∧dϑ` on a local angular arc, unchanged by common rapidity. This is control-space observer invariance, not the flat `δ𝓘=0` thermodynamic principle. Written proof in v4; finite exact-rational common/unequal scaling and orientation controls in CM2 | `certificates/CM2_detector_ratio.py` → `CM2_RESULT.json` |
 
-Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, and `EXPECTED_CM2.sha256` (in `certificates/`). MF1, CM1 and CM2 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all smooth exact solutions.
+Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256` and `EXPECTED_CC1.sha256` (in `certificates/`). MF1, CM1, CM2 and CC1 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
+
+## PROVED in the v5 finite cut extension
+
+| id | scoped result | evidence |
+|---|---|---|
+| V | For a supplied finite binary cut, unitary and effect, a nonzero cut memory detector witness is equivalent to two same-reading preparations with different later detector probabilities. On that presented two-state set, exact identity-target repair is 1 bit; a measured probability separation δ gives witness norm at least δ/2. CW-1 and U2 already contain the components; v5 proves the joint statement. The bit is target-relative and is not thermodynamic work or one-shot perfect discrimination. | Written proof in v5; CC1 rational cases |
+| W | Exact finite countermodels: 1 repair bit and 12/25 detector contrast coexist with zero mixed cut-graded commutator, including with both even and odd generators nonzero. Conversely a nonzero commutator does not force a nonzero coherent-vs-pinched contrast for every effect. This commutator is distinct from the thermodynamic, source and gravitational curvatures. | Written counterexamples in v5; CC1_RESULT.json and EXPECTED_CC1.sha256 |
+| X | For supplied skew-Hermitian generators and a fixed binary cut/effect, the operator witness changes by at most t|g| times the perturbation norm. A nonzero zero-rest-turn witness survives nearby; a zero endpoint witness tends to zero. No physical mass map is proved. | Analytic Duhamel proof in v5; CC1 only checks selected rational Cayley controls |
+
+The CC1 pin is recomputed in the Information Invariance CI gate. Earlier
+MF1, CM1 and CM2 pins and source evidence remain unchanged.
 
 ## OPEN (named obligations, v2 §V)
 The v3 observer extension and v4 exact source probe leave these separate physical gates. The local detector result R resolves only its stated velocity test, not general apparatus equivariance:
@@ -40,6 +51,13 @@ The v3 observer extension and v4 exact source probe leave these separate physica
 | MF-9 | **Conditional constitutive ansatz, not a result:** test `B_ρ*ω_ρ = κ_I β_rel + dΦ_ρ` on held-out amplitude/angle rectangles with a constant `κ_I` and common physical units across compared detector rapidities, both traversal orientations, and repeated/reset cycles. Source-form invariance alone does not establish apparatus-response invariance. Nonzero `κ_I` would put the measured response in a nonflat sector, distinct from strict `δ𝓘=0`. No physical response map, coefficient, or departure from standard Einstein–Maxwell theory is derived. |
 
 The earlier v2 obligations and verdicts follow unchanged.
+
+| id | additional v5 obligation |
+|---|---|
+| CC-1 | Construct the finite Hilbert cut, retained history, complementary channel, transport and effect as a typed specialization of the full native lambda/compass carrier; prove zero-reading compatibility with composition. |
+| CC-2 | Supply clock, ruler and action calibrations and a physical map from CCL-1's free rest-turn parameter to the v5 dimensionless parameter, including an apparatus protocol that survives the limit. |
+| CC-3 | Calibrate any map intended to relate T42's operator commutator to thermodynamic response, gravitational curvature and joint quantum constraints. The v5 counterexample excludes a universal positive mixed commutator from cut cost alone. |
+| CC-4 | Predeclare a physical preparation, phase-erasure intervention, detector and source/reference controls, and test a new gravitational prediction against standard coherence and Einstein–Maxwell theory. |
 
 | id | obligation |
 |---|---|
