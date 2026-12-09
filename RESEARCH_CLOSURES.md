@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: signed event-pair adapter for exact balanced waves
+
+[QG-H142](papers/native-signed-maxwell-event-pair/THEOREM.md) closes **H138's source-event selection only on an explicit two-bump H137 family**. Positive scalar field-strength support selects two rising flanks; their gauge-invariant integrals yield `D=ab cosθ` and oriented `W=ab sinθ`, with `D²+W²=N_A N_B`. A focused Python 3.12.16 symbolic check confirmed the bump flank signs, longitudinal scalar covariance, proper common-frame dot/wedge invariance and the Lagrange identity. The signed record distinguishes opposite polarization angles invisible to the full metric and to H141's determinant, and remains constant along the chosen exact wave while boundary area changes. This is not a generic smooth Dirac observable: packet support topology may change, arbitrary normal deformations are untested, and native field lift, detector, local coupled quantum constraints and physical-state space are **open**. [Review map](papers/native-signed-maxwell-event-pair/SOURCE_MAP.md).
+
 ## 9 December 2026: relational polarization determinant opens an observer channel
 
 [QG-H141](papers/native-relational-polarization-matrix/THEOREM.md) closes the selected **classical** spatial-invariance/positive-matrix calculation and its exact finite boundary-area graph on H137's wave. The frame-independent matrix determinant is `K_φ(b)K_ψ(b) sin²θ` for disjoint packets with identical complete metrics and equal trace; an independent symbolic matrix check confirms the determinant and common-frame invariance. This measures a source relation missed by area-only geometry while still losing θ's oriented sign. A physical polarization instrument, source-selected native operator map, individual normal gauge invariance and all coupled quantum constraints remain **open**. [Review map](papers/native-relational-polarization-matrix/SOURCE_MAP.md).
