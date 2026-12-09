@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-34](NS34_NONLINEAR_ENDPOINT_LACUNARY.md) are written
+[NS-35](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -218,7 +218,7 @@ derived spacetime is asserted.
     Its nonlinear transport memory has no unconditional sign;
     a paired scalar-gradient and strain magnitude estimate on
     viscous windows is the explicit gate for the original
-    `1/j` packet weights.
+    `1/j` packet-only family.
 36. **NS-34:** slower divergent weights `1/[j log(j+1)]` make
     the finer-scale squared energy tail `o(a_j)`. A uniform
     positive-time small-data perturbation lemma on enlarged
@@ -227,6 +227,14 @@ derived spacetime is asserted.
     Its fixed-energy endpoint time integral diverges although
     every member is globally smooth. This rules out only an
     energy-only endpoint allowance, not the 3D all-data gate.
+37. **NS-35:** add an orthogonal smooth vertical passive
+    reservoir to hold any specified energy while keeping the
+    `1/j` active packets at a fixed small amplitude. The
+    reservoir has zero Stokes strain at the origin; the NS-34
+    microscopic remainder is a small multiple of each packet's
+    signal. The **actual nonlinear** endpoint integral grows
+    at least as `c log n` across globally smooth data.
+    No individual blowup or 3D all-data theorem follows.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -342,6 +350,9 @@ calibration, is an explicit future obligation.
 - [NS34_NONLINEAR_ENDPOINT_LACUNARY.md](NS34_NONLINEAR_ENDPOINT_LACUNARY.md):
   period-uniform quadratic perturbation estimate and actual
   nonlinear fixed-energy endpoint obstruction in a planar class.
+- [NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md):
+  exact passive-energy bookkeeping and logarithmic nonlinear
+  endpoint growth at any prescribed fixed energy.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
