@@ -46,3 +46,5 @@ jobs:
         run: python papers/information-invariance-corrected/certificates/CC2_cut_pair.py
       - name: Event bridge and complementary-cut certificate
         run: python papers/information-invariance-corrected/certificates/CC3_event_bridge.py
+      - name: Diagonal shadow and differentiation certificate
+        run: python papers/information-invariance-corrected/certificates/DS1_diagonal_shadow.py

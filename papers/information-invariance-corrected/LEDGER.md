@@ -22,7 +22,7 @@ attempted here) · **RETRACTED** (present in v1, removed in v2 with reason).
 | T | **Conditional direct-identification no-go.** If a proposed source law both admits an active H137 packet and imposes strict information invariance on its associated response chart, then `Ω=0` and every supplied `X*Ω=0`, while the packet has `R_UU=κ_g|α_U|²/(e²Q)>0`. A zero-at-zero law identifying Ricci solely with this pullback fails under those joint assumptions. Written proof in v4 from Theorem A and exact H137; a separate finite algebraic positive-source/flat-response control in CM1 | same |
 | U | **Common local velocity, dimensionless source form.** On H137's selected `t=0` slice, a longitudinal rapidity shared and spatially constant on the two H145 packet supports gives `J_j^(ρ)=exp(-2ρ)K_j`, hence the electric intensity ratio `r=a²/b²` and signed phase `χ=e^{iϑ}` are preserved. The chosen global `β_rel=log(r)·χ⁻¹dχ/i` has `dβ_rel=(2/a)da∧dϑ` on a local angular arc, unchanged by common rapidity. This is control-space observer invariance, not the flat `δ𝓘=0` thermodynamic principle. Written proof in v4; finite exact-rational common/unequal scaling and orientation controls in CM2 | `certificates/CM2_detector_ratio.py` → `CM2_RESULT.json` |
 
-Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256`, `EXPECTED_CC1.sha256`, `EXPECTED_CC2.sha256` and `EXPECTED_CC3.sha256` (in `certificates/`). MF1, CM1, CM2, CC1 and CC3 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
+Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256`, `EXPECTED_CC1.sha256`, `EXPECTED_CC2.sha256`, `EXPECTED_CC3.sha256` and `EXPECTED_DS1.sha256` (in `certificates/`). MF1, CM1, CM2, CC1, CC2, CC3 and DS1 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
 
 ## PROVED in the v5 finite cut extension
 
@@ -64,6 +64,22 @@ mathematics. The new contribution here is a typed conditional bridge
 between N21 and CC2, with its rank-two failure mode and separate access
 gate; it is not a new physical measurement law or quantum-gravity proof.
 
+## PROVED in the DSL-1 diagonal-shadow companion note
+
+| id | scoped result | evidence |
+|---|---|---|
+| DSL-T1 | For a supplied active isometry `U:E→F` between orthogonal equally calibrated channels, the graph lift `ξ+Uξ` has x projection `ξ` and norm `sqrt(2)||ξ||`. For an arbitrary vector, a declared graph mismatch `r` gives an exact residual identity and norm-error bound. An x projection alone does not establish the graph condition. | Written finite proof in DIAGONAL_SHADOW_LIFT.md; DS1 equal/unequal rational controls |
+| DSL-T2 | Amplitude, squared intensity and relative phase are distinct types: balanced full intensity is twice one channel's intensity; if `x` denotes that intensity, full magnitude is `sqrt(2x)` with derivative `1/sqrt(2x)` for `x>0`. These identities do not recover a hidden phase or rescale a general physical observable. | Written algebra and phase countermodels; DS1 exact selected values |
+| DSL-T3 | For an equally scaled Euclidean pair, the unit-diagonal directional derivative is `(∂x+∂y)/sqrt(2)`, while differentiating `f(t,t)` per x-coordinate gives `∂x+∂y`. The finite difference has the same normalization; changing variable to `u=sqrt(t)` invokes a separate chain rule. | Written chain-rule proof; DS1 polynomial and root-variable controls |
+| DSL-T4 | With a moving event bridge, a fixed x shadow can have a changing relative phase and nonzero full-state derivative. On fixed matched supports the derivative norm has the extra connection term `U† Udot`; co-transport preserves the graph norm. | Written finite Hilbert calculation; DS1 checks a fixed observer rotation, not the general moving-bridge formula |
+
+The `sqrt(2)` is conditional on a specified positive equal-scale pairing.
+R36.3 already provides a native paired observer and isometry in its own
+response target; R36.1's dual information length, R18's normalization,
+IRT-1's log-chart diagonal and the graph norm above have different types.
+The DS1 certificate tests selected exact cases, not a physical rod, clock,
+energy, action scale or quantum-gravity prediction.
+
 ## OPEN (named obligations, v2 §V)
 The v3 observer extension and v4 exact source probe leave these separate physical gates. The local detector result R resolves only its stated velocity test, not general apparatus equivariance:
 
@@ -89,6 +105,8 @@ The earlier v2 obligations and verdicts follow unchanged.
 | CC-4 | Predeclare a physical preparation, phase-erasure intervention, detector and source/reference controls, and test a new gravitational prediction against standard coherence and Einstein–Maxwell theory. |
 | CC-5 | **Partially advanced by CC3.** A supplied nonzero N21 event bridge orients a relative second-cut family on matched support, and its rank-one two-setting readout is complete. Derive why particular events and internal channel settings are available from the full native lambda/compass carrier without using the unknown state, and show which history survives a physical first measurement. A single polar bridge can miss higher-rank channels; a discarded erased record cannot be recovered. |
 | CC-6 | Provide an operational map from event-labelled polar support to calibrated apparatus effects, with a state-independent preparation catalogue, source/reference units and an empirical prediction distinct from ordinary quantum coherence tomography. No such physical map follows from CC3. |
+| DS-1 | Construct a balanced graph and diagonal difference on the full native lambda/compass carrier with retained history and typed source/target, and prove compatibility with its zero-specialization. The finite Hilbert graph and R36 selected response observer do not alone prove that universal lift. |
+| DS-2 | For any proposed physical quantity, specify common units, positive channel pairing, independent measurement of the second component or a tested balance law, event-bridge phase/transport, and an apparatus protocol. Compare its prediction with the ordinary two-component model before applying a `sqrt(2)` correction. |
 
 | id | obligation |
 |---|---|
