@@ -43,6 +43,9 @@ CHECKS = (
     ("H192", "native-shape-spin-loop-clock-dressing", "verify_exact.py"),
     ("H193", "native-constrained-cut-momentum-inverse", "verify_exact.py"),
     ("H194", "native-sourced-shape-current-balance", "verify_exact.py"),
+    ("H195", "native-source-dependent-cut-gram-electrovac-test", "verify_exact.py"),
+    ("H196", "native-full-transverse-spectral-spin-constraint-gate", "verify_exact.py"),
+    ("H197", "native-homogeneous-electric-axis-inverse", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
