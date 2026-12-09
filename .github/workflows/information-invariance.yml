@@ -44,3 +44,5 @@ jobs:
         run: python papers/information-invariance-corrected/certificates/CC1_cut_cost_coherence.py
       - name: Complementary-cut cost witness certificate
         run: python papers/information-invariance-corrected/certificates/CC2_cut_pair.py
+      - name: Event bridge and complementary-cut certificate
+        run: python papers/information-invariance-corrected/certificates/CC3_event_bridge.py

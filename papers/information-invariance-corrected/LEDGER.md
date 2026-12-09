@@ -22,7 +22,7 @@ attempted here) · **RETRACTED** (present in v1, removed in v2 with reason).
 | T | **Conditional direct-identification no-go.** If a proposed source law both admits an active H137 packet and imposes strict information invariance on its associated response chart, then `Ω=0` and every supplied `X*Ω=0`, while the packet has `R_UU=κ_g|α_U|²/(e²Q)>0`. A zero-at-zero law identifying Ricci solely with this pullback fails under those joint assumptions. Written proof in v4 from Theorem A and exact H137; a separate finite algebraic positive-source/flat-response control in CM1 | same |
 | U | **Common local velocity, dimensionless source form.** On H137's selected `t=0` slice, a longitudinal rapidity shared and spatially constant on the two H145 packet supports gives `J_j^(ρ)=exp(-2ρ)K_j`, hence the electric intensity ratio `r=a²/b²` and signed phase `χ=e^{iϑ}` are preserved. The chosen global `β_rel=log(r)·χ⁻¹dχ/i` has `dβ_rel=(2/a)da∧dϑ` on a local angular arc, unchanged by common rapidity. This is control-space observer invariance, not the flat `δ𝓘=0` thermodynamic principle. Written proof in v4; finite exact-rational common/unequal scaling and orientation controls in CM2 | `certificates/CM2_detector_ratio.py` → `CM2_RESULT.json` |
 
-Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256`, `EXPECTED_CC1.sha256` and `EXPECTED_CC2.sha256` (in `certificates/`). MF1, CM1, CM2, CC1 and CC2 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
+Pins: `EXPECTED_L1.sha256`, `EXPECTED_D2.sha256`, `EXPECTED_D2A.sha256`, `EXPECTED_MICRO.sha256`, `EXPECTED_MF1.sha256`, `EXPECTED_CM1.sha256`, `EXPECTED_CM2.sha256`, `EXPECTED_CC1.sha256`, `EXPECTED_CC2.sha256` and `EXPECTED_CC3.sha256` (in `certificates/`). MF1, CM1, CM2, CC1 and CC3 are recomputed and checked by the CI gate; prior pins and evidence are unchanged. Finite certificates check declared fixtures, not all analytic or physical claims.
 
 ## PROVED in the v5 finite cut extension
 
@@ -48,6 +48,22 @@ are established quantum mathematics, used here as a typed cross-paper
 bridge. The certificate checks selected finite cases, not the full
 lambda/compass or physical gravitational map.
 
+## PROVED in the CC3 event-bridge companion note
+
+| id | scoped result | evidence |
+|---|---|---|
+| CC3-T1 | For a **supplied nonzero** event bridge `C_a=Qπ(a)V₀` with polar partial isometry `U` and matched active support, `U±U†` gives two complementary cut axes, the N21 quarter turn, and an equatorial binary analyzer family. For the intact-versus-pinched state, its maximal contrast is `|Tr(U†B)|≤||B||₁`, with equality for rank-one support. The bridge is event-indexed and is not a universal state-independent selector from the first cut alone. | Written finite-dimensional proof in NATIVE_EVENT_CUT_BRIDGE.md; CC3 exact rank-one fixture |
+| CC3-T2 | A rank-two state can have nonzero hidden block and optimal contrast `1/4` while **every** equatorial analyzer from one `U` has zero contrast. A channel-labelled `U W` with `W=diag(1,-1)` sees `1/4`. Thus the bridge alone does not generally complete higher-rank hidden-state tomography. | Written positive-state counterexample; exact rational CC3 fixture |
+| CC3-T3 | If a predeclared full internal unitary catalogue is physically available, its variational maximum reaches `||B||₁`; a Weyl operator basis with two quadratures per channel reconstructs arbitrary matched rank-`r` hidden `B` in `2r²` real settings. That many independent real readouts are necessary on an open state family. The access assumption is separate from N21. | Written trace-norm and linear-algebra proof; CC3 checks selected `r=1,2` controls only |
+| CC3-T4 | A second-cut selector depending covariantly on the first binary cut **alone** must be invariant under its relative-phase stabilizer and therefore has zero cut-odd part. Common frame transport of event bridge, state and analyzer preserves the contrast. This is a conditional orientation result, not post-erasure phase recovery. | Written stabilizer and trace proof; CC3 frame control |
+
+N21 supplies the event-indexed polar bridge and its rank condition is an
+explicit hypothesis. The polar decomposition, Pauli algebra, trace-norm
+variational identity and tomography dimension count are standard
+mathematics. The new contribution here is a typed conditional bridge
+between N21 and CC2, with its rank-two failure mode and separate access
+gate; it is not a new physical measurement law or quantum-gravity proof.
+
 ## OPEN (named obligations, v2 §V)
 The v3 observer extension and v4 exact source probe leave these separate physical gates. The local detector result R resolves only its stated velocity test, not general apparatus equivariance:
 
@@ -71,7 +87,8 @@ The earlier v2 obligations and verdicts follow unchanged.
 | CC-2 | Supply clock, ruler and action calibrations and a physical map from CCL-1's free rest-turn parameter to the v5 dimensionless parameter, including an apparatus protocol that survives the limit. |
 | CC-3 | Calibrate any map intended to relate T42's operator commutator to thermodynamic response, gravitational curvature and joint quantum constraints. The v5 counterexample excludes a universal positive mixed commutator from cut cost alone. |
 | CC-4 | Predeclare a physical preparation, phase-erasure intervention, detector and source/reference controls, and test a new gravitational prediction against standard coherence and Einstein–Maxwell theory. |
-| CC-5 | Construct a native rule selecting the complementary second-cut direction without using the unknown source state, and show which phase history survives the first physical measurement. A fixed second setting can miss a whole hidden quadrature; a discarded erased record cannot be recovered. |
+| CC-5 | **Partially advanced by CC3.** A supplied nonzero N21 event bridge orients a relative second-cut family on matched support, and its rank-one two-setting readout is complete. Derive why particular events and internal channel settings are available from the full native lambda/compass carrier without using the unknown state, and show which history survives a physical first measurement. A single polar bridge can miss higher-rank channels; a discarded erased record cannot be recovered. |
+| CC-6 | Provide an operational map from event-labelled polar support to calibrated apparatus effects, with a state-independent preparation catalogue, source/reference units and an empirical prediction distinct from ordinary quantum coherence tomography. No such physical map follows from CC3. |
 
 | id | obligation |
 |---|---|
