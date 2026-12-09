@@ -1,5 +1,13 @@
 # Research closure ledger
 
+## 10 December 2026: variable native probe under electrovac filters and an inverse from two first normal jets
+
+[H195](papers/native-source-dependent-cut-gram-electrovac-test/THEOREM.md) establishes one declared R36 paired-readout directional calibration whose Gram varies under exact finite-mode leading flow and has nonzero selected kinematic spin. Its two explicit two-way candidates fail distinct necessary electrovac tests (mixed area and null focusing); a one-way spin-flat example passes with independently added Maxwell/base data. Neither the calibration nor the full action follows from R36, and other source maps or base assignments remain open.
+
+[H197](papers/native-homogeneous-electric-axis-inverse/THEOREM.md) closes a narrow complementary first-jet inverse of H193's constrained homogeneous shear circle. Reflection-even scalar histories preserve θ↔−θ; one scalar rate and one oriented electric-axis rate reconstruct (cosθ,sinθ) with an exact consistency circle. The result depends on the marked orientation, admitted dynamics and selected field reading, without an operational detector or unrestricted four-dimensional Dirac observable.
+
+[H196](papers/native-full-transverse-spectral-spin-constraint-gate/THEOREM.md) puts exact global translation, a nonzero kinematic projected-flow spin and the full coupled ADM–Maxwell Hamiltonian on one positive spectral chart and common test core. Its local classical constraint algebra fails at exact Maxwell and gravitational witnesses; the gravitational cubic residual forces a third-order local quantum commutator for the stated differential-ordering class. This rules out that regulator as a local quantum Dirac representation without excluding other constructions.
+
 ## 10 December 2026: constrained inverse and sourced shape balance
 
 [H193](papers/native-constrained-cut-momentum-inverse/THEOREM.md) establishes a bounded native-probe obstruction and a conditional constrained inverse: fixed R36 phase probes cannot distinguish varying prepared coefficients, and supplied calibrated A,G, Maxwell fields, scalar normal rates and signed spin determine P on the nonzero spatial-shear locus exactly when a scalar Hamiltonian test holds. The inverse loses rank at vanishing spatial shear; an exact homogeneous positive-energy family retains a circle of momenta and different Maxwell invariant rates despite identical instantaneous spin loops. Native variable directional probes, calibration and action selection remain open.
