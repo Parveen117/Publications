@@ -54,7 +54,7 @@ The same rule holds for any directed stage category with the corresponding event
 
 ## 5. RRP-5d: rational enclosure equality
 
-Let (I_d) and (J_e) be nonempty nested closed rational intervals in directed systems, with a common bounded initial interval in each system and sound all-stage width moduli tending to zero. RRP-1 gives unique represented points x and y. Put
+Let (I_d) and (J_e) be nonempty nested closed rational intervals in directed systems, each with a bounded initial interval containing its later intervals and a sound all-stage width modulus tending to zero. Directedness makes each family have the finite-intersection property; compactness of its initial interval makes the total intersection nonempty, and the width modulus makes it a singleton. Denote the represented points by x and y. Put
 
     h(d,e)=max(upper(I_d),upper(J_e))
            -min(lower(I_d),lower(J_e)).             (4)
@@ -72,7 +72,7 @@ A **uniform rule for all admitted pairs** lifting Oa=Ob to Pi a=Pi b is sound if
     d_T(Pi a_(n,r), Pi b_(n,r))
       <= rho(delta_O(a_(n,r),b_(n,r))) + mu_(n,r),    (5)
 
-with rho(t)->0, observer error delta_O(a_(n,r),b_(n,r))->0, and mu_(n,r)->0 on every eventual quadrant. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. A **lift of this observer result** to full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
+where rho:[0,infinity)->[0,infinity) is nondecreasing with rho(0)=0 and rho(t)->0 as t->0, and the observer error delta_O(a_(n,r),b_(n,r))->0 and mu_(n,r)->0 on every eventual quadrant. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. A **lift of this observer result** to full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
 
 Exact equality permits substitution into any well-typed extensional function. Observer equality permits substitution only for predicates factoring through that observer. Passing equality of **limits** through approximate stage operations additionally requires continuity or a certified transfer modulus; x_n=1/n->0 but 1_(x>0)(x_n)=1 does not tend to 1_(x>0)(0)=0.
 
