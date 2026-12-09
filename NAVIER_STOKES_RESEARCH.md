@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–33: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–34: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -112,7 +112,14 @@ nonlinear logarithmic endpoint estimate is still open.
 NS-33 writes that corner coefficient as a positive vorticity
 kernel and exposes the signed nonlinear transport memory;
 scale-resolved magnitude and the scalar-gradient ratio remain
-unproved.
+unproved for the original packet weights.
+NS-34 selects slower divergent weights and proves a
+period-uniform perturbation bound on each microscopic time
+window. The **actual nonlinear** globally smooth planar
+Navier–Stokes family then has fixed energy but unbounded
+positive-middle-strain endpoint integral. This refutes an
+energy-only allowance; the complete-datum 3D source gate
+remains open.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
