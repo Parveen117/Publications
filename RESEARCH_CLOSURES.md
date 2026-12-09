@@ -1,5 +1,21 @@
 # Research closure ledger
 
+## 10 December 2026: quantum-gravity same-sector map
+
+[Gate map](QUANTUM_GRAVITY_GATE_MAP.md) records the dependencies across source, metric, full canonical host, classical constraint, quantum algebra and physical state. None of the branches alone completes quantum gravity.
+
+[H168](papers/native-cut-metric-lift-gate/THEOREM.md) closes selected-spin blindness of H86's diagonal transverse chart, including a nonflat constrained datum and two exact Ricci-flat ambiguity controls; its three-probe reconstruction is conditional on a new native source law. [H170](papers/native-full-transverse-adm-spin-bridge/THEOREM.md) closes a classical full-SPD₂ ADM/Maxwell host and an exactly constrained opposite-spin pair with identical scalar and Maxwell readings. A native metric/action and coupled quantum dynamics remain open.
+
+[H166](papers/native-duality-invariant-stress-shape-response/THEOREM.md) closes a family-specific, duality-invariant Maxwell stress-shape-to-spin corner identity; [H167](papers/native-finite-electrovac-loop-certificate/THEOREM.md) closes a strict finite analytic loop interval for one microscopic square. Neither is a universal source law or operational detector.
+
+## 10 December 2026: classical normal-bracket repair hierarchy
+
+[H165](papers/native-covariant-rate-two-branch-completion/THEOREM.md) closes first-order all-lapse cancellation on two exact constrained diagonal families. [H171](papers/native-mixed-rate-mean-obstruction/THEOREM.md) supplies a mixed-family counterexample; [H173](papers/native-length-compensated-mixed-normal-rate/THEOREM.md) removes that mean wedge on the declared mixed constrained family for all lapses. [H177](papers/native-second-order-length-rate-obstruction/THEOREM.md) proves the unchanged second-order repair fails on an exactly constrained flat datum. An action-selected off-shell full-transverse completion remains open.
+
+## 10 December 2026: auxiliary Hilbert and weak-state gates
+
+[H164](papers/native-auxiliary-heat-defect-gate/THEOREM.md) closes divergence of a normalized heat-damped gluing path in Hilbert constraint norm. [H172](papers/native-auxiliary-sharp-mode-gap/THEOREM.md) closes a sharp uniform two-mode squared gap of 3/2 and four-mode gap of 6, independent of that path. [H175](papers/native-auxiliary-mode-gap-classification/THEOREM.md) classifies the individual mode-pair thresholds with prior representation-theory context. [H169](papers/native-auxiliary-weak-gluing-forms/THEOREM.md) supplies positive algebraic weak forms but proves their ambiguity and an explicit full-commutant obstruction. These results concern H160's independent auxiliary model, not a derived gravity physical state.
+
 ## 10 December 2026: calibrated source response and an exact duality boundary
 
 [QG-H161](papers/native-calibrated-maxwell-spin-response/THEOREM.md) closes a **specified characteristic-family jet**: the interaction-side Maxwell pseudoscalar slope and selected transverse spin curvature have an exact leading relation relative to marked optical phases. A duality-rotated aligned electrovac with identical stress and metric disproves the universal version. Detector selection, invariant duality framing and general sourced dynamics remain open. [Audit](papers/native-calibrated-maxwell-spin-response/SOURCE_MAP.md).
