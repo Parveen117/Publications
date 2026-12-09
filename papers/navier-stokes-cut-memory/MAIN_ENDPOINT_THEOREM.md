@@ -216,6 +216,13 @@ Fourier cut** after paying the mixed term; removing
 finitely many low off-plane modes changes the time
 integral only by a lower-order amount. A
 complete-profile dynamic bound remains open.
+An additional covering puts these short-time active
+bursts behind an identically zero low-velocity and
+low-source record, paired with a zero-off-plane
+vertical reference of equal energy. Smoothness of the
+active burst is certified only on its short interval;
+this is distinct from the globally smooth endpoint
+pair in the main theorem.
 [Exact split and stress tests: NS-42](NS42_VERTICAL_PLANE_DEFECT.md).
 
 Finally, the infinite packet sum produces one `L²` datum
