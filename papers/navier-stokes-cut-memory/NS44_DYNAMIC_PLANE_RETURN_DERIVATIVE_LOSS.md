@@ -72,6 +72,12 @@ torus and let `w_ell(y,s)` solve the NS-15 rescaled equation with viscosity
                                                         \tag{5}
 \]
 
+Reduce `delta` once so NS-15's `H^4` continuity and (4) also give
+`M(w_ell(s))>=M(G)/2` for every `0<=s<=delta` and all large `ell`.
+The `H^6` bound then controls the vorticity dissipation throughout
+the very same interval. Reducing `delta` does not affect any of the
+subsequent lower bounds except their fixed constants.
+
 Let `P_{0,ell}` average in the vertical direction with factor `1/ell`,
 put `z_ell=(I-P_{0,ell})w_ell`, and define the horizontal part of the
 projected planar return
@@ -202,11 +208,52 @@ are zero during the smooth interval. The `L^2_tL^2_h` return
 integral scales by `M^4` and still diverges across the family.
 This observer statement is local in time, as is (13).
 
+## 4. The same smooth family activates both residual channels
+
+The extra wave in (1) was chosen **in addition** to NS-10's positive
+stretching seed, and (4) preserves a strictly positive `M(G)`.
+Consequently the NS-15 local argument applied to this *same* seed
+also gives, with constants depending on `G`,
+
+\[
+ \int_0^{t_\ell}\Gamma(u_\ell(t))\,dt
+ \ge c_G\ell^2-C_{G,\nu}\ell^{3/2}.
+                                                        \tag{15}
+\]
+
+Let `A_ell=P_0u_ell`, `b_(ell,N)=Q_N(I-P_0)u_ell`.
+NS-42 (17)–(22) require only the common `H^6` bound and a
+positive seed source; both hold for `G`. The planar and mixed
+terms have integrated absolute cost `O(ell^(3/2))`, and
+removing finitely many off-plane modes costs only
+`O_(N,E,nu)(ell^(-1/2))` in the time-integrated net source.
+Thus for every fixed finite cut `N`, on exactly the same
+certified interval as (13),
+
+\[
+ \boxed{\displaystyle
+ \int_0^{t_\ell}
+  [\mathcal M(b_{\ell,N}(t))
+     -\nu\|\Delta b_{\ell,N}(t)\|_2^2]_+dt
+ \ge c_G\ell^2-C_{G,\nu,N}\ell^{3/2}.}
+                                                        \tag{16}
+\]
+
+Equations (13) and (16) show that one fixed-energy smooth
+rank-three family simultaneously carries a dynamic planar
+force derivative loss and a growing pure off-plane *signed*
+net-source excess. These are two different diagnostics;
+their growth does not show that either repeats indefinitely
+along a single smooth datum. In particular neither diagnostic
+is a singularity certificate or a proof that no
+profile-dependent cancellation can control the full equation.
+
 | Claim | Status |
 | --- | --- |
 | Compact seed with positive stretching and visible plane return | NS-10 seed plus disjoint explicit solenoidal perturbation (1)–(4) |
 | Common nonlinear interval and return lower bound | NS-15 period-uniform `H^6` estimate and test pairing (5)–(10) |
 | Fixed-energy dynamic derivative-loss witness (11)–(13) | Exact NS-15 scaling and two-dimensional norm conversion |
 | Necessary initial-gradient allowance (14) | Exact compact-seed scaling and (13) |
+| Simultaneous pure off-plane net source (15)–(16) | Positive seed source plus NS-15 and NS-42 fixed-cut split |
 | Energy-only `L^2_tH^{-1}_h` stress return | Available by NS-42 (9) |
 | Full-data or singularity theorem | Not established |
