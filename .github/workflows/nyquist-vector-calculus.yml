@@ -29,5 +29,6 @@ jobs:
       - name: Verify exact finite matrices and committed certificates
         run: |
           python -B papers/nyquist-onsager-matrix-audit/verify.py --check
+          python -B papers/nyquist-onsager-matrix-audit/verify_variation.py --check
           python -B papers/emk-typed-vector-factor-calculus/verify.py --check
           git diff --exit-code -- papers/nyquist-onsager-matrix-audit papers/emk-typed-vector-factor-calculus
