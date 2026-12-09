@@ -25,11 +25,11 @@ The last rule is the triangle inequality. If a typed transport F is L-Lipschitz 
 
     x approx_epsilon y  ==>  F(x) approx_(L epsilon) F(y). (2)
 
-More generally a proved uniform modulus d(Fx,Fy)<=omega(d(x,y)), with omega(t)->0 as t->0, permits omega(epsilon) after taking a monotone envelope when needed. For stage-dependent F_(n,r), the actual obligation is omega_(n,r)(epsilon_(n,r))->0 **uniformly on the claimed eventual quadrant**, or a separately proved direct transferred tail. Pointwise continuity at each stage does not supply it.
+More generally a proved nondecreasing uniform modulus d(Fx,Fy)<=omega(d(x,y)), with omega(t)->0 as t->0, permits the error omega(epsilon). For stage-dependent F_(n,r), the actual obligation is omega_(n,r)(epsilon_(n,r))->0 **uniformly on the claimed eventual quadrant**, or a separately proved direct transferred tail. Pointwise continuity at each stage does not supply it.
 
 Proof: (1) is reflexivity, symmetry and the triangle axiom; (2) is the declared Lipschitz inequality. Repeated use along a finite proof DAG adds or lawfully transforms explicit error budgets.
 
-**Amplifying-frame control.** x_n=1/n and y_n=0 satisfy |x_n-y_n|<=1/n, but the stage-dependent legal maps F_n(t)=n t have |F_n(x_n)-F_n(y_n)|=1. Approximate equality cannot be transported through an unbounded family without a surviving modulus. Likewise f_n(x)=sin(nx)/n tends uniformly to zero on the real line while its derivatives cos(nx) do not tend uniformly to zero; a derivative rule needs a topology controlling derivatives.
+**Amplifying-frame control.** x_n=1/n and y_n=0 satisfy |x_n-y_n|<=1/n, but the stage-dependent legal maps F_n(t)=n t have |F_n(x_n)-F_n(y_n)|=1. Approximate equality cannot be transported through an unbounded family without a surviving modulus. Likewise the exact polynomial family f_n(t)=t^n/n on [0,1] converges uniformly to zero since its supremum is 1/n, while f'_n(1)=1 at every stage. A derivative rule needs a topology controlling derivatives.
 
 ## 3. RRP-5b: equality as the collapse of two-sided order
 
