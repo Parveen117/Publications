@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 9 December 2026: two-flavor one-term projective incompatibility
+
+[QG-H140](papers/native-two-flavor-projective-cross-gate/THEOREM.md) closes a **conditional no-go for the unchanged ADM generator plus one metric projective term**. Under a common normalization, matching H139's two-flavor flat D–H central coefficient requires nonzero `a₂=2a₁`; H110's constraint-satisfying periodic nonnull datum then has normal-bracket residual `−3πa₁ε`. A focused integral check includes H104's normalized mean term. Setting `a=0` removes this cross but misses the mixed target. This does **not** disprove other operator/counterterm choices or claim H137's noncompact null metric is periodized. Full coupled quantum algebra, source-selected lambda/compass dynamics and physical states remain **open**. [Review map](papers/native-two-flavor-projective-cross-gate/SOURCE_MAP.md).
+
 ## 9 December 2026: doubled two-flavor matter mixed quantum target
 
 [QG-H139](papers/native-two-polarization-mixed-quantum-return/THEOREM.md) closes the **selected flat periodic two-polarization matter algebra** by adding H97/H108's independent full-Fock current copies: each chirality has `c=2`, pure matter H–H and D–D central terms cancel, and D–H has `(m³−m)/3`. A focused first-mode finite occupation check confirms the `m=2` one-chirality norm squared `1`; the full Virasoro identity uses the full positive-energy Fock representation. H89's second-class silent-current gate applies to both flavors, with a regulator-dependent bare cost floor `2ħ_*k`. Coupled metric ordering, field-dependent structure functions, full common-domain quantum constraints, Gauss and native clock/metric selection are still **open**. [Review map](papers/native-two-polarization-mixed-quantum-return/SOURCE_MAP.md).
