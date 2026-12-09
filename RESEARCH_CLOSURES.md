@@ -1,5 +1,21 @@
 # Research closure ledger
 
+## 10 December 2026: classical source-to-loop response at fixed incoming geometry
+
+[QG-H155](papers/native-maxwell-polarization-holonomy-response/THEOREM.md) establishes a local analytic Einstein–Maxwell family with fixed incoming conformally flat metric, shear, and null energy profiles, while one Maxwell polarization rotates. The leading selected transverse curvature and finite interior H147 cycle have independently checked nonzero coefficients proportional to the rotation rate. The \(\lambda=0\) aligned control is exactly unit. This is a **conditional classical response with a known source and endpoint vectors**, not a detector or a quantum-gravity solution. [Source map](papers/native-maxwell-polarization-holonomy-response/SOURCE_MAP.md).
+
+## 10 December 2026: second-order classical normal-bracket obstruction
+
+[QG-H154](papers/native-second-order-normal-bracket-gate/THEOREM.md) closes the exact \(a^2\) test of H113's three-term classical trial on its adjusted periodic electric constraint family. One positive-energy constrained datum gives \(12629\pi a^2/72000>0\); a second lapse pair excludes a single fixed \(C^2\) undifferentiated normal-rate fourth repair by its incompatible leading response ratio. A derivative-dependent or mixed repair, common quantum domain and physical states are **open**. [Source map](papers/native-second-order-normal-bracket-gate/SOURCE_MAP.md).
+
+## 10 December 2026: on-shell electrovac and relational vacuum loop controls
+
+[QG-H153](papers/native-electrovac-transverse-holonomy/THEOREM.md) closes a known **exact Einstein–Maxwell** example with a nonunit selected H147 phase, source-defined nonzero transverse endpoint vectors and an aligned sourced spin-flat control. Its loop component is mixed Weyl; the source parameter changes incoming gravitational geometry, so a matter-only controlled response is not inferred from H153. Full four-dimensional Ricci/Maxwell replay passed for the rational member. [Source map](papers/native-electrovac-transverse-holonomy/SOURCE_MAP.md).
+
+[QG-H152](papers/native-relational-area-shear-loop/THEOREM.md) closes a **marked-frame base-coordinate** version of H149's known vacuum loop: transverse area and marked shear are independent local labels, the area gradient is timelike, and the exact loop phase remains \(e^{3i/10}\). Its quantitative connection-form error bound preserves a nonunit phase. A general intrinsic scalar chart, source dynamics and quantum constraints remain open. [Source map](papers/native-relational-area-shear-loop/SOURCE_MAP.md).
+
+
+
 ## 9 December 2026: complementary cut representation of an on-shell classical loop
 
 [QG-H151](papers/native-vacuum-cut-holonomy/THEOREM.md) closes a declared **representation and observer gate** from H149's metric SO(2) form to RKF N01 matrices on a real two-dimensional vector module. The Spin(2) rotor has half the physical SO(2) angle; even and odd trace readings recover the signed vector phase. Compressing between the on-shell loop's two nonzero spin legs gives `P U(−1/10) Q U(1/4) P=sin(1/10)sin(1/4)P>0`, while the same cut mechanism can return on a flat inverse-frame control. Adjoint readings cannot recover spin sign or winding. Focused exact matrix replay passed. This does **not** make cut memory identical to Riemann curvature or quantize the metric. [Source map](papers/native-vacuum-cut-holonomy/SOURCE_MAP.md).
