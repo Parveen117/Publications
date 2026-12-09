@@ -306,6 +306,15 @@ not a new profile-dependent upper bound. Heavier power
 weights defeat this particular quadratic-tail estimate;
 that does not rule out another mechanism.
 
+NS-37 places the active packets wholly above any one fixed
+Fourier cut; [read the equal-energy observer pair](NS37_INVISIBLE_ENDPOINT_PAIR.md).
+A pure vertical reference flow has the same zero initial
+low-mode velocity and exactly the same total energy, while
+its middle eigenvalue stays zero everywhere. The active
+flow's nonlinear endpoint integral grows as `c log n`.
+This is an initial-readout nonclosure result; future low
+histories are not matched, and no all-data 3D theorem follows.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
