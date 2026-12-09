@@ -109,6 +109,10 @@ The [NTR-1 exact finite-support packet](../native-translation-rest-separation/TH
 now proves that even \(\int(j_x+j_y)\) changes after one source step,
 while native shift-overlap charges remain conserved. Thus replacing the
 local Gram deficit by a total current does not close this gate.
+The [NTR-2 packet audit](../native-translation-rest-separation/LOCALIZATION_COST.md)
+quantifies a source-specific complementary cut activation for a
+single-address preparation; it is not a universal physical uncertainty
+or inertial-mass law.
 
 ## 2. Negative controls that can kill the interpretation
 

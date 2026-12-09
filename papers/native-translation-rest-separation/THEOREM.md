@@ -125,6 +125,10 @@ conserved translation charge. The proof does not require either component
 separately to change, nor does it claim that every state has changing
 current. The conserved quantities in (NTR.3) have different source types
 from this quadratic role current.
+The [NTR-2 coefficient audit](LOCALIZATION_COST.md) strengthens this
+one-address result: every nonzero plus-cut seed becomes
+complement-dominated after one exact source block, while a broad selected
+square packet can make its hidden leakage arbitrarily small.
 
 ## 3. NTR-T3: controlled leading-mode current precession
 
