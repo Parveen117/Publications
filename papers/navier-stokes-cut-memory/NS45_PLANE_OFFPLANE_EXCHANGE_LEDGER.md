@@ -112,6 +112,25 @@ does not imply divergence of `int |T_W|`: its force can
 point in a direction orthogonal to `Delta U`. One may not
 promote that negative force estimate into a blowup claim.
 
+There is an explicit check at the initial instant of NS-44's
+off-plane wave `W=chi(x_3)(V_h,0)`. On its horizontal support,
+the averaged velocity is proportional to `V`, and its
+quadratic return is proportional to
+`P_h[(V·grad_h)V]`. Its contribution to (6) therefore
+contains
+
+\[
+ \langle\Delta_h V,P_h[(V\cdot\nabla_h)V]\rangle=0,
+                                                        \tag{7a}
+\]
+
+by the two-dimensional vorticity enstrophy cancellation,
+although the return itself has a nonzero curl and nonzero
+`L²_h` norm. The disjoint positive-source seed in NS-44
+may contribute its own signed transfer. Identity (7a)
+demonstrates why a large force norm cannot be substituted
+for the signed exchange in (7).
+
 ## 3. NS45-T1 — a signed plane-transfer continuation dock
 
 There is nevertheless a useful positive conditional result.
