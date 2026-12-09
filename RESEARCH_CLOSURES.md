@@ -1,5 +1,17 @@
 # Research closure ledger
 
+## 10 December 2026: a sharp cubic gate and the limit of branch-only repairs
+
+[QG-H158](papers/native-cubic-normal-bracket-rank-gate/THEOREM.md) proves the cubic residual of the H157 classical trial has an infinite-rank local third-order differential component on every nonconstant smooth flat electric profile. Finite-rank-only normal corrections cannot cancel it. A deliberately constructed spatially covariant transverse-displacement term can cancel the cubic coefficient **on the same branch**, proving that such family-only repairs do not select off-branch dynamics or a physical Hamiltonian. Off-family constraint closure, action selection and common quantum operators remain open. [Source map](papers/native-cubic-normal-bracket-rank-gate/SOURCE_MAP.md).
+
+## 10 December 2026: all-lapse second-order normal-bracket repair on a selected branch
+
+[QG-H157](papers/native-global-normal-bracket-repair/THEOREM.md) closes the **order-\(a^2\) classical H–H test** for all smooth periodic lapse pairs on H113's admitted flat electric family with fixed nonzero mean \(g\), using H156's local derivative correction and one explicit covariant global-average functional. The pointwise Hamiltonian, momentum and Gauss constraints vanish on the adjusted datum, while the bracket is \(O(a^3)\). A rational exact witness gives a nonzero cubic coefficient \(-6967\pi/80000\) for the unchanged trial. A full first-class algebra and physical states are not inferred. [Source map](papers/native-global-normal-bracket-repair/SOURCE_MAP.md).
+
+[QG-H156](papers/native-derivative-normal-bracket-repair/THEOREM.md) closes two exact second-order Fourier tests with one finite local derivative correction and computes the residual for all smooth lapses as a finite-rank mean form. Its disjoint-support witness excludes any additional local finite-jet term alone on the nonconstant cosine member. H157 introduces a separate nonlocal branch-level cancellation. These are classical calculations; H139's quantum Fock central term is unchanged. [Source map](papers/native-derivative-normal-bracket-repair/SOURCE_MAP.md).
+
+
+
 ## 10 December 2026: classical source-to-loop response at fixed incoming geometry
 
 [QG-H155](papers/native-maxwell-polarization-holonomy-response/THEOREM.md) establishes a local analytic Einstein–Maxwell family with fixed incoming conformally flat metric, shear, and null energy profiles, while one Maxwell polarization rotates. The leading selected transverse curvature and finite interior H147 cycle have independently checked nonzero coefficients proportional to the rotation rate. The \(\lambda=0\) aligned control is exactly unit. This is a **conditional classical response with a known source and endpoint vectors**, not a detector or a quantum-gravity solution. [Source map](papers/native-maxwell-polarization-holonomy-response/SOURCE_MAP.md).
