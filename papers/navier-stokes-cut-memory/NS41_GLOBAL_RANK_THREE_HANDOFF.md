@@ -215,6 +215,31 @@ Combining (8)–(9) yields
  \qquad\text{for each fixed }n.                 \tag{10}
 \]
 
+The estimates in (8)–(9) do not require an integer
+cutoff; they hold uniformly for every real Fourier
+radius `r>=0`. This matters for the covered observer
+pair. For any integer `M>=1`, exact Fourier covariance
+and the cubic/viscous scaling give
+
+\[
+ Q_N(\mathcal C_Mu)=\mathcal C_M(Q_{N/M}u),
+ \quad
+ \Gamma_N(\mathcal C_Mu)(t)
+    =M^6\Gamma_{N/M}(u)(M^2t),
+ \quad
+ \int_0^\infty(\Gamma_N(\mathcal C_Mu))_+dt
+    =M^4\int_0^\infty(\Gamma_{N/M}(u))_+d\tau.
+                                                        \tag{11}
+\]
+
+Thus every **covered** rank-three member in the all-time
+blind observer corollary also has a finite positive
+compensated-source budget uniformly over its cuts.
+Its source is nonpositive after covered time `t_n/M^2`,
+even if its covered `H^1` norm is not small in the
+unit-torus normalization; the signed source scales
+exactly as in (11).
+
 The bound depends on that member's full smooth profile
 and handoff time. It is **not** uniform over the growing
 endpoint family. The endpoint integral in (7) can be
@@ -243,4 +268,5 @@ regularity or blowup proof.
 | Global rank-three counterfamily (6)–(7) | Finite-interval stability plus small-data handoff |
 | All-time zero finite observer | Exact NS-38 covering and mean conservation |
 | Each member's all-cut net-source budget (8)–(10) | Small-H1 absorption after handoff and smooth compact interval |
+| Covered member's all-cut budget (11) | Exact cutoff covariance and source/viscosity scaling |
 | Any all-data Clay alternative | Not established |
