@@ -1,5 +1,13 @@
 # Research closure ledger
 
+## 10 December 2026: three bounded follow-ups to the interacting cut lift
+
+[H200](papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md) proves the necessary corner source-amplitude cross term for the H199 two-cut electrovac area equation: fixed linear continuation and sampling of a fully affine prepared native source cannot produce it across four nonzero amplitude settings. The required trace is tr(C_uv)=-ab, while the native finite mixed phase coefficient has a different type. Hidden bilinear source data or a nonlinear adapter are outside the gate.
+
+[H201](papers/native-interaction-sector-selector-gap/THEOREM.md) shows the same full incoming native cut traces permit both vacuum and electrovac classical local solutions under H199's additional dynamics; each has nonzero marked corner spin ab/2. Even choosing the minimal mixed cut acceleration leaves p=t,q=-1/(2t) unresolved at the cut second jet; a marked third Gram jet or directional focusing measurement separates |t|. This is underdetermination by source data, not by a fully specified characteristic Einstein–Maxwell problem.
+
+[H202](papers/native-spectral-edge-constraint-threshold/THEOREM.md) identifies the exact double-frequency threshold for H196's Maxwell and gravitational normal-bracket witnesses on the full positive Fourier–Galerkin chart. Fixed modes recover those witness values once L>=2r; the edge mode r=L still gives a nonzero cubic principal symbol for every finite L under the declared ordering. A different regulator might close. Native source/action selection, coupled quantum H/D/Gauss closure, physical states and detectors remain unresolved.
+
 ## 10 December 2026: mixed cut feedback lifts native incoming traces to electrovac
 
 [H199](papers/native-mixed-cut-electrovac-feedback-lift/THEOREM.md) gives a conditional constructive counterpart to H198. It preserves both incoming traces of its chosen finite-mode R36 cut seed and the source-dependent Gram, then imports Einstein–Maxwell mixed feedback, a Maxwell polarization calibration and a cut-frame convention. The resulting local analytic electrovac has det C=1+a sin u+b sin v and signed spin ab/2 at the corner, nonzero nearby. At the corner the area equation forces ||C_uv||_F≥|ab|/√2, saturated for pq=−1/2 by C_uv=−ab I/2; the free-minus-corrected area is a b sin u sin v. This is an exact frame lift of admitted classical dynamics, not a native derivation of gravity or a full quantum theory. Native selection of the interaction, calibrated polarizations, physical base and quantization remain open.
