@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-45](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md) are written
+[NS-46](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -287,6 +287,12 @@ derived spacetime is asserted.
     Finite positive plane transfer controls planar H1, leaving
     the all-data off-plane channel open.
 
+48. **NS-46:** an explicit compact two-profile 3D datum has
+    positive plane enstrophy transfer. A period-uniform smooth
+    interval carries its sign, and exact concentration makes
+    its positive integral grow as `c ell` at fixed energy.
+    A single-datum cascade remains unproved.
+
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
 single-level readout. The cut depth `N` is neither elapsed time nor the
@@ -444,6 +450,10 @@ calibration, is an explicit future obligation.
 - [NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md):
   exact opposed kinetic/enstrophy transfers, an energy-paid
   absolute kinetic budget and a signed conditional plane H1 dock.
+- [NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md):
+  a two-profile compact seed, uniform nonlinear sign
+  persistence and fixed-energy short-time positive
+  plane-transfer growth across smooth data.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
