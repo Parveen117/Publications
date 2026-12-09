@@ -206,7 +206,13 @@ stretching can be absorbed at half the off-plane
 viscous cost with an energy-paid Gronwall coefficient.
 The remaining conditional test consists of the forced
 planar net source and the pure off-plane cubic net source.
-Neither is universally bounded here.
+The NS-15 short-time family inserted into this split
+forces the **pure off-plane positive net-source integral**
+to grow at least `c*ell^2-O(ell^(3/2))` at fixed full
+initial energy: the planar and mixed contributions cost
+only `O(ell^(3/2))` on that interval. This defeats an
+energy-only allowance even after paying the mixed term;
+a complete-profile dynamic bound remains open.
 [Exact split and stress tests: NS-42](NS42_VERTICAL_PLANE_DEFECT.md).
 
 Finally, the infinite packet sum produces one `L²` datum
