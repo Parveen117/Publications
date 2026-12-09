@@ -17,3 +17,5 @@ jobs:
           python-version: '3.12'
       - name: Verify selected pair and rest-turn controls
         run: python papers/native-translation-rest-separation/certificates/NTR1_rest_turn.py
+      - name: Replay pinned finite-source coefficient and localization controls
+        run: python -B papers/native-translation-rest-separation/certificates/NTR2_finite_source.py
