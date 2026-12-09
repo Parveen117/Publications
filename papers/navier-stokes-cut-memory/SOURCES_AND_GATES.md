@@ -25,6 +25,11 @@ manuscript, computer certificate or external proof claim.
 | `Parveen117/Publications/papers/native-cut-record-completeness/THEOREM.md@34767236da8b6f321365620d3806e5766c375955` | Equal visible records with different later readings disprove source-free prediction on that observer class. | The finite algebra theorem is not by itself a global PDE theorem. |
 | `Parveen117/Publications/papers/native-tvsp-lambda-matrices/THEOREM.md@34767236da8b6f321365620d3806e5766c375955`; `Recognition-Kernel-Framework/AGENTS.md@744ec1882d65a32f15fb732109c9f8c42350640b` | Retain typed source, complement and history; an operator-tower layer is not simply another scalar cutoff or clock tick. | No thermodynamic TVSP `lambda` has yet been identified with Fourier resolution, fluid strain or a physical observer. |
 
+The consolidated [finite-observer endpoint theorem](MAIN_ENDPOINT_THEOREM.md)
+states the globally smooth rank-three, all-time blind pair
+and lists the exact dependencies NS-32–43. Its novelty and
++proof details await independent mathematical review.
+
 ## Next decisive work
 
 1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
