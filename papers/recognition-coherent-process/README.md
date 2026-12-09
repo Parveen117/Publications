@@ -17,8 +17,10 @@ running it. Run with Python 3.12: `python3 verify_exact.py`.
 1. In the four-reading clock comparison of *Clock-Relation Reconstruction*,
    a block of readings at scan setting `j` recovers the same four reciprocal
    coefficients after transport. The scalar response `chi_j` tends to zero
-   along every admitted nontrivial fixed-step scan, while the sum of all
-   positive responses has a computable geometric tail. The scan index labels
+   along every admitted nontrivial fixed-step scan, but its rescaled decay
+   recovers a leading source coefficient. The sum of all positive responses
+   has a computable geometric tail and a sharper predeclared correction.
+   The scan index labels
    experimental settings, not elapsed time. An entire interpolation of that
    **specified four-exponential model** gives factorial Taylor error bounds.
 2. The exact rational shear loop of MR-07 has a nonzero commutator. A rotating

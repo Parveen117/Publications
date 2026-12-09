@@ -150,21 +150,52 @@ with the certified remainder
 {\lambda^{-2(N+1)}\over1-\lambda^{-2}}. \tag{8}
 \]
 
+There is a sharper signature inside this vanishing scalar. Let
+`M=Y_0=Σ_i c_i` and let `μ<λ` be the second-largest of the four distinct
+positive nodes. For `j≥0`,
+
+\[
+{16\over M^2}\lambda^{-2j}\le\chi_j\le
+{16\over c_\lambda^2}\lambda^{-2j},\qquad
+\boxed{\lim_{j\to\infty}\lambda^{2j}\chi_j
+={16\over c_\lambda^2}.} \tag{8a}
+\]
+
+Moreover define `g=λ^-2`, `θ=μ/λ`, `κ=(M-c_λ)/c_λ` and
+`C_λ=16/c_λ²`. A **predeclared dominant-tail correction** has a
+smaller explicit residue:
+
+\[
+0\le {C_\lambda g^{N+1}\over1-g}
+-\left(\mathcal L-\sum_{j=0}^{N}\chi_j\right)
+\le {2C_\lambda\kappa(g\theta)^{N+1}\over1-g\theta}.
+\tag{8b}
+\]
+
 Thus `χ_j→0` although every finite response is positive and the transported
-four-channel relation is exactly constant. `L` is a **protocol-dependent
+four-channel relation is exactly constant. Its decay exponent is `λ^-2`;
+its rescaled amplitude retains `c_λ` within this admitted scan. `L` is a **protocol-dependent
 response ledger**, not an invariant of arbitrary changes of `s,t` or a
 physical action. With the source example `s=2,t=4,q=2,p=3`, one has
 `λ=16,c_λ=6`, hence
 
 \[
-\chi_j\le {4\over9}256^{-j},\qquad
+{144\over625}256^{-j}\le\chi_j\le {4\over9}256^{-j},
+\qquad\lim_{j\to\infty}256^j\chi_j={4\over9},\qquad
 0<\mathcal L-\sum_{j=0}^{N}\chi_j
 \le {4\over9}{256^{-(N+1)}\over1-1/256}. \tag{9}
 \]
 
 **Proof.** The four readings at stage `j` equal `OD^jc`, proving (7).
-Every term of (5) is positive, so `Y_j≥c_λ λ^j` and (8) follows by a
-geometric series. Positivity follows already from `χ_0>0`. ∎
+Every term of (5) is positive, so `Y_j≥c_λ λ^j`; also
+`Y_j≤Mλ^j` for `j≥0`. This gives (8), (8a)'s inequalities, and
+positivity already from `χ_0>0`. Since the maximum node is unique,
+`Y_j/(c_λ λ^j)=1+u_j` with `0≤u_j≤κθ^j`. Therefore
+`λ^{2j}χ_j=C_λ(1+u_j)^-2→C_λ`. Finally
+`0≤1-(1+u)^-2≤2u` for `u≥0`. Apply it to each tail term and sum
+the two geometric series to obtain (8b). This correction is computed
+from the admitted coefficients and scan parameters before observing any
+held-out tail, rather than fitted to its residual. ∎
 
 Equation (7) is exact for the declared scan. Inference from approximate
 readings needs errors transported through `D^{-j}O^{-1}`; the norm of that

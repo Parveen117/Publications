@@ -23,7 +23,8 @@ displayed pages (the manuscript's printed numbering also begins at 1).
 
 The Banach completion statement T1 is a standard compact-uniform convergence
 argument applied to **typed transported path targets**. T2 adds the
-source-specific summable response ledger and the exact co-moving block
+source-specific summable response ledger, a leading decay signature, a
+predeclared corrected-tail error, and the exact co-moving block
 identity. T3 adds an analytic model return, zero-free strip and explicit
 finite remainder. T4 adds a rotating-chart analytic holonomy and a curvature
 jet visible at a flat point. We claim neither priority for general complex
