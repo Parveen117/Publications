@@ -11,7 +11,7 @@ At Publications commit 0abd7a7e920d485c3e9fd9903a82e141b5c81f1c, BRT-T74 reports
 
 Its derivation and computational evidence have their own stated scope and await external review. It does not cover all finite L>0.
 
-The separate closure audit CLA-T1 states the inherited equivalence: RH is equivalent to positivity of the actual source M_a(p,p) for every real polynomial p, equivalently every actual moment bank D_N(a) being positive semidefinite, or its correctly specified all-width waveform version. The audit also records why source-independent cut-flow invariants and an arbitrary finite moment prefix do not close those universal quantifiers.
+ASM-1 equations (2)–(4) define the actual arithmetic form q_L, its admitted form domain D_L, and the precise equivalence RH iff q_L[g]>=0 for every L>0 and g in D_L. The separate closure audit CLA-T1 gives the actual-source moment formulation: positivity of M_a(p,p) for every real polynomial p, equivalently every actual moment bank D_N(a) positive semidefinite. The audit also records why source-independent cut-flow invariants and an arbitrary finite moment prefix do not close those universal quantifiers.
 
 ## 2. Compact-exhaustion gate (proposed target)
 
@@ -22,11 +22,11 @@ For each integer K>=1 and each integer j>=1, provide a written, source-specific 
 
 The algorithm must be proved to terminate and its soundness must hold for *every* K and j. It needs the actual arithmetic source, its exact prime-power activation regimes and boundary terms, sound basis/complement and operator-tail transfer, and an explicit way to compare the changing spaces D_L. The bounds need not have a single positive margin independent of K, nor a single finite computation covering all K.
 
-**Conditional exhaustion theorem.** If the actual source admits C(K,j) for all positive integers K,j and the inherited all-width equivalence applies to exactly these q_L and D_L, then the all-width nonnegative inequality and RH follow.
+**Conditional exhaustion theorem.** If the actual source admits C(K,j) for all positive integers K,j, then the all-width nonnegative inequality and RH follow by ASM-1 equation (4), for precisely its q_L and D_L.
 
 Proof: fix any finite L>0 and admitted g; choose K>=L. If q_L[g]<0 and g is nonzero, select j so that 2^(-j)||g||^2<-q_L[g]. This contradicts (B). If g=0, the quadratic reading is zero. Hence q_L[g]>=0 for every L,g. Apply the stated equivalence. The proof of this implication is elementary; producing C(K,j) is the entire unsolved source-specific step. Replacing it by repeated finite sampling would be circular.
 
-A second legitimate route proves the actual moment-bank statement by a *uniform written induction in N* with a sound base case and source-specific transition, plus the source/tail hypotheses of the inherited equivalence. A list of PSD banks for N<=N_0, regardless of N_0, is not such an induction.
+A second possible route would need to prove the actual moment-bank statement by a *uniform written induction in N* with a sound base case and source-specific transition, plus the source/tail hypotheses of the inherited equivalence; no such induction is supplied here. A list of PSD banks for N<=N_0, regardless of N_0, is not such an induction.
 
 ## 3. Proof packet obligations and rejection controls
 
@@ -45,7 +45,7 @@ Mandatory adversarial controls:
 - CLA-T2 supplies a faithful comparison source with the native flow identities and a negative direction. A proof that uses only those identities to assert positivity must reject itself.
 - CLA-T3 gives, for every fixed finite moment depth, positive and indefinite comparison sources with the same finite prefix. A rule that declares an unbounded sign from such a prefix must reject itself.
 - CLA-T5 shows that invertible frame changes preserve the existence of a negative direction. A moved observer or 45-degree chart cannot supply an arithmetic sign without a new valid source inequality.
-- RRP-2 requires lawful memory transport; scalar endpoint equality alone does not certify a native limit.
+- A native lift beyond the scalar RRP-1 theorem requires lawful memory transport; scalar endpoint equality alone does not certify a native limit.
 
 These controls cannot replace the positive arithmetic argument; they stop a false promotion before publication.
 
@@ -57,6 +57,7 @@ A proof system for multiple open problems should make this distinction routine: 
 
 Sources:
 - Publications/RH_BOUNDARY_REGULAR_TRIAL.md@0abd7a7e920d485c3e9fd9903a82e141b5c81f1c (BRT-T74 and Scope/continuation).
+- Publications/RH_ARITHMETIC_SEAM_REDUCTION.md@0abd7a7e920d485c3e9fd9903a82e141b5c81f1c (ASM-1 equations (2)–(4): actual q_L, D_L, all-width RH equivalence).
 - Publications/RH_CLOSURE_AUDIT.md@0abd7a7e920d485c3e9fd9903a82e141b5c81f1c (CLA-T1--T5 and source-specific universal gate).
 - Recognition-Kernel-Framework/theorum/morphic_recognition/RNKE_PROOF_PROTOCOL.md@744ec1882d65a32f15fb732109c9f8c42350640b (obligation states and negative controls).
 - Publications/papers/refinement-recognition-proof/COHERENCE_THEOREM.md@codex/refinement-recognition-proof-20261209 (conditional path-completion interface).
