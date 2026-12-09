@@ -275,7 +275,7 @@ The local hyperbolic transport diagnostic changes sign across
 the quadrant diagonal. Positivity alone cannot give the
 nonlinear logarithmic time lower bound, and the passive
 scalar derivative requires a separate magnitude bound for
-those original weights.
+the original packet-only normalization.
 
 NS-34 uses slower divergent weights and a period-uniform
 positive-time perturbation estimate to establish an
@@ -286,6 +286,16 @@ at least like the divergent sum of `1/[j log(j+1)]`.
 This closes the **energy-only endpoint negative test** left by
 NS-31; it does not close the complete-datum NS-26
 compensated-source gate or establish a 3D Clay alternative.
+
+NS-35 strengthens the nonlinear negative test: keep `1/j`
+active weights at a small fixed amplitude and add a smooth
+orthogonal passive scalar reservoir to fix **any** given
+energy. The reservoir's Stokes origin strain is zero; the
+NS-34 microscopic error is a small multiple of the packet
+signal, so the [actual nonlinear integral](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md)
+grows at least as `c log n`. Each solution remains globally
+smooth. This still gives no complete-datum bound or Clay
+alternative.
 
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
