@@ -1,0 +1,33 @@
+name: Nyquist Onsager and typed vector calculus
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'papers/nyquist-onsager-matrix-audit/**'
+      - 'papers/emk-typed-vector-factor-calculus/**'
+      - '.github/workflows/nyquist-vector-calculus.yml'
+      - 'RESEARCH_WORK_INDEX.md'
+  pull_request:
+    paths:
+      - 'papers/nyquist-onsager-matrix-audit/**'
+      - 'papers/emk-typed-vector-factor-calculus/**'
+      - '.github/workflows/nyquist-vector-calculus.yml'
+      - 'RESEARCH_WORK_INDEX.md'
+
+permissions:
+  contents: read
+
+jobs:
+  exact-finite-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact finite matrices and committed certificates
+        run: |
+          python -B papers/nyquist-onsager-matrix-audit/verify.py --check
+          python -B papers/emk-typed-vector-factor-calculus/verify.py --check
+          git diff --exit-code -- papers/nyquist-onsager-matrix-audit papers/emk-typed-vector-factor-calculus

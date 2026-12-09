@@ -50,6 +50,14 @@ observer and full-record claims across TVSP, RH, Yang–Mills and
 Navier–Stokes. Algebraic and conditional results have written proofs;
 full-carrier completion and the open-problem source bridges remain unproved.
 
+[Typed EMK vector calculus and closed ordered products](papers/emk-typed-vector-factor-calculus/README.md)
+rederives the finite KIR carrier, dual transport, twisted product rule,
+full-record return and discrete curvature/Bianchi identities from pinned
+public R7 and RKF factorization sources. This finite factorization audit
+is distinct from the private Vault Morphic closed-product manuscripts; the
+exact rational certificate does not identify a physical connection or a
+Nyquist signal operator.
+
 ## Thermodynamics, information and measurement
 
 | # | Work | Starting point | Current scope |
@@ -62,6 +70,14 @@ full-carrier completion and the open-problem source bridges remain unproved.
 | 16 | Uncut ground, measurement and lawful continuation | [Physics from Cuts](papers/uncut-cut-measurement/README.md) | Conditional geometry/measurement development with named apparatus and empirical gates. |
 | 17 | Observer and quantum measurement problem | [OMP-1/OMP-2](papers/observer-measurement-problem/README.md) | Coherence recovery, native reversible record bridge and a fixed-step hidden-memory witness; physical event law remains open. |
 | 18 | Corrected thermodynamic response manuscript | [Correction edition](papers/thermodynamic-response-corrections/README.md) | Independent skew-entry test repairs a measurement contract; no experimental confirmation asserted. |
+
+[Nyquist–Onsager matrix audit](papers/nyquist-onsager-matrix-audit/README.md)
+proves the count-gap algebra, response symmetric/skew identity and an exact
+negative result: the prescribed normalized cyclic commutator is determined
+by sample count for every nonzero signal. Its [Vault manuscript audit](papers/nyquist-onsager-matrix-audit/VAULT_AUDIT.md)
+adds exact counterexamples to the original polar winding and one-form claims.
+The selected finite certificate is reproducible; reconstruction, physical
+reciprocity and a common curvature law require separate evidence.
 
 ## Open-problem programmes and applications
 

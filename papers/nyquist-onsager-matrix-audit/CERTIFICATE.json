@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "count_and_alias_control": {
+      "bandwidth": "2",
+      "count_10_gap": "0",
+      "count_3_gap": "2/5",
+      "distinct_tones_identical_10_samples": true,
+      "required": 5,
+      "sample_rate_hz": 10,
+      "tones_hz": [
+        2,
+        12
+      ],
+      "window": "1"
+    },
+    "cyclic_commutator_obstruction": {
+      "n2_ratio_sq": "4",
+      "n4_both_ratio_sq": "2",
+      "n4_distinct_signal_norms_sq": [
+        30,
+        7
+      ],
+      "zero_signal_ratio": "undefined"
+    },
+    "frame_control": {
+      "ideal_ratio_sq": "1",
+      "quadratic_invariant": "5",
+      "rescaled_ratio_sq": "8/17"
+    },
+    "response_split": {
+      "entropy": "9",
+      "skew_quadratic": "0",
+      "symmetric_indefinite_witness": "-2"
+    },
+    "vault_winding_counterexample": {
+      "matrix_is_positive_scalar_times_shift": true,
+      "monic_polynomial": "z^3+9/10",
+      "other_class_same_samples": "constant 19/10 has zero roots; it is not monic degree three",
+      "polar_unitary_is_shift": true,
+      "principal_trace_log_turns_by_conjugate_eigenphases": "0",
+      "root_count_inside_by_exact_argument": 3,
+      "shift_cubed_is_identity": true,
+      "three_samples": [
+        "19/10",
+        "19/10",
+        "19/10"
+      ]
+    }
+  },
+  "claim_boundary": "finite matrix and count controls only; no physical reciprocity, signal-sensitive curvature, universal sampling or experiment certified",
+  "schema": "nyquist-onsager.exact-finite-audit.v1",
+  "status": "COMPUTATIONALLY_CALIBRATED"
+}
