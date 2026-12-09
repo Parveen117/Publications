@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–35: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–36: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -124,6 +124,10 @@ NS-35 uses the original `1/j` weights at small fixed amplitude
 and a smooth orthogonal passive energy reservoir to obtain
 `c log n` nonlinear endpoint growth at **any** fixed energy.
 Every individual solution is globally smooth.
+NS-36 computes the initial gradient cost of that family;
+any profile-dependent endpoint allowance must permit at
+least `c log log K` growth along it for
+`K=1+||grad u_0||_2`. No matching upper bound follows.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
