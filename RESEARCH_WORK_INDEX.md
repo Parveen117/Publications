@@ -152,6 +152,21 @@ These delimit the source law, classical completion and physical-state
 gates. [Off-family test](papers/native-off-family-normal-bracket-obstruction/README.md)
 · [Hilbert state test](papers/native-auxiliary-hilbert-state-gate/README.md).
 
+[Quantum-gravity gate map](QUANTUM_GRAVITY_GATE_MAP.md) updates item 21
+with a same-sector status table. [H164–H170](papers/native-full-transverse-adm-spin-bridge/README.md)
+cover a heat-regulated auxiliary Hilbert failure, a duality-invariant
+Maxwell stress-shape response and finite local loop, exact metric-lift
+ambiguities, positive weak forms with a full-commutant obstruction, and
+the full transverse ADM canonical host with constrained opposite-spin
+data. [H171–H173](papers/native-length-compensated-mixed-normal-rate/README.md)
+track mixed first-order bracket obstruction and length-compensated
+repair. [H175](papers/native-auxiliary-mode-gap-classification/README.md)
+classifies sharp auxiliary mode-pair gaps after [H172](papers/native-auxiliary-sharp-mode-gap/README.md);
+[H177](papers/native-second-order-length-rate-obstruction/README.md)
+shows the unchanged second-order classical repair fails. These results
+leave the native metric/action, full off-shell constraint and coupled
+quantum state gates open.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
