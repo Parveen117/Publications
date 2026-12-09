@@ -32,7 +32,7 @@ A simpler *wrong-bandwidth control* uses two complex tones at f and f+f_s. At ti
 
 Proof. The scalar X^T L_a X equals its transpose X^T L_a^T X= -X^T L_a X, so it vanishes. Positivity of entropy production follows only if L_s is positive semidefinite in the declared physical pairing. This is the finite Onsager split already source-pinned in RKF theorem 05, not a new physical reciprocity law.
 
-Under a force reframe X'=GX, preservation of X^T L X requires L'=G^(-T)L G^(-1). This congruence keeps the split typed and preserves the quadratic scalar. The *Frobenius ratio* K_O is invariant under orthogonal reframe but generally not under arbitrary changes of scale. For L=I+J, J=[[0,1],[-1,0]], its ideal epsilon=0 ratio is 1. With G=diag(2,1), the transformed squared ratio is 8/17. Therefore a reported numerical skew score needs units, frame and metric conventions; nonzero skew does not by itself establish physical curvature or dissipative sign.
+Under a force reframe X'=GX and the conjugate flux reframe J'=G^(-T)J, the response equation J=LX implies L'=G^(-T)L G^(-1). This typed congruence preserves X^T J and its quadratic scalar X^T L X; scalar preservation alone would not determine the skew part of L'. The *Frobenius ratio* K_O is invariant under orthogonal reframe but generally not under arbitrary changes of scale. For L=I+J, J=[[0,1],[-1,0]], its ideal epsilon=0 ratio is 1. With G=diag(2,1), the transformed squared ratio is 8/17. Therefore a reported numerical skew score needs units, frame and metric conventions; nonzero skew does not by itself establish physical curvature or dissipative sign.
 
 ## 4. Exact cyclic commutator collapse
 
