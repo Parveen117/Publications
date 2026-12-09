@@ -82,7 +82,7 @@ For a declared symmetric bilinear pairing B, define Q(w)=B(w,w) and D=Q(u+v)-Q(u
 
 | Existing source | What its inequality establishes | Equality rule boundary |
 | --- | --- | --- |
-| TVSP lambda geometry 13 | Positive collinear subdivision preserves macro holonomy and native length **exactly**. The midpoint continuum estimate |L_N-L|<=cM/(4N) proves L_N->L under its Lipschitz hypotheses. | It does not assert L_N=L at a finite N, or identify separate response derivative layers with partition resolution. Native memory/path equality still needs an adapter. |
+| TVSP lambda geometry 13 | Positive collinear subdivision preserves macro holonomy and native length **exactly**. The midpoint continuum estimate \\(L_N-L\\) in absolute value at most \\(cM/(4N)\\) proves \\(L_N\\) converges to \\(L\\) under its Lipschitz hypotheses. | It does not assert L_N=L at a finite N, or identify separate response derivative layers with partition resolution. Native memory/path equality still needs an adapter. |
 | RH ASM and BRT-T74 | A bounded-width working all-profile nonnegativity result and explicit finite reductions; the all-integer-width actual-source sign remains open. | A one-sided sign bound could establish q>=0 with source-wide quantifiers. Neither positivity nor finite width calibration yields q=0 or the all-width RH condition. |
 | YM93 | Gap>=16/125 in the declared 0<=theta<=1/100 finite-volume window. | A positive lower bound is a sign statement; it is not equality of spectral limits or a continuum mass-gap bridge. |
 | NS26/NS33 | Fixed-smooth-time top-cut cancellation and a selected positive corner sign. | Pointwise-in-time equality at each fixed t cannot replace an integrated endpoint bound or the separate corner persistence estimate. |
