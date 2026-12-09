@@ -53,8 +53,10 @@ full-carrier completion and the open-problem source bridges remain unproved.
 [Typed EMK vector calculus and closed ordered products](papers/emk-typed-vector-factor-calculus/README.md)
 rederives the finite KIR carrier, dual transport, twisted product rule,
 full-record return and discrete curvature/Bianchi identities from pinned
-public R7 and RKF factorization sources. The exact rational certificate does
-not identify a physical connection or a Nyquist signal operator.
+public R7 and RKF factorization sources. This finite factorization audit
+is distinct from the private Vault Morphic closed-product manuscripts; the
+exact rational certificate does not identify a physical connection or a
+Nyquist signal operator.
 
 ## Thermodynamics, information and measurement
 
@@ -72,9 +74,10 @@ not identify a physical connection or a Nyquist signal operator.
 [Nyquist–Onsager matrix audit](papers/nyquist-onsager-matrix-audit/README.md)
 proves the count-gap algebra, response symmetric/skew identity and an exact
 negative result: the prescribed normalized cyclic commutator is determined
-by sample count for every nonzero signal. Its selected finite certificate
-is reproducible; reconstruction, physical reciprocity and a common curvature
-law require separate evidence.
+by sample count for every nonzero signal. Its [Vault manuscript audit](papers/nyquist-onsager-matrix-audit/VAULT_AUDIT.md)
+adds exact counterexamples to the original polar winding and one-form claims.
+The selected finite certificate is reproducible; reconstruction, physical
+reciprocity and a common curvature law require separate evidence.
 
 ## Open-problem programmes and applications
 
