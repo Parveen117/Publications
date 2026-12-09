@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–37: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–38: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -132,6 +132,10 @@ NS-37 constructs equal-energy globally smooth pairs with
 identical zero initial data at any prescribed finite Fourier
 cut; one has zero middle strain, while the other's endpoint
 integral grows as `c log n`. The future low histories differ.
+NS-38 strengthens the pair by periodic covering: at any one
+prescribed finite cut the **whole future** low-mode histories
+are identically zero, yet the reference endpoint stays zero
+and the active endpoint grows as `c log n` across smooth data.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
