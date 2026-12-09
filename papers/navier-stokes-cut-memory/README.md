@@ -404,7 +404,7 @@ calibration, is an explicit future obligation.
   endpoint family to global smoothness and all-time observer blindness.
 - [NS42_VERTICAL_PLANE_DEFECT.md](NS42_VERTICAL_PLANE_DEFECT.md):
   exact vertical-average return, quadratic mixed stretching,
-  an energy-paid L^(4/3)_t L² plane-stress budget, and the
+  an energy-paid L²_t L² plane-stress budget, and the
   remaining pure off-plane source/forcing gate.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
