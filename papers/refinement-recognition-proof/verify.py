@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite controls for RRP-1--3; no claim of universal or RH verification."""
+"""Exact finite controls for RRP-1--4; no claim of universal or RH verification."""
 from __future__ import annotations
 
 import argparse
@@ -124,8 +124,98 @@ def certificate() -> dict:
         "scope": "toy signed finite source; not the actual zeta source",
     }
 
+
+    # RRP-4a: full-record square commutation is stronger than equal shadows.
+    def h_good(record: tuple[F, F]) -> tuple[F, F]:
+        return (record[0] + 1, record[1])
+
+    def v_good(record: tuple[F, F]) -> tuple[F, F]:
+        return (record[0], record[1] + 1)
+
+    endpoints = set()
+    path_count = 0
+    for word in product("HV", repeat=5):
+        if word.count("H") == 3:
+            path_count += 1
+            record = (F(2), F(-1))
+            for step in word:
+                record = h_good(record) if step == "H" else v_good(record)
+            endpoints.add(record)
+    require(path_count == 10 and endpoints == {(F(5), F(1))}, "commuting full-record paths")
+
+    def h_bad(record: tuple[F, F]) -> tuple[F, F]:
+        return (record[0] + 1, record[1])
+
+    def v_bad(record: tuple[F, F]) -> tuple[F, F]:
+        return (record[0], record[1] + record[0])
+
+    vh = v_bad(h_bad((F(0), F(0))))
+    hv = h_bad(v_bad((F(0), F(0))))
+    require(vh[0] == hv[0] and vh[1] - hv[1] == 1, "hidden square defect")
+    checks["bifiltered_path_control"] = {
+        "commuting_paths": path_count, "common_full_record": [str(z) for z in next(iter(endpoints))],
+        "bad_visible_agreement": True, "bad_memory_defect": "1",
+    }
+
+    # RRP-4b: target factorization fails for a projection, succeeds for a stack.
+    def a1(vector: tuple[F, F]) -> tuple[F, F]:
+        return (vector[0], F(0))
+
+    def a2(vector: tuple[F, F]) -> tuple[F, F]:
+        return (F(0), vector[1])
+
+    samples = list(product((F(-1), F(0), F(1)), repeat=2))
+    require(a1((F(0), F(0))) == a1((F(0), F(1))), "first-layer blind pair")
+    collisions = sum((a1(u), a2(u)) == (a1(v), a2(v)) and u[1] != v[1]
+                     for u in samples for v in samples)
+    require(collisions == 0, "stacked target recovery")
+    checks["finite_target_control"] = {
+        "blind_pair_target_difference": "1", "stacked_sample_pairs": len(samples) ** 2,
+        "stacked_target_collisions": collisions,
+    }
+
+    # RRP-4c: a joint rational tail bound; two cofinal paths still fail in the bad net.
+    def joint(n: int, r: int) -> F:
+        return F(1, 2 ** n) + F(1, 3 ** r)
+
+    n0, r0 = 6, 4
+    bound = F(1, 2 ** n0) + F(1, 3 ** r0)
+    tail = [joint(n, r) for n in range(n0, n0 + 5) for r in range(r0, r0 + 5)]
+    require(all(0 <= z <= bound for z in tail), "joint quadrant bound")
+    require(all(abs(a - b) <= bound for a in tail for b in tail), "joint pair bound")
+    require(nested(8, 8) == 1 and nested(16, 8) == 0, "diagonal trap persists")
+    checks["joint_tail_control"] = {
+        "quadrant": [n0, r0], "rational_modulus": str(bound),
+        "sampled_pair_count": len(tail) ** 2, "nonuniform_diagonal_trap": True,
+    }
+
+    # RRP-4d: a finite analytic jet prefix does not certify an identity.
+    degree = 7
+    polynomial = [F(0) for _ in range(degree)] + [F(1)]
+    polynomial_jets_at_zero = []
+    for _ in range(degree + 1):
+        polynomial_jets_at_zero.append(polynomial[0])
+        polynomial = [j * polynomial[j] for j in range(1, len(polynomial))]
+    require(all(jet == 0 for jet in polynomial_jets_at_zero[:degree])
+            and polynomial_jets_at_zero[degree] != 0, "finite-jet trap")
+    checks["finite_analytic_jet_control"] = {
+        "polynomial": "x^7", "zero_jet_orders": list(range(degree)),
+        "first_nonzero_jet": str(polynomial_jets_at_zero[degree]),
+    }
+
+    # Constitutive skew response is independent of proof-arrow path memory.
+    a = F(5, 7)
+    x, y = F(2), F(-3)
+    lx, ly = x + a * y, -a * x + y
+    require(x * lx + y * ly == x * x + y * y == 13, "skew entropy cancellation")
+    require(a != 0 and lx != x and ly != y, "nonreciprocal response")
+    checks["nonreciprocal_entropy_control"] = {
+        "skew_parameter": str(a), "entropy_quadratic": "13",
+        "response": [str(lx), str(ly)],
+    }
+
     return {
-        "schema": "rrp.exact-finite-contract.v1",
+        "schema": "rrp.exact-finite-contract.v2",
         "status": "COMPUTATIONALLY_CALIBRATED",
         "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
         "checks": checks,
@@ -149,4 +239,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
