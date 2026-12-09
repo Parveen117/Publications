@@ -377,8 +377,12 @@ energy pays the planar coefficient in time. A split
 continuation test remains for the forced planar net source
 and the pure off-plane cubic source. The full-plane
 Reynolds tensor has an energy-paid `L²_t L²` budget;
-its divergence loses a derivative and pure off-plane
-cubic stretching remains. The planar projection is forced,
+its divergence loses a derivative. NS-15's smooth
+concentration family makes the positive *pure off-plane*
+net-source time integral grow as `c ell²-O(ell^(3/2))`
+at fixed full energy, after the planar/mixed integrals
+cost only `O(ell^(3/2))`. A single-datum profile-dependent
+bound is still open. The planar projection is forced,
 so the NS-40 budget does not transfer to arbitrary 3D
 data without these missing bounds.
 
