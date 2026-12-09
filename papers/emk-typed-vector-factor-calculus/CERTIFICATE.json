@@ -1,0 +1,112 @@
+{
+  "checks": {
+    "area_metric_distinction": {
+      "area_preserved_by_det_one": true,
+      "k_flow_fails_fixed_euclidean_metric": true
+    },
+    "exterior_square_and_bianchi": {
+      "curvature": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "curved_square_value": [
+        "0",
+        "4"
+      ],
+      "frame_covariance": true,
+      "tetrahedron_residue": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "kir_parity_and_return": {
+      "even_rank_equal": true,
+      "kr": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ]
+      ],
+      "metric_return_under_minus_i": true,
+      "rk": [
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "vector_return_under_minus_i": false
+    },
+    "ordered_product_and_cross_term": {
+      "cross_commutator": [
+        [
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "identity_product_with_nonzero_sheet": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        2
+      ],
+      "twisted_product_residue": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "typed_dual_bridge": {
+      "bridge_after": [
+        [
+          "4",
+          "2"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "pairing_after": "19",
+      "pairing_before": "19"
+    }
+  },
+  "claim_boundary": "selected rational carrier checks; universal written source hypotheses and physical identification not machine-certified",
+  "schema": "emk-vector-factor.exact-finite-audit.v1",
+  "status": "COMPUTATIONALLY_CALIBRATED"
+}
