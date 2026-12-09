@@ -152,7 +152,8 @@ is constant along this selected flow:
  \langle\phi_k(u),\mathcal W_{k;s}(u)\phi_k(u)\rangle
        =\langle f_k,M_W f_k\rangle .                 \tag{H192.9}
 \]
-It extends fiberwise to H186's negative-\(k\) packets and is
+It extends fiberwise to negative-\(k\) packets in the separate
+\(X\) counterpart of H186 and is
 unitary both in the unweighted direct-integral norm and in the
 positive null-flux norm \(4\int_{k<0}|k|\|f_k\|^2dk\).
 This is a precise **relational completion** of the chosen
