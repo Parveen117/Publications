@@ -2,7 +2,8 @@
 
 `paper/information_invariance_v1_original.tex` — the original draft (kept for provenance).
 `paper/information_invariance_v2.tex` and its PDF — preserved corrected edition and certificate lineage.
-`paper/information_invariance_v3.tex` — current working paper with a conditional moving-inertial-frame observer section; v2's negative gravity and quantum verdicts remain in force.
+`paper/information_invariance_v3.tex` — preserved conditional moving-inertial-frame edition.
+`paper/information_invariance_v4.tex` — current working paper; exact Einstein–Maxwell packet source and moving-detector probe, metric phase blindness, rank-two metric event example, and an explicit flat-response/active-Ricci no-go. The v2 negative gravity and quantum verdicts remain in force.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -20,12 +21,14 @@
 | `d1_selection_principle.py` | I (invariance selects nothing), J (minimal scale usage selects n=2) |
 | `micro_chi_characterisation.py` | N (full correlation symmetry ⟺ χ≡1), O (χ≡1 ⇒ Ω=0; converse requires faithful observation) |
 | `moving_frame_pullback.py` | P (passive Lorentz pullback covariance and rank-two local gate); exact rational affine controls including a closed one-path holonomy counterexample. General smooth identity has a written proof in v3 |
+| `CM1_preparation_detector.py` | Q–T: rational source-rank/phase and orientation controls, positive detector-rescaling phase control, H93 metric event Jacobian leading jet, and flat-response/active-Ricci control. General restricted statements have written proofs in v4 and depend on the exact H93/H137/H145/H146 constructions |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
 ```bash
 python3.12 papers/information-invariance-corrected/certificates/l1_certificates.py
 python3.12 papers/information-invariance-corrected/certificates/moving_frame_pullback.py
+python3.12 papers/information-invariance-corrected/certificates/CM1_preparation_detector.py
 python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
@@ -60,3 +63,31 @@ invariance, [H147](../native-relational-holonomy-phase/THEOREM.md)
 transverse `SO(2)` transport and [H103](../native-moving-projective-frame/THEOREM.md)
 projective reparametrisation have
 different domains and are not identified with this Lorentz chart.
+
+## Exact packet and local detector extension, 2026-12-09
+
+The current v4 working paper keeps the preparation manifold `(a, relative
+polarization)` separate from the spacetime event base and from the response
+chart `(p,v)`. The H137/H145 exact solution has the same complete metric for
+every relative polarization at fixed amplitudes; the phase graph changes. Its
+two-control source diagnostic has rank two, but any metric-only preparation
+reading cannot recover the phase. H93's metric-derived response surrogates
+give an actual rank-two event map near an active packet at small positive
+time and remain blind to that source phase. Rank-two on events and rank-two
+on preparations are different statements.
+
+On the same selected exact-solution events, changing a detector's local
+longitudinal velocity multiplies both transverse electric components by the
+same positive factor. The normalized signed packet phase is unchanged under
+the stated window and parallel-screen conditions. This does not compare
+different simultaneity slices or supply a global inertial boost in curved
+spacetime. The chosen source control two-form is **not** the paper's
+thermodynamic information curvature. A response calibration and physical
+event map are still needed. Under strict information invariance the latter
+curvature is zero while the exact active packet has positive `R_UU`; a
+proposed law imposing that flat chart on the packet cannot identify the
+Ricci component solely with its response-curvature pullback. The
+certificate `CM1_RESULT.json` and `EXPECTED_CM1.sha256` check selected exact
+rational controls; analytic proofs and underlying exact sector carry the
+general restricted results. Null electrovac metric/matter nonuniqueness has
+prior art (Torre, *Class. Quantum Grav.* **31**, 045022, 2014).
