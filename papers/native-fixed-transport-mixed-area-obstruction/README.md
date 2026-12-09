@@ -6,8 +6,8 @@ any finite number of native steps and after fixed linear source
 sampling. For the incoming cut
 traces of H199, however, the transverse Einstein–Maxwell area equation
 requires a mixed \(ab\) correction to the cut matrix: four settings of
-the two independently variable incoming amplitudes give an exact
-uncancellable \(ab\) area contrast for every affine continuation.
+the two independently variable incoming amplitudes give the exact
+uncancellable area contrast \((a_1-a_0)(b_1-b_0)\) for every affine continuation.
 The corner spin is the same in both continuations, so the area balance
 is the sharper gate at this step.
 

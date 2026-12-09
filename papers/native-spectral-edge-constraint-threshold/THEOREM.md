@@ -1,4 +1,4 @@
-# QG-H202 (draft) — Sharp spectral-edge defect and fixed-mode recovery
+# QG-H202 — Sharp spectral-edge defect and fixed-mode recovery
 
 10 December 2026. H196 found a local constraint defect on the one-harmonic
 Fourier–Galerkin restriction of the admitted H170 Einstein–Maxwell chart.
