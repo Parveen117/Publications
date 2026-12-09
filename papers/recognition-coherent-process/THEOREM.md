@@ -11,6 +11,12 @@ phase/scale, cut memory and oriented path response. An admitted comparison to
 a common carrier `V` transports **all target-relevant channels**. This is a
 hypothesis: a norm limit of endpoint shadows alone does not supply it. We do
 not assert that every native cut packet possesses such a Banach realization.
+The earlier Morphic Algebra D-layer proposes a nonpointwise limit as a
+projection onto invariant structure, but its universal D10-1 statement is
+marked incomplete in its source audit. T28 already proves a conditional
+recognition-complete **operator-norm** cut limit. Here we add a complex
+analytic parameter and specified finite-tail witnesses; the scan/refinement
+labels are not physical elapsed time.
 
 Let `D` be a complex domain and `V` a complex Banach space. In the
 matrix/operator specialization, let `V` also be a unital Banach algebra,
@@ -63,6 +69,12 @@ measured rather than exact, an error bound `δ_N`. A finite packet with
 then certifies a nonzero limiting `m`-th response. Convergence of the
 unquantified series alone gives no finite decision. The case `m=0` tests the value;
 derivatives can detect structure at a point where the value vanishes.
+As in T45, when a numerical backend is used, distinguish an outward
+arithmetic radius from the analytic tail: write `δ_N=ρ_N^arith+η_N` for a
+certified arithmetic error and an independently bounded observation error.
+The exact rational integer-scan and loop witnesses below have zero arithmetic
+radius for the finite identities they check; numerical values of logarithms
+and exponentials require their own outward enclosures.
 
 **Proof.** On each closed disk, telescoping the increments gives a uniformly
 Cauchy sequence by (2). Completeness of `V` gives a compact-uniform limit;
