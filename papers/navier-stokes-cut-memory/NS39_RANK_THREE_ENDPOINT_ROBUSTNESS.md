@@ -134,9 +134,25 @@ to an **energy-only** endpoint allowance; it gives no
 single singular datum, no all-data compensated-source
 bound, and no solution of a Clay alternative.
 
+**Fixed-observer corollary.** This rank-three variant can
+also be made invisible to one prescribed finite Fourier
+cut throughout its certified time interval. Given `N`,
+choose an integer `M>N`, run the construction above at
+base energy `E_0/M^2` and base horizon `M^2*T`, and apply
+the exact covering map `C_M` of NS-38 to both its rank-three
+flow and a pure vertical reference. The covered flows have
+energy `E_0`; all their nonzero wavevectors lie in
+`M*Z^3`, so `P_N=0` for **all** `0<=t<=T`. The active flow's
+isolated coefficient (6) moves to `M*(1,1,1)` and stays
+nonzero; the endpoint integral is invariant under covering
+and remains unbounded across the family, while the reference
+has middle eigenvalue zero. The active rank-three flows are
+certified smooth only through `T`.
+
 | Claim | Status |
 | --- | --- |
 | Exact energy and nonzero projected coupling (1)–(6) | Parity, Fourier convolution and Leray projection |
 | Finite-horizon stability (7) | Standard smooth `H^m` difference estimate |
 | Rank-three endpoint negative test (8) | Weyl inequality plus NS-35 |
+| All-time invisible rank-three finite-horizon pair | NS-38 exact covering of this construction |
 | Global smoothness of perturbed rank-three flows | Not established |
