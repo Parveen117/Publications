@@ -431,6 +431,45 @@ The intervals shrink and the complete initial profiles
 vary, so (20) proves neither a single singular flow
 nor a contradiction to a profile-dependent source bound.
 
+The same lower bound survives **every prescribed fixed
+finite Fourier cut**. Fix `N` and write
+`p_N=P_NB_ell`, `q_N=Q_NB_ell`. Since `p_N` has only
+finitely many modes, the kinetic-energy bound gives
+`||p_N||_(C^2)<=C_N*sqrt(E)` at each time. Expand the
+cubic vorticity/strain form of `M(p_N+q_N)`. Every
+term other than `M(q_N)` contains at least one `p_N`;
+placing that factor in `L^infinity` and the other
+gradients in `L²` yields
+
+\[
+ |\mathcal M(B_\ell)-\mathcal M(q_N)|
+ \le C_{N,E}(1+\|\nabla B_\ell\|_2^2),
+ \quad
+ \|\Delta B_\ell\|_2^2-\|\Delta q_N\|_2^2
+ =\|\Delta p_N\|_2^2\le C_{N,E}.
+                                                        \tag{21}
+\]
+
+The last identity is Fourier orthogonality. Equations
+(17), (20)–(21) imply
+
+\[
+ \boxed{\displaystyle
+ \int_0^{t_\ell}
+ [\mathcal M(Q_N(I-P_0)u_\ell(t))
+     -\nu\|\Delta Q_N(I-P_0)u_\ell(t)\|_2^2]_+dt
+ \ge c\ell^2-C_{N,\nu,E}\ell^{3/2}
+ \longrightarrow\infty.}                       \tag{22}
+\]
+
+Indeed the integrated difference in (21) is only
+`O_(N,E,nu)(ell^(-1/2))`, while (18) costs
+`O(ell^(3/2))`. Formula (22) targets exactly the
+pure off-plane part of the fixed-cut NS42 split.
+It excludes an **energy-only** time allowance for
+that part, while leaving a complete-profile dynamic
+allowance and the one-datum blowup question open.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
@@ -441,4 +480,5 @@ nor a contradiction to a profile-dependent source bound.
 | Instantaneous derivative-loss witness (10)–(13) | Exact two-wave Fourier coefficient and nonzero Leray projection |
 | Pure off-plane pointwise stress test (14)–(16) | NS-10 concentration, exact plane split and scaling |
 | Dynamic pure off-plane excess (17)–(20) | NS-15 uniform local estimates plus the energy-paid split |
+| Fixed-cut pure off-plane excess (21)–(22) | Finite-mode kinetic bound and cubic source expansion |
 | All-data bound for pure off-plane source or forcing | Not established |
