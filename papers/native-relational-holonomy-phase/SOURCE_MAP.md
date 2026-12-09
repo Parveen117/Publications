@@ -36,7 +36,7 @@ differential geometry, not a quantization proof.
 
 Closed: frame-covariant pair phase for a specified oriented rank-two
 connection and paths, cycle equal to holonomy, curvature integral
-on a simply connected smooth patch, and the H146 zero-connection
+on a contractible smooth patch, and the H146 zero-connection
 specialization. Open: a derived physical connection for general
 native carriers, transport when the transverse bundle is not
 preserved, operational paths, nonabelian extension, quantum
