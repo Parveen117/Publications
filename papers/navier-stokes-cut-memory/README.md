@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-31](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md) are written
+[NS-32](NS32_NONLINEAR_QUADRANT_SIGN.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -207,6 +207,12 @@ derived spacetime is asserted.
     2D-plus-passive-scalar Navier–Stokes data are globally
     smooth, but transferring the lower bound through nonlinear
     transport remains an open gate.
+34. **NS-32:** a modified heat packet has quadrant-positive
+    horizontal vorticity and a signed vertical scalar. Both signs
+    persist under its actual globally smooth planar Navier–Stokes
+    evolution, giving strictly positive middle strain at the
+    origin for every finite time. Its nonlinear logarithmic
+    endpoint lower bound remains open.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -312,6 +318,10 @@ calibration, is an explicit future obligation.
 - [NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md):
   exact fixed-energy multiscale Stokes endpoint obstruction
   and the separately stated nonlinear transfer obligation.
+- [NS32_NONLINEAR_QUADRANT_SIGN.md](NS32_NONLINEAR_QUADRANT_SIGN.md):
+  positive quadrant vorticity, exact Stokes accumulation and
+  qualitative nonlinear middle-strain sign; quantitative
+  scale persistence remains open.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
