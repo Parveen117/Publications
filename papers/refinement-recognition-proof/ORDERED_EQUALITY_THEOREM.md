@@ -72,7 +72,7 @@ A **uniform rule for all admitted pairs** lifting Oa=Ob to Pi a=Pi b is sound if
     d_T(Pi a_(n,r), Pi b_(n,r))
       <= rho(delta_O(a_(n,r),b_(n,r))) + mu_(n,r),    (5)
 
-where rho:[0,infinity)->[0,infinity) is nondecreasing with rho(0)=0 and rho(t)->0 as t->0, and the observer error delta_O(a_(n,r),b_(n,r))->0 and mu_(n,r)->0 on every eventual quadrant. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. A **lift of this observer result** to full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
+where rho:[0,infinity)->[0,infinity) is nondecreasing with rho(0)=0 and rho(t)->0 as t->0, and the observer error delta_O(a_(n,r),b_(n,r))->0 and mu_(n,r)->0 on every eventual quadrant. Then the target cross-error vanishes. Equality of **completed** target readings additionally requires the target nets to converge, for example by joint Cauchy estimates in a complete separated T. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. A **lift of this observer result** to full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
 
 Exact equality permits substitution into any well-typed extensional function. Observer equality permits substitution only for predicates factoring through that observer. Passing equality of **limits** through approximate stage operations additionally requires continuity or a certified transfer modulus; x_n=1/n->0 but 1_(x>0)(x_n)=1 does not tend to 1_(x>0)(0)=0.
 
