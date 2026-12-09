@@ -315,6 +315,16 @@ flow's nonlinear endpoint integral grows as `c log n`.
 This is an initial-readout nonclosure result; future low
 histories are not matched, and no all-data 3D theorem follows.
 
+NS-38 uses [exact periodic covering covariance](NS38_ALL_TIME_BLIND_SUBLATTICE.md)
+to strengthen this observer example: after scaling both
+flows into a Fourier sublattice above the fixed cut,
+**all** retained velocity histories are identically zero,
+not just their initial values. The positive-middle-strain
+endpoint integral is invariant under the covering's space-
+time scaling; the reference remains zero and the active
+family remains logarithmically unbounded. Their complete
+high fields differ, and no 3D continuation gate closes.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
