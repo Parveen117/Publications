@@ -38,3 +38,5 @@ jobs:
         run: python papers/information-invariance-corrected/certificates/moving_frame_pullback.py
       - name: Corrected exact-packet detector certificate
         run: python papers/information-invariance-corrected/certificates/CM1_preparation_detector.py
+      - name: Corrected common-velocity ratio certificate
+        run: python papers/information-invariance-corrected/certificates/CM2_detector_ratio.py

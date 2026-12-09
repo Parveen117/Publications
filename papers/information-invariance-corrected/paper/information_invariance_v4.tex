@@ -56,8 +56,11 @@ while a two-control source observation has full rank. A longitudinally
 moving local detector rescales transverse field readings but preserves
 their relative phase at selected events. Strictly flat information response
 curvature coexists with nonzero Ricci curvature in this sector, excluding
-a direct universal identification of the two. These are scoped classical
-results and a conditional calibration protocol, not a derived force,
+a direct universal identification of the two. A dimensionless ratio of
+two packet intensities and their relative angle yields a chosen source
+two-form preserved by a common local longitudinal velocity change on
+the selected initial slice. These are scoped classical results and a
+conditional calibration protocol, not a derived force,
 quantum-gravity equation, or new experimental effect.
 \end{abstract}
 
@@ -510,6 +513,77 @@ meaning from spacetime Ricci flatness. $R_{UU}$ is a component in
 an adapted null chart, not a scalar; any proposed general source law
 must also specify a tensorially typed map and its transformation rule.
 
+The two packets now give a dimensionless observer control with a
+positive result. On the common $t=0$ slice, $E=Q=1$ and
+$\boldsymbol\alpha_U=-\sqrt2\boldsymbol u_0$. With the same
+longitudinal rapidity $\rho$ at both separated packet supports,
+define the nonnegative \emph{fixed-slice electric intensity proxies}
+\begin{equation}\label{eq:detector-intensities}
+ J_j^{(\rho)}=\frac1{e^2}\int_{\operatorname{supp}h'_j}
+  \sum_{a=y,z}F(u_\rho,e_a)^2\,d\ell,
+ \qquad j=1,2.
+\end{equation}
+They are readings of electric components integrated on the selected
+initial slice, not the total energy measured on each detector's
+own simultaneity slice.
+
+\begin{theorem}[A common-velocity relational source form]
+\label{thm:U}
+For the two-packet preparation family \eqref{eq:packet-source},
+let one $\rho$ be constant in space over both supports for each
+preparation; it may vary between preparations. On the common initial
+slice,
+\begin{equation}\label{eq:ratio-invariant}
+ J_1^{(\rho)}=e^{-2\rho}K_1,\quad
+ J_2^{(\rho)}=e^{-2\rho}K_2,\quad
+ r:=\frac{J_1^{(\rho)}}{J_2^{(\rho)}}=\frac{a^2}{b^2},
+ \quad \chi_{12}=e^{\mathrm i\vartheta}.
+\end{equation}
+Thus the globally defined, dimensionless \emph{chosen control form}
+\begin{equation}\label{eq:relational-form}
+ \beta_{\rm rel}:=(\log r)\eta_\chi,\qquad
+ \mathcal B_{\rm rel}:=d\beta_{\rm rel}
+ =\frac2a\,da\wedge\eta_\chi
+\end{equation}
+is exactly unchanged under a common active change of $\rho$;
+$\mathcal B_{\rm rel}$ has rank two on $\mathcal P$.
+This observer invariance is distinct from strict information
+invariance $\delta\cI=0$ of Definition~\ref{def:ii}.
+\end{theorem}
+\begin{proof}
+On $t=0$, \eqref{eq:detector-doppler} becomes
+$F(u_\rho,e_a)=-e^{-\rho}u_{0a}$. Disjoint supports and
+\eqref{eq:packet-controls} give $K_1=c_ha^2$, $K_2=c_hb^2$,
+proving \eqref{eq:ratio-invariant}. Theorem~\ref{thm:R} supplies
+the unchanged signed phase. Because $b$ is fixed and
+$d\eta_\chi=0$, $d\log r=2da/a$ gives
+\eqref{eq:relational-form}. The common factor $e^{-2\rho}$
+cancels before differentiating, even if $\rho$ depends on
+$(a,\vartheta)$ but is spatially constant on both supports in
+each preparation.
+\end{proof}
+
+For a local amplitude-angle rectangle, the selected circulation is
+$\oint\beta_{\rm rel}=2\log(a_1/a_0)
+(\vartheta_1-\vartheta_0)$; the angular one-form remains globally
+closed but not globally exact. If the two packet supports instead
+use separate constants $\rho_1,\rho_2$, then
+$\beta_{\rm rel}$ shifts by
+$-2(\rho_1-\rho_2)\eta_\chi$. A fixed relative offset leaves
+$\mathcal B_{\rm rel}$ unchanged but shifts angular winding;
+a preparation-dependent offset can change the two-form by
+$-2d(\rho_1-\rho_2)\wedge\eta_\chi$, specifically when that
+offset varies with amplitude. An arbitrary spatially
+varying detector field can rescale the two integrals differently.
+The unnormalised \emph{measured} $J_1^{(\rho)}\eta_\chi$ instead
+changes under a common velocity tilt; the abstract source
+$K_1\eta_\chi$ of Theorem~\ref{thm:Q} is a fixed preparation
+quantity. Symmetry does not select $\log r$: other smooth functions
+of $r$ also give common-velocity invariants. Neither
+$\beta_{\rm rel}$ nor $\mathcal B_{\rm rel}$ is the paper's
+calibrated thermodynamic $\omega$ or $\Omega$, and both can exist
+without gravitational backreaction.
+
 For a conditional bridge, independently calibrate a smooth response
 map $B:\mathcal P\to U$ on a local angular arc and write
 $\Omega=\Omega_{pv}\,dp\wedge dv$ on the thermodynamic response
@@ -532,6 +606,33 @@ $X=\iota\circ\cE$ through one scalar gives rank at most one; this
 does not exclude derivative or history channels. For example
 $\cE(t,x)=tx$ and $X=(\cE,\partial_t\cE)=(tx,x)$ have rank two
 for $x\ne0$.
+
+One falsifiable response proposal can now be stated without making it
+a conclusion. For every compared common detector rapidity $\rho$,
+let its \emph{measured} response map and one-form, calibrated to
+common physical units, obey the additional ansatz
+\begin{equation}\label{eq:response-hypothesis}
+ B_\rho^*\omega_\rho=\kappa_I\beta_{\rm rel}+d\Phi_\rho,
+ \qquad \kappa_I\text{ the same for all compared settings}.
+\end{equation}
+This is an additional constitutive assumption, not a consequence of
+Einstein--Maxwell equations or velocity covariance: any smooth
+function of $r$ would have the latter symmetry. If
+\eqref{eq:response-hypothesis} holds, a \emph{held-out} local rectangle
+has the conditional loop law
+\begin{equation}\label{eq:response-loop-test}
+ \oint_{\partial R}B_\rho^*\omega_\rho
+ =2\kappa_I\log(a_1/a_0)
+   (\vartheta_1-\vartheta_0).
+\end{equation}
+Its common-velocity invariance follows only from Theorem~\ref{thm:U}
+\emph{together with} the same-$\kappa_I$ calibration assumption
+in \eqref{eq:response-hypothesis}; Theorem~\ref{thm:U} alone does
+not constrain how an actual response instrument changes with $\rho$.
+A nonzero $\kappa_I$ would describe a \emph{nonflat} response sector,
+not strict $\delta\cI=0$. The scale/angle functional form must be
+tested on rectangles excluded from the calibration of $\kappa_I$;
+matching one loop can always be a fit or an irreversible offset.
 
 An operational response test would predeclare the source amplitude
 and relative-polarization controls, calibrate $B$ and a matched
@@ -772,6 +873,7 @@ Exact source rank and metric phase blindness & proved on H145 & Thm~\ref{thm:Q}\
 Local moving-detector phase preservation & proved on H137/H146 & Thm~\ref{thm:R}\\
 Rank-two metric event map, still phase blind & proved on H93/H145 & Thm~\ref{thm:S}\\
 Flat response can coexist with nonzero Ricci & proved on H137 & Thm~\ref{thm:T}\\
+Common-velocity packet ratio/form invariant & proved on H137/H145 & Thm~\ref{thm:U}\\
 Source $\to$ response $\to$ event calibration & conditional/open & Eq.~\eqref{eq:calibrated-response}\\
 Physical source/event and Lorentz action & open & Sec.~\ref{sec:observer}\\
 Selection principle itself; $\lambda=L_\cE$ & stated condition & D1$'$\\
@@ -807,7 +909,12 @@ spacetime rank, and a relational polarization that the complete metric
 still loses. Local longitudinal detector velocity changes preserve
 that signed phase on the selected events. The active packet also
 shows why vanishing information response curvature cannot, by itself,
-generate its nonzero Ricci curvature. A physical event/preparation
+generate its nonzero Ricci curvature. Two fixed-slice electric packet
+intensities share a Doppler factor, so their ratio and signed phase
+produce a dimensionless source two-form preserved by the common
+local velocity change. This observer invariance is separate from
+the vanishing-loop information invariance defined here. A physical
+event/preparation
 map, calibrated response connection, and new discriminating
 measurement remain necessary before this becomes a gravitational law.
 
