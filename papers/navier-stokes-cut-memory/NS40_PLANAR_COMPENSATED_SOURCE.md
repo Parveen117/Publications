@@ -127,6 +127,11 @@ Combining (6)–(8), for every `T>0`, every integer cut
                                                         \tag{9}
 \]
 
+Because the right side is independent of `T`, monotone
+convergence also gives the same bound with `int_0^infinity`
+on the left. This is a global-time cut-uniform allowance
+for each smooth planar initial profile.
+
 This explicitly pays the *complete high-pass self-source*
 and its actual viscous loss. The distinct mixed and low
 channels remain in NS-26's exact full enstrophy ledger;
