@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026: mixed cut feedback lifts native incoming traces to electrovac
+
+[H199](papers/native-mixed-cut-electrovac-feedback-lift/THEOREM.md) gives a conditional constructive counterpart to H198. It preserves both incoming traces of its chosen finite-mode R36 cut seed and the source-dependent Gram, then imports Einstein–Maxwell mixed feedback, a Maxwell polarization calibration and a cut-frame convention. The resulting local analytic electrovac has det C=1+a sin u+b sin v and signed spin ab/2 at the corner, nonzero nearby. At the corner the area equation forces ||C_uv||_F≥|ab|/√2, saturated for pq=−1/2 by C_uv=−ab I/2; the free-minus-corrected area is a b sin u sin v. This is an exact frame lift of admitted classical dynamics, not a native derivation of gravity or a full quantum theory. Native selection of the interaction, calibrated polarizations, physical base and quantization remain open.
+
 ## 10 December 2026: paired-cut electrovac no-go in the declared two-channel adapter
 
 [H198](papers/native-paired-cut-electrovac-obstruction/THEOREM.md) proves a bounded obstruction: for H195's two-real-component paired-reading Gram with one-dimensional native leading-flow characteristics assigned to the physical null base, every smooth real transverse Einstein–Maxwell solution has zero selected spin. The trace area equation, null-energy positivity and an exact nonzero elimination resultant (−47 at one algebraic test point) exclude every open two-way patch. The result holds with arbitrary base conformal factor and two Maxwell polarizations; it does not exclude alternative native source maps, base identifications, extra components or matter sectors. The H195 one-way sourced control survives and remains spin-flat.

@@ -47,6 +47,7 @@ CHECKS = (
     ("H196", "native-full-transverse-spectral-spin-constraint-gate", "verify_exact.py"),
     ("H197", "native-homogeneous-electric-axis-inverse", "verify_exact.py"),
     ("H198", "native-paired-cut-electrovac-obstruction", "verify_exact.py"),
+    ("H199", "native-mixed-cut-electrovac-feedback-lift", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
