@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-43](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md) are written
+[NS-44](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -268,6 +268,19 @@ derived spacetime is asserted.
     Covering also keeps this rank-three variant invisible
     to a fixed low observer throughout its certified horizon.
 
+42. **NS-40:** the planar vorticity balance pays the positive complete
+    high-pass net source at every cut from the initial scalar gradient.
+43. **NS-41:** a late-time small-data handoff makes every member of the
+    genuinely coupled rank-three endpoint counterfamily globally smooth.
+44. **NS-42:** vertical averaging pays the mixed off-plane defect as a
+    Gronwall coefficient; the pure off-plane compensated source remains
+    unbounded at fixed energy across short smooth solution families.
+45. **NS-43:** one rough finite-energy initial trace has an infinite
+    initial-layer endpoint integral while smoothing for positive time.
+46. **NS-44:** a compact fixed-energy 3D family makes the projected
+    planar return force unbounded in `L²_tL²_h` across shrinking
+    smooth intervals, though energy controls it in `L²_tH^-1_h`.
+
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
 single-level readout. The cut depth `N` is neither elapsed time nor the
@@ -418,6 +431,10 @@ calibration, is an explicit future obligation.
   one nonsmooth L² initial trace produces a positive-time
   smooth planar flow with an infinite *initial-layer*
   endpoint integral; smooth initial Clay data are not asserted.
+- [NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md):
+  a dynamic fixed-energy witness for the one-derivative loss in
+  the off-plane-to-plane force; its authentic smooth-time
+  `L²_tL²_h` return has no energy-only allowance.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
