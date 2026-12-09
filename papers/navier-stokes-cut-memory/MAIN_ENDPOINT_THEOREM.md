@@ -191,6 +191,10 @@ has a finite net-source integral **uniform in the cut**:
 after its small-data handoff every `Gamma_N<=0`, and
 before then smoothness pays the compact interval. These
 allowances depend on the full datum and can vary with `n`.
+For the covered fields the exact rule is
+`Gamma_N(C_Mu)(t)=M^6*Gamma_(N/M)(u)(M^2t)`;
+the time integral scales by `M^4`, so the same per-datum
+finiteness holds for the all-time invisible pair.
 [Planar identity: NS-40](NS40_PLANAR_COMPENSATED_SOURCE.md);
 [3D handoff budget: NS-41](NS41_GLOBAL_RANK_THREE_HANDOFF.md).
 
