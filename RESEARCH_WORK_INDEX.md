@@ -167,6 +167,8 @@ shows the unchanged second-order classical repair fails. These results
 leave the native metric/action, full off-shell constraint and coupled
 quantum state gates open.
 
+[H174](papers/native-canonical-spin-dirac-gate/README.md), [H176](papers/native-oriented-shear-gram-bound/README.md), [H179](papers/native-relational-maxwell-area-spin-loop/README.md), [H182](papers/native-transverse-spin-normal-constraint/README.md) and [H183](papers/native-relational-clock-atlas-spin-loop/README.md) advance item 21's classical full-shape and relational measurement gates: fixed-coordinate spin fails the Dirac test, the field-selected local loop distinguishes exactly constrained opposite-spin data, and complementary clocks cover its four original turning points. [H178](papers/native-spd2-quantum-kinematics/README.md) supplies finite-cell quantum congruence kinematics. [H180](papers/native-homogeneous-shape-constraint-gate/README.md) supplies a homogeneous vacuum positive-frequency constraint model whose spectral threshold depends on transverse marking. [H184](papers/native-homogeneous-electric-shape-clock-gate/README.md) adds homogeneous conserved electric flux and its positive, time-dependent shape potential; H180's stationary vacuum group fails in that fixed-flux sector. These bounded results do not derive a native metric/action or coupled field-theory physical state.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

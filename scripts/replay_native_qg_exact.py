@@ -1,0 +1,59 @@
+"""Replay the scoped exact checks for the recent native QG papers.
+
+This does not certify a coupled quantum-gravity theory.  The named scripts
+are finite, symbolic controls for the precise propositions in their papers.
+"""
+
+from pathlib import Path
+import subprocess
+import sys
+
+
+if sys.version_info[:2] != (3, 12):
+    raise SystemExit("Use Python 3.12")
+
+ROOT = Path(__file__).resolve().parents[1]
+CHECKS = (
+    ("H164", "native-auxiliary-heat-defect-gate", "verify_norm.py"),
+    ("H165", "native-covariant-rate-two-branch-completion", "verify_exact.py"),
+    ("H166", "native-duality-invariant-stress-shape-response", "verify_exact.py"),
+    ("H167", "native-finite-electrovac-loop-certificate", "verify_finite.py"),
+    ("H168", "native-cut-metric-lift-gate", "verify_exact.py"),
+    ("H170", "native-full-transverse-adm-spin-bridge", "verify_exact.py"),
+    ("H171", "native-mixed-rate-mean-obstruction", "verify_exact.py"),
+    ("H172", "native-auxiliary-sharp-mode-gap", "verify_exact.py"),
+    ("H173", "native-length-compensated-mixed-normal-rate", "verify_exact.py"),
+    ("H174", "native-canonical-spin-dirac-gate", "verify_exact.py"),
+    ("H175", "native-auxiliary-mode-gap-classification", "verify_exact.py"),
+    ("H176", "native-oriented-shear-gram-bound", "verify_exact.py"),
+    ("H177", "native-second-order-length-rate-obstruction", "verify_exact.py"),
+    ("H178", "native-spd2-quantum-kinematics", "verify_exact.py"),
+    ("H179", "native-relational-maxwell-area-spin-loop", "verify_exact.py"),
+    ("H180", "native-homogeneous-shape-constraint-gate", "verify_exact.py"),
+    ("H182", "native-transverse-spin-normal-constraint", "verify_exact.py"),
+    ("H183", "native-relational-clock-atlas-spin-loop", "verify_exact.py"),
+    ("H184", "native-homogeneous-electric-shape-clock-gate", "verify_exact.py"),
+)
+
+for label, directory, script in CHECKS:
+    path = ROOT / "papers" / directory / script
+    if not path.is_file():
+        raise SystemExit(f"MISSING: {label}: {path.relative_to(ROOT)}")
+    try:
+        result = subprocess.run(
+            [sys.executable, str(path)],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            timeout=120,
+            check=False,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise SystemExit(f"TIMEOUT: {label}: {path.relative_to(ROOT)}") from exc
+    if result.returncode:
+        print(result.stdout)
+        print(result.stderr, file=sys.stderr)
+        raise SystemExit(f"FAILED: {label}: {path.relative_to(ROOT)}")
+    print(f"PASS: {label}: {path.relative_to(ROOT)}", flush=True)
+
+print(f"PASS: {len(CHECKS)} scoped exact QG checks")
