@@ -481,6 +481,27 @@ It excludes an **energy-only** time allowance for
 that part, while leaving a complete-profile dynamic
 allowance and the one-datum blowup question open.
 
+**Finite-observer corollary.** Fix `N,E,nu,T>0`. Choose
+integer `M>N`, adjust the NS-10 seed amplitude so that
+the NS-15 base solutions have initial energy `E/M²`,
+and apply NS-38's covering `C_M` to each member. On the
+covered smooth interval `0<=t<=t_ell/M²`, their energy
+is exactly `E`; their mean-zero Fourier support lies in
+`M*Z³`, so both the retained velocity `P_Nu` and its
+projected nonlinear source are **identically zero**
+there. Vertical averaging commutes with covering.
+The off-plane net source scales as `M^6` pointwise and
+its integral as `M^4`, so (20) gives an unbounded
+positive off-plane compensated-source integral on
+these shrinking intervals. A covered pure vertical
+reference of the same energy has the identical zero
+low record and zero off-plane net source. The active
+flows are certified smooth on these intervals only;
+for large `ell` each interval lies inside the prescribed
+`[0,T]`. Unlike NS-41's endpoint pair, their global continuation
+is not asserted. This strengthens the observer negative
+test without building a singular trajectory.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
@@ -492,4 +513,5 @@ allowance and the one-datum blowup question open.
 | Pure off-plane pointwise stress test (14)–(16) | NS-10 concentration, exact plane split and scaling |
 | Dynamic pure off-plane excess (17)–(20) | NS-15 uniform local estimates plus the energy-paid split |
 | Fixed-cut pure off-plane excess (21)–(22) | Finite-mode kinetic bound and cubic source expansion |
+| Blind finite observer of short off-plane burst | NS-38 covering of NS-15/42 with local-smooth scope |
 | All-data bound for pure off-plane source or forcing | Not established |
