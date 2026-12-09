@@ -68,7 +68,7 @@ A proposed theorem is *proved relative to its declared carrier and rules* only i
 
 1. The target and representation are typed, and all assumptions and dependencies are named before the proof.
 2. Every step is a lawful arrow or an exact identity. The invariant and any necessary correction are specified before seeing the target residue.
-3. All finite enclosures are sound; a uniform tail/stabilization theorem closes the infinite quantifier. Nested depths have an explicit joint modulus or a stated cofinal schedule.
+3. All finite enclosures are sound; a uniform tail/stabilization theorem closes the infinite quantifier. Nested depths have an explicit joint modulus for unordered convergence; a stated cofinal schedule certifies only convergence along that schedule.
 4. Competing reference paths have a common-refinement or typed transport certificate; target-faithful memory, complementary channels and recovered middle identity are checked where the claim needs them.
 5. The statement gives the exact domain and shows how a counterexample would be rejected. Finite computation is labelled calibration; the universal mathematical argument is written separately.
 
