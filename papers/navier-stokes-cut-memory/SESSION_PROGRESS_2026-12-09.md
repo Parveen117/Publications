@@ -32,6 +32,8 @@ does not construct a native TVSP constitutive map.
 
 | Whole-plane exchange, NS-45 | Exact kinetic and enstrophy transfer pairs cancel between plane and off-plane components. The full-plane kinetic exchange has absolute time integral `<=C E^(3/2)/nu`; integrable positive enstrophy transfer into the plane gives a planar H1 bound. | The enstrophy transfer is not energy-paid by this argument; the remaining off-plane source and complete 3D continuation are open. |
 
+| Dynamic signed transfer, NS-46 | Two disjoint vertical profiles and explicit planar streamfunctions give a positive enstrophy-transfer pairing. Uniform local H6 control preserves its sign; after exact fixed-energy concentration its positive time integral is at least `c ell` on shrinking smooth intervals. | No energy-only bound for this separate signed plane-transfer integral across data; the full joint source may cancel, and no single-datum blowup follows. |
+
 [Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
 states the fixed-energy global rank-three observer pair
 and its exact limits in one place.
@@ -139,7 +141,9 @@ singular solution with all problem hypotheses verified.
    than kinetic energy alone. NS-45 identifies the
    signed enstrophy exchange that cancels between
    channels, while energy already pays their absolute
-   kinetic exchange.
+   kinetic exchange. NS-46 proves that the positive
+   enstrophy-transfer integral itself defeats an
+   energy-only allowance across smooth data.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
