@@ -428,6 +428,16 @@ cannot receive an energy-only positive-transfer allowance.
 The kinetic exchange remains energy-paid, and a
 complete-profile joint-source law remains open.
 
+NS-47 [pays the plane transfer at finite resolution](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md).
+For any fixed horizontal Fourier cut `K`, NS-42's whole-plane
+stress budget and the full energy law give
+`int |T_(W,K)|<=C K² E^(3/2)/nu`. Subtracting this from
+NS-46's signed short-time transfer shows its positive
+unresolved part grows as `c ell-C K² E^(3/2)/nu`.
+A cut capturing half the integrated burst must be at
+least order `sqrt(ell)` along that family. No single-datum
+unbounded resolution or full all-scale bound is inferred.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
