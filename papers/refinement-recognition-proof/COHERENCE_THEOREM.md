@@ -45,7 +45,7 @@ This is proof transport with explicit hypotheses. A mathematical theorem establi
 
 ## 3. A conditional infinite-completion theorem
 
-Suppose a target-faithful representation has been *derived and declared* after the native cut construction. It embeds all transported complete records into one complete metric space Z through maps j_d:X_d -> Z which respect (1): j_e(t_ed x)=j_d(x) for exactly transported records. Let z_d in Z be a net of approximate records. Suppose there are predeclared sequences of stage thresholds d_k and positive rational bounds eta_k,epsilon_k tending to zero, such that for every d,e>=d_k
+Suppose a target-faithful representation has been *derived and declared* after the native cut construction. It maps transported records into one complete metric space Z through maps j_d:X_d -> Z which respect (1): j_e(t_ed x)=j_d(x) for exactly transported records. These maps need not be injective; target faithfulness is separately required for the particular residual claim, or injectivity must be proved after the declared null-seam quotient. Let z_d in Z be a net of approximate records. Suppose there are predeclared sequences of stage thresholds d_k and positive rational bounds eta_k,epsilon_k tending to zero, such that for every d,e>=d_k
 
     dist(z_d,z_e) <= eta_k,                                (5)
 
