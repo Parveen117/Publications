@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-32](NS32_NONLINEAR_QUADRANT_SIGN.md) are written
+[NS-33](NS33_CORNER_KERNEL_AND_TRANSPORT.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -213,6 +213,11 @@ derived spacetime is asserted.
     evolution, giving strictly positive middle strain at the
     origin for every finite time. Its nonlinear logarithmic
     endpoint lower bound remains open.
+35. **NS-33:** the horizontal corner strain is an exact
+    positive Dirichlet-heat-kernel weighted vorticity integral.
+    Its nonlinear transport memory has no unconditional sign;
+    a paired scalar-gradient and strain magnitude estimate on
+    viscous windows is the explicit remaining planar endpoint gate.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -322,6 +327,9 @@ calibration, is an explicit future obligation.
   positive quadrant vorticity, exact Stokes accumulation and
   qualitative nonlinear middle-strain sign; quantitative
   scale persistence remains open.
+- [NS33_CORNER_KERNEL_AND_TRANSPORT.md](NS33_CORNER_KERNEL_AND_TRANSPORT.md):
+  positive corner Green kernel, exact advective memory and
+  a conditional two-channel scale-persistence target.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
