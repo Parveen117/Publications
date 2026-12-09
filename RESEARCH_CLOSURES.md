@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026: finite analytic control of the conditional electrovac patch
+
+[H204](papers/native-interacting-cut-analytic-enclosure/THEOREM.md) supplies explicit norm and derivative bounds for H199's analytic characteristic map. A holomorphic Picard contraction on radius d=10^-5 has factor 3/25 and a controlled finite tail; the selected a=b=1/4,p=1,q=-1/2 real patch has nonzero marked spin with direct lower norm 159/6250>1/40. A four-iterate error enclosure is also written, without numerically evaluating the iterate field. The exact script audits rational constants and derivative inequalities; the written Banach proof supplies the continuum quantifier. Classical Einstein–Maxwell dynamics, calibration and physical null identification are imported, not derived.
+
 ## 10 December 2026: current conservation and area repair cannot coexist unchanged
 
 [H203](papers/native-information-current-exchange-gate/THEOREM.md) proves that in the fixed two-real-component R36 characteristic-current adapter, H199's incoming cuts plus the imported electrovac area law force ∂t(∂t n+∂x jx)|0=-2ab. The marked current-defect gradient has norm at least 2|ab| and H199 attains it for any Maxwell polarization. The native sharp-cone mismatch equals twice the Gram determinant, but algebraic positivity does not produce an interaction law. A new exchange/current map is required; uncoupled silent roles in the unmodified leading flow cannot serve as a reservoir. Physical stress-energy conservation, full native finite-step dynamics and quantum constraints are distinct open gates.
