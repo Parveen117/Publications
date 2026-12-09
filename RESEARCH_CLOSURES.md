@@ -1,5 +1,27 @@
 # Research closure ledger
 
+## 10 December 2026: calibrated source response and an exact duality boundary
+
+[QG-H161](papers/native-calibrated-maxwell-spin-response/THEOREM.md) closes a **specified characteristic-family jet**: the interaction-side Maxwell pseudoscalar slope and selected transverse spin curvature have an exact leading relation relative to marked optical phases. A duality-rotated aligned electrovac with identical stress and metric disproves the universal version. Detector selection, invariant duality framing and general sourced dynamics remain open. [Audit](papers/native-calibrated-maxwell-spin-response/SOURCE_MAP.md).
+
+## 10 December 2026: repaired classical bracket fails on curved constrained data
+
+[QG-H162](papers/native-off-family-normal-bracket-obstruction/THEOREM.md) closes the **off-family test of H157's actual trial**. The normal bracket is nonzero at order a on an exactly constrained nearby geometry with intrinsic spatial curvature and positive electric energy. Constant-scale controls isolate a separate order-a² dependence on transverse marking. This is an obstruction for that particular Hamiltonian, not a no-go for every completion. [Audit](papers/native-off-family-normal-bracket-obstruction/SOURCE_MAP.md).
+
+## 10 December 2026: auxiliary center cancellation has no Hilbert strong state
+
+[QG-H163](papers/native-auxiliary-hilbert-state-gate/THEOREM.md) closes the **normalizable strong-state gate** for H160's independent auxiliary double on the declared common graph domain. Modes 0,±2 have zero joint kernel. A diagonal algebraic-dual solution exists with infinite norm, consistent with boundary-state prior art. A physical inner product, BRST construction and native geometry/matter quantum constraints remain open. [Audit](papers/native-auxiliary-hilbert-state-gate/SOURCE_MAP.md).
+
+## 10 December 2026: algebraic center cancellation without finite-domain physical states
+
+[QG-H160](papers/native-auxiliary-centerless-quantum-return/THEOREM.md) closes a **representation-level control**: an independent, orientation-reversed two-flavor current copy cancels H139's chiral \(c=2\) term exactly and yields centerless H/D mode brackets on one common dense invariant finite-particle domain. Its energy is unbounded below; a positive norm inequality shows no nonzero vector in that domain solves all strong constraints. An independently positive-energy vacuum compensator with \(c=-2\) is excluded under the declared hypotheses. A derived gravitational/ghost sector, BRST prescription and physical states remain open. [Source map](papers/native-auxiliary-centerless-quantum-return/SOURCE_MAP.md).
+
+## 10 December 2026: source-defined vectors in a declared cut representation
+
+[QG-H159](papers/native-sourced-cut-holonomy-readout/THEOREM.md) closes the **classical source-vector to cut-readout** gate in H155's local electrovac family. The H151 spin lift and two trace channels recover its oriented loop phase; odd responds at order \(s^5\) with the sign of Maxwell polarization rotation, whereas the two-arc compressed cut return is positive at order \(s^6\) and sign blind. A flat pure-gauge control proves that return alone cannot establish curvature. Operational cut selection and quantum dynamics remain open. [Source map](papers/native-sourced-cut-holonomy-readout/SOURCE_MAP.md).
+
+
+
 ## 10 December 2026: a sharp cubic gate and the limit of branch-only repairs
 
 [QG-H158](papers/native-cubic-normal-bracket-rank-gate/THEOREM.md) proves the cubic residual of the H157 classical trial has an infinite-rank local third-order differential component on every nonconstant smooth flat electric profile. Finite-rank-only normal corrections cannot cancel it. A deliberately constructed spatially covariant transverse-displacement term can cancel the cubic coefficient **on the same branch**, proving that such family-only repairs do not select off-branch dynamics or a physical Hamiltonian. Off-family constraint closure, action selection and common quantum operators remain open. [Source map](papers/native-cubic-normal-bracket-rank-gate/SOURCE_MAP.md).

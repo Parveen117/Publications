@@ -129,6 +129,29 @@ extension demonstrates why branch-only cancellations cannot select the
 physical Hamiltonian. Full off-family and quantum closure remain open.
 
 
+[QG-H159–H160](papers/native-sourced-cut-holonomy-readout/README.md)
+continue item 21: source-defined Maxwell endpoint vectors feed a declared
+Spin(2)/cut readout of the fixed-data electrovac loop; its signed odd
+channel separates orientation while cut compression alone can also
+return on a flat connection. An independent reversed-orientation
+Fock copy cancels the flat matter central term algebraically, but has
+unbounded energy and no strong all-mode finite-particle state. Neither
+construction supplies a physical detector or common quantum gravity
+representation.
+
+
+[QG-H161–H163](papers/native-calibrated-maxwell-spin-response/README.md)
+continue item 21: a calibrated Maxwell pseudoscalar and selected spin
+curvature obey a family-specific interaction-corner jet identity, with
+an exact electromagnetic duality counterexample to universality;
+H157's repaired normal bracket fails already at first order on a
+nearby, exactly constrained intrinsically curved geometry; and the
+independent auxiliary centerless quantum double has no nonzero
+normalizable three-mode strong state on its declared Hilbert domain.
+These delimit the source law, classical completion and physical-state
+gates. [Off-family test](papers/native-off-family-normal-bracket-obstruction/README.md)
+· [Hilbert state test](papers/native-auxiliary-hilbert-state-gate/README.md).
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
