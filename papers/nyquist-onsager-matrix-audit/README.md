@@ -1,8 +1,8 @@
 # Nyquist–Onsager matrix audit
 
-[Research paper and written proofs](THEOREM.md) · [source and claim map](SOURCE_MAP.md) · [finite certificate](CERTIFICATE.json).
+[Research paper and written proofs](THEOREM.md) · [Vault manuscript correction audit](VAULT_AUDIT.md) · [source and claim map](SOURCE_MAP.md) · [finite certificate](CERTIFICATE.json).
 
-This paper separates a sample-count diagnostic, a real response-matrix skew diagnostic and a cyclic sample-matrix commutator. It proves that the proposed normalized commutator is fixed by sample count for nonzero signals, so a signal-sensitive physical curvature interpretation is open. It preserves the already established finite Onsager split and states the missing physical and sampling assumptions.
+This paper separates a sample-count diagnostic, a real response-matrix skew diagnostic and a cyclic sample-matrix commutator. It proves that the proposed normalized commutator is fixed by sample count for nonzero signals, so a signal-sensitive physical curvature interpretation is open. It tests the original Vault winding and differential-form assertions with exact counterexamples. It preserves the already established finite Onsager split and states the missing physical and sampling assumptions.
 
 Reproduce the selected exact rational/Gaussian-integer controls with Python 3.12:
 
