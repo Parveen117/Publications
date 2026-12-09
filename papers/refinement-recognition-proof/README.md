@@ -13,3 +13,10 @@ A proof-bearing refinement is a finite rule for all admitted stages, together wi
 The paper proves an exact scalar enclosure lemma, explains the conditional Pythagorean relation in a positive quadratic representation, and gives two-order convergence and untransported-metric counterexamples. It does not claim a new construction of the real numbers or a completed full lambda/compass proof calculus.
 
 Status: written algebraic/analysis proofs under stated assumptions. Native full-carrier bridge and target-faithful completion remain open; no external review or formal proof assistant certificate.
+## Verification
+
+Run the exact selected-instance contract with Python 3.12:
+
+    python3.12 papers/refinement-recognition-proof/verify.py --check
+
+The read-only checker compares deterministic rational fixtures with [the committed finite certificate](CERTIFICATE.json). It tests bracket and square-residual bounds for sqrt(2), a symmetric Pythagorean reading and a deliberately asymmetric counterexample, co-transport of a sheared metric, cocycle versus inconsistent chosen memory labels, distinct memory behind equal shadows, order-dependent nested limits, and a toy finite moment-prefix trap. The certificate status is COMPUTATIONALLY_CALIBRATED for those finite instances. The universal categorical and completion statements have written proofs under their stated assumptions; the full native construction and all-width arithmetic sign remain INCOMPLETE. CI passing is not formal-assistant verification or an RH proof.
