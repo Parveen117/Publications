@@ -102,6 +102,40 @@ a sufficiently small, strictly positive `epsilon_n` such that
 
 where `eta_n` is chosen so that the gradient norm of the
 difference at `t_n` is less than `sqrt(kappa_nu)/4`.
+The choice can be made quantitative in terms of the known
+base trajectory. With `m>=4`, define
+
+\[
+ K_{n,m}=\sup_{0\le t\le t_n}\|U_n(t)\|_{H^{m+1}},
+ \quad
+ d_n=\min\left\{1,\frac{\sqrt{\kappa_\nu}}{4},
+                    \frac1{C_m(1+T)}\right\}.
+                                                        \tag{6a}
+\]
+
+The energy-reservoir square root in NS-39 stays uniformly
+away from zero, so `||f_(n,epsilon)-f_n||_(H^m)<=C_0*epsilon`
+for a fixed `C_0` and all sufficiently small `epsilon`,
+independently of `n`. The standard commutator estimate for
+the difference equation, using `H^m -> W^(1,infinity)`, is
+
+\[
+ \frac{d}{dt}\|z\|_{H^m}
+ \le C_m(\|U_n(t)\|_{H^{m+1}}+\|z\|_{H^m})
+        \|z\|_{H^m},
+ \quad z=u_{n,\epsilon}-U_n.                   \tag{6b}
+\]
+
+For example take any nonzero `epsilon_n` below a sufficiently
+small fixed multiple of
+`d_n*C_0^(-1)*exp[-C_m*(1+K_(n,m))*t_n]` and below the
+square-root admissibility threshold in NS-39. A first-exit
+bootstrap in (6b) gives `sup_[0,t_n]||z||_(H^m)<=d_n`;
+the Sobolev embedding and the last term in `d_n` give
+the integral inequality in (6), while its middle term
+gives the required gradient bound at `t_n`. No uniform
+lower bound on `epsilon_n` is inferred.
+
 By (3), the triangle inequality makes
 `||grad u_(n,epsilon_n)(t_n)||_2<sqrt(kappa_nu)/2`,
 so (5) continues the genuine 3D solution globally.
