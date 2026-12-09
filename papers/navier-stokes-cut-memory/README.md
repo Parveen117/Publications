@@ -410,7 +410,8 @@ calibration, is an explicit future obligation.
   mixed-source coefficient, L²_t L² plane stress, and a
   split conditional 3D continuation gate; NS-15 concentration
   makes its pure off-plane positive net source grow as `c ell²`
-  across fixed-energy smooth data on shrinking intervals.
+  across fixed-energy smooth data on shrinking intervals,
+  even after any preassigned finite Fourier cut.
 - [NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md):
   one nonsmooth L² initial trace produces a positive-time
   smooth planar flow with an infinite *initial-layer*
