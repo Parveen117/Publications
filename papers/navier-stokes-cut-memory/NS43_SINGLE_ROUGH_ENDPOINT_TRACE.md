@@ -77,6 +77,14 @@ three-component solution by `u_infty(t)`. It takes
 globally smooth on every strip `[tau,infinity)` with
 `tau>0`.
 
+For the precise solution class, see the introductory
+statement in Cheskidov–Luo,
+[*L²-critical nonuniqueness for the 2D Navier–Stokes
+equations*](https://arxiv.org/abs/2105.12117): an `L²`
+divergence-free torus datum has a global positive-time
+smooth solution unique within `C_t L²` weak solutions.
+Its nonuniqueness examples lie outside that stated class.
+
 For completeness, truncate `H_infty` at index `m` and
 adjust the reservoir coefficient as in NS-35 (2).
 Equation (1) gives strong convergence of the smooth
