@@ -195,6 +195,17 @@ all-data gate therefore remains open; no sign or
 smallness is inferred from the exact cancellation of
 the terms linear in `b`.
 
+**Sharper later gate (NS-48).** The `Xi_pl` term in (7d)
+can itself be bounded by `C*||grad a||_2²*W/nu` using
+NS-40's instantaneous planar estimate (5), without
+requiring autonomous planar evolution. Its coefficient
+is energy-integrable by (7c). Thus the sufficient
+criterion can be reduced to the **single** residual
+`int Xi_off<infinity` at one fixed cut. The two-part
+criterion above remains valid but is no longer the
+sharpest formulation in this research sequence; the
+all-data bound for `Xi_off` remains open.
+
 ## 4. The part of the plane return already paid by energy
 
 The quadratic forcing in (2) has a stronger energy-class
