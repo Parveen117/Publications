@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-46](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md) are written
+[NS-47](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -293,6 +293,11 @@ derived spacetime is asserted.
     its positive integral grow as `c ell` at fixed energy.
     A single-datum cascade remains unproved.
 
+49. **NS-47:** each fixed horizontal cut pays its absolute
+    plane enstrophy transfer by `C K² E^(3/2)/nu`.
+    NS-46's positive burst escapes every such fixed cut;
+    capturing half requires `K>=c sqrt(ell)` along the family.
+
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
 single-level readout. The cut depth `N` is neither elapsed time nor the
@@ -454,6 +459,9 @@ calibration, is an explicit future obligation.
   a two-profile compact seed, uniform nonlinear sign
   persistence and fixed-energy short-time positive
   plane-transfer growth across smooth data.
+- [NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md):
+  an energy-paid finite-plane transfer budget and a
+  quantitative lower resolution for the NS-46 burst.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
