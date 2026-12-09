@@ -1,4 +1,4 @@
-# Refinement-recognition proof (RRP-1)
+# Refinement-recognition proof (RRP-1–3)
 
 [Foundation, theorems, examples and open obligations](FOUNDATION.md).
 
