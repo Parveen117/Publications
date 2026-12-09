@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–45: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–46: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 [Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
@@ -195,6 +195,15 @@ channels with opposite signs. Finite positive enstrophy
 transfer into the plane implies a planar H1 bound, but an
 all-data bound for that signed quantity or the off-plane
 source is still open.
+NS-46 tests that signed target directly. Two compact
+horizontal solenoidal velocities with disjoint vertical
+profiles have a strictly positive cross-profile plane
+enstrophy transfer. A period-uniform H6 solution carries
+that sign over a smooth interval; at exactly fixed energy
+the positive transfer integral grows at least `c ell`
+on shrinking physical intervals. An energy-only payment
+for this separate signed channel fails, while a full
+joint balance remains open.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
