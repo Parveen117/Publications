@@ -1,0 +1,25 @@
+name: Navier-Stokes exact source controls
+
+on:
+  push:
+    paths:
+      - 'papers/navier-stokes-cut-memory/**'
+      - '.github/workflows/navier-stokes-cut-memory.yml'
+  pull_request:
+    paths:
+      - 'papers/navier-stokes-cut-memory/**'
+      - '.github/workflows/navier-stokes-cut-memory.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  finite-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check NS-7/8/11/21 exact Fourier controls
+        run: python3.12 -B papers/navier-stokes-cut-memory/check_source_algebra.py
