@@ -29,6 +29,10 @@ does not construct a native TVSP constitutive map.
 | Quadratic off-plane defect, NS-42 | Vertical averaging removes linear off-plane terms; 2D interpolation absorbs half the off-plane viscosity and leaves an energy-paid planar coefficient. The Reynolds tensor is energy-paid in `L²_t L²`; a split conditional continuation test isolates forced planar and pure off-plane net sources. | The force still loses one spatial derivative, while neither remaining net source is bounded for arbitrary 3D data. |
 | Single rough endpoint trace, NS-43 | The `1/j` packets converge in L² to one non-H¹ datum. Its actual 2D-plus-scalar flow is smooth for `t>0` and has infinite endpoint integral on every `(0,T)`. | Divergence occurs at the nonsmooth initial trace, not at positive time from Clay smooth data. |
 
+[Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
+states the fixed-energy global rank-three observer pair
+and its exact limits in one place.
+
 ## The exact remaining net-source gate
 
 Fix one finite cut N and write v=P_Nu, w=Q_Nu.
