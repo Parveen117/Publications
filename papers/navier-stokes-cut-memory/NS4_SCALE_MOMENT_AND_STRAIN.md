@@ -144,7 +144,7 @@ for `p=(M,1,0)` and `s_*=(0,0,L)`, the Fourier coefficient of
 `B(u_0,u_0)` at `p+s_*` is
 
 \[
- \widehat B(p+s_*)=	frac{i\pi}{2}MBD(1,-M,0)\ne0. \tag{9}
+ \widehat B(p+s_*)=\frac{i\pi}{2}MBD(1,-M,0)\ne0. \tag{9}
 \]
 
 Leray projection leaves this coefficient transverse. Thus the

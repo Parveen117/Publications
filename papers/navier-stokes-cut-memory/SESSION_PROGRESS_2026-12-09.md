@@ -1,0 +1,115 @@
+# Navier–Stokes research ledger — 9 December 2026
+
+**Scope.** Smooth, mean-zero, unforced three-dimensional
+incompressible Navier–Stokes on the unit periodic torus, with
+fixed viscosity nu>0. The spatial Fourier cut and physical
+clock are admitted classical coordinates. This packet
+does not construct a native TVSP constitutive map.
+
+## What the present packet actually establishes
+
+| Thread | Exact result | Boundary |
+| --- | --- | --- |
+| Source-preserving observation, NS-1–8 and NS-13–14 | Every finite cut has a complete retained/hidden source. Smooth rank-three pairs can share any prescribed finite low time jet and energy yet differ at the next jet. | Finite-readout nonclosure gives no all-scale PDE bound. |
+| Signed balance, NS-11, NS-18, NS-21–22 | Matched initial scalar records can have a zero source followed by positive or negative source derivatives. The equal-shell two-wave angle/polarization formula is exact; the signs persist with a small dynamically coupled third-direction wave. | The planar pair is globally smooth; the rank-three perturbation has only local smoothness established. Source sign alone is no singularity test. |
+| Energy-only negative controls, NS-9–10, NS-15, NS-17, NS-20, NS-23, NS-26–27, NS-29 | Fixed-energy concentrated data make positive stretching, its viscously compensated short-time excess, the complete projected-driver integral, and each finite-q critical middle-strain time norm arbitrarily large across a smooth family. The universal instantaneous energy/dissipation upper bound has the concentration-sharp V^(9/8) exponent. | These are different smooth data and shrinking local intervals, not a blowup trajectory. The q=infinity time-norm test is neutral. A bound depending on full initial scale data remains possible. |
+| Positive docks, NS-12, NS-16, NS-19, NS-24–25, NS-28–29 | Known small critical data are globally smooth. A fixed small high critical tail, uniformly small endpoint middle strain, or integrable critical middle-strain time norm implies continuation even with large low modes. Energy gives a weak-L1 time occupation law for the smallest absorbable cut; its 5/2-power time moment would suffice. An arbitrarily large fully 3D Beltrami base and a quantified small perturbation neighborhood are globally smooth. | The high-tail/geometry/frontier conditions are not certified for every large datum. Beltrami stability and middle-strain estimates are prior-theory mechanisms. |
+| Typed zero balance, NS-18, NS-21, NS-25, NS-30 | Four zero readings are inequivalent. An exact nonzero high-pass state has zero net production-minus-viscosity, stationary initial enstrophy, decaying kinetic energy, and an active nonlinear driver. Its source is a relative weighted transfer across distinct Laplacian shells. A planar-wavevector variant is globally smooth. | The rank-three example has only local smoothness asserted; a one-shell field cannot have this active net zero, and persistence and all-data continuation do not follow. |
+| Linear endpoint stress test, NS-31 | A fixed-energy globally smooth Stokes family accumulates an unbounded positive-middle-strain `L^1_tL^infinity_x` reading across nested heat scales. | This is not a nonlinear Navier–Stokes estimate; the nonlinear transport error remains open even though the associated 2D-plus-passive-scalar flows are globally smooth. |
+| Qualitative nonlinear geometry, NS-32 | A new quadrant-positive vorticity and signed scalar heat packet keeps its signs under the actual globally smooth planar Navier–Stokes evolution; the middle strain at the origin remains strictly positive for every finite time. | The Stokes family has a logarithmic time integral at fixed energy, but no uniform nonlinear lower bound on the size or ratio of the corner derivatives has been proved. |
+| Positive corner observable, NS-33 | The origin's horizontal hyperbolic coefficient is a positive Green-kernel vorticity moment; exact Duhamel formulas keep the advective memory and the scalar boundary derivative. | Local transport of the positive moment has either sign; uniform magnitude at each scale and a scalar-to-strain ratio remain unproved. |
+
+## The exact remaining net-source gate
+
+Fix one finite cut N and write v=P_Nu, w=Q_Nu.
+The high/high return to low modes has a finite **absolute**
+time integral from the energy law (NS-23). Mixed and low
+transport contributes at most
+C(1+N)^(5/2)*sqrt(E)*W to the full enstrophy growth,
+where W=||grad u||_2²/2. The unresolved part is
+
+\[
+ \Gamma_N(t)
+ =\underbrace{\int_{\mathbb T^3}
+       (\nabla\times w)^T S(w)(\nabla\times w)\,dx}
+       _{\mathcal M(w)=-4\int\det S(w)}
+   -\nu\|\Delta w\|_2^2.                       \tag{1}
+\]
+
+If the positive time integral of Gamma_N is finite up
+to a proposed finite maximal time for **one fixed N**,
+Gronwall and H1 continuation exclude that breakdown.
+Conversely, a hypothetical finite breakdown requires
+that integral to diverge for **every fixed N** (NS-26).
+At a smooth time the same balance has an exact dyadic
+signed-rung expansion with a top-cut boundary; no rung
+has a universal sign.
+NS-29 makes one necessary geometric exposure explicit:
+at every fixed cut, a hypothetical finite breakdown would
+require infinite time integral of the high-pass viscous
+quantity `V_w` weighted by the positive excess of the
+middle-strain `L^(3/2)` norm above its viscosity threshold.
+This follows from an upper bound on the signed net source;
+such exposure has not been constructed.
+At spatial exponent `q=2`, energy pays the second time
+power of the positive middle-strain norm, whereas the
+continuation criterion asks for its fourth. The NS-15
+concentrated family realizes a short, large burst despite
+its small contribution to the energy-paid integral.
+
+The NS-15 concentration family disproves an allowance
+for this net integral depending only on initial energy,
+viscosity and horizon. It does **not** disprove a
+scale-sensitive or source-specific dynamic estimate.
+Proving such a complete-data estimate for every smooth
+datum is essentially the original global-continuation
+difficulty. The alternative is a rigorously admissible
+singular solution with all problem hypotheses verified.
+
+## Most useful next proof attempt
+
+1. Work with the exact compensated high-pass source (1), not
+   a finite-cut proxy or an unsigned positive-flux assumption.
+2. Derive a time-history cancellation or coherent geometric
+   defect bound for the complete dyadic signed sum of NS-26.
+   State the initial norm/profile dependence and the cut
+   boundary explicitly.
+   NS-29's critical middle-strain line identifies two sharp
+   stress tests: finite-`q` energy-only allowances fail under
+   concentration, while the `q=infinity` integral remains
+   order one on that particular short-time family. NS-31
+   shows an accumulating multiscale obstruction for the
+   **linear Stokes** endpoint. NS-32 preserves its sign geometry
+   through actual nonlinear planar transport, but quantitative
+   scale persistence and the nonlinear endpoint lower bound
+   remain open. NS-33 identifies a positive corner kernel
+   and the signed transport and passive-scalar memories that
+   must be controlled on viscous windows.
+3. Stress-test each proposed bound against NS-11/21's
+   opposite-sign equal-shell pair, NS-22's coupled rank-three
+   perturbation, NS-15's shrinking fixed-energy concentration,
+   NS-30's active instantaneous net zero, and the zero-driver
+   Beltrami/shear controls.
+4. If no such estimate survives, identify an actual
+   repeatable scale-transfer mechanism along **one** smooth
+   trajectory and prove its endpoint and admissibility. A
+   single large positive slope or short-time gain is not
+   such a mechanism.
+
+## Verification and claim limits
+
+The dependency-free Python 3.12 Gaussian-rational checker
+independently recomputes the finite NS-7 quartet/second low
+jet, NS-8 delays at M=2,3, and NS-11/21 signed shell pair
+(-216*pi^4 and +936*pi^4), including a positive-viscosity
+factor check. It passed in this session. The unrestricted
+claims are written analytic arguments; the checker is not a
+certificate of the all-depth or all-data statements.
+
+NS-15's uniform expanding-torus H6 local estimate and
+NS-16/23/26's transport and source decompositions have
+written proofs but no independent peer review here. The
+draft PR uses [skip ci], and its GitHub status checks have
+no reported combined-status entries at the checked head.
+No universal smoothness, admissible blowup,
+Clay alternative, or native TVSP identification is claimed.

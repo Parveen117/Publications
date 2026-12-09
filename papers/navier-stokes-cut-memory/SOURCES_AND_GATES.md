@@ -1,6 +1,6 @@
 # NS-1 — Source decisions and research gates
 
-Checked 8 December 2026. Research inputs are pinned below. This document
+Checked 9 December 2026. Research inputs are pinned below. This document
 records their **scope**, not independent re-verification of every cited
 manuscript, computer certificate or external proof claim.
 
@@ -11,6 +11,7 @@ manuscript, computer certificate or external proof claim.
 - OpenAI, [*Finite Time Blowup for Navier–Stokes*](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf), Theorem 1.1: a **claimed** smooth compactly supported force and bounded-energy finite-time blowup from rest, addressing C/D; [research announcement](https://openai.com/index/navier-stokes-solution/). NS-1 does not repeat that construction.
 - L. Alpöge and T. Buckmaster, [2026 unforced-blowup preprint and Lean repository](https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546): an unforced blowup **claim**, with the repository explicitly reporting that its finite-data certificate is not included and the patched Lean package was not rebuilt when assembled. This is a specific evaluation gate, not a reason to ignore the preprint.
 - E. Miller, [strain eigenvalue criterion](https://arxiv.org/abs/1710.05569): prior source for strain geometry, the enstrophy/determinant identity (4.23)–(4.35), and continuation criteria. NS-4 adapts the determinant identity to smooth periodic data by periodic integration by parts; it makes no novelty claim for this strain formula. See also T. Tao's [periodic `H¹` formulation](https://terrytao.wordpress.com/2007/10/09/a-quantitative-formulation-of-the-global-regularity-problem-for-the-periodic-navier-stokes-equation/) for the distinction between finite-energy and a uniform `H¹` bound.
+- Z. Lei, F.-H. Lin and Y. Zhou, [helicity structure and large global solutions](https://arxiv.org/abs/1505.00142), and J. Burczak and W. M. Zajączkowski, [quantitative robustness of periodic strong solutions](https://arxiv.org/abs/1409.3485): prior context for the structured large-data perturbation in NS-25. Its written ABC-type energy bootstrap does not claim novelty for Beltrami stability.
 
 ## Internal source chain and exact transfer decision
 
@@ -29,7 +30,7 @@ manuscript, computer certificate or external proof claim.
 1. **Literature audit:** compare the source and finite-data gates of both 2026 blowup constructions with the exact fluid class and force specification. Record which claims have an independently reproduced certificate; update the programme's target if the status changes.
 2. **Actual all-scale source:** use the explicit velocity triad sum (NS-1, (5a)) to derive the corresponding complete `G_N` vorticity source, separating retained/hidden stretch and transport. Bound all omitted triads in a stated function class; do not truncate the source and call it positive.
 3. **Discriminating control:** test any proposed sign, monotonicity or uniform-bound lemma against NS-T2, the high-frequency shear and the publicly available blowup constructions. If one fails, preserve the counterexample and narrow the lemma.
-4. **Possible closure route:** establish a new, source-specific uniform estimate strong enough for (13), **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present exact finite-cut observations supply neither result.
+4. **Possible closure route:** use NS-26's exact localization to establish a new scale-sensitive time budget for the positive **net** high-pass source `M(Q_Nu)-nu*||Delta Q_Nu||²` at one fixed cut for each datum, **or** construct an admissible singular source and certify all requirements of one Clay alternative. The present identities and concentration tests supply neither result.
 5. **Native bridge:** specify the full operator/compass carrier, typed source-to-fluid map, admissible domains and clock calibration, then prove an actual zero-specialization identity with all memory channels retained. Until then this is a classical PDE adapter with a relational reading.
 
 NS-2 now supplies exact return-frequency cancellation, a fixed-cut
@@ -69,5 +70,233 @@ first derivative. Neither its finite-mode coefficient nor its
 second-order local expansion is an all-scale bound. It also has an
 exact global smooth linear reduction on a *tilted* invariant plane;
 that special solution is not a rank-three Fourier-support model.
+
+NS-7 supplies an exact four-wave rank-three witness with an isolated
+mixed stretching coefficient and a second low derivative that
+distinguishes equal first jets; [read its finite algebra](NS7_RANK_THREE_QUARTET.md).
+NS-8 uses a frequency-leaf induction and a unimodular high-mode
+pair to make the first low return occur at any chosen finite
+derivative order; [read the proof](NS8_ARBITRARY_FINITE_JET_DELAY.md).
+The additional rank-three wave does not enter that earliest
+return's coefficient. Neither result controls the later complete
+positive time budget.
+
+NS-9 uses the explicit NS-4 positive-strain datum and a torus
+frequency covering to rule out a universal positive stretching
+time budget based only on initial L2 energy, viscosity and time;
+[read the scaling proof](NS9_ENERGY_ONLY_TIME_BUDGET_OBSTRUCTION.md).
+It does not contradict the NS-1 conditional gate, whose constant
+may depend on the complete initial datum, and it does not defeat
+viscosity-compensated or scale-sensitive estimates.
+
+NS-10 constructs a compactly supported positive-source seed from
+NS-4 by a divergence-free vector-potential cutoff and concentrates
+it inside a torus cell; [read the proof](NS10_CONCENTRATION_VISCOSITY_CONTROL.md).
+At fixed initial energy, its instantaneous stretching dominates
+any fixed multiple of viscous enstrophy dissipation. This
+disproves only an energy-only pointwise excess bound, not a
+time-history estimate with the complete scale profile.
+
+NS-11 uses the exact energy orthogonality and the differentiated
+nonlinearity to compute the first stretching-source response of
+one Fourier shell; [read the derivation](NS11_SINGLE_SHELL_SOURCE_ACCELERATION.md).
+The unit-shell sign is nonnegative, while an explicit matched
+higher-shell pair has negative and positive first derivatives
+after Leray selects the low or high output. The pair matches
+initial energy, enstrophy, dissipation, helicity and support.
+Both concern the initial response, not a global regularity claim.
+
+NS-12 gives a self-contained periodic derivation of the known
+small-`Hdot^(1/2)` global-smoothness result by absorbing the
+complete stretching source into enstrophy dissipation;
+[read the estimate](NS12_CRITICAL_SMALL_DATA_DOCK.md). This is
+a baseline theorem on a restricted small-data class, not a
+resolution of the universal large-data question.
+
+NS-13 packages the source-labeled frequency-leaf induction into
+a marked observer-depth lower bound;
+[read its proof and attained examples](NS13_MARKED_RECOGNITION_DEPTH.md).
+It is a finite-support classical adapter. It does not derive
+the native operator tower, a physical clock or the all-scale
+positive source estimate.
+
+NS-14 applies the source-pinned CRC-1 record-fibre criterion to
+an admitted finite physical-time jet module and NS-8's
+distinguishing pairs; [read the typed obstruction](NS14_TYPED_JET_FACTORIZATION_GATE.md).
+It compares formal jet mechanics with TLM-1 while explicitly
+leaving the TVSP constitutive-source map and native
+zero-specialization unconstructed.
+
+NS-15 evolves the NS-10 compact seed on expanding tori for a common
+short rescaled smooth interval; [read the uniform local estimate and
+scaling](NS15_SHORT_TIME_COMPENSATED_BUDGET_OBSTRUCTION.md).
+At fixed initial energy its integrated positive stretching minus any
+fixed multiple of viscous enstrophy loss diverges along a sequence
+of shrinking physical intervals. Thus an energy-only, even
+viscosity-compensated, all-data budget cannot close the NS-1 gate.
+This does not exclude a budget depending on the complete initial
+scale profile or prove blowup for any member of the family.
+
+NS-16 keeps the entire high/high advective source while bounding
+the interactions with one finite observer by Bernstein and energy;
+[read the conditional high-tail continuation proof](NS16_CRITICAL_TAIL_CONTINUATION.md).
+A finite maximal smooth time would require a positive critical tail
+beyond every fixed cut. The unresolved all-data gate is proving
+uniform tail control, not restating the criterion.
+
+NS-17 computes the critical norm of NS-15's concentration family
+without a Fourier-sampling limit; [read the necessary growth
+calibration](NS17_CRITICAL_SIZE_COST.md). A pointwise energy-and-critical-
+norm allowance needs at least ninth-power growth along this family;
+the uniform-horizon integrated compensated allowance needs at least
+fourth-power growth along it. No matching upper estimate is supplied.
+
+NS-18 compares two globally smooth initial unit-shell states with
+identical kinetic energy, enstrophy, dissipation, helicity and zero
+stretching, but distinct first stretching-source derivatives;
+[read the active-zero calculation](NS18_ACTIVE_ZERO_FULL_SOURCE.md).
+This discriminates a source-free shear from an active balanced zero.
+It does not make positive stretching a singularity criterion.
+
+NS-19 integrates the high-tail critical norm using only the exact
+energy law; [read its occupation estimate](NS19_SPARSE_TAIL_ACTIVATION.md).
+The `O(1/N)` bound on time above threshold can coexist with
+threshold crossings arbitrarily near a hypothetical finite
+singularity. Uniform temporal control is still missing.
+
+NS-20 expresses the nonlinear source through the complete projected
+Lamb vector and gives two source-specific continuation conditions;
+[read its balance and concentration stress test](NS20_PROJECTED_LAMB_BALANCE.md).
+The NS-15 family makes the time-integrated driver square unbounded
+at fixed energy, so this criterion needs scale-sensitive information.
+
+NS-21 derives an exact angle and normal-polarization selector for
+the two-wave equal-shell source derivative; [read its complete
+driver calculation](NS21_EQUAL_SHELL_SIGN_SELECTOR.md). It
+generalizes NS-11's signed pair, while the entire example class
+has a globally smooth 2D/advected-scalar reduction. An all-data
+rank-three estimate cannot take the sign rule as a singularity test.
+
+NS-22 adds a small but dynamically coupled third-direction wave;
+[read its rank-three sign-robustness proof](NS22_RANK_THREE_SIGN_ROBUSTNESS.md).
+The matched initial scalar record and opposite stretching-source
+derivatives persist. Only local smoothness is asserted after
+this perturbation; no planar global theorem is imported.
+
+NS-23 splits the complete high/high contribution into low returned
+and high-output enstrophy channels; [read its fixed-cut budget and
+remaining source gate](NS23_UNRESOLVED_SELF_SOURCE_GATE.md). The low
+return has a finite absolute time integral from energy. A
+hypothetical finite smooth breakdown requires divergent positive
+high-output source for every fixed cut. The high-output source
+also equals the stretching/determinant/scale moment of the
+high-pass field itself, with no autonomous evolution claim.
+NS-15's concentration
+family shows that this isolated channel has no energy-only
+uniform-horizon budget across different initial data.
+
+NS-24 defines the smallest moving cut whose high critical tail is
+absorbable by viscosity; [read its frontier and exponent gap](NS24_MOVING_OBSERVER_FRONTIER.md).
+The sharpened NS-16 low-mode commutator makes a finite `5/2`-power
+time moment sufficient for continuation. Energy alone yields only
+a weak-`L1` occupation estimate for that cut. Neither assertion
+closes the gap for all initial data.
+
+NS-25 records an explicit rank-three Beltrami flow with zero
+projected nonlinear driver at any amplitude and proves a small
+H1 perturbation neighborhood is globally smooth;
+[read its structured-data bootstrap](NS25_LARGE_BELTRAMI_BALANCE.md).
+This is a standard perturbative mechanism around a special base,
+not a claim about generic large data or a novel universal theorem.
+
+NS-26 subtracts the high-pass field's own viscous enstrophy loss
+from NS-23's remaining source; [read the compensated balance
+criterion](NS26_COMPENSATED_HIGH_PASS_GATE.md). A finite positive
+net excess at one fixed cut suffices for continuation. The fixed-
+energy concentration family defeats any energy-only universal
+budget even for this compensated channel. A complete-data,
+signed estimate remains open.
+
+NS-27 gives the standard full-source Sobolev interpolation upper
+bound with `V^(9/8)` and proves the exponent cannot be smaller
+for a universal energy-only instantaneous power-law allowance;
+[read the sharpness calculation](NS27_SHARP_ENERGY_DISSIPATION_EXPONENT.md).
+The positive compact NS-10 concentration family saturates the
+exponent. Superlinear growth cannot be absorbed pointwise by
+the linear viscous term from energy alone.
+
+NS-28 uses the positive middle strain eigenvalue of the high-pass
+field to bound the *signed* complete determinant source;
+[read the geometric continuation dock](NS28_MIDDLE_STRAIN_HIGH_PASS_GATE.md).
+This is a scoped use of Miller's prior strain geometry. NS-10's
+fixed-energy concentration makes the full field's critical
+middle-strain norm grow, so energy alone cannot certify the dock.
+
+NS-29 derives a fixed-cut time-integrated middle-strain criterion
+on the classical critical line `2/p+3/q=2`, `q>3/2`;
+[read its interpolation and Young proof](NS29_MIDDLE_STRAIN_TIME_BUDGET.md).
+The full-field criterion is prior work by Miller. For each fixed
+finite `q`, NS-15 concentration makes this time norm unbounded
+at fixed initial energy across smooth short intervals. The
+`q=infinity` concentration exponent is zero and is not claimed
+as a negative result. The `q=3/2` endpoint instead needs the
+NS-28 uniform-smallness gate in this argument.
+
+NS-30 separates four zero readings at a finite cut and gives
+a nonzero smooth initial field with exact zero **net**
+high-pass balance but nonzero projected nonlinear driver;
+[read the typed construction](NS30_TYPED_ZERO_BALANCE.md).
+This is an instantaneous relational balance, not an
+invariant zero manifold or a global solution criterion.
+
+NS-31 shows that the NS-29 `q=infinity` **heat-only**
+endpoint can accumulate across many scales even when initial
+energy is fixed; [read the exact Stokes construction](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md).
+This is a negative control on a heat-smoothing shortcut.
+The same datum has a globally smooth 2D-plus-passive-scalar
+Navier–Stokes evolution, but the Stokes lower bound has
+**not** been transferred through nonlinear advection.
+
+NS-32 replaces the heat packet with positive odd-odd vorticity
+and a signed passive scalar; [read the exact sign proof](NS32_NONLINEAR_QUADRANT_SIGN.md).
+A quadratic-corner comparison and the parabolic maximum
+principle prove that its actual, globally smooth Navier–Stokes
+flow has positive middle strain at the origin at each finite
+time. The proof is qualitative: it gives no uniform scale
+persistence or nonlinear logarithmic lower bound. The NIST
+DLMF [theta product](https://dlmf.nist.gov/20.5) certifies the
+initial quadrant sign.
+
+NS-33 represents the positive corner coefficient by a
+Dirichlet-heat Green kernel and isolates its exact signed
+nonlinear transport memory; [read its kernel and conditional
+scale gate](NS33_CORNER_KERNEL_AND_TRANSPORT.md).
+The local hyperbolic transport diagnostic changes sign across
+the quadrant diagonal. Positivity alone cannot give the
+nonlinear logarithmic time lower bound, and the passive
+scalar derivative requires a separate magnitude bound.
+
+The new [exact source-algebra checker](check_source_algebra.py)
+recomputes the NS-7 pair ledger and mixed term, the NS-8
+`M=2,3` return coefficients, and the NS-11 unit-shell
+acceleration and matched higher-shell signed pair from the full
+Fourier convolution in Python 3.12
+standard-library Gaussian rationals. It is a changed-claim
+factor/sign audit, not proof of the all-depth or all-data
+statements.
+
+**Difficulty equivalence for the remaining gate.** For one smooth
+datum and any finite physical interval on which the solution stays
+smooth, its complete stretching source has a finite positive
+time integral. Conversely, if its maximal smooth time were finite,
+the standard `H1` continuation criterion would force unbounded
+enstrophy, and the exact identity `W'+nu*V=M` would force the
+positive source integral to diverge toward that endpoint.
+Thus a universal finite positive time budget for *all* smooth
+data is essentially the original global-continuation difficulty;
+writing the source as a signed scale moment does not itself
+reduce the proof burden. The contribution of this packet is
+the exact source organization, attained observer obstructions,
+negative controls and a known small-data calibration.
 
 No numerical sample, analogy between an RH zero and a fluid vortex, or finite Galerkin plot substitutes for an all-scale PDE theorem.

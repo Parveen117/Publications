@@ -1,6 +1,7 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–6: cut memory, scale moment and plane return](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–33: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+[Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
 explicit smooth pair whose identical low-mode readings have different
@@ -15,6 +16,103 @@ witness realizes either sign. NS-5 separates the locally planar
 triad contribution from dynamic coupling among different planes.
 NS-6 proves that a whole plane receives only complementary-pair
 returns and gives an explicit zero-then-active source history.
+NS-7 isolates a genuinely noncoplanar four-wave term behind an
+identical first low observer jet. NS-8 proves that any preassigned
+finite low-jet depth can remain blind before the next return.
+NS-9 rules out an energy-only universal bound for the time-integrated
+positive stretching source using fixed-energy smooth scaled data.
+NS-10 also rules out an energy-only pointwise estimate that subtracts
+a fixed multiple of enstrophy dissipation, using a compactly
+supported positive-source field and spatial concentration.
+NS-11 gives an exact single-shell source-acceleration identity:
+the initial zero source is followed by a signed response set by
+the generated modes' frequency displacement. A matched higher-shell
+pair has opposite source accelerations with the same initial energy,
+enstrophy, helicity and frequency support; Leray selects opposite
+output radii when one polarization sign changes.
+NS-12 derives the established small-critical-data global regime
+with the complete source, as a positive calibration for any
+proposed all-data extension.
+NS-13 gives a source-marked arithmetic recognition depth: it
+predicts the earliest possible distinguishing low jet without
+assuming that the actual nonlinear coefficient is nonzero.
+NS-14 builds a typed classical time-jet adapter and proves that
+no finite visible jet plus energy and viscosity predicts its
+next layer for every smooth datum; a full native lift remains open.
+NS-15 carries the compact positive-source example over a common
+rescaled smooth interval. At fixed energy, its integrated positive
+stretching minus any fixed multiple of viscous enstrophy loss
+becomes arbitrarily large on shrinking time intervals.
+NS-16 derives a conditional fixed-cut continuation criterion from
+smallness of the unresolved critical tail, allowing large low modes.
+NS-17 quantifies the critical-size cost of NS-15's concentration:
+a candidate compensated allowance depending on the initial
+critical norm must grow at least quartically along this family.
+NS-18 gives a matched zero-source pair: equal initial energy,
+enstrophy, viscosity loss and helicity, yet distinct first
+stretching-source derivatives. Both solutions are globally smooth.
+NS-19 bounds high critical-tail occupation time by `O(1/N)` from
+energy, while identifying the short-burst gap in a hypothetical
+finite breakdown. NS-20 retains the complete projected Lamb
+driver; its time-integrated square or a critical misalignment
+integral suffices for continuation, and NS-15 rules out an
+energy-only universal bound for the driver integral.
+NS-21 generalizes NS-11's opposite-source pair: an exact
+angle/polarization formula determines whether the nonlinear
+output falls below or above the initial shell. This entire
+two-dimensional/advected-scalar family is globally smooth.
+NS-22 retains both signs after adding a nonzero third-direction
+wave: the initial scalar budgets stay matched, and an explicit
+cross-direction nonlinear coefficient confirms rank-three coupling.
+NS-23 isolates a sharper continuation gate: hidden/hidden return
+to a fixed low cut has a finite time budget from energy; any
+finite-time breakdown must instead have divergent positive
+high/high-to-high enstrophy source beyond every fixed cut.
+NS-24 permits a moving observation cut: its `5/2`-power time
+moment is a conditional continuation gate; energy supplies only
+a weak-`L1` distribution of the needed resolution.
+NS-25 provides a positive large-amplitude 3D calibration: an
+explicit Beltrami base has zero projected nonlinear driver;
+each amplitude admits a quantified small H1 perturbation
+neighborhood with global smoothness.
+NS-26 narrows the remaining cut gate to positive **net** high-pass
+self-stretching after subtracting the high-pass viscous loss.
+An integrable net excess at one fixed cut gives continuation,
+but its energy-only uniform bound fails under NS-15 concentration.
+NS-27 proves the universal instantaneous interpolation bound
+`|M|<=C*E^(3/8)*V^(9/8)` and shows its `9/8` dissipation
+exponent is sharp among energy-only power-law controls through
+the NS-10 concentrated family. This upper bound does not close
+the signed time budget.
+NS-28 gives a prior-theory geometric dock: if the positive
+middle eigenvalue of a fixed high-pass strain stays small in
+critical `L^(3/2)`, viscosity absorbs its net source. NS-10
+concentration shows energy alone cannot guarantee that size.
+NS-29 extends this fixed-cut geometric dock along the classical
+critical time line `2/p+3/q=2`, `q>3/2`: an integrable positive
+middle-strain `L^q` norm to power `p` suffices for continuation.
+At each finite `q` an energy-only time budget fails under the
+NS-15 concentration stress test. This is a scoped use of
+prior middle-strain regularity theory, not an all-data closure.
+NS-30 types the programme's zero reading: absent high-pass
+field, absent projected nonlinear driver, zero scalar
+stretching, and zero production-minus-viscosity are distinct.
+It constructs a nonzero field with exact instantaneous net
+balance and active source, without inferring persistent balance.
+NS-31 stress-tests NS-29's `q=infinity` endpoint:
+a fixed-energy multiscale **Stokes** family has an unbounded
+positive-middle-strain time integral. Its nonlinear Navier–Stokes
+lift has a separately stated open transport-error gate;
+the Stokes result is not asserted for the nonlinear flow.
+NS-32 changes the heat packet so its vorticity and vertical
+scalar have quadrant signs preserved by the actual nonlinear
+planar Navier–Stokes flow. This proves strictly positive
+middle strain at the origin at every finite time, while the
+nonlinear logarithmic endpoint estimate is still open.
+NS-33 writes that corner coefficient as a positive vorticity
+kernel and exposes the signed nonlinear transport memory;
+scale-resolved magnitude and the scalar-gradient ratio remain
+unproved.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
