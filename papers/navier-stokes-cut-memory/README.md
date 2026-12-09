@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-37](NS37_INVISIBLE_ENDPOINT_PAIR.md) are written
+[NS-38](NS38_ALL_TIME_BLIND_SUBLATTICE.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -248,6 +248,13 @@ derived spacetime is asserted.
     flow has identically zero middle strain; the other has an
     endpoint integral at least `c log n`. Their future low
     histories and complete initial data differ.
+40. **NS-38:** periodic covering covariance upgrades the
+    equal-energy zero-visible pair to identical **entire**
+    low-mode time histories. Choose the covering frequency
+    above the finite cut. The reference's middle strain
+    stays zero; the active globally smooth family's endpoint
+    integral grows as `c log n`. The unresolved high fields
+    and complete initial data remain distinct.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -372,6 +379,9 @@ calibration, is an explicit future obligation.
 - [NS37_INVISIBLE_ENDPOINT_PAIR.md](NS37_INVISIBLE_ENDPOINT_PAIR.md):
   equal-energy, zero-initial-cut smooth pair with zero versus
   logarithmically accumulating endpoint strain.
+- [NS38_ALL_TIME_BLIND_SUBLATTICE.md](NS38_ALL_TIME_BLIND_SUBLATTICE.md):
+  exact covering covariance and full-time identical zero
+  low histories with zero versus logarithmic endpoint cost.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
