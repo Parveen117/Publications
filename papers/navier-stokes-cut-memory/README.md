@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-33](NS33_CORNER_KERNEL_AND_TRANSPORT.md) are written
+[NS-34](NS34_NONLINEAR_ENDPOINT_LACUNARY.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -217,7 +217,16 @@ derived spacetime is asserted.
     positive Dirichlet-heat-kernel weighted vorticity integral.
     Its nonlinear transport memory has no unconditional sign;
     a paired scalar-gradient and strain magnitude estimate on
-    viscous windows is the explicit remaining planar endpoint gate.
+    viscous windows is the explicit gate for the original
+    `1/j` packet weights.
+36. **NS-34:** slower divergent weights `1/[j log(j+1)]` make
+    the finer-scale squared energy tail `o(a_j)`. A uniform
+    positive-time small-data perturbation lemma on enlarged
+    tori transfers each heat packet's strain lower bound to
+    the **actual nonlinear** planar Navier–Stokes flow.
+    Its fixed-energy endpoint time integral diverges although
+    every member is globally smooth. This rules out only an
+    energy-only endpoint allowance, not the 3D all-data gate.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -330,6 +339,9 @@ calibration, is an explicit future obligation.
 - [NS33_CORNER_KERNEL_AND_TRANSPORT.md](NS33_CORNER_KERNEL_AND_TRANSPORT.md):
   positive corner Green kernel, exact advective memory and
   a conditional two-channel scale-persistence target.
+- [NS34_NONLINEAR_ENDPOINT_LACUNARY.md](NS34_NONLINEAR_ENDPOINT_LACUNARY.md):
+  period-uniform quadratic perturbation estimate and actual
+  nonlinear fixed-energy endpoint obstruction in a planar class.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
