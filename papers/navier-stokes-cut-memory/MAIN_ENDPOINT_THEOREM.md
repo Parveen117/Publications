@@ -1,7 +1,7 @@
 # The finite-observer endpoint theorem: exact statement and proof chain
 
 9 December 2026. This is a concise entry point to the written
-proofs NS-32–43, with signed-ledger supplements NS-44–47. The result is about the limits of a finite
+proofs NS-32–43, with signed-ledger supplements NS-44–48. The result is about the limits of a finite
 Fourier observer and of an energy-only strain allowance for
 **actual, unforced, globally smooth** three-dimensional
 periodic Navier–Stokes flows. It is **not** a solution of
@@ -204,8 +204,12 @@ The Reynolds tensor is energy-paid in `L²_t L²_h`;
 its divergence loses one spatial derivative. Mixed
 stretching can be absorbed at half the off-plane
 viscous cost with an energy-paid Gronwall coefficient.
-The remaining conditional test consists of the forced
-planar net source and the pure off-plane cubic net source.
+NS-42 initially splits the conditional test into forced
+planar and pure off-plane sources. NS-48 absorbs the
+planar self-source as an energy-integrable Gronwall
+coefficient, leaving the **single** pure off-plane
+half-viscosity compensated source as a sufficient
+fixed-cut continuation gate.
 The NS-15 short-time family inserted into this split
 forces the **pure off-plane positive net-source integral**
 to grow at least `c*ell^2-O(ell^(3/2))` at fixed full
@@ -265,6 +269,15 @@ half requires `K>=c sqrt(ell)` along this family. The
 resolution moves across data, not along one certified
 singular trajectory.
 [Finite plane-transfer payment: NS-47](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md).
+
+The sharpened all-data obligation is NS-48's one-channel
+criterion: if the positive time integral of
+`M(Q_N(I-P_0)u)-(nu/2)||Delta Q_N(I-P_0)u||²`
+is finite toward a proposed maximal time at one fixed
+cut, full H1 continuation follows. The planar and mixed
+terms have energy-paid coefficients; the remaining
+integral has no known complete-profile all-data bound.
+[One-channel continuation proof: NS-48](NS48_ONE_CHANNEL_OFFPLANE_GATE.md).
 
 Finally, the infinite packet sum produces one `L²` datum
 outside `H¹` with infinite endpoint integral at its
