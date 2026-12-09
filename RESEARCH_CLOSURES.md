@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026: current conservation and area repair cannot coexist unchanged
+
+[H203](papers/native-information-current-exchange-gate/THEOREM.md) proves that in the fixed two-real-component R36 characteristic-current adapter, H199's incoming cuts plus the imported electrovac area law force ∂t(∂t n+∂x jx)|0=-2ab. The marked current-defect gradient has norm at least 2|ab| and H199 attains it for any Maxwell polarization. The native sharp-cone mismatch equals twice the Gram determinant, but algebraic positivity does not produce an interaction law. A new exchange/current map is required; uncoupled silent roles in the unmodified leading flow cannot serve as a reservoir. Physical stress-energy conservation, full native finite-step dynamics and quantum constraints are distinct open gates.
+
 ## 10 December 2026: three bounded follow-ups to the interacting cut lift
 
 [H200](papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md) proves the necessary corner source-amplitude cross term for the H199 two-cut electrovac area equation: fixed linear continuation and sampling of a fully affine prepared native source cannot produce it across four nonzero amplitude settings. The required trace is tr(C_uv)=-ab, while the native finite mixed phase coefficient has a different type. Hidden bilinear source data or a nonlinear adapter are outside the gate.

@@ -1,5 +1,9 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: area repair forces a native information-current exchange
+
+[H203](papers/native-information-current-exchange-gate/THEOREM.md) holds fixed the real two-plane R36 density/current, characteristic labels and source-dependent Gram, then asks whether H199's incoming cuts can satisfy both the unmodified leading-current conservation and the admitted Einstein–Maxwell area equation. For any smooth area repair with nonzero amplitudes ab, the old current divergence K=∂t n+∂x jx has K(0)=0 but ∂tK(0)=-2ab. Its marked (u,v)-gradient norm is at least 2|ab|; H199 saturates independently of p,q. R36's algebraic mismatch D=n²/2−jx²−jy²=2 det G, so area and information-current statements are now typed within this selected adapter. The result demands a specified exchange/coupled reservoir or revised readout. It does not claim physical energy nonconservation, finite-lattice continuity, or that native dynamics derived Einstein–Maxwell. Hidden roles silent on both incident axes cannot cancel the first current-defect jet under the same quadratic readout.
+
 ## 10 December 2026: native interaction degree, sector selection and spectral edge
 
 [H200](papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md) compares four independently varied, nonzero incoming cut amplitudes. For a fully affine native preparation and fixed linear sampling, the mixed-area residual has contrast (a1-a0)(b1-b0), so the Einstein–Maxwell area equation cannot hold at all four settings. A compatible nonlinear cut response needs tr(C_uv)=-ab at the corner. This is a conditional source-degree obstruction, not a no-go for nonlinear native laws or source-dependent readout. R36's finite mixed phase response is a different, source-independent-at-fixed-probe reading.

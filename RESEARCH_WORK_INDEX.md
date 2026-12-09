@@ -175,6 +175,8 @@ quantum state gates open.
 
 [H200](papers/native-fixed-transport-mixed-area-obstruction/README.md) proves that affine full native preparations under fixed linear transport cannot supply H199's required mixed area correction. [H201](papers/native-interaction-sector-selector-gap/README.md) shows that identical incoming cut data leave vacuum/electrovac sector and a continuous calibrated Maxwell-strength family unresolved despite nonzero spin and a sharp mixed-cost condition. [H202](papers/native-spectral-edge-constraint-threshold/README.md) gives a sharp double-frequency threshold and persistent moving-edge defect for H196's finite Fourier local constraint tests. These are scoped mathematical gates, not a full gravity derivation.
 
+[H203](papers/native-information-current-exchange-gate/README.md) establishes an exact information-current compatibility gate: the mixed electrovac area repair forces a nonzero first jet of the old R36 leading-current divergence in the fixed two-plane adapter, with a sharp bound attained by H199 independent of Maxwell polarization. A native exchange or changed readout remains to be derived.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

@@ -51,6 +51,7 @@ CHECKS = (
     ("H200", "native-fixed-transport-mixed-area-obstruction", "verify_exact.py"),
     ("H201", "native-interaction-sector-selector-gap", "verify_exact.py"),
     ("H202", "native-spectral-edge-constraint-threshold", "verify_exact.py"),
+    ("H203", "native-information-current-exchange-gate", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
