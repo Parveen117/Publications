@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: nonstationary electric clock and shape-area spin
+
+[H185](papers/native-electric-volume-clock-cauchy-gate/THEOREM.md) continues H184's fixed-flux homogeneous quantum equation with global finite-energy Cauchy propagation. Its energy has a controlled positive derivative while its Klein–Gordon form is conserved. A chosen reference-slice positive graph completes to a Hilbert space of distributional solutions, some with infinite energy; no preferred graph or vacuum follows. [H186](papers/native-electric-null-clock-shape-evolution/THEOREM.md) identifies a cyclic null coordinate and nonzero conserved momentum on the classical constraint surface. The transverse orbit-area null clock is monotonic, and each nonzero quantum null-momentum sector evolves unitarily in shape space. The null packet flux is positive on the negative-momentum sector. Equivalence to H185's reference-slice choice, inhomogeneous constraints and full quantum gravity remain open.
+
+[H187](papers/native-transverse-spin-hyperbolic-area/THEOREM.md) identifies H148's selected transverse spin curvature exactly as half the pullback of the oriented hyperbolic area form of the determinant-one SPD₂ shape manifold. Thus the H147 parallel-vector angle around a contractible supplied-metric loop is minus half its signed hyperbolic shape area. This is a classical geometry identity with known symmetric-space ingredients, not a quantized topological charge or a native source law. H170's constrained opposite-spin pair has opposite shape-area rates at the same metric and Maxwell data.
+
 ## 10 December 2026: relational spin, complementary clocks and finite-cell quantum shape
 
 [H174](papers/native-canonical-spin-dirac-gate/THEOREM.md) derives the selected spin-curvature density from H170's full transverse canonical data. A fixed-coordinate point or loop changes under the spatial constraint even on exactly constrained data. [H176](papers/native-oriented-shear-gram-bound/THEOREM.md) expresses the spin magnitude as half the oriented area of two tracefree metric-rate vectors, gives a sharp Gram bound, and shows H170's opposite-spin pair saturates it at 45-degree principal-axis separation. This is an exact property of an admitted metric, not a universal projection law.

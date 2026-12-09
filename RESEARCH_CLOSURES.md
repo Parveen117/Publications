@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 10 December 2026: electric-clock evolution and hyperbolic shape-area gate
+
+[H185](papers/native-electric-volume-clock-cauchy-gate/THEOREM.md) closes global finite-energy Cauchy evolution and a conserved Klein–Gordon form for H184's homogeneous fixed-flux constraint; the positive solution graph requires a reference-slice choice, and its completion contains distributional states. [H186](papers/native-electric-null-clock-shape-evolution/THEOREM.md) closes a conserved nonzero null momentum on the classical constraint surface and unitary nonzero-momentum shape-wave evolution. The null packet space and H185's reference graph have no proved equivalence or preferred-vacuum selection. These are homogeneous fixed-flux results, not spatially varying quantum-gravity constraints.
+
+[H187](papers/native-transverse-spin-hyperbolic-area/THEOREM.md) closes a classical exact geometry identity: the selected transverse spin two-form is half the pullback of the determinant-one SPD₂ hyperbolic area, so a contractible H147 angle is minus half the signed shape area. This does not derive the metric from cut data or quantize the loop. [Gate map](QUANTUM_GRAVITY_GATE_MAP.md) keeps the same-sector open gates explicit.
+
 ## 10 December 2026: relational and homogeneous quantum-gravity controls
 
 [H174](papers/native-canonical-spin-dirac-gate/THEOREM.md) closes a canonical formula for selected spin curvature and a fixed-coordinate spatial Dirac counterexample. [H176](papers/native-oriented-shear-gram-bound/THEOREM.md) closes an oriented shear Gram identity and sharp bound on the supplied metric. [H179](papers/native-relational-maxwell-area-spin-loop/THEOREM.md) closes a field-selected local event and loop on H170's exactly constrained Einstein–Maxwell pair; [H183](papers/native-relational-clock-atlas-spin-loop/THEOREM.md) closes the four turning points of that initial clock using complementary intrinsic charts and a circle-valued local collar coordinate. [H182](papers/native-transverse-spin-normal-constraint/THEOREM.md) closes the full reduced ADM lapse-gradient boost identity, local clock compensation and a nonzero fixed-point normal drift. These do not close global four-dimensional relational measurement or quantum observables.
