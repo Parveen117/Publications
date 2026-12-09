@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-36](NS36_ENDPOINT_PROFILE_COST.md) are written
+[NS-37](NS37_INVISIBLE_ENDPOINT_PAIR.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -241,6 +241,13 @@ derived spacetime is asserted.
     `c log log K` along this family when `K=1+||grad u_0||_2`.
     The `1/j` weights are the divergent threshold within this
     quadratic-tail perturbation method, not a universal limit.
+39. **NS-37:** for any one finite Fourier observer, remove
+    its modes from the active packets and use two orthogonal
+    vertical spectators. The pair matches exact initial energy
+    and has zero visible initial velocity. One globally smooth
+    flow has identically zero middle strain; the other has an
+    endpoint integral at least `c log n`. Their future low
+    histories and complete initial data differ.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -362,6 +369,9 @@ calibration, is an explicit future obligation.
 - [NS36_ENDPOINT_PROFILE_COST.md](NS36_ENDPOINT_PROFILE_COST.md):
   explicit initial gradient cost, necessary profile growth and
   the weight threshold of this perturbation estimate.
+- [NS37_INVISIBLE_ENDPOINT_PAIR.md](NS37_INVISIBLE_ENDPOINT_PAIR.md):
+  equal-energy, zero-initial-cut smooth pair with zero versus
+  logarithmically accumulating endpoint strain.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
