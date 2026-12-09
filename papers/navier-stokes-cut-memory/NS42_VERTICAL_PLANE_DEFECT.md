@@ -185,10 +185,69 @@ scalar-gradient balance. The mixed source (6) and pure
 off-plane cubic term remain separately unpaid. Equation
 (9) is not an all-data regularity proof.
 
+## 5. A two-wave audit of the missing spatial derivative
+
+The derivative loss is visible even for smooth, exactly
+solenoidal data with fixed energy. Let `K` be a positive
+integer, `k=(K,0)`, `l=(K,K)`, `a=(0,1)` and `c=(1,-1)`.
+Set on the three-torus
+
+\[
+ V_K(x,y)=a\cos(2\pi k\cdot(x,y))
+       +c\cos(2\pi l\cdot(x,y)),
+ \quad
+ z_K(x,y,x_3)=\sqrt2\sin(2\pi x_3)(V_K(x,y),0).
+                                                        \tag{10}
+\]
+
+The vector `V_K` is horizontally divergence-free since
+`k dot a=l dot c=0`. Also `P_0z_K=0`, and orthogonality
+of the two waves gives `||z_K||_2^2=3/2` for **every** `K`.
+Vertical averaging yields
+
+\[
+ P_0(z_K\otimes z_K)
+  =(V_K,0)\otimes(V_K,0),
+ \qquad
+ P_0B(z_K,z_K)
+  =P_h[(V_K\cdot\nabla_h)V_K],                \tag{11}
+\]
+
+with `P_h` the planar solenoidal projection. At the
+horizontal output `m=k+l=(2K,K)`, the two cross terms
+of the convection have Fourier coefficient
+
+\[
+ \widehat{(V_K\cdot\nabla_h)V_K}(m)
+ =\frac{2\pi i}{4}[(a\cdot l)c+(c\cdot k)a]
+ =\frac{\pi iK}{2}(1,0).
+                                                        \tag{12}
+\]
+
+Its planar Leray projection is nonzero because
+
+\[
+ P_m(1,0)
+ =(1,0)-\frac{(2K,K)(2K)}{5K^2}
+ =(\tfrac15,-\tfrac25).
+                                                        \tag{13}
+\]
+
+Thus `||P_0B(z_K,z_K)||_2>=c*K` while initial kinetic
+energy and the stress `||P_0(z_K tensor z_K)||_2` remain
+bounded independently of `K`. This is an **instantaneous
+static** counterexample to replacing the `H_h^(-1)`
+forcing in (9) by an energy-only `L_h^2` forcing estimate.
+It makes no claim that the force stays large over a
+uniform time interval: viscosity can rapidly damp these
+high waves. The time-history/derivative trade remains
+the missing all-data step.
+
 | Claim | Status |
 | --- | --- |
 | Quadratic off-plane return (1)–(2) | Exact vertical Fourier averaging |
 | Source decomposition (3)–(5) | Curl/strain expansion and orthogonality |
 | Mixed quadratic bound (6)–(7) | Cauchy–Schwarz and planar Lipschitz rate |
 | Energy-class plane stress (8)–(9) | Vertical averaging, 2D Ladyzhenskaya and energy law |
+| Instantaneous derivative-loss witness (10)–(13) | Exact two-wave Fourier coefficient and nonzero Leray projection |
 | All-data bound for pure off-plane source or forcing | Not established |
