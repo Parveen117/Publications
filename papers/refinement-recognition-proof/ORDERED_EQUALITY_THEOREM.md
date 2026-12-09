@@ -67,12 +67,12 @@ The hull measures joint scalar uncertainty. It does not by itself compare two la
 
 Let O:C->S be an observer into a separated metric S and set delta_O(a,b)=d_S(Oa,Ob). This is generally a **pseudometric** on full records C. The zero bound proves Oa=Ob, or equality in the quotient C/~_O where a~_O b iff Oa=Ob. It does not prove a=b in C. For example a=(0,0) and b=(0,1) have identical first-coordinate readings but distinct memory.
 
-A claim about target Pi:C->T may be lifted from observer equality only when Pi factors through O on the admitted domain. In the finite linear setting this is exactly RRP-4b's ker O subseteq ker Pi. To transfer **quantitative** bounds, provide a source-specific inverse estimate, for example
+A **uniform rule for all admitted pairs** lifting Oa=Ob to Pi a=Pi b is sound if and only if Pi factors through O on the admitted domain: define the induced map on im O by Pi_bar(Oa)=Pi a, which is well defined exactly when equal O-readings have equal Pi-targets. A particular pair can agree at Pi without this uniform rule. In the finite linear setting factorization is exactly RRP-4b's ker O subseteq ker Pi. To transfer **quantitative** bounds, provide a source-specific inverse estimate, for example
 
     d_T(Pi a_(n,r), Pi b_(n,r))
       <= rho(delta_O(a_(n,r),b_(n,r))) + mu_(n,r),    (5)
 
-with rho(t)->0 and mu_(n,r)->0 on every eventual quadrant. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. Full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
+with rho(t)->0, observer error delta_O(a_(n,r),b_(n,r))->0, and mu_(n,r)->0 on every eventual quadrant. A bare injectivity assertion without an applicable modulus does not supply an explicit error budget. A **lift of this observer result** to full-record identity needs a separating full-record metric or faithful adapter and compatible PATH evidence. An observer zero cannot erase a complementary memory defect by decree.
 
 Exact equality permits substitution into any well-typed extensional function. Observer equality permits substitution only for predicates factoring through that observer. Passing equality of **limits** through approximate stage operations additionally requires continuity or a certified transfer modulus; x_n=1/n->0 but 1_(x>0)(x_n)=1 does not tend to 1_(x>0)(0)=0.
 
