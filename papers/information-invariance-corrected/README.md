@@ -5,6 +5,7 @@
 `paper/information_invariance_v3.tex` — preserved conditional moving-inertial-frame edition.
 `paper/information_invariance_v4.tex` — preserved exact Einstein–Maxwell packet and moving-detector edition.
 `paper/information_invariance_v5.tex` — current working paper: adds finite cut repair and coherent-return Theorems V–W, a conditional rest-turn limit Theorem X, exact negative controls, and explicit native/physical adapter gates. The v2 negative gravity and quantum derivation verdicts remain in force.
+`CROSS_CUT_COST.md` — CC2 companion proof: an optimized complementary second cut reads the first cut's hidden coherence on intact preparations, while actual first-cut erasure blocks same-system recovery.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -25,6 +26,7 @@
 | `CM1_preparation_detector.py` | Q–T: rational source-rank/phase and orientation controls, positive detector-rescaling phase control, H93 metric event Jacobian leading jet, and flat-response/active-Ricci control. General restricted statements have written proofs in v4 and depend on the exact H93/H137/H145/H146 constructions |
 | `CM2_detector_ratio.py` | U: exact rational fixed-slice intensity ratio, angle and differential controls under common and unequal local detector scalings. The selected common-velocity theorem has a written proof in v4; global angular topology and general smooth statements are not finite certificates |
 | `CC1_cut_cost_coherence.py` | V–X: target-relative one-bit repair, zero mixed commutator with nonzero detector contrast, nonzero mixed commutator with zero coherence contrast for a chosen effect, and selected rational rest-turn controls. The universal finite-dimensional equivalence and uniform exponential estimate are proved in v5, beyond the selected certificate cases |
+| `CC2_cut_pair.py` | CC2-T1–T3: exact rational qubit controls for complementary cuts, two-quadrature recovery, fixed-analyzer blindness, observer co-rotation, and target-bit versus vanishing-contrast separation. General proofs and the physical erasure gate are in CROSS_CUT_COST.md |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
@@ -34,6 +36,7 @@ python3.12 papers/information-invariance-corrected/certificates/moving_frame_pul
 python3.12 papers/information-invariance-corrected/certificates/CM1_preparation_detector.py
 python3.12 papers/information-invariance-corrected/certificates/CM2_detector_ratio.py
 python3.12 papers/information-invariance-corrected/certificates/CC1_cut_cost_coherence.py
+python3.12 papers/information-invariance-corrected/certificates/CC2_cut_pair.py
 python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
@@ -144,3 +147,22 @@ mass, deriving the finite adapter from the native lambda/compass carrier,
 and measuring a discriminating gravitational effect remain open. The
 section makes no universal minimum positive curvature or zero-mass
 quantization claim.
+
+## Complementary-cut measurement, 2026-12-09
+
+The CC2 companion note formalizes the two-cut proposal. For a first
+binary pinching, an optimized second binary effect has intact-versus-erased
+probability contrast equal to half the trace norm of the first cut's
+hidden off-diagonal part. In the qubit example, a Z cut hides phase
+and phase-rotated X/Y analyzers read its two quadratures; a fixed X
+analyzer misses a Y-only source. This is standard coherence
+distinguishability given a new typed role as a cut-cost witness.
+
+The second cut reads an **intact** source or a retained complementary
+history, comparing matched intact and phase-erased preparations.
+After the first cut has physically erased the phase and discarded its
+record, no subsequent system-only cut recovers it. The one-bit exact
+target repair count and the continuous detector contrast remain
+different quantities. CC2_RESULT.json and EXPECTED_CC2.sha256 pin
+selected rational controls; native selection of the analyzer, physical
+apparatus and gravitational response remain open.
