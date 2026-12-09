@@ -301,7 +301,7 @@ def certificate() -> dict:
     return {
         "schema": "rrp.exact-finite-contract.v3",
         "status": "COMPUTATIONALLY_CALIBRATED",
-        "claim_boundary": "finite rational fixtures and rejection controls only; universal written proofs and RH not certified",
+        "claim_boundary": "finite rational fixtures and rejection controls only; universal premises and RH/YM/NS claims not machine-certified",
         "checks": checks,
     }
 
