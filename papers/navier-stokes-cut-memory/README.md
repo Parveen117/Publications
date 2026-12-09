@@ -254,13 +254,17 @@ derived spacetime is asserted.
     above the finite cut. The reference's middle strain
     stays zero; the active globally smooth family's endpoint
     integral grows as `c log n`. The unresolved high fields
-    and complete initial data remain distinct.
+    and complete initial data remain distinct. Even the full
+    low velocity/source time record cannot bound this endpoint
+    cost from energy alone.
 41. **NS-39:** add a nonzero third-direction wave to each
     NS-35 datum and adjust the passive reservoir to preserve
     exact energy. An isolated projected Fourier coefficient
     proves cross-plane coupling. Finite-horizon smooth
     stability preserves the divergent endpoint lower bound;
     global smoothness of the perturbed 3D flows is not proved.
+    Covering also keeps this rank-three variant invisible
+    to a fixed low observer throughout its certified horizon.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
