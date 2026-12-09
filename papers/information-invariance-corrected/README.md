@@ -3,7 +3,8 @@
 `paper/information_invariance_v1_original.tex` — the original draft (kept for provenance).
 `paper/information_invariance_v2.tex` and its PDF — preserved corrected edition and certificate lineage.
 `paper/information_invariance_v3.tex` — preserved conditional moving-inertial-frame edition.
-`paper/information_invariance_v4.tex` — current working paper; exact Einstein–Maxwell packet source and moving-detector probe, metric phase blindness, rank-two metric event example, a scoped flat-response/active-Ricci no-go, and a dimensionless relational packet-intensity form preserved by a common local detector velocity change. The v2 negative gravity and quantum verdicts remain in force.
+`paper/information_invariance_v4.tex` — preserved exact Einstein–Maxwell packet and moving-detector edition.
+`paper/information_invariance_v5.tex` — current working paper: adds finite cut repair and coherent-return Theorems V–W, a conditional rest-turn limit Theorem X, exact negative controls, and explicit native/physical adapter gates. The v2 negative gravity and quantum derivation verdicts remain in force.
 `certificates/l1_certificates.py` — executable certificates for Theorems A and B (exact rational arithmetic).
 `LEDGER.md` — what is PROVED / OPEN / CONJECTURE / RETRACTED, with named obligations.
 
@@ -23,6 +24,7 @@
 | `moving_frame_pullback.py` | P (passive Lorentz pullback covariance and rank-two local gate); exact rational affine controls including a closed one-path holonomy counterexample. General smooth identity has a written proof in v3 |
 | `CM1_preparation_detector.py` | Q–T: rational source-rank/phase and orientation controls, positive detector-rescaling phase control, H93 metric event Jacobian leading jet, and flat-response/active-Ricci control. General restricted statements have written proofs in v4 and depend on the exact H93/H137/H145/H146 constructions |
 | `CM2_detector_ratio.py` | U: exact rational fixed-slice intensity ratio, angle and differential controls under common and unequal local detector scalings. The selected common-velocity theorem has a written proof in v4; global angular topology and general smooth statements are not finite certificates |
+| `CC1_cut_cost_coherence.py` | V–X: target-relative one-bit repair, zero mixed commutator with nonzero detector contrast, nonzero mixed commutator with zero coherence contrast for a chosen effect, and selected rational rest-turn controls. The universal finite-dimensional equivalence and uniform exponential estimate are proved in v5, beyond the selected certificate cases |
 
 Rule for this folder: a sentence may claim a result only if the ledger lists it as PROVED with a reproducing certificate. Everything else is written as a conjecture with its obligation.
 
@@ -31,6 +33,7 @@ python3.12 papers/information-invariance-corrected/certificates/l1_certificates.
 python3.12 papers/information-invariance-corrected/certificates/moving_frame_pullback.py
 python3.12 papers/information-invariance-corrected/certificates/CM1_preparation_detector.py
 python3.12 papers/information-invariance-corrected/certificates/CM2_detector_ratio.py
+python3.12 papers/information-invariance-corrected/certificates/CC1_cut_cost_coherence.py
 python3.12 -m pytest papers/information-invariance-corrected/tests
 ```
 
@@ -112,3 +115,32 @@ form, up to an exact term, with the same coefficient across compared
 velocities and calibrated units. Its coefficient and response map are not
 derived; the source invariant alone does not guarantee an invariant
 instrument response.
+
+## Cut cost and coherent return, 2026-12-09
+
+Theorem V relates the exact target-relative repair count of a two-state
+source set to an independently declared detector's phase-sensitive reading.
+It recovers the already established U2/CW-1 component criteria and states
+their joint implication. An observed detector probability separation δ gives
+a sharp witness lower bound of δ/2. Its one bit is a perfect extra record needed to
+recover the chosen target; overlapping detector probabilities are not
+perfect single-shot identification or a thermodynamic energy cost.
+
+Theorem W has a common exact model in which this repair bit and a
+coherent-vs-dephased detector contrast of 12/25 coexist with zero
+cut-graded mixed commutator [G_even,G_odd]. A four-dimensional control
+keeps both generators nonzero. A nonzero-commutator control has a
+nontrivial effect with zero coherent-vs-pinched contrast. This operator
+commutator is separate from the paper's thermodynamic response
+curvature Ω=dω, its event pullback, and gravitational Riemann curvature.
+
+Theorem X proves a continuity bound for a **supplied** finite-dimensional
+unitary family. The contrast persists as a rest-turn parameter tends to
+zero only when a phase-return channel survives at zero. The selected
+rational controls in CC1_RESULT.json and EXPECTED_CC1.sha256 audit the
+finite examples; the general exponential estimate has a written proof.
+Identifying this parameter with CCL-1's conditionally calibrated physical
+mass, deriving the finite adapter from the native lambda/compass carrier,
+and measuring a discriminating gravitational effect remain open. The
+section makes no universal minimum positive curvature or zero-mass
+quantization claim.
