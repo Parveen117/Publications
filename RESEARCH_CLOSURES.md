@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 10 December 2026: relational and homogeneous quantum-gravity controls
+
+[H174](papers/native-canonical-spin-dirac-gate/THEOREM.md) closes a canonical formula for selected spin curvature and a fixed-coordinate spatial Dirac counterexample. [H176](papers/native-oriented-shear-gram-bound/THEOREM.md) closes an oriented shear Gram identity and sharp bound on the supplied metric. [H179](papers/native-relational-maxwell-area-spin-loop/THEOREM.md) closes a field-selected local event and loop on H170's exactly constrained Einstein–Maxwell pair; [H183](papers/native-relational-clock-atlas-spin-loop/THEOREM.md) closes the four turning points of that initial clock using complementary intrinsic charts and a circle-valued local collar coordinate. [H182](papers/native-transverse-spin-normal-constraint/THEOREM.md) closes the full reduced ADM lapse-gradient boost identity, local clock compensation and a nonzero fixed-point normal drift. These do not close global four-dimensional relational measurement or quantum observables.
+
+[H178](papers/native-spd2-quantum-kinematics/THEOREM.md) closes finite-cell transverse congruence kinematics without a central term. [H180](papers/native-homogeneous-shape-constraint-gate/THEOREM.md) closes a specified homogeneous vacuum positive-frequency relational solution space. Its hyperbolic shape spectral floor is marking-dependent; no universal quantum cut cost follows. [H184](papers/native-homogeneous-electric-shape-clock-gate/THEOREM.md) closes the homogeneous conserved-flux potential and proves that H180's stationary vacuum group cannot solve the coupled fixed-flux equation. It does not rule out time-dependent relational evolution. The spatially varying coupled Einstein–Maxwell quantum constraint and physical state space remain open. [Gate map](QUANTUM_GRAVITY_GATE_MAP.md) keeps these separate from the native cut-to-metric/action obligation.
+
 ## 10 December 2026: quantum-gravity same-sector map
 
 [Gate map](QUANTUM_GRAVITY_GATE_MAP.md) records the dependencies across source, metric, full canonical host, classical constraint, quantum algebra and physical state. None of the branches alone completes quantum gravity.
