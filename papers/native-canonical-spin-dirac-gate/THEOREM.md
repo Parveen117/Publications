@@ -54,7 +54,7 @@ oriented scalar without dividing by a chosen lapse value:
      =\frac{f_N}{N\sqrt A}\quad(N>0).}                \tag{H174.3}
 \]
 
-Here \(N\sqrt A,dt\wedge dx\) is the oriented base area form.
+Here \(N\sqrt A\,dt\wedge dx\) is the oriented base area form.
 \(\widehat f\) is the selected spin-curvature coefficient per
 proper base area at a point, rather than all spacetime curvature.
 
