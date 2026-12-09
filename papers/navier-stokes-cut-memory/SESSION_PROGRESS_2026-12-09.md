@@ -34,6 +34,8 @@ does not construct a native TVSP constitutive map.
 
 | Dynamic signed transfer, NS-46 | Two disjoint vertical profiles and explicit planar streamfunctions give a positive enstrophy-transfer pairing. Uniform local H6 control preserves its sign; after exact fixed-energy concentration its positive time integral is at least `c ell` on shrinking smooth intervals. | No energy-only bound for this separate signed plane-transfer integral across data; the full joint source may cancel, and no single-datum blowup follows. |
 
+| Finite plane-transfer resolution, NS-47 | Every fixed horizontal cut has absolute signed enstrophy-transfer time budget `C K² E^(3/2)/nu`. NS-46's positive burst leaves at least `c ell-C K² E^(3/2)/nu` above that cut; capturing half needs `K>=c sqrt(ell)`. | This is across changing smooth data and shrinking intervals. The complete all-scale one-datum gate is open. |
+
 [Consolidated theorem and proof chain](MAIN_ENDPOINT_THEOREM.md)
 states the fixed-energy global rank-three observer pair
 and its exact limits in one place.
@@ -143,7 +145,9 @@ singular solution with all problem hypotheses verified.
    channels, while energy already pays their absolute
    kinetic exchange. NS-46 proves that the positive
    enstrophy-transfer integral itself defeats an
-   energy-only allowance across smooth data.
+   energy-only allowance across smooth data. NS-47 pays
+   each fixed plane transfer and quantifies why the
+   growing burst must escape its cut.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
