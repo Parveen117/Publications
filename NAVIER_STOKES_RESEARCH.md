@@ -152,7 +152,9 @@ finite-horizon stability to carry a sufficiently small
 nonzero 3D perturbation into the standard small-data
 regime. This upgrades the genuinely coupled endpoint
 counterfamily to globally smooth 3D solutions, still with
-profile-dependent perturbation size. Exact covering also
+profile-dependent perturbation size. Every member's
+positive compensated-source integral is finite uniformly
+in the cut after a late small-data handoff. Exact covering also
 makes their low-mode records zero for all times at any
 prescribed finite cut.
 NS-42 decomposes a general 3D field into vertical average
