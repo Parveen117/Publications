@@ -36,6 +36,9 @@ CHECKS = (
     ("H185", "native-electric-volume-clock-cauchy-gate", "verify_exact.py"),
     ("H186", "native-electric-null-clock-shape-evolution", "verify_exact.py"),
     ("H187", "native-transverse-spin-hyperbolic-area", "verify_exact.py"),
+    ("H188", "native-volume-null-clock-solution-comparison", "verify_exact.py"),
+    ("H189", "native-modular-spin-frame-transition", "verify_exact.py"),
+    ("H190", "native-two-site-constraint-spin-gate", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

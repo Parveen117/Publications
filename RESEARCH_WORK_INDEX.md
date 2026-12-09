@@ -171,6 +171,8 @@ quantum state gates open.
 
 [H185](papers/native-electric-volume-clock-cauchy-gate/README.md) and [H186](papers/native-electric-null-clock-shape-evolution/README.md) extend item 21's homogeneous fixed-flux quantum gate: controlled nonstationary Cauchy evolution with a conserved Klein–Gordon form, and unitary shape evolution at nonzero null momentum. They do not select the same preferred solution space. [H187](papers/native-transverse-spin-hyperbolic-area/README.md) identifies the classical selected spin loop with minus half the signed hyperbolic area swept by the transverse shape map on a supplied block metric. Neither result supplies a native metric source or a coupled field-theory quantum state.
 
+[H188](papers/native-volume-null-clock-solution-comparison/README.md) compares the vacuum positive-volume and negative-null Klein–Gordon spaces and proves a fixed-flux reference graph is not preserved by null translations. [H189](papers/native-modular-spin-frame-transition/README.md) records modular frame transitions and continuous cusp-loop phases, separating local curvature from quotient vector holonomy. [H190](papers/native-two-site-constraint-spin-gate/README.md) diagnoses one naive two-site forward regulator: the constant-shift/constant-lapse algebra fails already classically, while a leading spin operator shares its quantum Schwartz core. These are scoped choices and controls; the full coupled field-theory regulator and native source law remain open.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
