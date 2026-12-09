@@ -411,7 +411,9 @@ calibration, is an explicit future obligation.
   split conditional 3D continuation gate; NS-15 concentration
   makes its pure off-plane positive net source grow as `c ell²`
   across fixed-energy smooth data on shrinking intervals,
-  even after any preassigned finite Fourier cut.
+  even after any preassigned finite Fourier cut. Exact
+  covering also hides this short source burst from the
+  complete low observer history on its smooth interval.
 - [NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md):
   one nonsmooth L² initial trace produces a positive-time
   smooth planar flow with an infinite *initial-layer*
