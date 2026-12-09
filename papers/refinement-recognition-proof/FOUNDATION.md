@@ -37,7 +37,7 @@ In many applications a sound inclusion extension F# provides F(I_d) subset J_d. 
 
 ### Theorem RRP-2 (path transport)
 
-If A and B have the common-refinement property above, and the readings of F are sound and compatible under restriction, then a certified relation F(x)=0 along A is the same scalar relation along B. This follows because both paths identify x; the proof obligation along B can be transported by its sound enclosure rule. A native analogue requires additionally that T_gamma preserves the claimed record or transports its pairing and memory, and that composed transports agree. Scalar path identity alone gives no native path independence.
+If A and B have the common-refinement property above, a proved relation F(x)=0 about their identified scalar has the same truth value on both paths. This follows because both paths identify x. To transport a *certificate* to B, one must additionally give a proof-transport map from A's enclosures to B's, or an independently proved effective enclosure modulus on B. Soundness alone does not make B's existing enclosures arbitrarily sharp: the permanently loose bound [-1,1] is sound for F(x)=0 but never certifies its closure. A native analogue requires additionally that T_gamma preserves the claimed record or transports its pairing and memory, and that composed transports agree. Scalar path identity alone gives no native path independence.
 
 ## 4. Pythagoras as a relational recognition theorem
 
