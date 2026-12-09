@@ -262,6 +262,110 @@ a continuation criterion that depends on the complete
 datum or the integral along **one** maximal trajectory.
 NS-26's high-pass compensated-source gate remains open.
 
+## 4. Semigroup audit: uniformity and the two restarts
+
+Here are explicit details behind the positive-time lemma.
+Let `K_t` be the plane kernel of `e^(nu*t*Delta) P div`,
+with the tensor indices suppressed. Its Fourier multiplier
+is `exp(-nu*t*|xi|^2)*i*xi_k*(I-xi*xi^T/|xi|^2)` on the
+horizontal components and the usual differentiated heat
+multiplier on the vertical component. Scaling gives
+
+\[
+ K_t(x)=(\nu t)^{-3/2}\Phi(x/\sqrt{\nu t}),
+ \quad
+ |\Phi(z)|\le C(1+|z|)^{-3};                 \tag{17}
+\]
+
+the differentiated horizontal Leray part has the same
+integrable cubic tail as the third spatial derivative of
+the two-dimensional Newton kernel. Its next derivative
+has quartic decay. Periodizing `K_t` over the lattice
+`L*Z^2` gives the torus Oseen kernel. The central lattice
+cell has the whole-plane scaled `L^r` estimate; the sum
+over all noncentral cells is bounded by the integrable
+`|x|^(-3)` tail, uniformly for `L>=1`, `0<t<=1`.
+Young's inequality therefore gives precisely
+
+\[
+ \|e^{\nu t\Delta}P\nabla\cdot F\|_q
+ \le C_\nu t^{-1/2-1/p+1/q}\|F\|_p
+                                                        \tag{18}
+\]
+
+for the four pairs in (3), without a factor involving
+the torus area. The heat `L^2 -> L^8` estimate has
+exponent `1/2-1/8=3/8` for the same reason. In (18),
+`(p,q)=(4,8),(8,8),(4,infinity),(8,infinity)` give
+the time exponents `5/8,1/2,3/4,5/8` respectively.
+
+For transparency, write `B(A,B)` for the time convolution
+of the Oseen operator with `A tensor B`. In the weighted
+norm (5), its genuinely quadratic and mixed terms satisfy
+
+\[
+ \begin{split}
+ \|B(H,H)\|_X
+ &\le C\|H\|_X^2
+   \sup_{0<t\le1}t^{3/8}
+      \int_0^t(t-s)^{-5/8}s^{-3/4}ds
+ \le C\|H\|_X^2,\\
+ \|B(G,H)+B(H,G)\|_X
+ &\le C\delta\|H\|_X
+   \sup_{0<t\le1}t^{3/8}
+      \int_0^t(t-s)^{-1/2}s^{-3/8}ds
+ \le C\delta\|H\|_X.
+ \end{split}                                          \tag{19}
+\]
+
+The first beta integral is constant in `t`; the second
+is a constant times `t^(1/2)`. Thus the small-data
+contraction yields `||H||_X<=C epsilon` with an absolute
+smallness threshold depending only on `nu`.
+
+At `t_0=1/8`, the `L^8` norm of `H(t_0)` is at most
+`C epsilon`. Differentiating the *restarted* equation
+and commuting the derivative onto each product, the
+weighted `L^8` gradient norm in (7a) uses
+
+\[
+ \int_{t_0}^t(t-s)^{-5/8}(s-t_0)^{-1/2}ds
+   =C(t-t_0)^{-1/8},
+ \quad
+ \int_{t_0}^t(t-s)^{-1/2}(s-t_0)^{-1/2}ds=C.
+                                                        \tag{20}
+\]
+
+After multiplication by `(t-t_0)^(1/2)`, both are
+bounded for `t<=1`. Their coefficients are respectively
+`C epsilon` from `H*grad H` and `C delta` from
+`G*grad H`; `grad G*H` is a bounded forcing term.
+The `L^8` heat-gradient bound handles the initial
+`H(t_0)`. This proves (7a) without reading `grad h`.
+
+The `L^infinity` restart at `t_0` estimates `H*H` with
+`(4,infinity)` and the mixed products with `(8,infinity)`;
+both exponents are below one, so `||H||_infinity<=C epsilon`
+for `t>=1/4`. At `t_1=1/4`, restart the differentiated
+equation once more. Equation (7a) bounds `grad H` in
+`L^8` uniformly on `[t_1,1]`; for `t>=3/8` the initial
+heat-gradient term has a fixed positive lag. The same
+two exponents, `3/4` and `5/8`, now yield the asserted
+uniform `L^infinity` gradient estimate in (7).
+
+Finally, for the desired gradient of `U-heat(U_0)` on
+`[1/2,1]`, split Duhamel at `s=3/8`. On the early segment,
+the twice-differentiated Oseen kernel has a fixed lag
+`t-s>=1/8`; the `L^4` norm of `H*H` is bounded by
+`C epsilon^2*s^(-3/4)`, and the `L^8` norm of the cross
+products by `C delta*epsilon*s^(-3/8)`, both integrable.
+On the late segment, move one derivative onto the
+products and use (7); the remaining Oseen singularities
+have exponents `3/4` and `5/8`, both integrable at `s=t`.
+The `G*G` term is `O(delta^2)` by (4). This reproduces
+(2) with all constants independent of `L` and of initial
+high derivatives of `h`.
+
 | Claim | Status |
 | --- | --- |
 | Positive-time quadratic microscopic remainder | Period-uniform small-data mild and smoothing proof (1)–(7) |
