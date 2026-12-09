@@ -35,10 +35,10 @@ and [seam-aware normal forms](verified/vault-latex/seam_confluence/main.tex).
 They state the additive-orientation and quotient-termination hypotheses
 that their older source appendices lacked.
 
-[RRP-1 — Refinement-recognition proof](papers/refinement-recognition-proof/README.md)
-develops rational-enclosure refinement, exact residual closure, cross-path
-coherence and a conditional Pythagorean reading. The scalar theorem is proved
-under its stated assumptions; full-carrier recognition/memory transport is open.
+[RRP-1–3 — Refinement-recognition proof](papers/refinement-recognition-proof/README.md)
+develops rational enclosures, typed path coherence, sound proof rules and an
+RH all-width proof gate. Algebraic and conditional results have written proofs;
+the full-carrier construction and actual-source all-width sign remain open.
 
 ## Thermodynamics, information and measurement
 
