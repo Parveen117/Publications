@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026: paired-cut electrovac no-go in the declared two-channel adapter
+
+[H198](papers/native-paired-cut-electrovac-obstruction/THEOREM.md) proves a bounded obstruction: for H195's two-real-component paired-reading Gram with one-dimensional native leading-flow characteristics assigned to the physical null base, every smooth real transverse Einstein–Maxwell solution has zero selected spin. The trace area equation, null-energy positivity and an exact nonzero elimination resultant (−47 at one algebraic test point) exclude every open two-way patch. The result holds with arbitrary base conformal factor and two Maxwell polarizations; it does not exclude alternative native source maps, base identifications, extra components or matter sectors. The H195 one-way sourced control survives and remains spin-flat.
+
 ## 10 December 2026: variable native probe under electrovac filters and an inverse from two first normal jets
 
 [H195](papers/native-source-dependent-cut-gram-electrovac-test/THEOREM.md) establishes one declared R36 paired-readout directional calibration whose Gram varies under exact finite-mode leading flow and has nonzero selected kinematic spin. Its two explicit two-way candidates fail distinct necessary electrovac tests (mixed area and null focusing); a one-way spin-flat example passes with independently added Maxwell/base data. Neither the calibration nor the full action follows from R36, and other source maps or base assignments remain open.
