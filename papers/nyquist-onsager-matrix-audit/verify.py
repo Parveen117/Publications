@@ -167,6 +167,37 @@ def certificate() -> dict:
         "n2_ratio_sq": str(r2), "zero_signal_ratio": "undefined",
     }
 
+    # Vault's stated monic-degree-three example p(z)=z^3+9/10.
+    # At the three cube roots of unity, z^3=1 and every sample is 19/10.
+    # The polar unitary of M=(19/10)S is S, irrespective of winding.
+    c = Q(9, 10)
+    sample = Q(1) + c
+    shift3 = tuple(tuple(Q(i == (j + 1) % 3) for j in range(3))
+                   for i in range(3))
+    identity3 = tuple(tuple(Q(i == j) for j in range(3))
+                      for i in range(3))
+    weighted = tuple(tuple(sample * shift3[i][j] for j in range(3))
+                     for i in range(3))
+    require(Q(0) < c < Q(1) and sample == Q(19, 10),
+            "three roots of z^3+9/10 are strictly inside unit circle")
+    require(qmatmul(transpose(shift3), shift3) == identity3 and
+            qmatmul(qmatmul(shift3, shift3), shift3) == identity3 and
+            qmatmul(transpose(weighted), weighted) ==
+            tuple(tuple(sample * sample * identity3[i][j] for j in range(3))
+                  for i in range(3)) and
+            sum(shift3[i][i] for i in range(3)) == 0,
+            "source polar unitary is a three-cycle")
+    checks["vault_winding_counterexample"] = {
+        "monic_polynomial": "z^3+9/10",
+        "three_samples": [str(sample)] * 3,
+        "matrix_is_positive_scalar_times_shift": True,
+        "polar_unitary_is_shift": True,
+        "shift_cubed_is_identity": True,
+        "root_count_inside_by_exact_argument": 3,
+        "principal_trace_log_turns_by_conjugate_eigenphases": "0",
+        "other_class_same_samples": "constant 19/10 has zero roots; it is not monic degree three",
+    }
+
     return {
         "schema": "nyquist-onsager.exact-finite-audit.v1",
         "status": "COMPUTATIONALLY_CALIBRATED",
