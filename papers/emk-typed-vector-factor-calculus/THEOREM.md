@@ -56,7 +56,7 @@ The RKF factorization source describes a hierarchy-resolved sector Sigma with in
 
 **Theorem V3 (endpoint no-go).** Equality of the endpoint product does not imply equality of the full ordered factor record, and metric return does not imply vector or sheet return.
 
-Proof. Distinct path words may have the same product (insert U U^(-1)) while their ordered histories differ. The loop product -I preserves every symmetric metric by congruence but reverses a nonzero vector. A loop with product I and a nonzero declared integer sheet increment returns every vector but not the sheet. Also [R,K]=2RK is nonzero; a factor ledger omitting cross-factor commutators loses a real algebraic term. The admissible-cut source requires these channels to be retained rather than inferred from endpoint equality.
+Proof. Distinct path words may have the same product (insert U U^(-1)) while their ordered histories differ. The loop product -I preserves every symmetric metric by congruence but reverses a nonzero vector. A loop with product I and a nonzero declared integer sheet increment returns every vector but not the sheet. Separately on the real KIR carrier, [R,K]=2RK is nonzero; an ordered factor ledger that omits this cross term loses an algebraic contribution. This KIR example does not compute RKF's su(2) connection increments or its physical cross-curvature ledger. The admissible-cut source requires its own typed channels to be retained rather than inferred from endpoint equality.
 
 This theorem does not assert every arbitrary word cut is an admissible hierarchy return. Refinement-stable length additionally uses RKF lambda-geometry 13's positive subdivision hypotheses.
 
