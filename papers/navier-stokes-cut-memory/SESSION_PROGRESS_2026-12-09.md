@@ -16,6 +16,7 @@ does not construct a native TVSP constitutive map.
 | Positive docks, NS-12, NS-16, NS-19, NS-24–25, NS-28–29 | Known small critical data are globally smooth. A fixed small high critical tail, uniformly small endpoint middle strain, or integrable critical middle-strain time norm implies continuation even with large low modes. Energy gives a weak-L1 time occupation law for the smallest absorbable cut; its 5/2-power time moment would suffice. An arbitrarily large fully 3D Beltrami base and a quantified small perturbation neighborhood are globally smooth. | The high-tail/geometry/frontier conditions are not certified for every large datum. Beltrami stability and middle-strain estimates are prior-theory mechanisms. |
 | Typed zero balance, NS-18, NS-21, NS-25, NS-30 | Four zero readings are inequivalent. An exact nonzero high-pass state has zero net production-minus-viscosity, stationary initial enstrophy, decaying kinetic energy, and an active nonlinear driver. Its source is a relative weighted transfer across distinct Laplacian shells. A planar-wavevector variant is globally smooth. | The rank-three example has only local smoothness asserted; a one-shell field cannot have this active net zero, and persistence and all-data continuation do not follow. |
 | Linear endpoint stress test, NS-31 | A fixed-energy globally smooth Stokes family accumulates an unbounded positive-middle-strain `L^1_tL^infinity_x` reading across nested heat scales. | This is not a nonlinear Navier–Stokes estimate; the nonlinear transport error remains open even though the associated 2D-plus-passive-scalar flows are globally smooth. |
+| Qualitative nonlinear geometry, NS-32 | A new quadrant-positive vorticity and signed scalar heat packet keeps its signs under the actual globally smooth planar Navier–Stokes evolution; the middle strain at the origin remains strictly positive for every finite time. | The Stokes family has a logarithmic time integral at fixed energy, but no uniform nonlinear lower bound on the size or ratio of the corner derivatives has been proved. |
 
 ## The exact remaining net-source gate
 
@@ -77,7 +78,10 @@ singular solution with all problem hypotheses verified.
    concentration, while the `q=infinity` integral remains
    order one on that particular short-time family. NS-31
    shows an accumulating multiscale obstruction for the
-   **linear Stokes** endpoint; its nonlinear lift is open.
+   **linear Stokes** endpoint. NS-32 preserves its sign geometry
+   through actual nonlinear planar transport, but quantitative
+   scale persistence and the nonlinear endpoint lower bound
+   remain open.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
