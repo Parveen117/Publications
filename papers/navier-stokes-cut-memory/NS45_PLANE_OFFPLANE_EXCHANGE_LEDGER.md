@@ -196,7 +196,7 @@ A candidate complete-profile proof should bound the positive
 *joint* right side of (7), retaining the same `T_W` with
 opposite signs until the plane and off-plane sources are
 recombined. Any separate proposed payment for (10) must
-survive NS-15/42/44's concentrated families. The present
+survive NS-15/42/44/46's concentrated families. The present
 identity isolates the signed obligation; it does not solve it.
 
 | Claim | Status |
