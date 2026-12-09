@@ -162,7 +162,11 @@ quadratic in the off-plane field and bounded by planar
 Lipschitz rate times off-plane enstrophy. The plane Reynolds stress has an energy-paid
 `L²_t L²` bound, whose divergence falls short of
 the planar gradient balance. The pure off-plane cubic
-source and forced planar dynamics remain.
+source and forced planar dynamics remain. A sharper
+mixed estimate absorbs half the off-plane viscous loss;
+its leftover planar enstrophy coefficient has an
+energy-paid time integral, leaving a two-part conditional
+continuation test.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
