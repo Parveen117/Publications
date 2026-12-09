@@ -466,6 +466,13 @@ Indeed the integrated difference in (21) is only
 `O_(N,E,nu)(ell^(-1/2))`, while (18) costs
 `O(ell^(3/2))`. Formula (22) targets exactly the
 pure off-plane part of the fixed-cut NS42 split.
+The signed full integral in (19) is at least `c ell²`,
+and (18),(21) make its difference from the signed
+pure off-plane integral `O_(N,nu,E)(ell^(3/2))`.
+Thus, for large `ell`, their ratio tends to one with
+relative error `O_(N,nu,E)(ell^(-1/2))`: the leading
+short-time compensated burst is genuinely carried by
+the unresolved off-plane field.
 Its half-viscosity diagnostic `Xi_off` in (7d) is
 pointwise at least the full-viscosity positive part
 in (22), so that sufficient split gate also has no
