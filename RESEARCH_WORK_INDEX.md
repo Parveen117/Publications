@@ -129,6 +129,17 @@ extension demonstrates why branch-only cancellations cannot select the
 physical Hamiltonian. Full off-family and quantum closure remain open.
 
 
+[QG-H159–H160](papers/native-sourced-cut-holonomy-readout/README.md)
+continue item 21: source-defined Maxwell endpoint vectors feed a declared
+Spin(2)/cut readout of the fixed-data electrovac loop; its signed odd
+channel separates orientation while cut compression alone can also
+return on a flat connection. An independent reversed-orientation
+Fock copy cancels the flat matter central term algebraically, but has
+unbounded energy and no strong all-mode finite-particle state. Neither
+construction supplies a physical detector or common quantum gravity
+representation.
+
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

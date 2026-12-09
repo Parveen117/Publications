@@ -1,5 +1,13 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: sourced cut readout and an auxiliary quantum-algebra control
+
+[QG-H160](papers/native-auxiliary-centerless-quantum-return/THEOREM.md) constructs an **algebraic auxiliary control** for H139's flat two-flavor Fock regulator. An independent copy with reversed Virasoro mode orientation supplies the opposite \(c=-2\) per chirality and cancels the mixed cubic term on a common dense invariant finite-particle domain. The auxiliary normal zero mode is unbounded below, and a norm estimate excludes every nonzero finite-particle state annihilated by all normal and spatial modes. A separate positive-energy vacuum sector cannot supply \(c=-2\) under the stated adjoint/vacuum assumptions. This does not quantize H86's geometry or derive a gauge ghost; a physical state and coupled regulator remain open. [Source map](papers/native-auxiliary-centerless-quantum-return/SOURCE_MAP.md).
+
+[QG-H159](papers/native-sourced-cut-holonomy-readout/THEOREM.md) maps H155's same-source Maxwell endpoint vectors and classical transverse loop into H151's declared real cut algebra. The oriented odd trace responds linearly and with sign to the incident polarization rate, \(Y=(7/2)p^2r^2\lambda s^5+O(s^6)\); the even coordinate has only a quadratic leading departure. A positive two-arc compression return is derived, but an exact flat pure-gauge control produces the same kind of return. Thus the signed relational loop carries the source response, while compression alone is not a curvature measurement. No physical cut apparatus or quantum Einstein–Maxwell operator follows. [Source map](papers/native-sourced-cut-holonomy-readout/SOURCE_MAP.md).
+
+
+
 ## 10 December 2026: derivative, global and next-order normal-bracket gates
 
 [QG-H158](papers/native-cubic-normal-bracket-rank-gate/THEOREM.md) probes the H157 trial at the next order on the same adjusted electric branch. For every nonconstant smooth rate profile, its cubic normal-bracket residual has an infinite-rank local third-derivative part with coefficient \(\kappa_g^2[1-2(\gamma-g)/(3g)]\gamma'/(9g^2)\); purely finite-rank mean corrections cannot remove it. An exact rational datum already gives a nonzero cubic bracket in H157. H158 also proves a formal branch-extension lemma: terms built from the transverse displacement \(B-1\) can be engineered to cancel a residual on that branch without selecting off-branch dynamics. This is a limit of family-only fitting, not a physical gravity equation. [Source map](papers/native-cubic-normal-bracket-rank-gate/SOURCE_MAP.md).
