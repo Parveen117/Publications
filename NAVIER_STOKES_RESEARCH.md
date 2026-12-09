@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–40: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–41: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 
 This programme proves a source-preserving finite-cut identity and an
@@ -147,6 +147,14 @@ pointwise strain identity and an allowance depending on the
 initial scalar gradient. It separates the divergent endpoint
 strain reading from viscously compensated source control;
 the closed 2D vorticity equation is essential.
+NS-41 uses late-time H1 decay of each planar base and
+finite-horizon stability to carry a sufficiently small
+nonzero 3D perturbation into the standard small-data
+regime. This upgrades the genuinely coupled endpoint
+counterfamily to globally smooth 3D solutions, still with
+profile-dependent perturbation size. Exact covering also
+makes their low-mode records zero for all times at any
+prescribed finite cut.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
