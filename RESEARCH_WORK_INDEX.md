@@ -78,6 +78,12 @@ by sample count for every nonzero signal. Its [Vault manuscript audit](papers/ny
 adds exact counterexamples to the original polar winding and one-form claims.
 The selected finite certificate is reproducible; reconstruction, physical
 reciprocity and a common curvature law require separate evidence.
+The [shift-variation companion](papers/nyquist-onsager-matrix-audit/SIGNAL_VARIATION.md)
+proves a signal-sensitive cycle-graph score and conditional finite sample
+reconstruction with extra indexed quadratures. Its exact negative controls
+show that even all cyclic lags cannot reconstruct every sample vector and
+no sample-only observable resolves an unrestricted alias. EMK transport and
+Onsager readout require declared maps; physical curvature remains open.
 
 ## Open-problem programmes and applications
 
