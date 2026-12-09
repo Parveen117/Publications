@@ -347,6 +347,19 @@ data, including NS-35/38's endpoint counterfamily. The bound cannot
 be transferred to general 3D data, where vorticity stretches in the
 horizontal equation as well.
 
+NS-41 [upgrades the rank-three family to global smoothness](NS41_GLOBAL_RANK_THREE_HANDOFF.md).
+Each mean-zero planar base decays in H1 by NS-40; finite-horizon
+continuous dependence carries a sufficiently small **nonzero**
+third-direction perturbation until the base enters the classical
+small-H1 global regime. For every fixed energy and finite
+observer, the resulting genuinely coupled global flows still
+have endpoint integrals growing as `c log n`, even though
+all retained histories vanish after exact covering. The
+perturbation threshold can depend on `n`. This is a known
+stability mechanism applied to this family, not an all-data
+3D regularity theorem. Prior periodic near-planar stability:
+[Zajączkowski–Zadrzyńska](https://arxiv.org/abs/1406.0693).
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
