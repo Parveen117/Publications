@@ -1,7 +1,7 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-42](NS42_VERTICAL_PLANE_DEFECT.md) are written
+[NS-43](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md) are written
 stages for smooth solutions on the periodic three-torus.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
@@ -406,6 +406,10 @@ calibration, is an explicit future obligation.
   exact vertical-average return, an energy-paid quadratic
   mixed-source coefficient, L²_t L² plane stress, and a
   split conditional 3D continuation gate.
+- [NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md):
+  one nonsmooth L² initial trace produces a positive-time
+  smooth planar flow with an infinite *initial-layer*
+  endpoint integral; smooth initial Clay data are not asserted.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature
