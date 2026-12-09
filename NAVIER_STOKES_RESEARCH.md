@@ -1,6 +1,6 @@
 # Navier–Stokes research in Publications
 
-Start with [NS-1–47: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
+Start with [NS-1–48: cut memory, source depth and scale budget](papers/navier-stokes-cut-memory/README.md).
 [Research ledger and exact remaining gate](papers/navier-stokes-cut-memory/SESSION_PROGRESS_2026-12-09.md).
 [Finite-observer endpoint theorem and proof chain](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md).
 
@@ -168,8 +168,8 @@ the planar gradient balance. The pure off-plane cubic
 source and forced planar dynamics remain. A sharper
 mixed estimate absorbs half the off-plane viscous loss;
 its leftover planar enstrophy coefficient has an
-energy-paid time integral, leaving a two-part conditional
-continuation test. NS-15's real short-time concentrated
+energy-paid time integral. Its initial two-part conditional
+test is sharpened by NS-48 to one off-plane residual. NS-15's real short-time concentrated
 solutions make the *pure off-plane* compensated source
 integral grow like `ell²` at fixed energy and any
 preassigned finite cut after the planar and mixed
@@ -210,6 +210,14 @@ fixed horizontal Fourier cut absolutely:
 fixed-energy burst therefore lies above every fixed
 observer; a cut capturing half its integrated transfer
 must grow at least as `ell^(1/2)` along that family.
+NS-48 recombines the exact split with NS-40's instantaneous
+planar algebraic estimate. The planar net source becomes an
+energy-integrable Gronwall coefficient even when its plane
+is forced; a finite time integral of only
+`[M(Q_N(I-P_0)u)-(nu/2)||Delta Q_N(I-P_0)u||²]_+`
+at one fixed cut now suffices for continuation. NS-42's
+short-time family refutes an energy-only allowance for
+this one remaining channel across smooth data.
 The all-scale positive time budget
 remains a **conditional** gate.
 It proves neither global regularity nor blowup.
