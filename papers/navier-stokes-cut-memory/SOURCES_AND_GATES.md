@@ -249,6 +249,14 @@ high-pass balance but nonzero projected nonlinear driver;
 This is an instantaneous relational balance, not an
 invariant zero manifold or a global solution criterion.
 
+NS-31 shows that the NS-29 `q=infinity` **heat-only**
+endpoint can accumulate across many scales even when initial
+energy is fixed; [read the exact Stokes construction](NS31_STOKES_ENDPOINT_MULTISCALE_CONTROL.md).
+This is a negative control on a heat-smoothing shortcut.
+The same datum has a globally smooth 2D-plus-passive-scalar
+Navier–Stokes evolution, but the Stokes lower bound has
+**not** been transferred through nonlinear advection.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
