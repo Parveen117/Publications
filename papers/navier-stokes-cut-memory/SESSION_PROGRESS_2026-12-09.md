@@ -24,6 +24,7 @@ does not construct a native TVSP constitutive map.
 | Zero-visible-cut pair, NS-37 | At any fixed Fourier cut, two globally smooth flows share exactly fixed initial energy and zero low-mode initial data. One has zero middle strain everywhere; the other's endpoint integral grows as `c log n`. | Their complete initial profiles and future low-mode histories differ; no 3D blowup or all-data source bound follows. |
 | All-time blind observer, NS-38 | Exact periodic covering puts both globally smooth equal-energy flows entirely above a fixed observer cut for every time. Their retained velocity and projected-source histories are identically zero, while their endpoint costs are zero versus `c log n`. | Full high-pass fields and complete initial data differ. This is no universal 3D continuation theorem. |
 | Rank-three robustness, NS-39 | A nonzero third-direction wave has an isolated projected cross-plane coefficient; finite-horizon smooth stability preserves the fixed-energy endpoint lower bound for actual 3D-dependent flows. | The perturbation may shrink with family index; only smoothness through the chosen finite horizon is established. |
+| Planar compensated source, NS-40 | Pointwise planar stretching identity and a complete initial-profile bound on the positive net high-pass source, uniform in the cut and time horizon. | The bound uses the initial scalar gradient and the closed 2D vorticity balance; it does not cover general 3D data. |
 
 ## The exact remaining net-source gate
 
@@ -105,7 +106,10 @@ singular solution with all problem hypotheses verified.
    endpoint costs remain different. NS-39 certifies that
    a small genuinely coupled 3D perturbation does not
    remove the endpoint negative test on any one fixed
-   finite horizon.
+   finite horizon. NS-40 pays the complete planar
+   high-pass net source uniformly over cuts from the full
+   initial scalar-gradient profile. A 3D analogue would
+   need to control the newly coupled vorticity stretching.
 3. Stress-test each proposed bound against NS-11/21's
    opposite-sign equal-shell pair, NS-22's coupled rank-three
    perturbation, NS-15's shrinking fixed-energy concentration,
