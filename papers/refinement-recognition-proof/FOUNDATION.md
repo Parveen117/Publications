@@ -21,7 +21,7 @@ This packet supplies the necessary target to attempt a native theorem. No abstra
 
 ## 3. Exact scalar refinement layer
 
-Let D be a directed set of finite reading stages. A rational enclosure is I_d=[l_d,u_d] with l_d,u_d in Q and l_d<=u_d. A refinement arrow d -> e must satisfy I_e subset I_d; a stated modulus N(k) guarantees width(I_d)<2^(-k) for every d>=N(k). Assume an initial bounded interval and at least one cofinal refinement path. The interval completeness theorem gives a unique x in the intersection. In a countable chain, this follows from nested compact intervals with widths tending to zero; equivalently, the rational lower endpoints have a least-upper-bound completion. The ordinary real completion is used here as an explicitly declared scalar adapter, not silently installed as the native ontology.
+Let D be a directed set of finite reading stages. A rational enclosure is I_d=[l_d,u_d] with l_d,u_d in Q and l_d<=u_d. A refinement arrow d -> e must satisfy I_e subset I_d; a stated modulus N(k) guarantees width(I_d)<2^(-k) for every d>=N(k). Assume a bounded initial stage d_0 below every stage, nonempty compact intervals, and at least one cofinal refinement path. Directedness gives the finite-intersection property: finitely many stages have a common later stage whose nonempty interval lies in all of theirs. Compactness of I_(d_0) gives a nonempty total intersection, and the width modulus makes it a singleton x. In a countable chain, this is the familiar nested-interval theorem; equivalently, the rational lower endpoints have a least-upper-bound completion. The ordinary real completion is used here as an explicitly declared scalar adapter, not silently installed as the native ontology.
 
 Two paths A and B identify the same scalar x precisely when every I_n^A meets every I_m^B, provided both chains are nested closed nonempty and shrink to a point. Proof: if their limiting points differ, sufficiently short enclosing intervals are disjoint; if they agree, each pair contains that point. A practical common-refinement certificate chooses, for each n,m, a nonempty rational K_(n,m) contained in I_n^A intersect I_m^B, with coherent restrictions at deeper stages. The rational K may be a singleton when the common point is rational; if the two intervals only touch at an irrational point, rational K need not exist. For rational endpoints their intersection endpoints are rational, so any nonempty intersection is itself such a rational interval.
 
@@ -41,7 +41,7 @@ If A and B have the common-refinement property above, a proved relation F(x)=0 a
 
 ## 4. Pythagoras as a relational recognition theorem
 
-In a *declared positive quadratic representation*, let u and v be changes from a recovered common source, with a derived pairing B, quadratic reading Q(w)=B(w,w), and bilinear composition law. The right-angle condition is B(u,v)=0 (or Re B(u,v)=0 for complex Hermitian readings). Then
+In a *declared positive quadratic representation*, let u and v be changes from a recovered common source, with a derived real symmetric bilinear or complex Hermitian pairing B, quadratic reading Q(w)=B(w,w), and typed additive composition law. The right-angle condition is B(u,v)=0 (or Re B(u,v)=0 for complex Hermitian readings). Then
 
     Q(u+v)=Q(u)+Q(v)+2 Re B(u,v)=Q(u)+Q(v).
 
