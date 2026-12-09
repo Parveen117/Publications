@@ -1,0 +1,859 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cE}{\mathcal{E}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{definition}{Definition}
+\newtheorem{conjecture}{Conjecture}
+
+\begin{document}
+
+\title{Information Invariance: What It Is, What It Decides,\\
+and What It Does Not Derive}
+
+\author{Monty Dabas}
+\affiliation{Celextrix Private Limited, New Delhi 110086, India}
+\email{montydabas@celextrix.org}
+
+\date{\today}
+
+\begin{abstract}
+We define information invariance for thermodynamic response charts as the
+stationarity of the loop functional of the entropy-scaled accessibility
+one-form, and settle what follows from it. Three structural results are proved
+on finite charts with executable certificates: information invariance is
+equivalent to vanishing thermodynamic curvature and to exactness of the
+one-form, i.e.\ to the chart's Onsager-reciprocal sector. Microscopically,
+$\chi=W(\Theta\Gamma)/W(\Gamma)\equiv1$ is equivalent to symmetry of the full
+weighted correlation for all observables and implies information invariance.
+The converse requires a faithful coarse observation: microscopic asymmetry
+can cancel under coarse-graining. Nonzero coarse curvature therefore witnesses
+microscopic asymmetry, whereas zero curvature need not imply reversibility. On the experimental side we prove that the loop area of a
+\emph{single} thermal cycle decides nothing --- a flat chart with a one-time
+irreversible offset and a curved chart give equal first-cycle areas --- which we
+illustrate on our own graphene Raman data, where the measured loop does not
+close. We then carry every obligation of the associated emergent-dynamics
+programme to a verdict rather than leaving it open: the quadratic energy law is
+not derivable from invariance but is uniquely selected by a stated
+minimal-scale principle; the linearised dynamics is a damped rotation, not a
+Schr\"odinger generator, and we give the exact condition that would make it
+one; the Planck length is an input rather than a consequence, the scale the
+theory supplies being cosmological; the emergent-Einstein claim fails on
+degree-of-freedom counting, on the $\hbar$-dependence of the thermodynamic
+route, and on non-conservation of the scalar source; and the proposed
+decoherence rate is dimensionally invalid, its unique repair being the
+Di\'osi--Penrose expression. We regard the negative results as the paper's main
+contribution: they replace an unsupported programme with a small set of proved
+statements and explicitly stated conditions. A conditional moving-frame
+extension proves covariance of a supplied response-to-event pullback and a
+rank-two local curvature-reading gate. It distinguishes passive inertial
+coordinate changes from physically moving apparatus, without restoring the
+withdrawn gravity derivation. We test this bridge on an exact two-packet
+Einstein--Maxwell sector. Its metric loses a relative Maxwell polarization,
+while a two-control source observation has full rank. A longitudinally
+moving local detector rescales transverse field readings but preserves
+their relative phase at selected events. Strictly flat information response
+curvature coexists with nonzero Ricci curvature in this sector, excluding
+a direct universal identification of the two. These are scoped classical
+results and a conditional calibration protocol, not a derived force,
+quantum-gravity equation, or new experimental effect.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Onsager reciprocity is derived under microscopic reversibility. Entropy-weighted
+reparameterisations of response functions yield an effective coupling matrix
+whose cross-coefficients are generically asymmetric~\cite{Dabas2026}; the
+associated geometric statement is that the accessibility one-form
+$\omega=\lambda_p\,dp+\lambda_v\,dv$ need not be closed. This raises a
+structural question: \emph{which} irreversible trajectories are admissible.
+
+The present paper separates what can be proved from what is presently
+conjectured. Section~\ref{sec:def} defines information invariance as a loop
+functional. Section~\ref{sec:proved} proves two finite theorems about it, with
+machine-checked certificates. Section~\ref{sec:empirical} states the empirical
+situation honestly, including a non-closure finding in our own data that
+weakens the naive reading of loop area. Section~\ref{sec:observer} supplies a
+conditional observer-frame extension with an independently declared event
+map. Section~\ref{sec:packet} applies it to an exact classical source family
+and a moving local detector. Section~\ref{sec:conj} states the
+dynamical programme as conjectures with explicit obligations.
+
+\section{Information invariance, defined}\label{sec:def}
+
+\begin{definition}[Information invariance]\label{def:ii}
+Let $\omega$ be the entropy-scaled accessibility one-form on a response chart.
+Define the loop functional $\cI(\gamma)=\oint_\gamma\omega$ for closed paths
+$\gamma$. The chart is \emph{information invariant} if $\cI(\gamma)=0$ for every
+admissible closed $\gamma$, written $\delta\cI=0$.
+\end{definition}
+
+This is a selection principle: it constrains admissible evolution, and asserts
+neither conservation of microscopic information nor invariance under arbitrary
+transformations. It postulates no new interaction and does not quantise
+spacetime.
+
+\section{Proved finite structure}\label{sec:proved}
+
+Discretise the chart on a lattice with rational edge values; $\Omega=d\omega$ is
+the plaquette circulation, and discrete Stokes holds exactly.
+
+\begin{theorem}[Information invariance $=$ flat sector]\label{thm:A}
+On a finite simply connected chart the following are equivalent:
+(i) $\delta\cI=0$; (ii) $\Omega\equiv0$; (iii) $\omega$ is exact, i.e.\ a
+potential $\Phi$ exists and line integrals are path independent. On the
+$\lambda$-chart with $\lambda_X=-ST/C_X$, (ii) is the flat-closure sector
+$\Gamma_c\Gamma_m=1$, i.e.\ Onsager reciprocity.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+(ii)$\Rightarrow$(i) by discrete Stokes; (i)$\Rightarrow$(ii) by taking
+$\gamma=\partial$(plaquette); (i)$\Leftrightarrow$(iii) is path independence
+$\Leftrightarrow$ exactness on a connected graph. All three directions, plus
+planted-curvature negative controls, are executed over exact rationals in the
+accompanying certificate.
+\end{proof}
+
+\begin{theorem}[One cycle does not witness curvature]\label{thm:B}
+There exist a flat chart with a single irreversible offset and a curved chart
+without offset whose first-cycle loop areas are equal. The two are separated
+only by the second cycle: the offset construction collapses (reopen ratio $0$),
+the curvature construction reopens with the same area (ratio $1$).
+\end{theorem}
+
+Consequently a nonzero loop area measured on one cycle is consistent with
+irreversible drift and does not by itself establish $\iint\Omega\neq0$.
+Certificates for both theorems are in
+\texttt{papers/information-invariance/certificates}; the pinned SHA-256 is
+reproduced by continuous integration on every commit.
+
+\section{What information invariance means microscopically}\label{sec:micro}
+
+The companion work derives, for an ensemble with weight $W$ on a phase space
+carrying a time-reversal involution $\Theta$, the identity
+$L_{ij}-\varepsilon_i\varepsilon_jL_{ji}=\int\langle(1-\chi)J_i(0)J_j(t)\rangle_W\,dt$
+with $\chi(\Gamma)=W(\Theta\Gamma)/W(\Gamma)$, and identifies the coarse-grained
+antisymmetric part with $\Omega$~\cite{Dabas2026}. Chaining this with
+Theorem~\ref{thm:A} gives information invariance a microscopic reading, and one
+leg of the chain turns out to be one-directional.
+
+\begin{theorem}[Microscopic characterisation]\label{thm:N}
+On a finite phase space, let $W>0$, let $\Theta$ be an involution, and put $C_W(f,g)=\sum_\Gamma W(\Gamma)f(\Gamma)g(\Theta\Gamma)$. Then
+\begin{equation}
+C_W(f,g)-C_W(g,f)=\sum_\Gamma W(\Gamma)\bigl[1-\chi(\Gamma)\bigr]f(\Gamma)g(\Theta\Gamma),
+\end{equation}
+exactly, and the following are equivalent: $\chi\equiv1$; $C_W$ is symmetric for
+all observables; the full microscopic antisymmetric response vanishes.
+These are not equivalences with the vanishing of a coarse image.
+\end{theorem}
+\begin{proof}
+Reindex the second correlation by $\Gamma\mapsto\Theta\Gamma$ to obtain the
+identity. If $\chi=1$, its right side vanishes. Conversely, take
+$f=\mathbf1_{\{a\}}$, $g=\mathbf1_{\{\Theta a\}}$; the antisymmetric
+correlation is $W(a)-W(\Theta a)$. Symmetry for every pair forces every such
+difference to vanish. Positivity of $W$ makes this equivalent to $\chi=1$.
+\end{proof}
+Writing the microscopic antisymmetric response as $A_W$ and the declared
+linear observation as $K$, the chain is
+\[
+\chi\equiv1\ \Longleftrightarrow\ A_W=0\ \Longrightarrow\
+K(A_W)=\Omega=0\ \Longleftrightarrow\ \delta\cI=0.
+\]
+The last equivalence uses Theorem~\ref{thm:A}'s chart hypotheses. Reversing
+the middle arrow requires $\ker K\cap\mathcal A_{\rm adm}=\{0\}$, where
+$\mathcal A_{\rm adm}$ is the declared space of admissible antisymmetric responses.
+Indeed, $K(A_W)=0$ then forces $A_W=0$.
+
+\begin{theorem}[Nonzero curvature witnesses microscopic asymmetry]\label{thm:O}
+$\chi\equiv1\Rightarrow\Omega=0$ always. The converse fails: for
+$\Theta=(01)(23)$ and $W=(3,1,1,3)$ the two orbit contributions are $+2$ and
+$-2$, so $\chi\neq1$ while the coarse-grained total vanishes.
+\end{theorem}
+
+Together with Theorem~\ref{thm:B} this bounds what a hysteresis experiment can
+decide:
+\begin{center}
+\begin{tabular}{ll}
+$\Omega\neq0$ across cycles & $\Rightarrow\ \chi\neq1$: informative\\
+$\Omega=0$ & $\Rightarrow$ nothing about $\chi$\\
+one-cycle loop area $\neq0$ & $\Rightarrow$ nothing about $\Omega$\\
+\end{tabular}
+\end{center}
+The predeclared second-cycle test is therefore not a precaution but the only
+step that carries an inference.
+
+\section{Empirical situation}\label{sec:empirical}
+
+Temperature-cycled Raman measurements on monolayer CVD graphene on
+SiO$_2$~\cite{Dabas2026} give reproducible first-cycle hysteresis in the $G$ and
+$2D$ peak positions, with loop areas well above fit uncertainty (independently
+re-fitted: $744\pm22$ and $692\pm28$\,cm$^{-1}$K at spot~1). The loop, however,
+does \emph{not} close at $300$\,K: the cooling branch returns $+4.95$\,cm$^{-1}$
+($G$, spot~1) above the heating branch. By Theorem~\ref{thm:B} this first-cycle
+observation is compatible with an irreversible component (adsorbate desorption
+or strain release) and does not establish reversible curvature. A predeclared
+decision rule has been registered: reopen ratio $\geq0.6$ on both bands supports
+curvature; $\leq0.2$ indicates irreversible drift~\cite{ThermoRepro}. The
+measurement is pending.
+
+\section{Moving inertial frames: a conditional observer bridge}
+\label{sec:observer}
+
+Definition~\ref{def:ii} uses the term invariance for the vanishing of
+\emph{all} admissible loop integrals. This is distinct from covariance
+under a change of observer coordinates. By Theorem~\ref{thm:A}, exact
+information invariance on its finite simply connected chart selects the
+flat sector $\Omega=0$; a passive inertial boost cannot create curvature
+there. The following construction transports a possibly nonzero response
+curvature through an independently supplied event map. It is a classical
+adapter, not a derivation of spacetime, a native lambda/compass operator,
+or a physical action.
+
+Let $U\subset\mathbb R^2$ be a smooth response chart with coordinates
+$(p,v)$, $\omega=\lambda_p\,dp+\lambda_v\,dv$ a $C^1$ one-form, and
+$\Omega=d\omega$. Let $M$ be an admitted $1+1$ Minkowski event chart
+with $c=1$, and let $X:M\to U$ be a specified $C^2$ source-to-response
+map. The spacetime-chart two-form is the \emph{pullback}
+\begin{equation}\label{eq:observer-pullback}
+\mathcal K:=X^*\Omega=d(X^*\omega),\qquad
+\mathcal K_x(u,s)=\Omega_{X(x)}(dX_xu,dX_xs).
+\end{equation}
+This $\mathcal K$ is response curvature read on the event chart. No
+identification with the Riemann curvature of a gravitational metric is
+made. Its physical units are inherited from $\omega$ and $X$; no
+dimensionless curvature-to-area quotient is asserted here.
+
+\begin{theorem}[Passive inertial covariance and rank gate]\label{thm:P}
+Let $\Lambda$ be a constant proper orthochronous Lorentz transformation
+on the admitted event chart. On $M^\Lambda=\Lambda(M)$ write
+$x'=\Lambda x$ and $X^\Lambda=X\circ\Lambda^{-1}:M^\Lambda\to U$. Then
+\begin{equation}\label{eq:observer-covariance}
+\mathcal K^\Lambda:=(X^\Lambda)^*\Omega
+  =(\Lambda^{-1})^*\mathcal K,\qquad
+\mathcal K^\Lambda_{\Lambda x}(\Lambda_*u,\Lambda_*s)
+  =\mathcal K_x(u,s).
+\end{equation}
+If $\operatorname{rank}(dX_x)<2$, then $\mathcal K_x=0$ even when
+$\Omega_{X(x)}\ne0$. If $\operatorname{rank}(dX_x)=2$, then, because
+$U$ is two-dimensional, $\mathcal K_x=0$ if and only if
+$\Omega_{X(x)}=0$. These are pointwise statements under the declared
+smooth map, not an inference from one measured trajectory.
+For one scalar reading $\mathcal K_x(u,s)$ to recover a nonzero
+two-form in this two-dimensional domain, $u,s$ must be linearly
+independent; parallel directions always give zero.
+\end{theorem}
+
+\begin{proof}
+Pullback commutes with the exterior derivative, and pullbacks compose:
+$(X\circ\Lambda^{-1})^*\Omega=(\Lambda^{-1})^*X^*\Omega$.
+Evaluation on pushed-forward tangent vectors gives the second identity.
+An alternating two-form vanishes on a one-dimensional image of $dX_x$.
+When $dX_x$ has rank two it is onto the two-dimensional tangent space
+of $U$, so a two-form on $U$ vanishes precisely when its pullback does.
+\end{proof}
+
+The rank statement does \emph{not} say that one observer can never
+detect holonomy. A single parameterised closed path can traverse a
+two-control loop: for $\omega=p\,dv$ around the unit square,
+$\oint\omega=1$, although the pullback of the two-form $d\omega$
+to the path's one-dimensional parameter interval is zero. Local
+two-direction reconstruction and a finite closed-loop integral are
+different observables. The exact rational moving-frame and rank-one
+controls, together with this loop counterexample, are reproduced by
+\texttt{certificates/moving\_frame\_pullback.py}. The analytic proof is
+the displayed pullback argument; finite controls do not prove all
+smooth cases.
+
+For a source and a matched reference on the \emph{same} event region,
+with calibrated one-forms of the same physical units, one may separately
+declare maps $X_a:M\to U_a$ and define
+\begin{equation}\label{eq:observer-relative}
+\alpha_{\rm rel}=X_{\rm src}^*\omega_{\rm src}
+  -X_{\rm ref}^*\omega_{\rm ref},\qquad
+\mathcal K_{\rm rel}=d\alpha_{\rm rel}.
+\end{equation}
+The same passive transformation applied to both terms gives
+$(\mathcal K_{\rm rel})^\Lambda
+ =(\Lambda^{-1})^*\mathcal K_{\rm rel}$.
+On a \emph{specified closed} loop $\gamma=\partial\Sigma$, Stokes gives
+$\oint_\gamma\alpha_{\rm rel}=\int_\Sigma\mathcal K_{\rm rel}$.
+This is a comparison identity, not a law selecting either source map.
+A physically boosted apparatus can change its preparation, measurement,
+or reference; the passive covariance theorem does not establish its
+equivariance. Transform the same geometric loop, rather than sampling
+a new axis-aligned cell after the boost.
+
+Theorem~\ref{thm:B} remains an experimental gate: a nonclosing first
+cycle can be an irreversible offset. Its second-cycle separation is
+proved for the two constructed mechanisms, not as a universal
+two-cycle sufficiency criterion. A null $\mathcal K$ on a rank-deficient
+event map does not establish $\Omega=0$; even $\Omega=0$ does not
+establish microscopic reversibility by Theorem~\ref{thm:O}.
+The native unitary vertex-frame invariant in QG-R1, the transverse
+$SO(2)$ holonomy in QG-H147, and the moving projective reparametrisation
+in QG-H103 have distinct transformation groups. Identifying any of
+their connections with $X^*\omega$ requires a new typed adapter.
+Their exact source packets are
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-relative-curvature/THEOREM.md}{QG-R1},
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-relational-holonomy-phase/THEOREM.md}{QG-H147}, and
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-moving-projective-frame/THEOREM.md}{QG-H103}.
+The passive pullback law is standard differential geometry applied
+to the declared response/event interface, not a new Lorentz law. A
+conserved matter source, metric response, and joint quantum constraints
+are still needed for a gravitational theory.
+
+\section{Exact source probe and a physically moving local detector}
+\label{sec:packet}
+
+Theorem~\ref{thm:P} assumes a map from events to response values. We now
+test what an actual classical source can supply without identifying
+distinct mathematical domains. The two-packet Einstein--Maxwell solution
+of H137/H145~\cite{QGH137,QGH145} has, on a common positive slab,
+\begin{equation}\label{eq:packet-source}
+ \boldsymbol\alpha_0(x)
+ =a h(x-c_1)n_1+b h(x-c_2)n_2,\quad
+ n_1=(1,0),\quad n_2=(\cos\vartheta,\sin\vartheta),
+\end{equation}
+where $h\in C_c^\infty(\mathbb R)$ is the selected nonzero bump,
+$a,b>0$, and the supports are disjoint. Fix $b,c_j,h$ and the
+gravitational/gauge couplings. Choose a bounded amplitude interval
+$I=(a_-,a_+)$ with $0<a_-<a_+<\infty$ and a \emph{common} H137
+boundary value $P_0>c_h(a_+^2+b^2)/2$, with $c_h$ defined below.
+This gives a uniform positive lower bound for $P$ and a common
+sufficiently short positive solution slab. The \emph{preparation
+space} is $\mathcal P=I\times S^1$ with coordinates
+$(a,\vartheta)$. Shrink $I$ about a chosen $a_0$ so H145's
+fixed smooth windows, selected with strict interior margins at
+$a_0$, remain on their positive packet flanks for all $a\in I$
+on that slab. On the initial slice put
+\begin{equation}\label{eq:packet-controls}
+ c_h=e^{-2}\!\int_{\mathbb R}h'(x)^2dx>0,\quad
+ K_1=c_ha^2,\quad \chi_{12}=e^{\mathrm i\vartheta},\quad
+ f_0=e^{-2}\left(a^2h_1'^2+b^2h_2'^2\right).
+\end{equation}
+Here $e$ is H137's fixed Maxwell coupling, not Euler's number.
+The exact metric $g_{a,\vartheta}=g_a$ follows from H137 because
+its full source construction uses $f_0$, while the Maxwell two-form
+and H145's signed pair phase retain $\vartheta$. The nonuniqueness
+of null electrovac matter for a given geometry has known prior art
+\cite{Torre2014}; our claim concerns this prepared family and the
+interface to information-response observability.
+
+\begin{theorem}[Source rank and exact metric blindness]
+\label{thm:Q}
+On $\mathcal P$, $Q_{\rm src}=(K_1,\chi_{12}):\mathcal P\to
+\mathbb R_{>0}\times S^1$ has rank two everywhere and determines
+$(a,\vartheta)$ within the admitted family. Every differentiable
+observation factoring only through the complete metric $g_a$ has
+rank at most one on $\mathcal P$ and cannot reconstruct $\chi_{12}$
+on any open angular interval. The globally defined \emph{chosen
+kinematic diagnostic}
+\begin{equation}\label{eq:packet-twoform}
+ \eta_\chi=\frac{\chi_{12}^{-1}d\chi_{12}}{\mathrm i},\quad
+ \beta=K_1\eta_\chi,\quad
+ \mathcal B=d\beta=dK_1\wedge\eta_\chi
+ =2c_ha\,da\wedge d\vartheta
+\end{equation}
+is nonzero on a local angular arc. It is a two-form on preparations,
+not a spacetime, Riemann, H147 screen-connection, or thermodynamic
+information curvature.
+\end{theorem}
+\begin{proof}
+Disjoint supports make $f_0$, hence every component of the exact
+metric and each of its derivatives, independent of $\vartheta$.
+But $dK_1/da=2c_ha>0$ and $\chi_{12}$ is the identity circle
+coordinate in $\vartheta$. Thus $Q_{\rm src}$ has full rank;
+$\partial_\vartheta g=0$ proves the metric factorisation claims.
+On any angular arc $\eta_\chi=d\vartheta$ and $d\eta_\chi=0$,
+which yields \eqref{eq:packet-twoform}. The one-form $\eta_\chi$ is
+global and closed, but not globally exact on $S^1$:
+$\oint_{S^1}\eta_\chi=2\pi$.
+\end{proof}
+
+For an oriented rectangle $R=[a_0,a_1]\times[\vartheta_0,
+\vartheta_1]$ contained in one angular arc, Stokes gives
+\begin{equation}\label{eq:packet-loop}
+ \oint_{\partial R}\beta
+ =(K_1(a_1)-K_1(a_0))(\vartheta_1-\vartheta_0).
+\end{equation}
+At fixed $a$, a full winding of the angle has
+$\oint\beta=2\pi K_1$ despite the restriction of $\mathcal B$ to
+that one-dimensional circle being zero. Its angular period is not
+a measurement of local two-form curvature. The rectangle is a
+sequence of \emph{distinct prepared exact solutions}, not one
+solution's time evolution or a predicted thermodynamic hysteresis.
+
+There is also an active local velocity projection, with a narrowly
+typed physical field reading.
+On H137's positive exact slab, let
+$ds^2=-2E\,dU\,dV+Q(dy^2+dz^2)$,
+$U=(t-x)/\sqrt2$, with $E,Q>0$, and
+$F=dU\wedge(\alpha_{y,U}dy+\alpha_{z,U}dz)$.
+The orthonormal frame is $e_0=E^{-1/2}\partial_t$,
+$e_1=E^{-1/2}\partial_x$, $e_a=Q^{-1/2}\partial_a$ for $a=y,z$.
+H146~\cite{QGH146} proves the oriented transverse frame $(e_y,e_z)$ is parallel
+along the selected longitudinal base; it therefore compares the
+two packet readings at separated base events.
+
+\begin{theorem}[Longitudinal detector velocity and signed phase]
+\label{thm:R}
+At each selected packet event replace the local detector four-velocity
+$e_0$ by $u_\rho=\cosh\rho\,e_0+\sinh\rho\,e_1$, for finite real
+rapidity $\rho$. At the \emph{same events} and with the same H145
+positive leading-flank windows $w_j(S)$ and slice measure
+$d\ell=\sqrt E\,dx$, define the transported electric vectors
+\begin{equation}\label{eq:detector-vector}
+ V_j^{(\rho)}=-\int w_j(S(x))
+   \bigl(F(u_\rho,e_y),F(u_\rho,e_z)\bigr)^T d\ell.
+\end{equation}
+For constant $\rho$ on the selected slice,
+$V_j^{(\rho)}=e^{-\rho}\widetilde v_j$, where
+$\widetilde v_j$ is H146's orthonormal spatial field vector.
+Consequently the normalized dot/wedge relation is exactly
+$\chi_{jk}^{(\rho)}=e^{\mathrm i(\theta_k-\theta_j)}$.
+The same phase conclusion holds for an event-dependent longitudinal
+$\rho(x)$ if the fixed positive windows continue to select only
+their individual leading flanks.
+\end{theorem}
+\begin{proof}
+Since $F(e_0,e_a)=\alpha_{a,U}/\sqrt{2EQ}$ and
+$F(e_1,e_a)=-\alpha_{a,U}/\sqrt{2EQ}$,
+\begin{equation}\label{eq:detector-doppler}
+ F(u_\rho,e_a)=e^{-\rho}
+ \frac{\alpha_{a,U}}{\sqrt{2EQ}},\qquad
+ -F(u_\rho,e_a)=e^{-\rho}F(e_1,e_a).
+\end{equation}
+Integration with $d\ell$ yields the stated constant-$\rho$
+relation. If $\rho(x)$ varies, $e^{-\rho(x)}>0$ only changes the
+positive coefficient of each fixed packet direction
+$n_j$. H145/H146 give $\widetilde v_j=\widetilde C_jn_j$ with
+$\widetilde C_j>0$ on the calibrated flanks, so the amplitude
+factors cancel in the normalized dot/wedge quotient.
+\end{proof}
+
+This changes a local timelike velocity projection in one curved
+solution, unlike Theorem~\ref{thm:P}'s passive coordinate change.
+The slice integral may use an array of local observers; it does not
+construct a transported measurement instrument.
+It does not compare a new boosted simultaneity slice, transport an
+apparatus through arbitrary spacetime, or establish a global inertial
+frame for the curved metric. For independently rotated local screens
+away from the H146 parallel frame, H147 requires an explicit
+$SO(2)$ transport connection and paths.
+
+The same exact solution supplies a useful adversarial \emph{event}
+map with a different target. H93~\cite{QGH93} defines smooth metric-coordinate
+susceptibility surrogates $Y=(v_x(E),v_\perp(Q))$ on the $(t,x)$
+base. Write $f=|\boldsymbol u_0|^2/e^2$,
+$P'=-f/2$, $C_0=54/5$, and use H93's fixed boundary conditions.
+
+\begin{theorem}[Rank-two metric event map, hidden source phase]
+\label{thm:S}
+At any smooth interior positive maximum $x_*$ of $f$ on the initial
+slice, the H93 metric-surrogate map $Y:(t,x)\mapsto(v_x,v_\perp)$
+has rank two for all sufficiently small $t>0$ near $(t,x_*)$.
+Nevertheless, on the H145 angle family with the same amplitudes,
+$Y$ is independent of $\vartheta$ and cannot recover $\chi_{12}$.
+This does not identify $(v_x,v_\perp)$ with the thermodynamic chart
+$(p,v)$ or its connection $\omega$.
+\end{theorem}
+\begin{proof}
+H93's exact local chart has the first jets
+$v_x=C_0t(\kappa_gP-f/P)+O(t^2)$ and
+$v_\perp=-2C_0t\kappa_gP+O(t^2)$ in a smooth
+$(t,x)$ neighborhood. Its Jacobian is
+\begin{equation}\label{eq:metric-event-rank}
+ \det\frac{\partial(v_x,v_\perp)}{\partial(t,x)}
+ =-2C_0^2\kappa_g t\left(f'+\frac{f^2}{P}\right)+O(t^2).
+\end{equation}
+At $x_*$, $f'=0$, $f>0$, $P>0$ and $\kappa_g>0$,
+so the leading coefficient is nonzero. H137/H145 make
+$E,Q$ exactly independent of $\vartheta$, and $Y$ depends only
+on $E,Q$. The full-rank statement is on one solution's
+\emph{event base}; phase blindness compares \emph{different
+solutions} and is not contradicted by that rank.
+\end{proof}
+
+\begin{theorem}[Flat response is not a gravitational source law]
+\label{thm:T}
+Suppose a proposed direct source law applies to an active H137/H145
+packet and assigns it an associated chart satisfying strict
+information invariance as in Theorem~\ref{thm:A}, so
+$\Omega=d\omega=0$. For \emph{any} supplied event map $X$ into
+that chart, the response pullback $X^*\Omega$ vanishes. On the
+active packet, however,
+\begin{equation}\label{eq:ricci-nonzero}
+ R_{UU}=\kappa_g T_{UU}
+ =\frac{\kappa_g|\boldsymbol\alpha_U|^2}{e^2Q}>0
+\end{equation}
+where $\boldsymbol\alpha_U\ne0$ and $\kappa_g>0$. Thus any
+zero-at-zero Ricci law that \emph{both} admits this active packet and
+imposes strict invariance on its associated response chart fails if
+it identifies the Ricci reading solely with $X^*\Omega$.
+\end{theorem}
+\begin{proof}
+Pullback preserves the zero two-form, whereas \eqref{eq:ricci-nonzero}
+is H137's exact Einstein--Maxwell equation on its active set.
+In particular a finite-coefficient direct proportionality between
+$R_{UU}$ and an evaluation of $X^*\Omega$ predicts zero there.
+\end{proof}
+
+Theorem~\ref{thm:T} rules out this \emph{direct identification}, not
+all source-to-geometry dynamics. The H146/H147 transverse
+$SO(2)$ base connection is flat in this exact metric while
+$R_{UU}>0$ as well: screen-connection flatness has a different
+meaning from spacetime Ricci flatness. $R_{UU}$ is a component in
+an adapted null chart, not a scalar; any proposed general source law
+must also specify a tensorially typed map and its transformation rule.
+
+For a conditional bridge, independently calibrate a smooth response
+map $B:\mathcal P\to U$ on a local angular arc and write
+$\Omega=\Omega_{pv}\,dp\wedge dv$ on the thermodynamic response
+chart. In coordinates $(K_1,\vartheta)$,
+\begin{equation}\label{eq:calibrated-response}
+ B^*\Omega=\Omega_{pv}(B)
+ \det\frac{\partial(p,v)}{\partial(K_1,\vartheta)}
+ \underbrace{dK_1\wedge d\vartheta}_{\mathcal B}.
+\end{equation}
+The source two-form $\mathcal B\ne0$ does not make $B^*\Omega$
+nonzero: both measured $\Omega_{pv}$ and the calibration Jacobian
+must be nonzero. To use the v3 inertial event theorem also supply a
+physical event-to-preparation map $C:M\to\mathcal P$ and set
+$X=B\circ C$; then
+$X^*\Omega=C^*(B^*\Omega)$ and
+$\operatorname{rank}(dX)\leq\min\{\operatorname{rank}(dB),
+\operatorname{rank}(dC)\}$. H145 provides a \emph{family of solutions},
+not such a spacetime map $C$. A memoryless factorisation
+$X=\iota\circ\cE$ through one scalar gives rank at most one; this
+does not exclude derivative or history channels. For example
+$\cE(t,x)=tx$ and $X=(\cE,\partial_t\cE)=(tx,x)$ have rank two
+for $x\ne0$.
+
+An operational response test would predeclare the source amplitude
+and relative-polarization controls, calibrate $B$ and a matched
+reference with physical units, traverse the same local rectangle in
+both orientations, and repeat/reset cycles to separate irreversible
+drift as required by Theorem~\ref{thm:B}. A measured response
+circulation can then be compared with \eqref{eq:calibrated-response};
+\eqref{eq:packet-loop} alone is only a chosen kinematic calculation.
+Neither the source construction nor the local velocity theorem gives
+a departure from standard Einstein--Maxwell theory, an independently
+measured response one-form, or a quantum-gravity prediction.
+
+\section{Conjectured dynamics and its obligations}\label{sec:conj}
+
+The following are stated as conjectures. Each names the obligation a derivation
+must discharge; none is used to support the claims of Sec.~\ref{sec:proved}.
+
+We take as the working dynamics, with $u=ct-r$ and energy density
+$\cE(u,\theta,\phi)$,
+\begin{equation}\label{eq:dyn}
+\partial_u\cE=\alpha_G\cE^2+\alpha_\Lambda\cE_{\rm vac}+\epsilon\,\mathcal{F}[\cE],
+\end{equation}
+and ask what, if anything, justifies it.
+
+\begin{theorem}[Invariance alone selects nothing]\label{thm:I}
+On an information-invariant chart $\omega=d\Phi$, and every
+potential-transporting evolution $\partial_u\Phi=f(\Phi)$ preserves exactness,
+for arbitrary $f$. The dynamics compatible with $\delta\cI=0$ therefore form an
+infinite-dimensional family, and \eqref{eq:dyn} is not derivable from
+Definition~\ref{def:ii}.
+\end{theorem}
+
+\begin{theorem}[Minimal scale usage selects the quadratic law]\label{thm:J}
+For $\partial_u\cE=\alpha_n\cE^n$ the coupling must satisfy
+$[\alpha_n]=M^{1-n}L^{n-2}T^{2n-2}$. No $n$ admits a coupling built from
+$\{G,c\}$ alone. Admitting a single new length $\lambda$ gives uniquely
+$\alpha_n=G^{\,n-1}c^{\,4-4n}\lambda^{\,2n-3}$, and requiring $\lambda$ to appear
+exactly once ($d=1$) forces $n=2$, with $\alpha_2=G\lambda/c^4$.
+\end{theorem}
+
+Two consequences. First, the quadratic term is not arbitrary once one states the
+selection principle --- one new scale, used once --- but it does not follow from
+invariance. Second, the coupling written as $\alpha_G\sim G/c^4$ is short by
+exactly one length; by Theorem~\ref{thm:G} the length the theory itself supplies
+is the cosmological $L_\cE$, giving $\alpha_2=1/(c^2\sqrt{G\cE})$. We record
+\eqref{eq:dyn} as a conjecture with that stated provenance:
+
+\begin{conjecture}[Null-coordinate realisation]\label{conj:dyn}
+Equation~\eqref{eq:dyn} with $\alpha_2=G\lambda/c^4$ is the physically realised
+dynamics. \textbf{Obligation D1$'$:} justify the selection principle itself, and
+the identification $\lambda=L_\cE$.
+\end{conjecture}
+
+\subsection{Where a complex phase can come from (proved)}
+
+The step usually left implicit is the appearance of a complex phase in a real
+theory. Its finite content is settled.
+
+\begin{theorem}[Real flow $=$ Schr\"odinger flow]\label{thm:C}
+Let $x'=Ax$ be a real linear flow on $\mathbb{R}^{2n}$ and $J$ an orthogonal
+complex structure ($J^2=-I$, $J^{T}=-J$). Then $A^{T}=-A$ and $AJ=JA$ if and
+only if $H:=-\hbar JA$ is Hermitian for $J$, in which case the flow reads
+$i\hbar\psi'=H\psi$ under $x\leftrightarrow\psi$; equivalently, the flow is
+complex linear and norm preserving.
+\end{theorem}
+
+\begin{theorem}[One-channel obstruction]\label{thm:D}
+An odd-dimensional real flow admits no complex structure, since
+$\det(J)^2=\det(-I)=(-1)^N$. In particular a single scalar channel
+$x'=ax$ is never a Schr\"odinger flow, for any $a$ and any rescaling.
+\end{theorem}
+
+Linearising Conjecture~\ref{conj:dyn} about a background gives, at leading
+order, the single real channel
+$\partial_u\delta\cE=2\alpha_G\bar\cE\,\delta\cE+\epsilon\,\mathcal{F}'\delta\cE$.
+By Theorem~\ref{thm:D} this cannot be Schr\"odinger evolution as it stands, and
+by Theorem~\ref{thm:C} what a derivation must supply is explicit:
+
+\begin{itemize}
+\item[\textbf{D2a}] a conjugate channel $\pi$ of $\delta\cE$ within the dynamics,
+and a complex structure $J$ on the pair $(\delta\cE,\pi)$;
+\item[\textbf{D2b}] antisymmetry of the linearised generator on that pair, i.e.\
+the quadratic self-interaction must contribute to the Hermitian $H$ and not to a
+symmetric part of $A$.
+\end{itemize}
+
+The first is supplied by structure that is already derived, not assumed. An
+oriented cut yields a quarter turn $\iota$ with $\iota^2=-1$ and
+$\iota^\dagger=-\iota$~\cite{RKF-F00E}, and every generator splits uniquely
+relative to the cut $J$ into an even part preserving the two sheets and an odd
+part transporting between them~\cite{RKF-41}. Taking the conjugate channel to
+be the image on the opposite sheet gives:
+
+\begin{theorem}[Cut supplies the pair; phase is the odd part]\label{thm:E}
+Let $J$ be a balanced cut, and write the generator in the sheet basis as blocks
+$A=\bigl(\begin{smallmatrix}A_{++}&B\\ C&A_{--}\end{smallmatrix}\bigr)$ with
+$\iota=\bigl(\begin{smallmatrix}0&-I\\ I&0\end{smallmatrix}\bigr)$. Then
+$A\iota=\iota A$ iff $A_{++}=A_{--}$ and $C=-B$; $A^{T}=-A$ iff the diagonal
+blocks are antisymmetric and $C=-B^{T}$; both hold iff the diagonal blocks are
+equal and antisymmetric and $B$ is symmetric, in which case $H=-\hbar\iota A$ is
+Hermitian and Theorem~\ref{thm:C} applies. A purely cut-even generator never
+mixes the sheets and produces no phase, and the symmetric part of $A$ is exactly
+the damping: $d|x|^2/du=2x^{T}A_{\rm sym}x$.
+\end{theorem}
+
+\subsection{The computation, and its negative outcome}
+
+Theorem~\ref{thm:E} leaves one computation. We perform it on a transverse
+lattice with the parity cut, in exact arithmetic. The linearisation of
+Conjecture~\ref{conj:dyn} about a background contributes three operator types:
+pointwise multiplication $M$ by $2\alpha_G\bar\cE$ from the quadratic term, a
+second difference $L$ from any diffusive part of $\mathcal F$, and a first
+difference $D$ from any transport part. We find:
+
+\begin{itemize}
+\item $M$ is symmetric and cut even; it contributes $d|x|^2/du=4\alpha_G\bar\cE|x|^2$,
+i.e.\ pure growth or decay, and no phase;
+\item $L$ is symmetric and negative semidefinite: diffusion, no phase;
+\item $D$ is antisymmetric and cut odd: it alone preserves the norm and meets
+the conditions of Theorem~\ref{thm:E};
+\item for $A=M+L+D$ the symmetric part is exactly $M+L$, which does not vanish
+at a nonzero background; a coordinate rescaling is a similarity and cannot
+remove it.
+\end{itemize}
+
+\noindent\textbf{Result.} The linearised dynamics of
+Conjecture~\ref{conj:dyn} is \emph{not} a Schr\"odinger generator. It is a
+damped (or amplified) rotation. The emergent-quantum step therefore does not
+follow from the equation as written, and we withdraw it as a claim. What
+survives is a sharp conditional: the step holds if and only if the dynamics is
+amended so that the cut-even symmetric part cancels at the background,
+$M+L=0$, leaving the cut-odd transport term as the generator. Theorems~\ref{thm:A}
+and~\ref{thm:B} are independent of this and are unaffected.
+
+\subsection{Emergent geometry: three obstructions}
+
+\begin{theorem}[Degree-of-freedom no-go]\label{thm:K}
+In four dimensions the metric has ten components; four coordinate conditions and
+four constraints leave two propagating polarisations. The dynamics carries one
+scalar function, so it can reproduce at most a one-function sector
+(spherically symmetric or conformally flat) and cannot generate two independent
+polarisations.
+\end{theorem}
+
+\begin{theorem}[The Clausius route imports $\hbar$]\label{thm:L}
+No temperature is constructible from acceleration and $c$ alone in
+$(M,L,T,\Theta)$; the Unruh temperature requires $\hbar$ and $k_B$. Hence the
+derivation of the field equations from $dQ=T\,dS$~\cite{Jacobson1995} is
+unavailable to a dynamics claiming to be deterministic and non-quantised.
+\end{theorem}
+
+\begin{theorem}[The scalar source is not conserved]\label{thm:M}
+The contracted Bianchi identity forces $\nabla^\mu T_{\mu\nu}=0$. The law
+$\partial_u\cE=\alpha\cE^2+\dots$ is not a divergence: on a periodic transverse
+lattice the total changes, whereas a genuine divergence leaves it fixed.
+\end{theorem}
+
+We therefore withdraw the emergent-gravity claim as a derivation. Three
+conditional routes remain and are stated rather than assumed: restrict to the
+one-function sector; admit $\hbar$ explicitly and give up deriving quantum
+structure; or supply the compensating flux, or a second field, that restores
+conservation of the source.
+
+\subsection{The regulator scale (settled)}
+
+The finiteness claim associated with the withdrawn emergent-gravity derivation is
+$\langle\cE(x)\cE(x')\rangle\sim(r^2+L_P^2)^{-1}$ with
+$L_P=\sqrt{\hbar G/c^3}$. Dimensional analysis decides its status.
+
+\begin{theorem}[No Planck length without $\hbar$]\label{thm:F}
+In the $(M,L,T)$ dimension group, $\hbar$ is not in the span of $\{c,G\}$, and no
+product $G^ac^b$ is a length. Hence $L_P$ cannot be constructed from the
+deterministic constants; admitting it presupposes $\hbar$.
+\end{theorem}
+
+\begin{theorem}[The theory's own regulator is cosmological]\label{thm:G}
+From $\{c,G,\cE\}$ a length does exist, uniquely up to powers:
+$L_\cE=c^2/\sqrt{G\cE}$, equivalently $\Lambda^{-1/2}$. For a vacuum energy
+density of the observed order, $L_\cE/L_P\sim10^{61}$.
+\end{theorem}
+
+Consequently the model regularises, if at all, at a cosmological scale;
+inserting $L_P$ is an assumption and the ultraviolet-finiteness claim of the
+earlier draft is withdrawn. The theory must either admit $\hbar$ as a primitive
+--- forfeiting the claim to derive quantum structure --- or work with
+$L_\cE$.
+
+\subsection{The decoherence rate (corrected)}
+
+\begin{theorem}[The printed rate is not a rate]\label{thm:H}
+$Gm^2/(\hbar V)$ has dimensions $M^0L^{-2}T^{-1}$: a rate per unit area. The
+unique repair replacing the volume by a length, $Gm^2/(\hbar R)$, is
+dimensionally a rate and is exactly the Di\'osi--Penrose expression
+$E_G/\hbar$ with $E_G\sim Gm^2/R$~\cite{Diosi1987,Penrose1996}.
+\end{theorem}
+
+With $m=10^{-17}$\,kg and $R=V^{1/3}=10^{-7}$\,m the repaired rate is
+$6.3\times10^{-4}\,\mathrm{s^{-1}}$, of the order quoted in the earlier draft ---
+but it is a Di\'osi--Penrose number, recovered only after the correction. We
+therefore state the result as a \emph{consistency requirement}: any emergent
+gravity of this kind must reproduce $E_G/\hbar$ in this regime. It becomes a
+prediction only if one of the following is supplied: a derivation of the
+coefficient, which DP fixes only through a choice of regularisation length; a
+mass or geometry regime of departure; or a dependence on shape or entropy
+gradient, which DP does not carry. Optomechanical tests discriminate such
+departures~\cite{Aspelmeyer2014,Bassi2013}, not the agreement.
+
+\section{Summary of status}\label{sec:summary}
+
+The theorem statements below use the hypotheses and proofs in their cited
+sections. Executable certificates check declared finite instances and negative
+controls; they are not formal proofs of all quantified statements. Conditions
+and pending measurements remain explicitly identified.
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{lll}
+\hline
+Statement & Status & Where\\
+\hline
+$\delta\cI=0\Leftrightarrow\Omega=0\Leftrightarrow$ exact & proved & Thm~\ref{thm:A}\\
+One cycle does not witness curvature & proved & Thm~\ref{thm:B}\\
+Real flow is Schr\"odinger iff $J$, antisym. & proved & Thm~\ref{thm:C}\\
+One channel admits no complex structure & proved & Thm~\ref{thm:D}\\
+Cut supplies the pair; phase is odd part & proved & Thm~\ref{thm:E}\\
+No Planck length without $\hbar$ & proved & Thm~\ref{thm:F}\\
+Own regulator is cosmological & proved & Thm~\ref{thm:G}\\
+Printed decoherence rate is not a rate & proved & Thm~\ref{thm:H}\\
+Invariance alone selects no dynamics & proved & Thm~\ref{thm:I}\\
+Minimal scale usage selects $n=2$ & proved & Thm~\ref{thm:J}\\
+One scalar cannot carry two polarisations & proved & Thm~\ref{thm:K}\\
+Clausius route imports $\hbar$ & proved & Thm~\ref{thm:L}\\
+Scalar source is not conserved & proved & Thm~\ref{thm:M}\\
+Symmetric $C_W\Leftrightarrow\chi\equiv1$ & proved & Thm~\ref{thm:N}\\
+$\Omega=0$ does not imply $\chi\equiv1$ & proved & Thm~\ref{thm:O}\\
+Passive observer pullback and rank gate & conditional proved & Thm~\ref{thm:P}\\
+Exact source rank and metric phase blindness & proved on H145 & Thm~\ref{thm:Q}\\
+Local moving-detector phase preservation & proved on H137/H146 & Thm~\ref{thm:R}\\
+Rank-two metric event map, still phase blind & proved on H93/H145 & Thm~\ref{thm:S}\\
+Flat response can coexist with nonzero Ricci & proved on H137 & Thm~\ref{thm:T}\\
+Source $\to$ response $\to$ event calibration & conditional/open & Eq.~\eqref{eq:calibrated-response}\\
+Physical source/event and Lorentz action & open & Sec.~\ref{sec:observer}\\
+Selection principle itself; $\lambda=L_\cE$ & stated condition & D1$'$\\
+Reversible curvature in graphene & measurement pending & Sec.~\ref{sec:empirical}\\
+\hline
+\end{tabular}
+\caption{Claim status under the hypotheses of the cited results.}
+\end{table*}
+
+\section{Conclusion}
+
+Information invariance, defined as stationarity of the loop functional, is
+equivalent on finite charts to vanishing thermodynamic curvature and to
+exactness --- a proved statement with an executable certificate. The
+experimental signature usually quoted for curvature, a nonzero one-cycle loop
+area, is proved insufficient; the decision is deferred to a predeclared
+second-cycle test. The dynamical programme connecting this principle to quantum and gravitational
+phenomena is stated as conjectures with named obligations, and every obligation
+is carried to a verdict rather than left open. The emergent-gravity claim is
+withdrawn on three independent grounds --- degree-of-freedom counting, the
+$\hbar$-dependence of the thermodynamic route, and non-conservation of the
+scalar source. For the quantum step
+the obligation is discharged with a negative outcome: the proposed energy
+dynamics generates a damped rotation rather than unitary evolution, and the
+step survives only as the explicit condition that the cut-even symmetric part
+cancel at the background. We regard reporting this as more useful than
+asserting the step.
+The moving-frame extension gives a conditional, frame-covariant reading
+of a \emph{supplied} response curvature and the rank-two gate for its
+local recovery. The exact Maxwell packet probe adds a source map with
+full preparation rank, an explicit metric-only event map with full
+spacetime rank, and a relational polarization that the complete metric
+still loses. Local longitudinal detector velocity changes preserve
+that signed phase on the selected events. The active packet also
+shows why vanishing information response curvature cannot, by itself,
+generate its nonzero Ricci curvature. A physical event/preparation
+map, calibrated response connection, and new discriminating
+measurement remain necessary before this becomes a gravitational law.
+
+\section*{Reproducibility}
+All theorems marked ``proved'' are accompanied by executable certificates over
+exact rational arithmetic, with pinned SHA-256 digests regenerated by continuous
+integration on every commit; tampering with any recorded value changes the
+digest and fails the build. Source, certificates and the claim ledger:
+\texttt{Parveen117/Publications},
+\texttt{papers/information-invariance-corrected}; the v2 certificate
+lineage remains in \texttt{papers/information-invariance}. The v3
+moving-frame and v4 packet/detector controls use exact rational
+arithmetic and check their declared finite fixtures. The general
+restricted claims follow from the displayed analytic proofs and
+the cited exact source construction, not from finite sampling.
+
+\begin{acknowledgments}
+Underlying Raman data were acquired at the Centre for Nano Science and
+Engineering, Indian Institute of Science, Bengaluru.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{Dabas2026} M.~Dabas, ``Geometric Completion of Thermodynamic Response,''
+arXiv:2603.20773 [cond-mat.stat-mech] (2026).
+\bibitem{ThermoRepro} \texttt{Parveen117/Thermodynamics-Reproducibility},
+campaign \texttt{T02\_RAMAN\_THERMAL\_HYSTERESIS} (2026).
+\bibitem{PlanckCollab} Dimensional statements in Sec.~V use only $(M,L,T)$ exponents; the numerical illustration uses a vacuum energy density of order $10^{-9}$\,J\,m$^{-3}$.
+\bibitem{RKF-F00E} Recognition-Kernel Framework, \path{theorems/foundation/F00E_NATIVE_EULER_FROM_IOTA_COMPLEX.md} (PROVED), Zenodo doi:10.5281/zenodo.21760119.
+\bibitem{RKF-41} Recognition-Kernel Framework, \path{theorum/41_cut_graded_universal_generator_theorem.md} (certified, pin \texttt{34afc445\ldots}), \emph{ibid}.
+\bibitem{Jacobson1995} T.~Jacobson, Phys.\ Rev.\ Lett.\ \textbf{75}, 1260 (1995).
+\bibitem{Diosi1987} L.~Di\'osi, Phys.\ Lett.\ A \textbf{120}, 377 (1987).
+\bibitem{Penrose1996} R.~Penrose, Gen.\ Rel.\ Grav.\ \textbf{28}, 581 (1996).
+\bibitem{Aspelmeyer2014} M.~Aspelmeyer, T.~J.~Kippenberg, and F.~Marquardt,
+Rev.\ Mod.\ Phys.\ \textbf{86}, 1391 (2014).
+\bibitem{Bassi2013} A.~Bassi \emph{et al.}, Rev.\ Mod.\ Phys.\ \textbf{85}, 471 (2013).
+\bibitem{Torre2014} C.~G.~Torre, Class.\ Quantum Grav.\ \textbf{31}, 045022
+(2014), arXiv:1308.2323; null electrovac geometry and matter
+nonuniqueness are established prior art.
+\bibitem{QGH93} \texttt{Parveen117/Publications},
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-balanced-seed-exact-development/THEOREM.md}{QG-H93}, exact classical development and metric response coordinates (2026).
+\bibitem{QGH137} \texttt{Parveen117/Publications},
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-two-polarization-active-zero/THEOREM.md}{QG-H137}, exact two-polarization Einstein--Maxwell sector (2026).
+\bibitem{QGH145} \texttt{Parveen117/Publications},
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-multipacket-phase-graph/THEOREM.md}{QG-H145}, signed multi-packet source phase (2026).
+\bibitem{QGH146} \texttt{Parveen117/Publications},
+\href{https://github.com/Parveen117/Publications/blob/8c8931e0da8d56e2cd858ef0ae19db1fe7f8d295/papers/native-parallel-transverse-frame/THEOREM.md}{QG-H146}, transverse frame comparison (2026).
+\end{thebibliography}
+
+\end{document}
