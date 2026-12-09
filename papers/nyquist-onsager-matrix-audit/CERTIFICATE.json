@@ -31,6 +31,20 @@
       "entropy": "9",
       "skew_quadratic": "0",
       "symmetric_indefinite_witness": "-2"
+    },
+    "vault_winding_counterexample": {
+      "matrix_is_positive_scalar_times_shift": true,
+      "monic_polynomial": "z^3+9/10",
+      "other_class_same_samples": "constant 19/10 has zero roots; it is not monic degree three",
+      "polar_unitary_is_shift": true,
+      "principal_trace_log_turns_by_conjugate_eigenphases": "0",
+      "root_count_inside_by_exact_argument": 3,
+      "shift_cubed_is_identity": true,
+      "three_samples": [
+        "19/10",
+        "19/10",
+        "19/10"
+      ]
     }
   },
   "claim_boundary": "finite matrix and count controls only; no physical reciprocity, signal-sensitive curvature, universal sampling or experiment certified",
