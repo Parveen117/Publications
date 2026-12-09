@@ -1,5 +1,13 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026: calibrated source response, off-family obstruction, and state-domain gate
+
+[QG-H161](papers/native-calibrated-maxwell-spin-response/THEOREM.md) compares independent corner jets in H155's analytic Einstein–Maxwell characteristic family. With the incoming polarization and ordered optical phase calibration fixed, the Maxwell pseudoscalar I and selected transverse spin curvature K satisfy K=−(pr/2)uv I+O(d⁴). A weighted finite loop follows. Exact electromagnetic duality preserves the metric and stress while changing I, so this relation is specific to the declared incident field and is not a universal source equation. [Audit](papers/native-calibrated-maxwell-spin-response/SOURCE_MAP.md).
+
+[QG-H162](papers/native-off-family-normal-bracket-obstruction/THEOREM.md) tests H157's fixed repaired classical Hamiltonian on exactly constrained nearby data. A constant transverse scale already gives a nonzero order-a² bracket under fixed marking. A spatially varying, intrinsically curved transverse metric produces a nonzero order-a bracket, with exact positive-energy witness. The flat-family cancellation therefore does not extend to this off-family datum; a new full-phase-space completion remains open. [Audit](papers/native-off-family-normal-bracket-obstruction/SOURCE_MAP.md).
+
+[QG-H163](papers/native-auxiliary-hilbert-state-gate/THEOREM.md) strengthens H160's auxiliary algebraic center cancellation test: on the common closed-operator domain, the joint strong kernel of three chiral modes 0,±2 contains no nonzero normalizable Hilbert vector. A formal diagonal gluing solution has infinite norm. This applies to the independent auxiliary Fock double, not a derived geometry/ghost or physical quantum-gravity sector. [Audit](papers/native-auxiliary-hilbert-state-gate/SOURCE_MAP.md).
+
 ## 10 December 2026: sourced cut readout and an auxiliary quantum-algebra control
 
 [QG-H160](papers/native-auxiliary-centerless-quantum-return/THEOREM.md) constructs an **algebraic auxiliary control** for H139's flat two-flavor Fock regulator. An independent copy with reversed Virasoro mode orientation supplies the opposite \(c=-2\) per chirality and cancels the mixed cubic term on a common dense invariant finite-particle domain. The auxiliary normal zero mode is unbounded below, and a norm estimate excludes every nonzero finite-particle state annihilated by all normal and spatial modes. A separate positive-energy vacuum sector cannot supply \(c=-2\) under the stated adjoint/vacuum assumptions. This does not quantize H86's geometry or derive a gauge ghost; a physical state and coupled regulator remain open. [Source map](papers/native-auxiliary-centerless-quantum-return/SOURCE_MAP.md).

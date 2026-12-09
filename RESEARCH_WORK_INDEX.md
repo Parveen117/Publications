@@ -140,6 +140,18 @@ construction supplies a physical detector or common quantum gravity
 representation.
 
 
+[QG-H161–H163](papers/native-calibrated-maxwell-spin-response/README.md)
+continue item 21: a calibrated Maxwell pseudoscalar and selected spin
+curvature obey a family-specific interaction-corner jet identity, with
+an exact electromagnetic duality counterexample to universality;
+H157's repaired normal bracket fails already at first order on a
+nearby, exactly constrained intrinsically curved geometry; and the
+independent auxiliary centerless quantum double has no nonzero
+normalizable three-mode strong state on its declared Hilbert domain.
+These delimit the source law, classical completion and physical-state
+gates. [Off-family test](papers/native-off-family-normal-bracket-obstruction/README.md)
+· [Hilbert state test](papers/native-auxiliary-hilbert-state-gate/README.md).
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
