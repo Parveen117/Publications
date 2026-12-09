@@ -141,7 +141,10 @@ negative. The cancellation is not a small-\(\eta\) approximation.
 
 On H113's flat electric branch \(A=B=1,\Pi=P_*\), let
 \(q=\gamma(x)\) have spatial mean \(g\). Then \(d=d_0\) pointwise,
-\(\bar q_A-g=0\), and \(C_*=0\). The global term in (H165.4) has
+\(\bar q_A-g=0\), and \(C_*=0\). The exact H113 electric adjustment is
+\(E=P_*(\kappa P_*-\gamma)-aC_0\), with
+\(\gamma<\kappa P_*\) and sufficiently small \(|a|\) so
+\(E>0\) everywhere. The global term in (H165.4) has
 zero first variation: both factors vanish at this datum. The local
 term varies only through \(\delta_Nd\). Directly from H112.3,
 \[

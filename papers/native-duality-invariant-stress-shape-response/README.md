@@ -4,8 +4,8 @@
 
 For H155's fixed-characteristic Einstein–Maxwell family,
 the oriented commutator of transverse Maxwell stress shape
-and its incident covariant derivative equals the first
-nonzero mixed spin-curvature Taylor coefficient. Unlike
+and its incident covariant derivative equals the mixed derivative
+\(\partial_u^2\partial_v(d\omega)_{uv}\) at the interaction corner. Unlike
 H161's \(\mathcal F\wedge\mathcal F\) relation, this jet
 survives every constant electromagnetic duality rotation.
 The dimensionless optical-phase version yields H155's
