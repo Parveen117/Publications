@@ -374,6 +374,14 @@ cubic stretching remains. The planar projection is forced,
 so the NS-40 budget does not transfer to arbitrary 3D
 data without these missing bounds.
 
+NS-43 takes the NS-35 packet sequence to an [exact L² limit](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md).
+One finite-energy datum outside H1 gives a planar flow
+smooth for every positive time but with an infinite
+positive-middle-strain endpoint integral at the rough
+initial instant. This does not give a positive-time
+singularity from smooth initial data and cannot be used
+as a Clay counterexample.
+
 The new [exact source-algebra checker](check_source_algebra.py)
 recomputes the NS-7 pair ledger and mixed term, the NS-8
 `M=2,3` return coefficients, and the NS-11 unit-shell
