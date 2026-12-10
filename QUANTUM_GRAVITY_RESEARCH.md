@@ -1,5 +1,17 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Reading and realizing a two-cut interaction
+
+[H210](papers/native-displaced-matter-response/THEOREM.md) recovers the bounded H199 calibration pair up to simultaneous field sign from three transverse first derivatives at two displaced events. On the first axis a nonzero first beam produces a strictly positive excess for every real strength in a common patch.
+
+[H211](papers/native-transverse-current-trace-extension/THEOREM.md) extends any analytic cut trace locally into the two-spatial-direction R36 leading equation. Transverse native flux balances H203 exactly on the slice. Actual finite waves fit any finite mixed jet with H199's full incoming axes held fixed, and real-wave-number packets approximate the trace on a fixed small patch.
+
+[H212](papers/native-finite-wave-trace-bandwidth/THEOREM.md) proves no finite plane-wave preparation under the fixed slice and Gram readout exactly realizes the H199 germ. The displaced off-diagonal response has a complex square-root singularity and a sharp periodic Fourier approximation rate, including exceptional calibrations.
+
+[H213](papers/native-positive-fourier-quantum-refinement/THEOREM.md) constructs translation-equivariant isometric refinements of the full positive Fourier metric/Maxwell chart with explicit admissible widths. A rank-one kinetic correction appears on compression. A strictly positive error in the old Maxwell principal coefficient obstructs exact unit-lapse Hamiltonian intertwining under the specified additive embedding.
+
+The trace results assume the H199 interaction and allow its data to be prescribed. Source selection, physical readout and full coupled quantum constraints remain open.
+
 ## 10 December 2026 — Matter-strength readout, cut-area return and the Maxwell bracket
 
 [H206](papers/native-relational-matter-strength-inverse/THEOREM.md) reconstructs both normalized incident Maxwell strengths up to common field sign from the R36 density and one directional current after H199 evolution. Relational coordinates come from the incident areas. All those strengths give the same scalar area deficit. [H207](papers/native-area-return-shape-obstruction/THEOREM.md) applies a four-event return test to that area and constructs the mixed evolution with least relative acceleration enforcing zero area return. A fixed third-order marked shape contrast separates it from every H199 calibration that agrees through second order.

@@ -58,6 +58,10 @@ CHECKS = (
     ("H207", "native-area-return-shape-obstruction", "verify_exact.py"),
     ("H208", "native-completed-cut-current", "verify_exact.py"),
     ("H209", "native-spectral-maxwell-bracket-tail", "verify_exact.py"),
+    ("H210", "native-displaced-matter-response", "verify_exact.py"),
+    ("H211", "native-transverse-current-trace-extension", "verify_exact.py"),
+    ("H212", "native-finite-wave-trace-bandwidth", "verify_exact.py"),
+    ("H213", "native-positive-fourier-quantum-refinement", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
