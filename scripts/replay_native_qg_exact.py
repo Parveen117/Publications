@@ -70,6 +70,11 @@ CHECKS = (
     ("H219", "native-exact-block-information-current", "verify_exact.py"),
     ("H220", "native-weak-transverse-flux-recovery", "verify_exact.py"),
     ("H221", "native-block-packet-velocity-law", "verify_exact.py"),
+    ("H222", "native-densitized-shape-bracket", "verify_exact.py"),
+    ("H223", "native-frozen-shape-quantum-form", "verify_exact.py"),
+    ("H224", "native-coupled-shape-cotangent-lift", "verify_exact.py"),
+    ("H225", "native-whitening-frame-spin-twist", "verify_exact.py"),
+    ("H226", "native-quantum-doublet-shape-holonomy", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

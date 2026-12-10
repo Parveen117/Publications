@@ -1,5 +1,19 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Shape-dependent Maxwell variables and quantum spin transport
+
+[H222](papers/native-densitized-shape-bracket/THEOREM.md) removes the classical longitudinal structure coefficient from the reduced H–H bracket and gives the sharp residual at common scalar lapse under every shift-preserving local change of Maxwell currents.
+
+[H223](papers/native-frozen-shape-quantum-form/THEOREM.md) obtains the H–H commutator as a sesquilinear form on a frozen spatially inhomogeneous diagonal Maxwell background. Its candidate shift has a vector representative on the stated cylinder tests exactly for deformations preserving that shape.
+
+[H224](papers/native-coupled-shape-cotangent-lift/THEOREM.md) derives both required gravitational momentum shifts, their exact cancellation in the total classical spatial generator and the cutoff growth of quantum vacuum squeezing. For smooth shapes the mean density of created reference particles is fixed by their hyperbolic separation.
+
+[H225](papers/native-whitening-frame-spin-twist/THEOREM.md) determines the twisted spatial boundary condition for arbitrary marked shapes, retains two exact constant-potential modes, diagonalizes a rotating family and gives a sharp variation cost at each nonzero principal return angle.
+
+[H226](papers/native-quantum-doublet-shape-holonomy/THEOREM.md) derives the geometric connection of the isolated first-excited doublet of one positive harmonic. It equals the earlier marked transverse spin connection, while the Gaussian vacuum line has zero curvature for every prescribed shape.
+
+These results use the admitted reduced geometry and identify which comparisons are mathematically meaningful on the selected Hilbert spaces. The shape path or spacetime metric is supplied.
+
 ## 10 December 2026 — Actual signed native blocks, currents and packet propagation
 
 [H218](papers/native-finite-block-cut-trace-approximation/THEOREM.md) combines H211's finite-wave slice approximation with R35's signed-block estimate. A finite-support sixteen-role preparation and controlled rounding approximate a target analytic H199 trace and its density/current on a fixed local patch. The resource and accuracy estimates depend on the target.
