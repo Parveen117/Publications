@@ -80,6 +80,11 @@ CHECKS = (
     ("H229", "native-even-cut-feedback-shape-test", "verify_exact.py"),
     ("H230", "native-moving-shape-fock-transport", "verify_exact.py"),
     ("H231", "native-finite-doublet-triangle-return", "verify_exact.py"),
+    ("H232", "native-autonomous-shape-rotor-doublet", "verify_exact.py"),
+    ("H233", "native-helical-einstein-maxwell-reduction", "verify_exact.py"),
+    ("H234", "native-helical-quantum-area-clock", "verify_exact.py"),
+    ("H235", "native-helical-relational-spin-observable", "verify_exact.py"),
+    ("H236", "native-helical-cut-family-separation", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

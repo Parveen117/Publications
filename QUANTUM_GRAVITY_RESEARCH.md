@@ -1,5 +1,19 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — A coupled quantum metric and a spatial spin observable in a helical sector
+
+[H232](papers/native-autonomous-shape-rotor-doublet/THEOREM.md) quantizes the externally driven orientation as a rotor with specified inertia and fixed shape radius. An exact rotating transformation and wavepacket estimates include recoil, pointer reset and the polarization error after a complete half-turn.
+
+[H233](papers/native-helical-einstein-maxwell-reduction/THEOREM.md) retains a rotating transverse metric and a nonzero Maxwell spatial harmonic under the symmetry-preserving full field equations. Pointwise constraints reduce to two generators; two constrained sourced preparations have opposite marked spin at the same metric. Sourced histories admit a global log-area clock.
+
+[H234](papers/native-helical-quantum-area-clock/THEOREM.md) quantizes both shape and Maxwell polarizations in the same helical reduction. The area-clock evolution is unitary, the residual gauge is imposed exactly and the first allowed excited block has a coupled matrix Hamiltonian.
+
+[H235](papers/native-helical-relational-spin-observable/THEOREM.md) turns the helical metric's actual spatial-circle spin into a bounded observable at a chosen area clock. The sum of opposite phase-induced energy shifts equals the squared shape-gradient reading times a known constant. Two even-sector relative polarization analyzers give distinct outcomes.
+
+[H236](papers/native-helical-cut-family-separation/THEOREM.md) shows that a fixed marked helical Gram must obey a weighted-trace condition. H199's two incident profiles force an impossible rank-one strength Gram at order three; even independent Maxwell species then fail an exact fourth-derivative test.
+
+The rotating spatial profile selects a symmetry sector of the admitted Einstein–Maxwell action. Reduced quantum closure and an intrinsic loop reading coexist here. Quantization and native selection of unrestricted fields remain open.
+
 ## 10 December 2026 — Ordered native feedback and driven quantum polarization
 
 [H227](papers/native-driven-doublet-spin-readout/THEOREM.md) solves a driven two-polarization oscillator exactly for a rotating ellipse, bounds the deviation from the signed half-area rotation and gives two exact finite-rate echoes with different polarization outcomes.
