@@ -189,6 +189,8 @@ quantum state gates open.
 
 [H218](papers/native-finite-block-cut-trace-approximation/THEOREM.md) constructs approximating finite signed-block packets with explicit sampling, support and rounding budgets. [H219](papers/native-exact-block-information-current/THEOREM.md) computes an exact signed lattice current and explicit two-site interference and finite-phase controls. [H220](papers/native-weak-transverse-flux-recovery/THEOREM.md) recovers the H199 transverse exchange in actual finite blocks, pointwise under the stronger derivative budget. [H221](papers/native-block-packet-velocity-law/THEOREM.md) derives the limiting velocity distribution of native signed-block packets and distinguishes it from a one-step current or a finite support front.
 
+[H222](papers/native-densitized-shape-bracket/THEOREM.md) gives an exact densitized bracket, sharp local comparison and a fixed-shape matter chart. [H223](papers/native-frozen-shape-quantum-form/THEOREM.md) computes the weak H–H return and the sharp same-representation condition for the shift to act on test vectors. [H224](papers/native-coupled-shape-cotangent-lift/THEOREM.md) derives the full coupled classical shift and a quantitative obstruction to static quantum identification across shapes. [H225](papers/native-whitening-frame-spin-twist/THEOREM.md) relates the half-area spin angle to the matter frame, its physical quadratic energy domain and a sharp simple-loop cost. [H226](papers/native-quantum-doublet-shape-holonomy/THEOREM.md) identifies the quantum doublet rotation with half the signed hyperbolic shape area.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
