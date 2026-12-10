@@ -54,6 +54,10 @@ CHECKS = (
     ("H203", "native-information-current-exchange-gate", "verify_exact.py"),
     ("H204", "native-interacting-cut-analytic-enclosure", "verify_exact.py"),
     ("H205", "native-complementary-cut-spin-current-area", "verify_exact.py"),
+    ("H206", "native-relational-matter-strength-inverse", "verify_exact.py"),
+    ("H207", "native-area-return-shape-obstruction", "verify_exact.py"),
+    ("H208", "native-completed-cut-current", "verify_exact.py"),
+    ("H209", "native-spectral-maxwell-bracket-tail", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

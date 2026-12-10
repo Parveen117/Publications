@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026 — Matter-strength readout, cut-area return and the Maxwell bracket
+
+[H206](papers/native-relational-matter-strength-inverse/THEOREM.md) identifies the real H199 calibration pair up to simultaneous sign from three mixed derivatives of two native readout formulas. [H207](papers/native-area-return-shape-obstruction/THEOREM.md) excludes closed area return plus least relative acceleration as a selector for that electrovac Gram germ, with sharp third Gram-jet gap 1/4. [H208](papers/native-completed-cut-current/THEOREM.md) attains a current-compensation bound with one extra role and proves that the full mismatch then exceeds the projected one. [H209](papers/native-spectral-maxwell-bracket-tail/THEOREM.md) gives an exact Maxwell edge operator norm, pointwise classical bracket consistency on smooth positive data and frozen-background quantum H–H closure on a Gaussian test space. These theorems share neither a native matter-selection law nor a complete coupled physical state space.
+
 ## 10 December 2026: complementary incident cut dot/area identity
 
 [H205](papers/native-complementary-cut-spin-current-area/THEOREM.md) proves within the H195/H203 fixed two-real-component adapter that general one-way incident cut velocities r,s have marked corner spin (r·s)/2, while the admitted Einstein–Maxwell area condition forces the unmodified native information-current divergence jet ∂tK=-2det(r,s). Their exact Lagrange identity, (2spin)^2+(∂tK/2)^2=||r||²||s||², makes H199's 45-degree balanced incident pair a scoped example. Proper native role-frame rotation preserves the readings; the R36 phase-response coefficient comparison uses H195's recentered tangent probe and does not identify the native role operator with geometric spin. An arbitrary incident pair is not certified as a full Einstein–Maxwell solution.
