@@ -183,6 +183,8 @@ quantum state gates open.
 
 [H206](papers/native-relational-matter-strength-inverse/THEOREM.md) identifies H199's matter strengths from the density and directional current. [H207](papers/native-area-return-shape-obstruction/THEOREM.md) tests the mixed cut-area return and its least-acceleration evolution. [H208](papers/native-completed-cut-current/THEOREM.md) constructs a compensated current with a sharp excess-deficit bound. [H209](papers/native-spectral-maxwell-bracket-tail/THEOREM.md) identifies a sharp Fourier bracket threshold and recovers the frozen Maxwell H–H quantum bracket on a specified dense space.
 
+[H210](papers/native-displaced-matter-response/THEOREM.md) identifies the bounded matter strengths from first transverse derivatives at two displaced events. [H211](papers/native-transverse-current-trace-extension/THEOREM.md) realizes an analytic H199 trace with the unchanged two-direction leading transport and recovers the projected current exchange as transverse flux. [H212](papers/native-finite-wave-trace-bandwidth/THEOREM.md) excludes an exact finite-wave H199 Gram germ while giving the asymptotic best harmonic approximation rate for a continued axial reading. [H213](papers/native-positive-fourier-quantum-refinement/THEOREM.md) embeds positive coupled configurations isometrically across cutoffs and exhibits a principal-coefficient obstruction to intertwining the unit-lapse Hamiltonian.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
