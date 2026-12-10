@@ -85,6 +85,10 @@ CHECKS = (
     ("H234", "native-helical-quantum-area-clock", "verify_exact.py"),
     ("H235", "native-helical-relational-spin-observable", "verify_exact.py"),
     ("H236", "native-helical-cut-family-separation", "verify_exact.py"),
+    ("H237", "native-helical-dirac-clock-equivalence", "verify_exact.py"),
+    ("H238", "native-helical-full-field-pair-gate", "verify_exact.py"),
+    ("H239", "native-helical-large-area-spectrum", "verify_exact.py"),
+    ("H240", "native-helical-clock-loop-observability", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

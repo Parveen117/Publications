@@ -195,6 +195,8 @@ quantum state gates open.
 
 [H232](papers/native-autonomous-shape-rotor-doublet/THEOREM.md) builds a finite autonomous quantum shape–polarization model with explicit recoil and reset errors. [H233](papers/native-helical-einstein-maxwell-reduction/THEOREM.md) derives the coupled helical reduction and exact opposite-spin classical witnesses. [H234](papers/native-helical-quantum-area-clock/THEOREM.md) constructs an interacting physical area-clock space with a nonzero spatial harmonic and exact residual gauge reduction. [H235](papers/native-helical-relational-spin-observable/THEOREM.md) defines the spin loop and computes its quantum energy response on H234's coupled state space. [H236](papers/native-helical-cut-family-separation/THEOREM.md) separates the specified two-cut family from the helical sector with third- and fourth-order invariant readings.
 
+[H237](papers/native-helical-dirac-clock-equivalence/THEOREM.md) identifies the Dirac and clock state spaces and derives the spectrum of the wrapped loop. [H238](papers/native-helical-full-field-pair-gate/THEOREM.md) gives exact amplitudes and the sharp low/high mode boundary for a specific full-field embedding. [H239](papers/native-helical-large-area-spectrum/THEOREM.md) constructs expanding quantum histories and a quantitative probability law for their spatial spin. [H240](papers/native-helical-clock-loop-observability/THEOREM.md) proves completeness of loop words on the scalar physical fiber and an obstruction for excited matter.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

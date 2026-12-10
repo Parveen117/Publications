@@ -1,5 +1,17 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Dirac clock equivalence and information in the helical spin loop
+
+[H237](papers/native-helical-dirac-clock-equivalence/THEOREM.md) constructs a self-adjoint realization of the rescaled helical constraint. Group averaging on both momentum branches is equivalent to the area-clock state space, and the intrinsic spatial loop strongly commutes with the dressed constraint.
+
+[H238](papers/native-helical-full-field-pair-gate/THEOREM.md) computes charge-preserving pairs created outside a flat-spectator helical embedding, its cubic cutoff variance, the exact sudden-change time map, and the threshold below which full modes retain a common positive oscillator structure.
+
+[H239](papers/native-helical-large-area-spectrum/THEOREM.md) determines the large-area spectrum of the coupled helical Hamiltonian and an area-scaled signed exponential spin distribution in the instantaneous ground of each fixed even occupation. Selected exact expanding clock packets share this limiting law for bounded readouts.
+
+[H240](papers/native-helical-clock-loop-observability/THEOREM.md) proves that coherent products of the one spatial spin loop on any open clock interval determine the full radial quantum state at fixed longitudinal momentum and zero matter occupation. A single clock reading hides infinitely many normalized radial packets; even excited occupation leaves a residual parity ambiguity.
+
+The results concern either the coupled helical quantum theory with specified ordering or a separately identified full-field reference representation. The tests distinguish a reduced state space from its proposed embedding.
+
 ## 10 December 2026 — A coupled quantum metric and a spatial spin observable in a helical sector
 
 [H232](papers/native-autonomous-shape-rotor-doublet/THEOREM.md) quantizes the externally driven orientation as a rotor with specified inertia and fixed shape radius. An exact rotating transformation and wavepacket estimates include recoil, pointer reset and the polarization error after a complete half-turn.
