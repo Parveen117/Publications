@@ -1,5 +1,17 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Actual signed native blocks, currents and packet propagation
+
+[H218](papers/native-finite-block-cut-trace-approximation/THEOREM.md) combines H211's finite-wave slice approximation with R35's signed-block estimate. A finite-support sixteen-role preparation and controlled rounding approximate a target analytic H199 trace and its density/current on a fixed local patch. The resource and accuracy estimates depend on the target.
+
+[H219](papers/native-exact-block-information-current/THEOREM.md) constructs an exact signed, local one-block transfer. A two-site relative sign hidden from all incoming local Grams changes a subsequent density from 63/256 to 119/256. A separate finite-phase carrier has an instantaneous interband current beyond the old leading-current cone and reverses it the next block.
+
+[H220](papers/native-weak-transverse-flux-recovery/THEOREM.md) uses exact lattice continuity to recover the outward transverse flux across a single-row slice in the weak limit. Under stronger preparation and rounding controls the time difference at one cell converges to +2ab at H199's corner.
+
+[H221](papers/native-block-packet-velocity-law/THEOREM.md) derives the weak velocity distribution directly from the signed block in an explicit square-summable Fourier realization. Every nonzero finite-support packet has the full closed count-speed disk as limiting support with zero limiting mass at its boundary; an exact radial second moment is given for a one-site source.
+
+Finite preparations are constructed using the target trace. Microscopic transport, norm current, geometric adapter and physical field equations continue to have distinct scopes.
+
 ## 10 December 2026 — One-event matter identification and the mixed-action selection problem
 
 [H214](papers/native-two-event-gram-identification/THEOREM.md) identifies the normalized H199 strengths up to the common field sign from two raw native readings at one marked interior event, for bounded strengths and 0<h≤0.001 in the area chart. A finite coefficient ledger plus an analytic remainder controls the inverse, including vacuum, and exposes the h⁻³ noise penalty.

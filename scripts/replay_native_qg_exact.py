@@ -66,6 +66,10 @@ CHECKS = (
     ("H215", "native-area-weighted-cut-action", "verify_exact.py"),
     ("H216", "native-reciprocal-cut-matter-selection", "verify_exact.py"),
     ("H217", "native-independent-matter-preparation", "verify_exact.py"),
+    ("H218", "native-finite-block-cut-trace-approximation", "verify_exact.py"),
+    ("H219", "native-exact-block-information-current", "verify_exact.py"),
+    ("H220", "native-weak-transverse-flux-recovery", "verify_exact.py"),
+    ("H221", "native-block-packet-velocity-law", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
