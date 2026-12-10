@@ -62,6 +62,10 @@ CHECKS = (
     ("H211", "native-transverse-current-trace-extension", "verify_exact.py"),
     ("H212", "native-finite-wave-trace-bandwidth", "verify_exact.py"),
     ("H213", "native-positive-fourier-quantum-refinement", "verify_exact.py"),
+    ("H214", "native-two-event-gram-identification", "verify_exact.py"),
+    ("H215", "native-area-weighted-cut-action", "verify_exact.py"),
+    ("H216", "native-reciprocal-cut-matter-selection", "verify_exact.py"),
+    ("H217", "native-independent-matter-preparation", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:
