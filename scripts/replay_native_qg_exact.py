@@ -53,6 +53,7 @@ CHECKS = (
     ("H202", "native-spectral-edge-constraint-threshold", "verify_exact.py"),
     ("H203", "native-information-current-exchange-gate", "verify_exact.py"),
     ("H204", "native-interacting-cut-analytic-enclosure", "verify_exact.py"),
+    ("H205", "native-complementary-cut-spin-current-area", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

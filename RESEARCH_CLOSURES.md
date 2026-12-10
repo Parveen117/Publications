@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 10 December 2026: complementary incident cut dot/area identity
+
+[H205](papers/native-complementary-cut-spin-current-area/THEOREM.md) proves within the H195/H203 fixed two-real-component adapter that general one-way incident cut velocities r,s have marked corner spin (r·s)/2, while the admitted Einstein–Maxwell area condition forces the unmodified native information-current divergence jet ∂tK=-2det(r,s). Their exact Lagrange identity, (2spin)^2+(∂tK/2)^2=||r||²||s||², makes H199's 45-degree balanced incident pair a scoped example. Proper native role-frame rotation preserves the readings; the R36 phase-response coefficient comparison uses H195's recentered tangent probe and does not identify the native role operator with geometric spin. An arbitrary incident pair is not certified as a full Einstein–Maxwell solution.
+
 ## 10 December 2026: finite analytic control of the conditional electrovac patch
 
 [H204](papers/native-interacting-cut-analytic-enclosure/THEOREM.md) supplies explicit norm and derivative bounds for H199's analytic characteristic map. A holomorphic Picard contraction on radius d=10^-5 has factor 3/25 and a controlled finite tail; the selected a=b=1/4,p=1,q=-1/2 real patch has nonzero marked spin with direct lower norm 159/6250>1/40. A four-iterate error enclosure is also written, without numerically evaluating the iterate field. The exact script audits rational constants and derivative inequalities; the written Banach proof supplies the continuum quantifier. Classical Einstein–Maxwell dynamics, calibration and physical null identification are imported, not derived.
