@@ -181,6 +181,8 @@ quantum state gates open.
 
 [H205](papers/native-complementary-cut-spin-current-area/README.md) gives a typed complementary cut identity at the interaction corner: incoming dot product fixes selected spin, oriented area fixes necessary native-current exchange, and their squared readings satisfy a Pythagorean relation. H199's diagonal pair balances them at 45 degrees within its declared adapter; arbitrary pairs still face the remaining field equations.
 
+[H206](papers/native-relational-matter-strength-inverse/THEOREM.md) identifies H199's matter strengths from the density and directional current. [H207](papers/native-area-return-shape-obstruction/THEOREM.md) tests the mixed cut-area return and its least-acceleration evolution. [H208](papers/native-completed-cut-current/THEOREM.md) constructs a compensated current with a sharp excess-deficit bound. [H209](papers/native-spectral-maxwell-bracket-tail/THEOREM.md) identifies a sharp Fourier bracket threshold and recovers the frozen Maxwell H–H quantum bracket on a specified dense space.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
