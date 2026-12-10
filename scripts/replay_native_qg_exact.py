@@ -75,6 +75,11 @@ CHECKS = (
     ("H224", "native-coupled-shape-cotangent-lift", "verify_exact.py"),
     ("H225", "native-whitening-frame-spin-twist", "verify_exact.py"),
     ("H226", "native-quantum-doublet-shape-holonomy", "verify_exact.py"),
+    ("H227", "native-driven-doublet-spin-readout", "verify_exact.py"),
+    ("H228", "native-ordered-pulse-area-feedback", "verify_exact.py"),
+    ("H229", "native-even-cut-feedback-shape-test", "verify_exact.py"),
+    ("H230", "native-moving-shape-fock-transport", "verify_exact.py"),
+    ("H231", "native-finite-doublet-triangle-return", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

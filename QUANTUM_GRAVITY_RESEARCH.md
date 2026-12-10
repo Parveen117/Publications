@@ -1,5 +1,19 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Ordered native feedback and driven quantum polarization
+
+[H227](papers/native-driven-doublet-spin-readout/THEOREM.md) solves a driven two-polarization oscillator exactly for a rotating ellipse, bounds the deviation from the signed half-area rotation and gives two exact finite-rate echoes with different polarization outcomes.
+
+[H228](papers/native-ordered-pulse-area-feedback/THEOREM.md) uses an ordered native response to set one fixed eight-wave mixer that achieves the required marked spin and current exchange without an electrovac target. Reversing the order fails, and a nonzero interior harmonic excludes the full area law for every nonzero incident wedge.
+
+[H229](papers/native-even-cut-feedback-shape-test/THEOREM.md) closes the area exactly with scalar feedback, then excludes all additive identity/quarter-turn feedback by a measured Gram contrast of −2 versus −3. One additional marked shear direction selects a normalized strength ratio and realizes the full three-jet in the specified calibration.
+
+[H230](papers/native-moving-shape-fock-transport/THEOREM.md) constructs unitary Maxwell evolution between the adapted fibers of a prescribed smooth homogeneous shape history, with particle-count and adiabatic polarization estimates uniform in the cutoff. Sharp examples distinguish finite particle production from finite expected excitation energy.
+
+[H231](papers/native-finite-doublet-triangle-return/THEOREM.md) computes the projection between two first-excited polarization planes and identifies its polar part with hyperbolic geodesic transport. Three calibrated projections therefore reproduce the signed half-area rotation with a known success probability and a finite orientation test.
+
+The native comparisons test marked source preparations. The quantum transport results in this group use prescribed time-dependent shapes and explicitly distinguish pulse ordering, energy and geometric polarization.
+
 ## 10 December 2026 — Shape-dependent Maxwell variables and quantum spin transport
 
 [H222](papers/native-densitized-shape-bracket/THEOREM.md) removes the classical longitudinal structure coefficient from the reduced H–H bracket and gives the sharp residual at common scalar lapse under every shift-preserving local change of Maxwell currents.
