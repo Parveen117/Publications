@@ -187,6 +187,8 @@ quantum state gates open.
 
 [H214](papers/native-two-event-gram-identification/THEOREM.md) proves calibrated one-event identification from density and one current, including a numerical-scale table with certified error bounds. [H215](papers/native-area-weighted-cut-action/THEOREM.md) conditionally recovers the classical mixed action and null constraints from a determinant rule on the measured Gram and a stipulated base line. [H216](papers/native-reciprocal-cut-matter-selection/THEOREM.md) selects a metric and the magnitude of both incident focusings on reciprocal preparations under two stated conditions. [H217](papers/native-independent-matter-preparation/THEOREM.md) proves a sharp four-setting one-field obstruction and a two-field realization with an optimal focusing overhead.
 
+[H218](papers/native-finite-block-cut-trace-approximation/THEOREM.md) constructs approximating finite signed-block packets with explicit sampling, support and rounding budgets. [H219](papers/native-exact-block-information-current/THEOREM.md) computes an exact signed lattice current and explicit two-site interference and finite-phase controls. [H220](papers/native-weak-transverse-flux-recovery/THEOREM.md) recovers the H199 transverse exchange in actual finite blocks, pointwise under the stronger derivative budget. [H221](papers/native-block-packet-velocity-law/THEOREM.md) derives the limiting velocity distribution of native signed-block packets and distinguishes it from a one-step current or a finite support front.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
