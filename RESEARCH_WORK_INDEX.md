@@ -177,6 +177,8 @@ quantum state gates open.
 
 [H203](papers/native-information-current-exchange-gate/README.md) establishes an exact information-current compatibility gate: the mixed electrovac area repair forces a nonzero first jet of the old R36 leading-current divergence in the fixed two-plane adapter, with a sharp bound attained by H199 independent of Maxwell polarization. A native exchange or changed readout remains to be derived.
 
+[H204](papers/native-interacting-cut-analytic-enclosure/README.md) gives explicit holomorphic Picard constants and a certified nonzero-spin real patch for H199's conditional classical interaction, with a separate finite-depth tail. It imports the field law and does not close the quantum constraints.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
