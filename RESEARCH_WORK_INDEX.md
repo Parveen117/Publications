@@ -197,6 +197,8 @@ quantum state gates open.
 
 [H237](papers/native-helical-dirac-clock-equivalence/THEOREM.md) identifies the Dirac and clock state spaces and derives the spectrum of the wrapped loop. [H238](papers/native-helical-full-field-pair-gate/THEOREM.md) gives exact amplitudes and the sharp low/high mode boundary for a specific full-field embedding. [H239](papers/native-helical-large-area-spectrum/THEOREM.md) constructs expanding quantum histories and a quantitative probability law for their spatial spin. [H240](papers/native-helical-clock-loop-observability/THEOREM.md) proves completeness of loop words on the scalar physical fiber and an obstruction for excited matter.
 
+[H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. [H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) ties a polarization transition to the spatial spin cost and recovers radial moments within a fixed matter occupation. [H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) constructs the low- and high-winding quantum clock sectors, with distinct gauge-allowed matter transitions.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

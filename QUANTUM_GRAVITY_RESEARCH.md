@@ -1,5 +1,19 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
+
+[H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) constructs a second consistent helical Einstein–Maxwell sector with additional electric–magnetic duality winding. Stress preservation in this smooth marked setup forces affine winding. A pair with identical initial stress has distinct cubic metric derivatives, −4 and −12, at the same event. A rotation-invariant area-clock momentum reading also distinguishes them (−3/2 and −9/2).
+
+[H242](papers/native-helical-stokes-information-bridge/THEOREM.md) shows how one marked complex R36 pair supplies the full Maxwell stress and shape force in H233 after a declared symplectic identification. The signed quadrature needed for momentum is recovered by a complementary probe or suitable current derivatives. A fixed free native Fourier generator fails an exact second-jet test against backreaction.
+
+[H243](papers/native-helical-small-area-scattering/THEOREM.md) constructs asymptotic wave packets in the coupled helical sector, proves a sharp bound on radial escape speed and obtains the uniform wrapped spin-phase law on its subcritical incoming channels. At large area a virial estimate gives concentration at unit spin phase for every packet.
+
+[H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) relates a matter helicity transition probability to the sum of opposite spin-phase energy shifts in the same quantum state. Alternating successful helicity filters in the allowed two-quantum sector determine the moments of the initial compact radial probability law.
+
+[H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) quantizes both nondegenerate duality-winding bands with an explicit lift of the residual shift. At geometric winding two, matter winding one preserves the chosen vacuum and permits total occupations divisible by four; matter winding three can create opposite-oscillator pairs from the allowed vacuum.
+
+The helical results quantify a specified symmetry reduction. The symplectic native-to-Maxwell identification, positive coupling, action, ordering and clock calibration are explicit assumptions.
+
 ## 10 December 2026 — Dirac clock equivalence and information in the helical spin loop
 
 [H237](papers/native-helical-dirac-clock-equivalence/THEOREM.md) constructs a self-adjoint realization of the rescaled helical constraint. Group averaging on both momentum branches is equivalent to the area-clock state space, and the intrinsic spatial loop strongly commutes with the dressed constraint.

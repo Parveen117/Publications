@@ -1,0 +1,5 @@
+# Sources
+
+- [H233](../native-helical-einstein-maxwell-reduction/THEOREM.md) fixes the classical model, winding and circle normalization. [H234](../native-helical-quantum-area-clock/THEOREM.md) gives the even-occupation physical space, principal-axis Hamiltonian, factor ordering and coupled propagator. [H235](../native-helical-relational-spin-observable/THEOREM.md) proves the geometric phase's energy-sum identity on that space.
+- [H240](../native-helical-clock-loop-observability/THEOREM.md) concerns coherent products of spin measurements. Here the input and detector are matter helicities, and the relevant observations are ordinary final probabilities on repeated preparations.
+- [Exact checks](verify_exact.py) change from the linear to the circular basis, construct the helicity-changing matrix for several allowed occupations, and verify short-clock coefficients including a noncommuting radial discretization with time-dependent diagonal terms. The continuum-domain conclusion follows from the compact-test Taylor residual estimate.
