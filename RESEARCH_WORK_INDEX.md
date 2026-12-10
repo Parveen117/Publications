@@ -185,6 +185,8 @@ quantum state gates open.
 
 [H210](papers/native-displaced-matter-response/THEOREM.md) identifies the bounded matter strengths from first transverse derivatives at two displaced events. [H211](papers/native-transverse-current-trace-extension/THEOREM.md) realizes an analytic H199 trace with the unchanged two-direction leading transport and recovers the projected current exchange as transverse flux. [H212](papers/native-finite-wave-trace-bandwidth/THEOREM.md) excludes an exact finite-wave H199 Gram germ while giving the asymptotic best harmonic approximation rate for a continued axial reading. [H213](papers/native-positive-fourier-quantum-refinement/THEOREM.md) embeds positive coupled configurations isometrically across cutoffs and exhibits a principal-coefficient obstruction to intertwining the unit-lapse Hamiltonian.
 
+[H214](papers/native-two-event-gram-identification/THEOREM.md) proves calibrated one-event identification from density and one current, including a numerical-scale table with certified error bounds. [H215](papers/native-area-weighted-cut-action/THEOREM.md) conditionally recovers the classical mixed action and null constraints from a determinant rule on the measured Gram and a stipulated base line. [H216](papers/native-reciprocal-cut-matter-selection/THEOREM.md) selects a metric and the magnitude of both incident focusings on reciprocal preparations under two stated conditions. [H217](papers/native-independent-matter-preparation/THEOREM.md) proves a sharp four-setting one-field obstruction and a two-field realization with an optimal focusing overhead.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

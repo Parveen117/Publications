@@ -1,5 +1,17 @@
 # Quantum gravity: canonical research record
 
+## 10 December 2026 — One-event matter identification and the mixed-action selection problem
+
+[H214](papers/native-two-event-gram-identification/THEOREM.md) identifies the normalized H199 strengths up to the common field sign from two raw native readings at one marked interior event, for bounded strengths and 0<h≤0.001 in the area chart. A finite coefficient ledger plus an analytic remainder controls the inverse, including vacuum, and exposes the h⁻³ noise penalty.
+
+[H215](papers/native-area-weighted-cut-action/THEOREM.md) classifies congruence-covariant, area-weighted, symmetric bilinear first-jet actions on a positive Gram and an added matter covector. Polarizing the native current cone gives the candidate metric strain. Transferring the determinant rule to a specified base line and varying a covariant host recovers the known reduced Einstein–Maxwell mixed and null equations, with a separate field normalization.
+
+[H216](papers/native-reciprocal-cut-matter-selection/THEOREM.md) gives a unique local metric germ and one electromagnetic duality orbit for a new reciprocal family under inherited metric exchange and an isotropic mixed Gram correction. Its two normalized null focusings equal the magnitude of the marked, area-normalized spin, |α|. The asymmetric H199 input does not have this exchange symmetry.
+
+[H217](papers/native-independent-matter-preparation/THEOREM.md) proves that one separately prepared Maxwell field cannot cancel the directional mixed-correction spread across four independently chosen shear settings. The worst-case lower bound is sharp. Two additive species suffice in an enlarged classical model, and Cauchy–Schwarz gives an optimal focusing cost valid for any number of independent species.
+
+The native current supplies observable Gram data. The action transfer, physical null base, matter content and preparation principles are stated inputs. The coupled quantum field constraints remain open.
+
 ## 10 December 2026 — Reading and realizing a two-cut interaction
 
 [H210](papers/native-displaced-matter-response/THEOREM.md) recovers the bounded H199 calibration pair up to simultaneous field sign from three transverse first derivatives at two displaced events. On the first axis a nonzero first beam produces a strictly positive excess for every real strength in a common patch.
