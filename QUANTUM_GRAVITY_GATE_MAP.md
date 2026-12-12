@@ -1,9 +1,19 @@
-# Quantum gravity gate map — 10 December 2026
+# Quantum gravity gate map — 12 December 2026
 
 This map keeps the *same-sector* requirements visible. A sourced loop,
 a repaired constraint on one branch, and a centerless auxiliary algebra
 are different statements. Each linked theorem specifies its chart,
 domain, sign convention and exact control.
+
+## Which relation changes the next one?
+
+The [research direction](QUANTUM_GRAVITY_DIRECTION.md) distinguishes
+two questions. Does a prior relation change which continuations are
+allowed? If the same continuation is allowed in both histories, does
+its response change under a fixed comparison? The central open step
+is to derive that dependence from the admitted cuts and their retained
+information. A response computed with a supplied interaction tests
+the consequences of that choice.
 
 ## What can now be tested within one physical sector?
 
@@ -15,6 +25,17 @@ The [native-current bridge](papers/native-helical-stokes-information-bridge/THEO
 
 | Gate | Established in this programme | What remains |
 | --- | --- | --- |
+| One calibration at the shared role | [H254](papers/native-common-calibration-mixed-law/THEOREM.md) fixes the area, shape and extra-field equations in a stated local class and gives counterfamilies when assumptions are relaxed. | Derive or test the focusing rule, closed pair and affine split condition independently of the gravity comparison. |
+| Which history reaches the next cut | [H255](papers/native-transported-relation-spin/THEOREM.md) gives a unitary matrix and shift, opposite metric spin for matched incoming geometries, a reconstruction of the QG-R1 return defect and a separate two-level discrimination test. | Select the incident field and realize a calibrated receiver. This does not quantize the geometry. |
+| Three-history filter test | [H256](papers/native-three-history-shape-test/THEOREM.md) derives an exact axis response, a signed determinant and a finite feature lower bound. | Calibrate finite spacings and separate the vacuum contribution before inferring field strength. |
+| A moving cut with finite retention | [H253](papers/native-dynamic-cut-retention/THEOREM.md) separates a surviving first input from a change of final input and predicts two angle responses under a specified alignment law. | The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) requires calibration and controls against purely optical effects. No gravity coupling follows. |
+| Order carried by matter | [H250](papers/native-matter-cut-order/THEOREM.md) gives equal separate states, a nonzero arrival contrast, an erasure test and a separate cubic response to radial motion. | Generate and calibrate the writing operations, verify the clock and test the signal against noise. |
+| Which states one matter question can distinguish | [H251](papers/native-helicity-observable-algebra/THEOREM.md) gives all bounded operators in the von Neumann sense at fixed positive even occupation and fixed clock parameters. | Arbitrary product expectations require extra access. A handedness-blind detector retains the reflection ambiguity. |
+| Forward readout | [H252](papers/native-forward-matter-tomography/THEOREM.md) separates finite packet families with two matter phases for a known envelope or a coherent memory for a finite radial space. | Bound the conditioning of calibrated settings and determine the reach of forward access for unrestricted packets. |
+| Moving zero and terminal record | [H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a six-step order witness with equal edge counts and proves an endpoint collision for longer words. | Establish independent reference and link calibration. The terminal bit does not authenticate every step. |
+| Quantum passenger | [H249](papers/native-cut-passenger-backreaction/THEOREM.md) reads H246's force quadrature and gives sharp source disturbance under a specified response law. | Close the intermediate separate-visit cost gap and supply a physical meter and energy budget. |
+| Two moving R36 cuts | [H246](papers/native-two-moving-cuts/THEOREM.md) derives reciprocal motion under a specified action and opposite quantum transfer signs with identical one-cut states and energy distributions. | Identify the moving reference, operation clock and physical force law independently. |
+| Selecting potential and inertia | [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives a two-pulse criterion, an obstruction for reusing H199 tangent directions, and independent quantum energy tests. | Establish the pooling and additive phase assumptions and test the proposed detector and quantum ordering. |
 | Nonzero matter winding with helical stress | [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. | The excluded zero and edge modes and an independent native choice of physical action or initial phase require additional analysis. |
 | Native density and polarization as a coupled matter source | [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. | Derive the changing native generator, the geometry and physical normalization independently. |
 | Incoming physical quantum states at small area | [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. | Determine the critical-speed channel, completeness and whether any physical preparation selects these packets. |

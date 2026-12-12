@@ -94,6 +94,17 @@ CHECKS = (
     ("H243", "native-helical-small-area-scattering", "verify_exact.py"),
     ("H244", "native-helical-matter-readout-of-spin-cost", "verify_exact.py"),
     ("H245", "native-duality-winding-quantum-area-clock", "verify_exact.py"),
+    ("H246", "native-two-moving-cuts", "verify_exact.py"),
+    ("H247", "native-cut-potential-and-inertia", "verify_exact.py"),
+    ("H248", "native-moving-zero-passenger", "verify_exact.py"),
+    ("H249", "native-cut-passenger-backreaction", "verify_exact.py"),
+    ("H250", "native-matter-cut-order", "verify_exact.py"),
+    ("H251", "native-helicity-observable-algebra", "verify_exact.py"),
+    ("H252", "native-forward-matter-tomography", "verify_exact.py"),
+    ("H253", "native-dynamic-cut-retention", "verify_exact.py"),
+    ("H254", "native-common-calibration-mixed-law", "verify_exact.py"),
+    ("H255", "native-transported-relation-spin", "verify_exact.py"),
+    ("H256", "native-three-history-shape-test", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

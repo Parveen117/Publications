@@ -1,5 +1,35 @@
 # Research closure ledger
 
+## 12 December 2026 — How one relation changes a crossing response
+
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) classifies mixed responses under stated local calibration and compatibility conditions. [H255](papers/native-transported-relation-spin/THEOREM.md) identifies a sufficient affine transport record and an opposite-sign curvature test on a smooth characteristic strip. Its referenced spin measurements recover the relative return defect under the stated preparation and frame choices. [H256](papers/native-three-history-shape-test/THEOREM.md) excludes a fixed projective Gram response and gives a sharp dimension lower bound for precomputed features under its output restrictions.
+
+**Open.** The one-direction focusing law, additional field and split test remain inputs. The SU(2) action is on two response components. The two-level encoding is conditional. An intrinsic matter selection, gravity quantization and experimental calibration require separate work.
+
+## 12 December 2026 — An internal direction that can retain a record
+
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) derives two retention identities and a complete-erasure control for a specified positive two-channel update with isotropic relaxation. A synthetic example checks the held-out predictions directly from the matrices.
+
+**Open.** The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) is a proposal. Neither the sample origin of a response nor a persistent imprint or a new force has been established. The model admits an exact optical alternative.
+
+## 12 December 2026 — Matter as a record of moving cuts
+
+[H250](papers/native-matter-cut-order/THEOREM.md) identifies a route distinction stored in correlations, its erasure by one binary check, a signed polarization slope and a separate radial-current term. [H251](papers/native-helicity-observable-algebra/THEOREM.md) proves a scalar commutant for the transported all-positive helicity projector on a fixed excited helical sector. [H252](papers/native-forward-matter-tomography/THEOREM.md) proves injectivity for repeated forward experiments on finite input spaces, with a matter-only protocol for a known radial envelope.
+
+**Open.** No single readout certifies an arbitrary route. The arbitrary-product theorem and the forward protocols have different access assumptions. A physical implementation, a usable range of clock steps, noise control and a native derivation of the coupling are unresolved.
+
+## 12 December 2026 — A moving zero, a travelling record and its backreaction
+
+[H248](papers/native-moving-zero-passenger/THEOREM.md) realizes a signed R36 response by a closed path of moving cuts and gives a one-bit order test without a checkpoint log. Four real coordinates are minimal for the specified continuous periodic family of rank-two projector paths. [H249](papers/native-cut-passenger-backreaction/THEOREM.md) derives a terminal phase readout, an exact disturbance channel and an optimal energy bound within a specified class of meters.
+
+**Open.** For intermediate visibility the minimum cost with two separate visits lies between the proved bounds. These results leave physical implementation, trust in the transport and the passage to a gravitational field unresolved.
+
+## 12 December 2026 — Two moving cuts and tests of their interaction
+
+[H246](papers/native-two-moving-cuts/THEOREM.md) derives two-cut dynamics under a moving-reference action and a finite transfer-sign bound for two specified quantum preparations. [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives conditional criteria for selecting the order cost and separate inertias. An alternative potential passes the first phase test and fails the second. An additive phase map and a smooth nonlinear map can reproduce the same held costs with different inertias.
+
+**Still open.** Derive the work identification, pooling and phase law from source dynamics, establish the quantum preparation and detector, and connect them to a physical gravitational field. The helical sector through H245 has a distinct state space.
+
 ## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
 
 [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. [H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) ties a polarization transition to the spatial spin cost and recovers radial moments within a fixed matter occupation. [H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) constructs the low- and high-winding quantum clock sectors, with distinct gauge-allowed matter transitions. The helical results quantify a specified symmetry reduction. The symplectic native-to-Maxwell identification, positive coupling, action, ordering and clock calibration are explicit assumptions.
