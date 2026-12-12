@@ -15,6 +15,7 @@ The [native-current bridge](papers/native-helical-stokes-information-bridge/THEO
 
 | Gate | Established in this programme | What remains |
 | --- | --- | --- |
+| A moving cut with finite retention | [H253](papers/native-dynamic-cut-retention/THEOREM.md) separates a surviving first input from a change of final input and predicts two angle responses under a specified alignment law. | The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) requires calibration and controls against purely optical effects. No gravity coupling follows. |
 | Order carried by matter | [H250](papers/native-matter-cut-order/THEOREM.md) gives equal separate states, a nonzero arrival contrast, an erasure test and a separate cubic response to radial motion. | Generate and calibrate the writing operations, verify the clock and test the signal against noise. |
 | Which states one matter question can distinguish | [H251](papers/native-helicity-observable-algebra/THEOREM.md) gives all bounded operators in the von Neumann sense at fixed positive even occupation and fixed clock parameters. | Arbitrary product expectations require extra access. A handedness-blind detector retains the reflection ambiguity. |
 | Forward readout | [H252](papers/native-forward-matter-tomography/THEOREM.md) separates finite packet families with two matter phases for a known envelope or a coherent memory for a finite radial space. | Bound the conditioning of calibrated settings and determine the reach of forward access for unrestricted packets. |

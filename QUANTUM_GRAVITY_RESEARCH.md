@@ -1,5 +1,11 @@
 # Quantum gravity: canonical research record
 
+## 12 December 2026 — An internal direction that can retain a record
+
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) assigns an internal two-channel state to the responding system. A normalized positive update turns a pure cut by a double commutator and gives a reciprocal alignment law when both sources move. A raw reversal of two inputs can leave a signal even after complete erasure of the first. With a common final input, five settings instead predict three more at fixed delay.
+
+The proposed [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) distinguishes the spectroscopy of a transient response from this conditional experiment. Ordinary optical transmission can reproduce the entire model. The physical carrier, exposure law and any link to gravity remain open.
+
 ## 12 December 2026 — Matter as a record of moving cuts
 
 [H250](papers/native-matter-cut-order/THEOREM.md) transfers the two H248 orders to an allowed pair of matter quanta. Separate matter and shape states agree at handover. Every scalar spin-loop word also agrees. The subsequent coupled evolution gives opposite slopes for one terminal helicity probability and opposite angular recoil. At 45 degrees a zero-helicity check destroys the distinction even when its outcome is discarded. With no writing operations the same detector reads a signed radial current at cubic order in the clock interval.

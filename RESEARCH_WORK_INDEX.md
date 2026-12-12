@@ -205,6 +205,8 @@ quantum state gates open.
 
 [H250](papers/native-matter-cut-order/THEOREM.md) tests matter as a record of cut order and radial motion. [H251](papers/native-helicity-observable-algebra/THEOREM.md) identifies the observable algebra of one signed helicity test. [H252](papers/native-forward-matter-tomography/THEOREM.md) gives forward measurement schedules and a [setting generator](papers/native-forward-matter-tomography/schedule.py) for a known radial envelope.
 
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) derives a finite retention test and a reciprocal moving-cut law. The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) specifies equal final pulses, held-out angles and apparatus controls.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

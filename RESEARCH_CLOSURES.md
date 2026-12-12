@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 12 December 2026 — An internal direction that can retain a record
+
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) derives two retention identities and a complete-erasure control for a specified positive two-channel update with isotropic relaxation. A synthetic example checks the held-out predictions directly from the matrices.
+
+**Open.** The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) is a proposal. Neither the sample origin of a response nor a persistent imprint or a new force has been established. The model admits an exact optical alternative.
+
 ## 12 December 2026 — Matter as a record of moving cuts
 
 [H250](papers/native-matter-cut-order/THEOREM.md) identifies a route distinction stored in correlations, its erasure by one binary check, a signed polarization slope and a separate radial-current term. [H251](papers/native-helicity-observable-algebra/THEOREM.md) proves a scalar commutant for the transported all-positive helicity projector on a fixed excited helical sector. [H252](papers/native-forward-matter-tomography/THEOREM.md) proves injectivity for repeated forward experiments on finite input spaces, with a matter-only protocol for a known radial envelope.
