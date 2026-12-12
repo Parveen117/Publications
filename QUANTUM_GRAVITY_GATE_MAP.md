@@ -15,6 +15,8 @@ The [native-current bridge](papers/native-helical-stokes-information-bridge/THEO
 
 | Gate | Established in this programme | What remains |
 | --- | --- | --- |
+| Moving zero and terminal record | [H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a six-step order witness with equal edge counts and proves an endpoint collision for longer words. | Establish independent reference and link calibration. The terminal bit does not authenticate every step. |
+| Quantum passenger | [H249](papers/native-cut-passenger-backreaction/THEOREM.md) reads H246's force quadrature and gives sharp source disturbance under a specified response law. | Close the intermediate separate-visit cost gap and supply a physical meter and energy budget. |
 | Two moving R36 cuts | [H246](papers/native-two-moving-cuts/THEOREM.md) derives reciprocal motion under a specified action and opposite quantum transfer signs with identical one-cut states and energy distributions. | Identify the moving reference, operation clock and physical force law independently. |
 | Selecting potential and inertia | [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives a two-pulse criterion, an obstruction for reusing H199 tangent directions, and independent quantum energy tests. | Establish the pooling and additive phase assumptions and test the proposed detector and quantum ordering. |
 | Nonzero matter winding with helical stress | [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. | The excluded zero and edge modes and an independent native choice of physical action or initial phase require additional analysis. |

@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 12 December 2026 — A moving zero, a travelling record and its backreaction
+
+[H248](papers/native-moving-zero-passenger/THEOREM.md) realizes a signed R36 response by a closed path of moving cuts and gives a one-bit order test without a checkpoint log. Four real coordinates are minimal for the specified continuous periodic family of rank-two projector paths. [H249](papers/native-cut-passenger-backreaction/THEOREM.md) derives a terminal phase readout, an exact disturbance channel and an optimal energy bound within a specified class of meters.
+
+**Open.** For intermediate visibility the minimum cost with two separate visits lies between the proved bounds. These results leave physical implementation, trust in the transport and the passage to a gravitational field unresolved.
+
 ## 12 December 2026 — Two moving cuts and tests of their interaction
 
 [H246](papers/native-two-moving-cuts/THEOREM.md) derives two-cut dynamics under a moving-reference action and a finite transfer-sign bound for two specified quantum preparations. [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives conditional criteria for selecting the order cost and separate inertias. An alternative potential passes the first phase test and fails the second. An additive phase map and a smooth nonlinear map can reproduce the same held costs with different inertias.

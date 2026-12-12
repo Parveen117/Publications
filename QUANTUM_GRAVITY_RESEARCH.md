@@ -1,5 +1,13 @@
 # Quantum gravity: canonical research record
 
+## 12 December 2026 — A moving zero, a travelling record and its backreaction
+
+[H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a moving rank-two balance plane. Two three-step excursions, taken in either order, use the same directed links. Every prefix stays balanced. One fixed binary receiver separates the two orders perfectly at 45 degrees. Two longer words with identical full transport show why this passenger cannot authenticate an arbitrary history. The [streaming example](papers/native-moving-zero-passenger/passenger.py) passes only projectors to the passenger.
+
+[H249](papers/native-cut-passenger-backreaction/THEOREM.md) lets H246's quantum angles control those excursions coherently. A single arrival measurement has yes probabilities 3/4 and 1/4 on preparations with identical individual states. It reads the proposed force quadrature, preserves total momentum and raises the mean two-cut energy by twice the squared action scale. We give a sharp energy bound for a calibrated binary response. For weaker signal, visiting each source only once imposes a strictly higher lower bound than joint access.
+
+The transport rule, coherent controls and receiver calibration are explicit inputs. The force inference depends on H246's Hamiltonian. A physical source, independent detector and gravitational coupling are open.
+
 ## 12 December 2026 — Two moving cuts and tests of their interaction
 
 [H246](papers/native-two-moving-cuts/THEOREM.md) uses the ordered R36 product on a shared response block. When the second cut supplies the moving reference for the CID-D2 potential, independent inertias give reciprocal accelerations proportional to the product of overlap and signed curvature. Equal signed curvature at 30 and 150 degrees gives opposite acceleration. A periodic quantum pair has identical one-cut states and energy distributions with opposite initial transfer and a finite interval of sign control.

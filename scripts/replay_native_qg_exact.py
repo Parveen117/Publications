@@ -96,6 +96,8 @@ CHECKS = (
     ("H245", "native-duality-winding-quantum-area-clock", "verify_exact.py"),
     ("H246", "native-two-moving-cuts", "verify_exact.py"),
     ("H247", "native-cut-potential-and-inertia", "verify_exact.py"),
+    ("H248", "native-moving-zero-passenger", "verify_exact.py"),
+    ("H249", "native-cut-passenger-backreaction", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

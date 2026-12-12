@@ -201,6 +201,8 @@ quantum state gates open.
 
 [H246](papers/native-two-moving-cuts/THEOREM.md) develops reciprocal motion of two R36 cuts and a phase-dependent momentum transfer. [H247](papers/native-cut-potential-and-inertia/THEOREM.md) tests potential and inertia independently and separates field directions from control increments at the marked H199 corner. The [interactive comparison](papers/native-cut-potential-and-inertia/README.md) uses dimensionless model predictions.
 
+[H248](papers/native-moving-zero-passenger/THEOREM.md) builds a moving zero and an [arrival-only example](papers/native-moving-zero-passenger/README.md) for a promised order bit. [H249](papers/native-cut-passenger-backreaction/THEOREM.md) uses it to measure a joint phase and bounds the source disturbance under joint or separate access.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
