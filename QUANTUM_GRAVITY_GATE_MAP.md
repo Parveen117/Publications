@@ -1,4 +1,4 @@
-# Quantum gravity gate map — 10 December 2026
+# Quantum gravity gate map — 12 December 2026
 
 This map keeps the *same-sector* requirements visible. A sourced loop,
 a repaired constraint on one branch, and a centerless auxiliary algebra
@@ -15,6 +15,8 @@ The [native-current bridge](papers/native-helical-stokes-information-bridge/THEO
 
 | Gate | Established in this programme | What remains |
 | --- | --- | --- |
+| Two moving R36 cuts | [H246](papers/native-two-moving-cuts/THEOREM.md) derives reciprocal motion under a specified action and opposite quantum transfer signs with identical one-cut states and energy distributions. | Identify the moving reference, operation clock and physical force law independently. |
+| Selecting potential and inertia | [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives a two-pulse criterion, an obstruction for reusing H199 tangent directions, and independent quantum energy tests. | Establish the pooling and additive phase assumptions and test the proposed detector and quantum ordering. |
 | Nonzero matter winding with helical stress | [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. | The excluded zero and edge modes and an independent native choice of physical action or initial phase require additional analysis. |
 | Native density and polarization as a coupled matter source | [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. | Derive the changing native generator, the geometry and physical normalization independently. |
 | Incoming physical quantum states at small area | [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. | Determine the critical-speed channel, completeness and whether any physical preparation selects these packets. |

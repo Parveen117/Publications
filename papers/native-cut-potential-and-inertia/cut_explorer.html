@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>H246–H247 • Two moving cuts • Compare the predictions</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#16353a;--text:#39575a;--sub:#52696b;--line:#d5dfdc;--sea:#006d65;--rust:#a7441d;--foam:#e0f0eb;--page:#f5f6f1;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.45 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:32px 26px 46px}h1,h2,p{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;line-height:1.15}h1{font-size:clamp(31px,4vw,47px);margin:8px 0}h2{font-size:26px;margin-bottom:8px}
+header{padding-bottom:21px}header p,.body{color:var(--text);max-width:78ch}.eyebrow{color:var(--sea);letter-spacing:2px;text-transform:uppercase;font-weight:700;font-size:11px}.wrapper{padding:21px 24px;background:white;border-radius:14px;border:1px solid var(--line)}
+.tools{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.range{flex:1;min-width:185px}.label{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:600;font-size:14px}.label output{font-size:21px;color:var(--sea);font-weight:650;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;margin:10px 0 0;accent-color:var(--sea);cursor:pointer}
+button{font:600 14px/1.3 system-ui,sans-serif;color:var(--ink);padding:9px 13px;border:1px solid var(--line);border-radius:7px;background:#fff;cursor:pointer}button:hover{border-color:var(--sea)}button[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}nav{display:flex;gap:25px;margin:23px 2px 13px;border-bottom:1px solid var(--line)}nav button{font-size:15px;color:var(--sub);border:0;border-radius:0;background:none;padding:7px 0 12px;margin-bottom:-1px;border-bottom:3px solid transparent}nav button[aria-pressed=true]{border-bottom-color:var(--sea);color:var(--sea);background:none}
+.split{display:grid;grid-template-columns:1.55fr 1fr;gap:25px;align-items:center}svg{width:100%;display:block}
+.split aside{border-left:1px solid var(--line);padding:0 0 0 23px}.legend{font-size:13px;display:flex;gap:18px;margin:12px 0 4px;flex-wrap:wrap}.one,.two{color:var(--sea);font-weight:650}.two{color:var(--rust)}.one:before,.two:before{content:'';display:inline-block;width:22px;border-top:3px solid;margin-right:7px;vertical-align:middle}.two:before{border-top-style:dashed}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--text)}
+strong,td{font-variant-numeric:tabular-nums}strong{color:var(--ink);font-size:18px}aside .row:last-child{border-bottom:none}.a{color:var(--sea)}.b{color:var(--rust)}
+.call{padding:14px 18px;border-radius:8px;line-height:1.45;color:#194640;background:var(--foam);margin:17px 0 1px;font-size:15px}small,footer{display:block;color:var(--sub);font-size:13px;line-height:1.55}footer{margin:17px 3px}small{margin-top:14px}.inner{margin:17px 0;gap:14px;display:flex;flex-wrap:wrap}.inner .range{min-width:145px}table{border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:13px 0 4px}td,th{padding:10px 6px;border-bottom:1px solid var(--line)}th{background:#eef3f1;font-size:13px}td:not(:first-child),th:not(:first-child){text-align:right}summary{cursor:pointer;color:var(--sea);font-weight:600;font-size:14px}details{margin-top:16px}details p{font-size:14px;margin-top:8px;color:var(--text)}[hidden]{display:none!important}
+@media(max-width:740px){main{padding:21px 12px 28px}.wrapper{padding:16px}.split{grid-template-columns:1fr;gap:10px}.split aside{border-left:0;padding:0}nav{gap:14px;justify-content:space-between}nav button{font-size:13px}.tools{gap:11px}.chips button{font-size:13px;padding:8px 10px}table{font-size:13px}td,th{padding:8px 4px}.legend{gap:8px}.row{padding:7px 0}h2{font-size:24px}.body{font-size:15px}}
+</style></head>
+<body><main>
+<header><div class="eyebrow">Native cut dynamics &nbsp; / &nbsp; R36</div>
+<h1>Two moving cuts</h1>
+<p>Explore how a pair of signed cut responses can drive motion. The curves use dimensionless operation units and unit coupling.</p></header>
+<section class="wrapper tools" aria-label="Angles">
+<div class="range"><label class="label" for="angle">Probe separation δ<output id="ang" for="angle"></output></label><input type="range" min="0" max="180" step="1" value="45" id="angle"></div>
+<div class="chips" id="preset"><button>30°</button><button>45°</button><button>60°</button><button>90°</button><button>150°</button></div>
+</section>
+<nav aria-label="Comparisons"><button aria-pressed="true" aria-controls="drive">01 &nbsp; Motion</button><button aria-pressed="false" aria-controls="pulse">02 &nbsp; Step directions</button><button aria-pressed="false" aria-controls="quant">03 &nbsp; Quantum</button></nav>
+<section id="drive" class="wrapper">
+<div class="split"><div><h2>Which angle gives the strongest response?</h2><p class="body">Initial angular acceleration of cut A with both cuts released from rest and independent inertia.</p>
+<div class="legend"><span class="one">U₁ = D</span><span class="two">U₂ = D² / 4</span></div>
+<svg viewBox="0 0 500 270" id="curves" role="img" aria-label="Predicted acceleration for two potentials from zero to one hundred eighty degrees"></svg></div>
+<aside><div class="eyebrow">At this separation</div>
+<div class="row">Overlap c = cos δ<strong id="co"></strong></div><div class="row">Curvature w = sin δ<strong id="si"></strong></div><div class="row">Order discrepancy D = 4w²<strong id="cost"></strong></div><div class="row">Acceleration under U₁<strong id="acc1" class="a"></strong></div><div class="row">Acceleration under U₂<strong id="acc2" class="b"></strong></div><small>Cut B has the opposite acceleration in both models. A positive sign means increasing angle a.</small></aside></div>
+<div class="call" id="motionNote"></div>
+<details><summary>What sets the curves?</summary><p>At the same diagonal inertia, a″ = 2 dU/dδ. The two curves give 8 sin(2δ) and 32 sin³δ cos δ. Compare 30° with 150°. The signed curvature is the same, while the overlap reverses. Over the acute interval the peak shifts from 45° to 60° when the potential changes.</p></details></section>
+<section id="pulse" class="wrapper" hidden>
+<h2>Can a field direction also label a step?</h2>
+<p class="body">Hold one cut fixed, then compare two pulse sizes on the other. Repeat on both cuts. Rotate the pair relative to the fixed R36 phase axes.</p>
+<div class="inner">
+<div class="range"><label class="label" for="turn">Common rotation θ<output id="rot"></output></label><input type="range" id="turn" min="0" max="90" value="0"></div>
+<div class="range"><label class="label" for="size">First pulse h<output id="pulseSize"></output></label><input type="range" id="size" min="10" max="170" step="5" value="90"></div></div>
+<table><thead><tr><th>Pulse mismatch</th><th>Separate axes</th><th>Reused directions</th></tr></thead><tbody>
+<tr><td>First direction</td><td>0</td><td id="l1"></td></tr><tr><td>Second direction</td><td>0</td><td id="l2"></td></tr>
+<tr><td>Sum</td><td>0</td><td id="lsum"></td></tr>
+<tr><td>Proved lower bound</td><td>0</td><td id="bound"></td></tr>
+</tbody></table><div class="call" id="pulseNote"></div>
+<details><summary>How is the mismatch calculated?</summary><p>Set x(t) = sin²(t/2). For a pulse along direction φ let r = x(h cos φ), t = x(h sin φ). The mismatch is B(2q) − 4B(q)(1 − B(q)) = rt[2 + 4(r + t) − 7rt], with B = r + t − rt/2. The reused directions have φ = θ and θ + δ. The lower bound is x(h)² min(c²,w²). Rotation changes the observed sum but preserves this bound.</p><p>For a single-cut match one must also check the scale B(q) = x(h). The result assumes a linear step map with independent columns and unwrapped phases at the first pulse.</p></details></section>
+<section class="wrapper" id="quant" hidden>
+<h2>Which quantum preparation can tell them apart?</h2>
+<p class="body">The first test uses the same constant inertia for both potentials. Change the Fourier mode or reverse the joint phase. These preparations use the entire angle circle, independently of the separation slider.</p>
+<div class="inner"><div class="chips" id="modes"><button aria-pressed="true">n = 1</button><button aria-pressed="false">n = 2</button></div><div class="chips" id="phases"><button aria-pressed="true">σ = +1</button><button aria-pressed="false">σ = −1</button></div></div>
+<table><thead><tr><th>Predicted reading</th><th class="a">U₁</th><th class="b">U₂</th></tr></thead><tbody>
+<tr><td>Initial momentum slope</td><td id="s1"></td><td id="s2"></td></tr>
+<tr><td>Variance in the uniform mode</td><td>2</td><td>17/8</td></tr><tr><td>Potential residual R<sub>U</sub></td><td>0</td><td>1/8</td></tr></tbody></table>
+<div class="call" id="qNote"></div>
+<br><h2>What if the step directions change?</h2>
+<p class="body" id="energyNote"></p>
+<table><thead><tr><th>Energy test</th><th>Separate axes</th><th>Reused directions</th></tr></thead><tbody><tr><td>Inertia residual R<sub>T</sub></td><td>0</td><td id="rt"></td></tr><tr><td>Energy difference ratio g₋ / g₊</td><td>1</td><td id="ratio"></td></tr></tbody></table>
+<details><summary>What is held fixed?</summary><p>The first test uses (|n,−n⟩ − iσ|−n,n⟩)/√2. The variance and residual come from separate preparations defined on H247 section 5. In the second test freeze λ = cos δ at the selected separation. Compare the mean energies of |1,−1⟩ and |1,1⟩ relative to |0,0⟩. Their difference ratio is (1+λ)/(1−λ). A varying inertia requires the integral formula on H247 section 5.</p></details></section>
+<footer>Analytic model predictions only. The step map, the conversion of a contrast into energy, and the periodic quantum representation are explicit assumptions. No physical time, gravitational strength or measurement data enter this comparison.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), put=(id,t)=>{el(id).textContent=t}, PI=Math.PI, rad=t=>t*PI/180;
+const fmt=t=>Math.abs(t)<1e-10?'0':(Math.abs(t-Math.round(t))<1e-10?Math.round(t).toString():(Math.abs(t)<0.0001?t.toExponential(2):t.toFixed(4))).replace('-','−');
+const acc=(d,j)=> j===0?8*Math.sin(2*d):32*Math.sin(d)**3*Math.cos(d);
+const gx=t=>38+t*2.45, gy=t=>125-9.7*t;
+let n=1,sigma=1;
+const col=['#006d65','#a7441d'];
+let graphic='<g fill="#4d686b" font-size="13">';
+for(let v of [-10,-5,0,5,10]) graphic+='<path stroke="'+(v===0?'#819895':'#e1e9e7')+'" d="M38 '+gy(v)+' H479"/><text x="30" y="'+(gy(v)+5)+'" text-anchor="end">'+v+'</text>';
+for(let i of [0,30,45,60,90,120,135,150,180])graphic+='<text x="'+gx(i)+'" y="258" text-anchor="middle">'+i+'°</text>';
+for(let j=0;j<2;j++){let path='';for(let i=0;i<=360;i++){path+=(i?'L':'M')+gx(i/2).toFixed(2)+' '+gy(acc(rad(i/2),j)).toFixed(3)}graphic+='<path d="'+path+'" fill="none" stroke="'+col[j]+'" stroke-width="3" '+(j?'stroke-dasharray="7 5"':'')+'/>'}
+el('curves').innerHTML=graphic+'</g><path id="guide" stroke="#193f42" stroke-width="1.3" stroke-dasharray="3 3"/><circle id="pin0" r="7" fill="white" stroke="#006d65" stroke-width="3"/><circle id="pin1" r="4" fill="#a7441d" stroke="white" stroke-width="1"/>';
+const chord=t=>Math.sin(t/2)**2;
+function loss(h,a){const r=chord(h*Math.cos(a)),t=chord(h*Math.sin(a));return r*t*(2+4*(r+t)-7*r*t)}
+function draw(){
+ const deg=+el('angle').value,d=rad(deg),w=Math.sin(d),c=Math.cos(d),singular=deg===0||deg===180;
+ put('ang',deg+'°'); put('co',fmt(c));put('si',fmt(w));put('cost',fmt(4*w*w));
+ for(const btn of el('preset').children)btn.setAttribute('aria-pressed',parseInt(btn.textContent)===deg);
+ el('guide').setAttribute('d','M'+gx(deg)+' 14 V236');
+ for(let j=0;j<2;j++){const val=acc(d,j);put('acc'+(j+1),fmt(val));el('pin'+j).setAttribute('cx',gx(deg));el('pin'+j).setAttribute('cy',gy(val))}
+ put('motionNote',deg===45||deg===135?'Both accelerations agree here. Only the first model reaches its maximum magnitude here. Try 60° to separate the two predictions.':deg===90?'At 90° curvature is maximal and the two initial accelerations are zero. The perpendicular rest position is unstable.':singular?'Both ordered responses agree here. The order discrepancy and both accelerations vanish.':deg===60||deg===120?'The second model has its largest acceleration magnitude here. The first model peaks in magnitude at 45° and 135°.':'Compare 30° with 150°. The signed curvature agrees while the direction of the initial acceleration reverses.');
+ const t=rad(+el('turn').value),h=rad(+el('size').value),l1=loss(h,t),l2=loss(h,t+d);
+ put('rot',el('turn').value+'°');put('pulseSize',el('size').value+'°');put('l1',fmt(l1));put('l2',fmt(l2));put('lsum',fmt(l1+l2));put('bound',fmt(chord(h)**2*Math.min(c*c,w*w)));
+ put('pulseNote',singular?'Parallel or antiparallel columns violate the independent-control assumption. A zero mismatch alone does not certify the step map.':deg===90?'The reused directions are orthogonal. The bound vanishes and exact doubling requires both to lie on the phase axes.':(deg===45&&el('size').value==='90'?'At the marked 45° setting with a 90° pulse the lower bound is exactly 1/8. ':'The strictly positive bound excludes a joint single-cut match for the reused directions. ')+'Try rotating the pair. The separation and lower bound stay fixed.');
+ put('s1',fmt(n===1?2*sigma:0));put('s2',fmt(n===1?2*sigma:-sigma));
+ put('qNote',n===1?'The first mode gives the same momentum slope for both potentials. Choose n = 2 to reveal the extra harmonic.':'Only the second potential transfers momentum initially in this preparation. Reversing σ reverses that transfer.');
+ put('rt',singular?'Singular':fmt(c*c/(1-c*c)));put('ratio',singular?'Singular':fmt((1+c)/(1-c)));
+ put('energyNote',singular?'The reused map is singular at this angle. Its positive-inertia formulas do not apply.':'The second test uses the '+deg+'° setting above. The reused directions are frozen for this comparison.'+(deg===45?' Their ratio is exactly 3 + 2√2.':''));
+}
+document.querySelectorAll('input').forEach(x=>x.oninput=draw);
+for(let b of el('preset').children)b.onclick=()=>{el('angle').value=parseInt(b.textContent);draw()};
+for(let id of ['modes','phases'])Array.from(el(id).children).forEach((b,i)=>b.onclick=()=>{for(const c of el(id).children)c.setAttribute('aria-pressed',b===c);if(id==='modes')n=i+1;else sigma=1-2*i;draw()});
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(c=>{c.setAttribute('aria-pressed',c===b);el(c.getAttribute('aria-controls')).hidden=c!==b})});
+draw();
+</script></body></html>

@@ -199,6 +199,8 @@ quantum state gates open.
 
 [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. [H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) ties a polarization transition to the spatial spin cost and recovers radial moments within a fixed matter occupation. [H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) constructs the low- and high-winding quantum clock sectors, with distinct gauge-allowed matter transitions.
 
+[H246](papers/native-two-moving-cuts/THEOREM.md) develops reciprocal motion of two R36 cuts and a phase-dependent momentum transfer. [H247](papers/native-cut-potential-and-inertia/THEOREM.md) tests potential and inertia independently and separates field directions from control increments at the marked H199 corner. The [interactive comparison](papers/native-cut-potential-and-inertia/README.md) uses dimensionless model predictions.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

@@ -94,6 +94,8 @@ CHECKS = (
     ("H243", "native-helical-small-area-scattering", "verify_exact.py"),
     ("H244", "native-helical-matter-readout-of-spin-cost", "verify_exact.py"),
     ("H245", "native-duality-winding-quantum-area-clock", "verify_exact.py"),
+    ("H246", "native-two-moving-cuts", "verify_exact.py"),
+    ("H247", "native-cut-potential-and-inertia", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

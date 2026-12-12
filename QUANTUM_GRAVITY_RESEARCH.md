@@ -1,5 +1,13 @@
 # Quantum gravity: canonical research record
 
+## 12 December 2026 — Two moving cuts and tests of their interaction
+
+[H246](papers/native-two-moving-cuts/THEOREM.md) uses the ordered R36 product on a shared response block. When the second cut supplies the moving reference for the CID-D2 potential, independent inertias give reciprocal accelerations proportional to the product of overlap and signed curvature. Equal signed curvature at 30 and 150 degrees gives opposite acceleration. A periodic quantum pair has identical one-cut states and energy distributions with opposite initial transfer and a finite interval of sign control.
+
+[H247](papers/native-cut-potential-and-inertia/THEOREM.md) separates the closed-work condition of Information Invariance v5 from the pooling rule that selects the potential. Matching two pulse sizes on each independent linear phase channel fixes the inertia in the stated normalization. Reusing H199's normalized tangent directions for the increments conflicts with that calibration by a finite lower bound of 1/8 at the specified pulse. Within a divergence-form quantization, separate energy tests identify potential shape and mixed inertia. The [offline comparison](papers/native-cut-potential-and-inertia/cut_explorer.html) shows the alternatives.
+
+The cut angles and operation parameter have no established physical calibration. The comparison with H205 uses its marked corner hypotheses. Neither paper derives the Einstein–Maxwell area condition, a universal gravitational coupling or the full quantum constraints.
+
 ## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
 
 [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) constructs a second consistent helical Einstein–Maxwell sector with additional electric–magnetic duality winding. Stress preservation in this smooth marked setup forces affine winding. A pair with identical initial stress has distinct cubic metric derivatives, −4 and −12, at the same event. A rotation-invariant area-clock momentum reading also distinguishes them (−3/2 and −9/2).

@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 12 December 2026 — Two moving cuts and tests of their interaction
+
+[H246](papers/native-two-moving-cuts/THEOREM.md) derives two-cut dynamics under a moving-reference action and a finite transfer-sign bound for two specified quantum preparations. [H247](papers/native-cut-potential-and-inertia/THEOREM.md) gives conditional criteria for selecting the order cost and separate inertias. An alternative potential passes the first phase test and fails the second. An additive phase map and a smooth nonlinear map can reproduce the same held costs with different inertias.
+
+**Still open.** Derive the work identification, pooling and phase law from source dynamics, establish the quantum preparation and detector, and connect them to a physical gravitational field. The helical sector through H245 has a distinct state space.
+
 ## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
 
 [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) derives the duality-winding sector and a third-order gravitational distinction at identical initial stress. [H242](papers/native-helical-stokes-information-bridge/THEOREM.md) reconstructs the finite-sector matter source from native readings, with explicit phase, handedness and feedback assumptions. [H243](papers/native-helical-small-area-scattering/THEOREM.md) gives small-area propagation and exact scope for the uniform wrapped spin distribution. [H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) ties a polarization transition to the spatial spin cost and recovers radial moments within a fixed matter occupation. [H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) constructs the low- and high-winding quantum clock sectors, with distinct gauge-allowed matter transitions. The helical results quantify a specified symmetry reduction. The symplectic native-to-Maxwell identification, positive coupling, action, ordering and clock calibration are explicit assumptions.
