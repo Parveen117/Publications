@@ -21,6 +21,8 @@ The [public repository map](https://github.com/Parveen117/Recognition-Kernel-Fra
 
 > **[Work index — 25 major research threads](RESEARCH_WORK_INDEX.md)** · [Observer measurement programme](papers/observer-measurement-problem/README.md) · [Reviewed Vault LaTeX and verification scope](verified/vault-latex/README.md) · [Public repository evidence index](PUBLIC_RESEARCH_INDEX.md) · [Dated provenance](RESEARCH_PROVENANCE.md) · [Governance](GOVERNANCE.md). Cite the exact version used.
 
+> **[Quantum gravity](QUANTUM_GRAVITY_DIRECTION.md)** · Which relation are we trying to form, and how does it change the next one? [Research record](QUANTUM_GRAVITY_RESEARCH.md) · [Open questions](QUANTUM_GRAVITY_GATE_MAP.md)
+
 Latest RH continuation: [BRT-T64--T74 — complete-source positivity through L=1](RH_BOUNDARY_REGULAR_TRIAL.md#brt-t64-a-width-dependent-complement-comparison-with-boundary-energy-allocation).
 
 The working computer-assisted result is **q_L[g] >= 4.0*10^(-33)||g||^2
@@ -1690,6 +1692,7 @@ formal verification, empirical support and independent review.
 
 | If you are evaluating... | Go to | Headline |
 | --- | --- | --- |
+| **Quantum gravity** | [Starting question](QUANTUM_GRAVITY_DIRECTION.md) · [Gate map](QUANTUM_GRAVITY_GATE_MAP.md) | Moving cuts, retained information and the next admissible response. The physical interaction law and coupled quantum constraints remain open. |
 | **Thermo-led physics foundations** | [Thermo compass](papers/thermo-compass-foundations/) + [phase field](papers/thermo-phase-field/) + [geometry and propagation](papers/ugd-kahler-propagation/) + [metric dynamics](papers/ugd-kahler-propagation/NATIVE_METRIC_DYNAMICS.md) + [native loop curvature](papers/ugd-kahler-propagation/NATIVE_LOOP_CURVATURE.md) | Complete thermo gauge/metric variations, a quadratic native loop process and compact matrix field law, with conditional Einstein sectors and cosmological sign/scale relations; [results index](papers/thermo-compass-foundations/RESULTS_INDEX.md). Primitive selection and measured constants remain open. |
 | **RNKE-Q / quantum verification** (SINE, IIT Bombay) | [`papers/quantum-certified-verdicts/`](papers/quantum-certified-verdicts/) + [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) | Real 156-qubit IBM Heron QPU: auditor certified an error-suppressed GHZ state (z = -2.8), refused the uncorrected one (z = +40.8), cut corrupted circuits every time; cross-platform concordance with fault localization at z = +12.2; and a seven-qubit multi-ledger operator-memory benchmark with **CROSS_BACKEND_REPLICATION certified on three real IBM QPUs** (ibm_fez, ibm_kingston, ibm_marrakesh — 3/3 runs, all declared gates) |
 | **Battery health certification** (IITM Pravartak) | [Energy repository](https://github.com/Parveen117/Energy) | Preregistered aging-trend certification on six CALCE cells, combined p = 3.1e-11, with an Ed25519 independent-evaluator harness |

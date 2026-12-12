@@ -1,5 +1,10 @@
 # Quantum gravity: canonical research record
 
+**[Start with the relation](QUANTUM_GRAVITY_DIRECTION.md).** Which
+distinction does forming a relation make possible, and what changes
+for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
+separates the open physical questions from the dated results below.
+
 ## 12 December 2026 — An internal direction that can retain a record
 
 [H253](papers/native-dynamic-cut-retention/THEOREM.md) assigns an internal two-channel state to the responding system. A normalized positive update turns a pure cut by a double commutator and gives a reciprocal alignment law when both sources move. A raw reversal of two inputs can leave a signal even after complete erasure of the first. With a common final input, five settings instead predict three more at fixed delay.

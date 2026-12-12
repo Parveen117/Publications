@@ -5,6 +5,16 @@ a repaired constraint on one branch, and a centerless auxiliary algebra
 are different statements. Each linked theorem specifies its chart,
 domain, sign convention and exact control.
 
+## Which relation changes the next one?
+
+The [research direction](QUANTUM_GRAVITY_DIRECTION.md) distinguishes
+two questions. Does a prior relation change which continuations are
+allowed? If the same continuation is allowed in both histories, does
+its response change under a fixed comparison? The central open step
+is to derive that dependence from the admitted cuts and their retained
+information. A response computed with a supplied interaction tests
+the consequences of that choice.
+
 ## What can now be tested within one physical sector?
 
 The [helical Einstein–Maxwell reduction](papers/native-helical-einstein-maxwell-reduction/THEOREM.md) retains a dynamical transverse metric and matter polarization on a spatial circle. In its specified quantization, [the area provides a unitary clock](papers/native-helical-quantum-area-clock/THEOREM.md), and [the spin around the actual circle](papers/native-helical-relational-spin-observable/THEOREM.md) acts on the same physical states. The [Dirac construction](papers/native-helical-dirac-clock-equivalence/THEOREM.md) identifies the rescaled constraint and the corresponding physical inner product.

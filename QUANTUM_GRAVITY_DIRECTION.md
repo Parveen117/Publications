@@ -1,0 +1,104 @@
+# Quantum gravity starts with a relation
+
+**Which relation are we trying to form? What distinction does it make possible?**
+
+This is the starting question for the quantum gravity programme. The
+reference to Nāgārjuna motivates the question of dependence. In this
+programme, **Śūnya** leaves the choice of reference open. “First cut”
+names the first distinction in a construction. It makes no claim about
+a first substance or an earliest event in the universe.
+
+## The question to carry into the next session
+
+$$
+\boxed{\mathcal R_{AB}\ \longmapsto\ \Delta\mathcal R_{BC}}
+$$
+
+**How does forming one relation change which relation can form next,
+or how that next relation responds?** This arrow states a research
+question. A law for the arrow still has to be derived.
+
+$A,B,C$ label roles in a comparison. Their use assumes no independently
+existing objects. At the shared role $B$, identify what the relation
+$AB$ leaves available for $BC$. “Next” means order of composition.
+A physical clock, a particle, a field or a spacetime metric calls for
+a separate construction or an explicit model assumption.
+
+## What the terms mean here
+
+| Term | Working meaning and test |
+| --- | --- |
+| Zero as cut | In “zero as cut”, specify the operator that makes a distinction. Give its balance test separately. A reading of zero can coexist with a nonzero retained record, as in [H77](papers/native-relational-zero-coherence/THEOREM.md). |
+| Dynamic cut | Let the balance condition itself change. In [H127](papers/native-clockfree-balance-transport/THEOREM.md) an allowed step can carry a nonzero balanced input into a different balanced sector. Specify what selects that step. |
+| Memory | Two histories can agree on the current reading and disagree under a common later test. Identify the relation that retains the difference. A passenger, a transporter or an internal state is a possible realization. |
+| Matter | Investigate which patterns of relations persist across admissible changes of reference and interaction. Any identification with a physical matter field needs its own evidence. |
+| Native information-curvature | State which ordered comparisons are made and what survives a common change of frame. [QG-R1](papers/native-relative-curvature/THEOREM.md) gives a loop comparison. A Riemann curvature claim requires a specified metric and a proved link. |
+| Gravity | Test the hypothesis that a change in one relation alters the possibilities for another. Derive a specific response and identify an observation that distinguishes it from ordinary transport or an imposed force. |
+
+## How to test a proposed update
+
+1. **Declare the comparison.** Choose two admissible histories $h$ and
+   $h'$ ending at the same role $B$. State which earlier relation
+   differs, which data at $B$ agree and how the reference is matched.
+2. **Check the possibilities.** Write $\mathcal A(h)$ for the set of
+   allowed continuations from $B$. If the sets differ, exhibit a
+   continuation allowed on only one side and give the rule responsible.
+   An unavailable operation has no measured value to set to zero.
+3. **Check the response.** For a common continuation $q$ toward $C$,
+   hold the receiver and calibration fixed. Compare $Y(h,q)$ with
+   $Y(h',q)$. When subtraction is defined, their difference is one
+   reading of $\Delta\mathcal R_{BC}$. A single equal reading leaves
+   other continuations open.
+4. **Find what must survive at $B$.** If the proposed record is the same
+   for both histories and a later test separates them, that record is
+   insufficient. Exhibit the missing distinction or state the additional
+   assumption that supplies it. This uses the [CRC-1 criterion](papers/native-cut-record-completeness/THEOREM.md).
+
+### A worked example
+
+In [H246, sections 1–2](papers/native-two-moving-cuts/THEOREM.md) the
+two cut separations $30^\circ$ and $150^\circ$ have the same signed
+commutator coefficient $w=\sin\delta=1/2$. Their centered overlaps
+$c=2\operatorname{Tr}(P_aP_b)-1=\cos\delta$ have opposite signs. Under that paper's chosen action,
+
+$$
+a''=16cw,\qquad
+a''(30^\circ)=4\sqrt3,\qquad a''(150^\circ)=-4\sqrt3.
+$$
+
+The signed coefficient alone loses the distinction needed for that
+prediction. Keeping the overlap restores it for this law. The open
+question is what selects the law and its scale.
+
+For an experimental comparison, [H253](papers/native-dynamic-cut-retention/THEOREM.md)
+explains why to keep the last input fixed. Simply swapping two visits
+can change the reading even after the earlier input was completely
+erased. The liquid-water proposal is one possible test of retention.
+
+## Where to resume
+
+**Try to derive the next allowed change at $B$ from the admitted cuts,
+their composition and the retained record.** State what happens to
+balance, what survives a common change of frame and which prediction
+could reject the rule. If two rules fit the same input relations but
+give different predictions, identify the additional relation needed
+to choose between them.
+
+[H200](papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md)
+limits a fixed linear route to mixed feedback.
+[H201](papers/native-interaction-sector-selector-gap/THEOREM.md)
+shows why the incoming cuts alone leave the matter sector open.
+[H250](papers/native-matter-cut-order/THEOREM.md) illustrates what can
+be read once a specific Einstein–Maxwell evolution is supplied.
+Keep the source of each assumption visible when moving between these
+models. The physical interaction and coupled quantum constraints remain open.
+
+[Research record](QUANTUM_GRAVITY_RESEARCH.md) ·
+[Gate map](QUANTUM_GRAVITY_GATE_MAP.md) ·
+[Closure ledger](RESEARCH_CLOSURES.md)
+
+The interpretation follows the framework's
+[Zero, Cut and Śūnya](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/744ec1882d65a32f15fb732109c9f8c42350640b/philosophy/01_zero_cut_shunya.md)
+and [native construction order](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/744ec1882d65a32f15fb732109c9f8c42350640b/operator_foundation/theory/NATIVE_PRIMITIVE_ORDER.md).
+The internal examples were checked against
+[Publications at d4409c0](https://github.com/Parveen117/Publications/tree/d4409c0a49229e44b64099ee7adf94a06f1ab24b).
