@@ -203,6 +203,8 @@ quantum state gates open.
 
 [H248](papers/native-moving-zero-passenger/THEOREM.md) builds a moving zero and an [arrival-only example](papers/native-moving-zero-passenger/README.md) for a promised order bit. [H249](papers/native-cut-passenger-backreaction/THEOREM.md) uses it to measure a joint phase and bounds the source disturbance under joint or separate access.
 
+[H250](papers/native-matter-cut-order/THEOREM.md) tests matter as a record of cut order and radial motion. [H251](papers/native-helicity-observable-algebra/THEOREM.md) identifies the observable algebra of one signed helicity test. [H252](papers/native-forward-matter-tomography/THEOREM.md) gives forward measurement schedules and a [setting generator](papers/native-forward-matter-tomography/schedule.py) for a known radial envelope.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

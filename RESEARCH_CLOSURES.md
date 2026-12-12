@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 12 December 2026 — Matter as a record of moving cuts
+
+[H250](papers/native-matter-cut-order/THEOREM.md) identifies a route distinction stored in correlations, its erasure by one binary check, a signed polarization slope and a separate radial-current term. [H251](papers/native-helicity-observable-algebra/THEOREM.md) proves a scalar commutant for the transported all-positive helicity projector on a fixed excited helical sector. [H252](papers/native-forward-matter-tomography/THEOREM.md) proves injectivity for repeated forward experiments on finite input spaces, with a matter-only protocol for a known radial envelope.
+
+**Open.** No single readout certifies an arbitrary route. The arbitrary-product theorem and the forward protocols have different access assumptions. A physical implementation, a usable range of clock steps, noise control and a native derivation of the coupling are unresolved.
+
 ## 12 December 2026 — A moving zero, a travelling record and its backreaction
 
 [H248](papers/native-moving-zero-passenger/THEOREM.md) realizes a signed R36 response by a closed path of moving cuts and gives a one-bit order test without a checkpoint log. Four real coordinates are minimal for the specified continuous periodic family of rank-two projector paths. [H249](papers/native-cut-passenger-backreaction/THEOREM.md) derives a terminal phase readout, an exact disturbance channel and an optimal energy bound within a specified class of meters.

@@ -98,6 +98,9 @@ CHECKS = (
     ("H247", "native-cut-potential-and-inertia", "verify_exact.py"),
     ("H248", "native-moving-zero-passenger", "verify_exact.py"),
     ("H249", "native-cut-passenger-backreaction", "verify_exact.py"),
+    ("H250", "native-matter-cut-order", "verify_exact.py"),
+    ("H251", "native-helicity-observable-algebra", "verify_exact.py"),
+    ("H252", "native-forward-matter-tomography", "verify_exact.py"),
 )
 
 for label, directory, script in CHECKS:

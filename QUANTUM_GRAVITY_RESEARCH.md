@@ -1,5 +1,13 @@
 # Quantum gravity: canonical research record
 
+## 12 December 2026 — Matter as a record of moving cuts
+
+[H250](papers/native-matter-cut-order/THEOREM.md) transfers the two H248 orders to an allowed pair of matter quanta. Separate matter and shape states agree at handover. Every scalar spin-loop word also agrees. The subsequent coupled evolution gives opposite slopes for one terminal helicity probability and opposite angular recoil. At 45 degrees a zero-helicity check destroys the distinction even when its outcome is discarded. With no writing operations the same detector reads a signed radial current at cubic order in the clock interval.
+
+[H251](papers/native-helicity-observable-algebra/THEOREM.md) proves that arbitrary ordered products of the transported yes projector separate normal states at fixed nonzero momentum, winding and positive even occupation. [H252](papers/native-forward-matter-tomography/THEOREM.md) gives forward protocols on specified packet spaces. A known common radial envelope permits two matter phases and one terminal bit per run. The [schedule generator](papers/native-forward-matter-tomography/schedule.py) lists 43 settings for occupation two. A second protocol uses one coherent memory qubit for an unknown state in a finite radial space.
+
+The relative writing operations, controllable phases, calibrated clock and repeated preparations are explicit assumptions. The helical Einstein–Maxwell model supplies the propagation. Deriving that interaction from the native cut law, finite-resolution performance and the extension beyond the reduced sector remain open.
+
 ## 12 December 2026 — A moving zero, a travelling record and its backreaction
 
 [H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a moving rank-two balance plane. Two three-step excursions, taken in either order, use the same directed links. Every prefix stays balanced. One fixed binary receiver separates the two orders perfectly at 45 degrees. Two longer words with identical full transport show why this passenger cannot authenticate an arbitrary history. The [streaming example](papers/native-moving-zero-passenger/passenger.py) passes only projectors to the passenger.
