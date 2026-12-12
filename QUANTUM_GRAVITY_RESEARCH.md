@@ -5,6 +5,16 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 12 December 2026 — How one relation changes a crossing response
+
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) asks for the same step calibration around either side of a rectangle. Within a smooth two-direction class, a focusing rule, a closed extra pair of readings, exchange symmetry and the splitting of one affine stretch fix the mixed coefficients. The result agrees with the marked classical Einstein–Maxwell reduction. A three-cut formula tests the focusing assumption. Removing the split test leaves different possible area laws.
+
+[H255](papers/native-transported-relation-spin/THEOREM.md) gives the crossing response as a unitary two-component map plus a shift. Two incoming histories with the same geometry, calibration and final potential give opposite marked spin curvature at a common arrival, of magnitude at least 1/8 in the specified example. With a reference crossing input the squared spin contrast determines the QG-R1 return defect of those orders. An isolated two-level receiver misses the overall sign at that setting. A different setting gives orthogonal outputs in an added coherent encoding.
+
+[H256](papers/native-three-history-shape-test/THEOREM.md) compares three histories with the same next input. Any fixed linear filter on Gram entries followed by scalar normalization preserves collinearity. The coupled response has a strictly negative leading determinant, including a vacuum term. The proof also bounds the number of fixed input features needed to cover multiple field strengths.
+
+The calibration already contains the directional null constraints under the physical interpretation. Its native origin, the initial extra pair, a physical receiver and the coupled quantum constraints remain open.
+
 ## 12 December 2026 — An internal direction that can retain a record
 
 [H253](papers/native-dynamic-cut-retention/THEOREM.md) assigns an internal two-channel state to the responding system. A normalized positive update turns a pure cut by a double commutator and gives a reciprocal alignment law when both sources move. A raw reversal of two inputs can leave a signal even after complete erasure of the first. With a common final input, five settings instead predict three more at fixed delay.

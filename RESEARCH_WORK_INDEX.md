@@ -207,6 +207,8 @@ quantum state gates open.
 
 [H253](papers/native-dynamic-cut-retention/THEOREM.md) derives a finite retention test and a reciprocal moving-cut law. The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) specifies equal final pulses, held-out angles and apparatus controls.
 
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) uses agreement of step calibrations to select a mixed law under explicit hypotheses. [H255](papers/native-transported-relation-spin/THEOREM.md) transports a crossing relation and gives a signed curvature prediction. [H256](papers/native-three-history-shape-test/THEOREM.md) tests whether three histories can be explained by a fixed filter on the visible cut.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

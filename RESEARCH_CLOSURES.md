@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 12 December 2026 — How one relation changes a crossing response
+
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) classifies mixed responses under stated local calibration and compatibility conditions. [H255](papers/native-transported-relation-spin/THEOREM.md) identifies a sufficient affine transport record and an opposite-sign curvature test on a smooth characteristic strip. Its referenced spin measurements recover the relative return defect under the stated preparation and frame choices. [H256](papers/native-three-history-shape-test/THEOREM.md) excludes a fixed projective Gram response and gives a sharp dimension lower bound for precomputed features under its output restrictions.
+
+**Open.** The one-direction focusing law, additional field and split test remain inputs. The SU(2) action is on two response components. The two-level encoding is conditional. An intrinsic matter selection, gravity quantization and experimental calibration require separate work.
+
 ## 12 December 2026 — An internal direction that can retain a record
 
 [H253](papers/native-dynamic-cut-retention/THEOREM.md) derives two retention identities and a complete-erasure control for a specified positive two-channel update with isotropic relaxation. A synthetic example checks the held-out predictions directly from the matrices.

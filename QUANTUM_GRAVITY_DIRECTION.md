@@ -16,7 +16,8 @@ $$
 
 **How does forming one relation change which relation can form next,
 or how that next relation responds?** This arrow states a research
-question. A law for the arrow still has to be derived.
+question. The general law remains open. See H254–H256 below for a
+conditional example.
 
 $A,B,C$ label roles in a comparison. Their use assumes no independently
 existing objects. At the shared role $B$, identify what the relation
@@ -77,6 +78,19 @@ erased. The liquid-water proposal is one possible test of retention.
 
 ## Where to resume
 
+**Current result.** [H254](papers/native-common-calibration-mixed-law/THEOREM.md) makes a specific choice of what has to agree
+at $B$ and derives the mixed rule under that choice. [H255](papers/native-transported-relation-spin/THEOREM.md) exhibits
+the travelling record. Its section 4 recovers the QG-R1 return defect
+from referenced metric responses under a stated calibration. [H256](papers/native-three-history-shape-test/THEOREM.md)
+tests whether a fixed filter on the visible cut can reproduce the
+response.
+
+**Next question.** Can the common calibration and closed extra pair
+be obtained from the native record? Start with the three-cut comparison
+in H254 (2a). Test whether the admitted steps force that balance or
+allow two calibration rules with the same visible cuts. Keep the
+incoming field choice separate from its subsequent evolution.
+
 **Try to derive the next allowed change at $B$ from the admitted cuts,
 their composition and the retained record.** State what happens to
 balance, what survives a common change of frame and which prediction
@@ -100,5 +114,5 @@ models. The physical interaction and coupled quantum constraints remain open.
 The interpretation follows the framework's
 [Zero, Cut and Śūnya](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/744ec1882d65a32f15fb732109c9f8c42350640b/philosophy/01_zero_cut_shunya.md)
 and [native construction order](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/744ec1882d65a32f15fb732109c9f8c42350640b/operator_foundation/theory/NATIVE_PRIMITIVE_ORDER.md).
-The internal examples were checked against
+The earlier examples through H253 were checked against
 [Publications at d4409c0](https://github.com/Parveen117/Publications/tree/d4409c0a49229e44b64099ee7adf94a06f1ab24b).
