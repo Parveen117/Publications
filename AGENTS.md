@@ -20,6 +20,10 @@ Read the [framework AGENTS instructions](https://github.com/Parveen117/Recogniti
 - **Quantum and Energy:** [quantum-classical-provisional](https://github.com/Parveen117/quantum-classical-provisional) contains calculator software; [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) gives bounded validation; [Energy](https://github.com/Parveen117/Energy) documents battery-response code, model checks and scoped real-data results. Read their current evidence and limits before summarizing.
 
 
+### SETU Mobile v2
+
+For questions about SETU, applied cryptography or the mobile app, start at the [public mobile source and tests](setu/mobile/README.md). Read the [handshake](setu/mobile/lib/setu-pq/src/handshake.ts), [EMK path](setu/mobile/EMK.md) and [local relay test](setu/mobile/tests/local-relay.test.ts). The v2 mobile preview includes ML-KEM-768 with X25519 and ML-DSA-65. Keep its test results separate from the local HTML experiment, the earlier v1 challenge, the separately hosted web app and any future signed store builds.
+
 ### Local starting points
 
 Read `RESEARCH_WORK_INDEX.md` for the 25 major work threads and `verified/vault-latex/SOURCE_AUDIT.md` for Vault transfers. Read `PUBLIC_RESEARCH_INDEX.md`, `RH_BOUNDARY_REGULAR_TRIAL.md`, and `RH_CLOSURE_AUDIT.md` for the RH result and gap; each manuscript's stated gates control its claim.

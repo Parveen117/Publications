@@ -1,0 +1,18 @@
+{
+  "name": "setu-mobile-public",
+  "version": "2.0.0-preview.1",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "engines": { "node": ">=24.8.0" },
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts demo/demo.test.mjs",
+    "typecheck": "tsc -p lib/rnke && tsc -p lib/setu-pq && tsc -p client --noEmit && tsc -p relay",
+    "relay": "node --import tsx relay/start.ts",
+    "start": "pnpm --dir client exec expo start",
+    "android": "pnpm --dir client exec expo run:android",
+    "ios": "pnpm --dir client exec expo run:ios",
+    "export:mobile": "pnpm --dir client exec expo export --platform android --platform ios --max-workers 2",
+    "build:demo": "pnpm --dir demo run build"
+  },
+  "devDependencies": { "@types/node": "25.9.5", "tsx": "4.23.1", "typescript": "5.9.3" }
+}
