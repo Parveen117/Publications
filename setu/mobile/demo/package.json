@@ -1,0 +1,15 @@
+{
+  "name": "setu-mobile-local-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node --test demo.test.mjs" },
+  "dependencies": {
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0",
+    "@noble/post-quantum": "0.8.0",
+    "qrcode-generator": "2.0.4",
+    "tweetnacl": "1.0.3"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SETU Mobile Preview",
+    "slug": "setu-mobile-preview",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "scheme": "setu-mobile-preview",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": false, "bundleIdentifier": "org.setu.mobile.preview" },
+    "android": {
+      "package": "org.setu.mobile.preview",
+      "allowBackup": false,
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router", "expo-font", "expo-secure-store",
+      ["expo-camera", { "cameraPermission": "Scan the other person's SETU invitation.", "microphonePermission": false, "recordAudioAndroid": false }],
+      "expo-document-picker"
+    ]
+  }
+}

@@ -14,7 +14,11 @@ Explore the [research index](PUBLIC_RESEARCH_INDEX.md) or start with the [45° s
 > **Patent pending — rights reserved.** The repository owner confirms filed PCT and/or provisional patent applications in the related invention portfolio. This notice applies to subject matter supported by the applicable pending filings. Public disclosure is not intended to waive patent rights. Existing licences and permissions remain effective. See [PATENT_NOTICE.md](PATENT_NOTICE.md).
 <!-- patent-status-notice:end -->
 
-> **SETU web app:** [Open the live messaging app](https://connect-code-montydabas.replit.app/) · [Publications launch page](setu/index.html) · [Publication notes](setu/README.md). The web app runs with its existing relay on the linked host; this repository provides the public entry page.
+> **[SETU Mobile v2 · Android and iOS source](setu/mobile/README.md) · 14 December 2026**
+>
+> Pair without a phone number. Change one delivery counter and see why the same encrypted message is withheld. The mobile client combines hybrid post-quantum pairing, EMK path checks and local RNKE receipts.
+>
+> [Clone and run 49 tests](setu/mobile/README.md#clone-only-setu-and-run-the-tests) · [Try the one-file demo](https://github.com/Parveen117/Publications/raw/refs/heads/main/setu/mobile/index.html) · [Inspect the protocol](setu/mobile/EMK.md) · [Existing web app](https://connect-code-montydabas.replit.app/) · [Versions and scope](setu/README.md)
 
 
 > **[Published source collection — 17 repos, 3,252 files](https://zenodo.org/records/23671480)** · DOI [10.5281/zenodo.23671480](https://doi.org/10.5281/zenodo.23671480) · [Exact commits and verification](COLLECTION_ARCHIVE.md). Snapshot: 26 October 2026.

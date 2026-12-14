@@ -8,6 +8,12 @@ source's own assumptions and claim ledger.
 The [cross-repository archive index](PUBLIC_RESEARCH_INDEX.md) serves a
 different purpose: dated provenance for public repositories and Zenodo.
 
+## SETU Mobile v2
+
+[Android and iOS source, local relay and 49 tests](setu/mobile/README.md) · [EMK and RNKE verification](setu/mobile/EMK.md)
+
+The 14 December 2026 preview applies recognition to messaging. One test changes the sender counter after the relay has checked the signature. The recipient withholds the message while the original delivery remains decryptable. The public package also includes offline document signatures.
+
 ## Foundations and operator tools
 
 | # | Work | Starting point | Current scope |
