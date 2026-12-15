@@ -7,6 +7,10 @@ Read this repository's README and claim/evidence files first; its own scope cont
 ## Continuing the quantum gravity programme
 
 Start with [the research direction](QUANTUM_GRAVITY_DIRECTION.md).
+Translate each conventional research question into a comparison before
+proceeding. State what two histories share, what the earlier cut retains,
+and which later reading can distinguish them. Keep the original physical
+target explicit so the conclusion can be translated back.
 Ask which relation is to be formed and what it distinguishes. How
 does forming AB change the possibilities or response at BC? A, B and C
 label roles. “First cut” refers to the order of construction. Leave
