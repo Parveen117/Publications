@@ -110,6 +110,7 @@ CHECKS = (
     ("H260", "native-winding-inertia", "verify_exact.py"),
     ("H261", "native-winding-inertia", "verify_witness.py"),
     ("H262", "native-winding-inertia", "verify_shape.py"),
+    ("H263", "native-winding-inertia", "verify_evolution.py"),
 )
 
 parser = argparse.ArgumentParser(description=__doc__)

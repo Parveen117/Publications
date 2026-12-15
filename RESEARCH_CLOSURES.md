@@ -1,10 +1,16 @@
 # Research closure ledger
 
+## 15 December 2026 — H263 marked shape evolution
+
+[H263](papers/native-winding-inertia/H263.md) supplies H262's positive-area propagator for its specified ordering and form closure. The same preparation gives a finite joint fidelity above the separability threshold. [Replay](papers/native-winding-inertia/VERIFICATION.md) checks the finite arithmetic. It leaves the functional analysis to the written proof.
+
+**Open.** Construct observable local axes under spatial constraints, justify the phase reference and clock, and calibrate a real joint measurement. Entanglement within the marked tensor product does not establish quantization of the full gravitational field.
+
 ## 15 December 2026 — Source discrimination and a finite shape transition
 
 [H259–H262 Python records](papers/native-winding-inertia/VERIFICATION.md) cover 18 check groups and 20 rejection controls. [H261](papers/native-winding-inertia/H261.md) separates a specific excited state from a positive common projection model at matched mean geometry. [H262](papers/native-winding-inertia/H262.md) derives a conditional finite occupation interval by bounding the residual of a trial trajectory in the joint shape and matter space.
 
-**Open.** Establish physical quadrature and phase references, construct the H262 propagator with the required domain, recover the full spatial constraints and connect either protocol to observations. Occupation alone cannot identify quantum gravity.
+**Open.** Establish physical quadrature and phase references, recover the full spatial constraints and connect either protocol to observations. Occupation alone cannot identify quantum gravity.
 
 ## 15 December 2026 — Winding and inertia
 

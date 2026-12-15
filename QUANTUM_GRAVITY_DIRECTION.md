@@ -105,6 +105,8 @@ select that integer and preserve the measurement convention?
 
 **Which measurement can distinguish the sources?** [H261](papers/native-winding-inertia/H261.md) uses four field settings on fresh copies of a specified state. [H262](papers/native-winding-inertia/H262.md) asks separately how fluctuations of the transverse shape affect a subsequent oscillator reading. The [Python checks](papers/native-winding-inertia/VERIFICATION.md) give the assumptions and rejection criteria. Can either comparison be implemented with a reference supplied by the relations themselves?
 
+**Which relation survives a joint measurement?** [H263](papers/native-winding-inertia/H263.md) gives the evolution for the marked shape and a finite separation from mixtures of product states. The joint projector preserves the combined angular charge. Its three local settings need phase references. Can a relational measurement realize that projector after the external marking is removed?
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or

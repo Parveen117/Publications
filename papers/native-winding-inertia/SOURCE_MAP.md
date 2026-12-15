@@ -26,5 +26,7 @@ The momentum contribution from a circle is standard Kaluza–Klein kinematics. S
 
 ## Follow-up work
 
+- [H263](H263.md) applies the Kisyński common-form theorem to the marked H262 model and its packet, then bounds two projectors. [Radial arithmetic](radial.py) and [Python checks](verify_evolution.py) verify the finite calculations. The domain argument and physical interpretation require separate review.
+
 - [H261](H261.md) uses the same one-pair commutator at a different state preparation. It compares four field quadrature settings using an explicit positive-square test. See its section 4 for prior work on phase-space tests.
 - [H262](H262.md) uses H260's marked pair and shape equation to choose a reduced action. The coupled shape quantization draws on [H234](../native-helical-quantum-area-clock/THEOREM.md) and [H245](../native-duality-winding-quantum-area-clock/THEOREM.md). Those chapters impose spatial constraints in other sectors. The new probability bound assumes a marked reference and regular area evolution.

@@ -1,10 +1,12 @@
-# QG-H259–H262 · Winding, effective inertia and quantum shape
+# QG-H259–H263 · Winding, effective inertia and quantum shape
 
 15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
 
 [Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
 
-**Evidence status.** Four Python verifiers cover 18 exact groups and 20 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
+**[H263 · Evolution and a joint test](H263.md)** supplies the positive-area evolution used in H262 and narrows its probability interval to 0.669%–0.739%. Joint fidelity with a specified target exceeds 0.577. Separable mixtures cannot exceed 0.5 for these operators. [Python verifier](verify_evolution.py) · [Exact record](H263.json).
+
+**Evidence status.** Five Python verifiers cover 23 exact groups and 25 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 
@@ -57,7 +59,7 @@ A classical ensemble with the same second moments on a common mean metric can re
 
 [H261](H261.md) changes the source state while retaining the same mean geometry as a classical Gaussian ensemble. For a particular excited preparation, four quadrature settings give $W=1-2/e-3/e^2<-1/8$. Every common positive distribution with the stated projection rule gives $W\ge0$. This test needs direct access to the source. The squeezed Gaussian example in H260 does not yield the violation.
 
-[H262](H262.md) promotes the transverse shape to a quantum variable with an external area clock. Starting from a specified radial packet and a reference vacuum, the probability of occupation two lies strictly between $1/500$ and $1/64$ at area $11/10$ under the stated Hamiltonian and evolution assumptions. This model uses a marked phase and leaves the full spatial constraints open.
+[H262](H262.md) promotes the transverse shape to a quantum variable with an external area clock. Starting from a specified radial packet and a reference vacuum, the probability of occupation two lies strictly between $1/500$ and $1/64$ at area $11/10$ under the stated Hamiltonian and evolution assumptions. [H263](H263.md) resolves the evolution assumption for a specific form closure. This model uses a marked phase and leaves the full spatial constraints open.
 
 ## Controls and open questions
 

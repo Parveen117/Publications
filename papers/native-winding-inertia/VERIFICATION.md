@@ -1,17 +1,17 @@
-# Replaying the H259–H262 prediction checks
+# Replaying the H259–H263 prediction checks
 
-15 December 2026 · Python 3.12 · 18 exact check groups · 20 rejection controls
+15 December 2026 · Python 3.12 · 23 exact check groups · 25 rejection controls
 
 These are reproducible checks on specified equations. The JSON files record calculated predictions and input hashes. There are no laboratory observations in this directory.
 
 ## Run from the Publications root
 
 ```sh
-python3.12 scripts/replay_native_qg_exact.py --only H259 H260 H261 H262
+python3.12 scripts/replay_native_qg_exact.py --only H259 H260 H261 H262 H263
 python3.12 papers/native-winding-inertia/crosscheck.py
 ```
 
-The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The four registered verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. The earlier historical chapters are outside the scope of this run.
+The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The five registered verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. Before merging, all 95 previous registry entries passed locally. The five chapters above were then replayed together after adding H263. For the entire 96-entry registry, omit the selection flag and chapter IDs.
 
 | Claim | Replay | What was checked |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The four
 | [H260](H260.json) | [verify_exact.py](verify_exact.py) | Six groups, seven rejections. Stress, graph and bracket, covariance evolution, fourth derivative from the five real ODEs, comparison constants, particle and wave checks. Forty finite comparisons. |
 | [H261](H261.json) | [verify_witness.py](verify_witness.py) | Four groups, five rejections. The matched moments, positive classical square, Gaussian Fourier derivatives, strict rational margin, error budget and synthetic decisions. |
 | [H262](H262.json) | [verify_shape.py](verify_shape.py) | Four groups, three rejections. The shape variation, pair phases and charge, exact radial integrals and finite norm-to-probability bound. |
+| [H263](H263.json) | [verify_evolution.py](verify_evolution.py) | Five groups, five rejections. Radial conjugation, time recursion, two integrated residual calculations, joint projector including leakage and conditional tail bound. |
 
 [certificate.py](certificate.py) binds the selected inputs to the results by SHA-256. The winding paper is bound by its LaTeX source. Hashes detect changes relative to the recorded version. They do not authenticate an author. Keep line endings as committed. Only a maintainer intentionally rebuilding a reviewed baseline should call a chapter verifier with `--write`. A mismatch warrants investigation before regeneration. In temporary copies, editing the JSON or the H262 manuscript triggered a mismatch. Changing the kinetic coefficient from $1/10$ to $1/9$ failed the radial norm calculation itself.
 
@@ -55,5 +56,7 @@ python3.12 audit_readings.py witness -- -0.36788 -0.36788 -0.40601 -0.40601 1638
 - **compare** takes winding, area increment, $\Delta^2$, the two log readings for the second-moment preparation, the two for the single-field reference and the individual log error. The interval of possible differences is widened by four times that error. If it misses the analytic window, the joint model and preparation fail this test. For the stated example the necessary window is $[1/57600,1/6400]$. Agreement with this broad bound alone does not validate the full predicted curve.
 - **witness** takes four mean cosines in the order of [H261](H261.md), the fixed count per setting and an independently established per-setting bias bound. A rejection is conditional on the projection and sampling assumptions. The supplied values are rounded examples.
 - **H262** uses its own initial packet, shape Hamiltonian and fixed occupation basis. A sufficiently precise measured probability interval disjoint from $(1/500,1/64)$ at $r=11/10$ challenges that combination. [The calculation](H262.md) bounds evolution error only. It supplies no real apparatus or empirical error model.
+
+- **H263** uses the same packet as H262. The new bounds for occupation two are 0.669%–0.739%. The joint test requires coherent shape and matter measurements. [Section 5](H263.md#5-three-settings-no-discarded-events) gives the fixed decision and bias budget. No trial may be discarded on the basis of its projection outcome.
 
 The certificates test distinct conditional predictions. They cannot turn a mismatch into an attribution to one particular physical cause.

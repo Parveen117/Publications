@@ -22,6 +22,8 @@ The [public repository map](https://github.com/Parveen117/Recognition-Kernel-Fra
 > **[Work index — 25 major research threads](RESEARCH_WORK_INDEX.md)** · [Observer measurement programme](papers/observer-measurement-problem/README.md) · [Reviewed Vault LaTeX and verification scope](verified/vault-latex/README.md) · [Public repository evidence index](PUBLIC_RESEARCH_INDEX.md) · [Dated provenance](RESEARCH_PROVENANCE.md) · [Governance](GOVERNANCE.md). Cite the exact version used.
 
 > **[Quantum gravity](QUANTUM_GRAVITY_DIRECTION.md)** · Which relation are we trying to form, and how does it change the next one? [Research record](QUANTUM_GRAVITY_RESEARCH.md) · [Open questions](QUANTUM_GRAVITY_GATE_MAP.md)
+>
+> **[Latest quantum gravity result · H263](papers/native-winding-inertia/H263.md)** · At a fixed area step in a reduced model, the predicted joint fidelity of transverse shape and matter exceeds 0.577. Separable states cannot exceed 0.5 with the specified measurements. [Replay the Python checks](papers/native-winding-inertia/VERIFICATION.md) · [Exact record](papers/native-winding-inertia/H263.json). This is a model prediction. No experimental data are claimed.
 
 Latest RH continuation: [BRT-T64--T74 — complete-source positivity through L=1](RH_BOUNDARY_REGULAR_TRIAL.md#brt-t64-a-width-dependent-complement-comparison-with-boundary-energy-allocation).
 

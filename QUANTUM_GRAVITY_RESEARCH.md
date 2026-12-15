@@ -5,6 +5,10 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — Evolution and a joint shape–matter measurement
+
+[H263](papers/native-winding-inertia/H263.md) establishes the evolution required by H262 for the chosen Friedrichs realization at positive area. A finite polynomial trial with an integrated residual bound narrows the occupation-two probability to 0.669%–0.739% for the H262 packet at area 11/10. A joint fidelity lies between 0.577 and 0.584 against a separable ceiling of 0.5. The [Python record](papers/native-winding-inertia/H263.json) checks two exact integrations and projection bounds. The propagation proof is analytic. A physical subsystem split and reference for the measurements remain open.
+
 ## 15 December 2026 — Prediction checks and a quantum transverse shape
 
 [H259–H262 verification](papers/native-winding-inertia/VERIFICATION.md) adds four Python certificates, including exact fourth-order response algebra, 40 interval comparisons and six separate numerical cross-checks. [H261](papers/native-winding-inertia/H261.md) gives four source measurements that distinguish a specific excited state from a common positive projection model, even when a Gaussian ensemble reproduces the mean geometry. [H262](papers/native-winding-inertia/H262.md) quantizes the transverse shape in a marked sector with an external area clock. Under its stated dynamics and packet, the occupation-two probability at area $11/10$ lies strictly between $1/500$ and $1/64$. These are conditional calculations without observational data.

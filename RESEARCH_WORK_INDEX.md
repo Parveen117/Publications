@@ -217,6 +217,8 @@ quantum state gates open.
 
 [H261–H262](papers/native-winding-inertia/VERIFICATION.md) add a source test with four quadrature settings, a finite transition bound with quantum transverse shape and Python certificates for H259 through H262.
 
+[H263](papers/native-winding-inertia/H263.md) establishes the evolution used by H262, tightens the numerical interval and derives a joint measurement with a separable ceiling. [Exact record](papers/native-winding-inertia/H263.json).
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
