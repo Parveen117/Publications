@@ -43,6 +43,23 @@ The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The seve
 
 **Separate numerical cross-check.** [crosscheck.py](crosscheck.py) evolves the lift $C$, two columns of the Maxwell potential, shear and log circumference with mpmath at 55 decimal digits. It reconstructs the moments from the field rather than integrating their closed ODE. It checks $\det C=r$ and compares with the printed enclosures for windings $1,-2$ and initial $E=1,4/5,0$ at the outer window endpoint. All six matched. This solver is a consistency check. The rigorous truncation and rounding bounds belong to the integer interval calculation.
 
+## Optional independent calculation of the exchange probabilities
+
+[Run the Galerkin cross-check](crosscheck_exchange.py) with NumPy and SciPy (tested with 2.3.5 and 1.17.0). These are optional dependencies outside the exact runner.
+
+```sh
+python3.12 papers/native-winding-inertia/crosscheck_exchange.py
+```
+
+The script constructs an orthonormal radial basis separately for each angular harmonic by two passes of Gram–Schmidt with 100-point Gauss–Laguerre quadrature. It uses the kinetic energy form and integrates the projected Schrödinger equation with DOP853. The calculation shares the stated physical model but uses neither the trial weights nor the polynomial residual recurrence. It checks four different radial dimensions and occupation cutoffs in each sector. The last two estimates must agree to within $10^{-9}$.
+
+| Model | Two excitations, one packet | Double minus, two copies |
+| --- | ---: | ---: |
+| Marked | 0.00702258774 | 0.00718218560 |
+| Neutral | 0.01376819999 | 0.01411743472 |
+
+The entries are approximate probabilities on a scale of zero to one. Agreement across cutoffs is a consistency check. The rigorous limits come from the residual calculations in H263 and H265.
+
 ## How a reading could disagree
 
 The following are **synthetic examples** of [audit_readings.py](audit_readings.py). The script accepts decimal or rational arguments. It cannot establish that an apparatus satisfies the required preparation, clocks, independence or error budgets.
