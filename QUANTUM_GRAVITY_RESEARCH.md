@@ -1,5 +1,74 @@
 # Quantum gravity: canonical research record
 
+**[Start with the relation](QUANTUM_GRAVITY_DIRECTION.md).** Which
+distinction does forming a relation make possible, and what changes
+for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
+separates the open physical questions from the dated results below.
+
+## 15 December 2026 — Evolution and a joint shape–matter measurement
+
+[H263](papers/native-winding-inertia/H263.md) establishes the evolution required by H262 for the chosen Friedrichs realization at positive area. A finite polynomial trial with an integrated residual bound narrows the occupation-two probability to 0.669%–0.739% for the H262 packet at area 11/10. A joint fidelity lies between 0.577 and 0.584 against a separable ceiling of 0.5. The [Python record](papers/native-winding-inertia/H263.json) checks two exact integrations and projection bounds. The propagation proof is analytic. A physical subsystem split and reference for the measurements remain open.
+
+## 15 December 2026 — Prediction checks and a quantum transverse shape
+
+[H259–H262 verification](papers/native-winding-inertia/VERIFICATION.md) adds four Python certificates, including exact fourth-order response algebra, 40 interval comparisons and six separate numerical cross-checks. [H261](papers/native-winding-inertia/H261.md) gives four source measurements that distinguish a specific excited state from a common positive projection model, even when a Gaussian ensemble reproduces the mean geometry. [H262](papers/native-winding-inertia/H262.md) quantizes the transverse shape in a marked sector with an external area clock. Under its stated dynamics and packet, the occupation-two probability at area $11/10$ lies strictly between $1/500$ and $1/64$. These are conditional calculations without observational data.
+
+## 15 December 2026 — Winding, gravity and effective inertia
+
+[H259](papers/native-winding-inertia/README.md) derives opposite integer phases on a regular cylinder with a homogeneous marked transverse Gram. In the classical H258 preparation, three circumference readings distinguish zero from nonzero winding. A full trace criterion recovers the absolute integer.
+
+[H260](papers/native-winding-inertia/winding.pdf) reduces the nonzero Maxwell harmonic to a canonical pair. Under a stated semiclassical prescription its intensity and shear source obey a strict uncertainty bound. The coupled moments admit a changed classical geometry. At equal initial energy and winding, the two circumferences first differ at fourth order in the area increment. Page 8 gives a finite comparison. For a test ray at fixed circle momentum, the effective mass times circumference stays constant. The same mean geometry can arise from a classical ensemble. [LaTeX](papers/native-winding-inertia/winding.tex) · [Assumptions and sources](papers/native-winding-inertia/SOURCE_MAP.md).
+
+## 15 December 2026 — Generalized Euler return and a finite probe
+
+[H258](papers/native-generalized-euler-return/README.md) derives the parity condition for a global lift of the H257 phase pair. Under the H254 equations, a prescribed periodic phase gives an area-dependent strength with an exact balance including accumulated shear. Two ordinary periodic inputs return to the same scalar sign. With matched initial shape derivatives and strengths, zero and one turn give opposite sides of the finite H255 threshold $1/320$ at area four and step $1/64$. [Derivation](papers/native-generalized-euler-return/return.pdf) · [LaTeX](papers/native-generalized-euler-return/return.tex).
+
+## 15 December 2026 — What the Euler half-turn retains
+
+[H257](papers/native-euler-cut-inverse/THEOREM.md) inverts H254 on regular transverse Gram patches using the modulus and phase of the mixed residual. Two independent real equations give the only candidate strengths, with a further consistency test. One corner strength suffices even when this linear system degenerates. The [worked examples](papers/native-euler-cut-inverse/EXAMPLES.md) give zero, one, two and continuously many strength assignments, and exhibit a nonsingular H199 corner. The two-answer case gives a fourfold difference in the leading squared response to a marked H255 probe.
+
+This is a written classical inverse result with evolved data. The half-turn alone leaves the motion arbitrary. Selection of the incoming field and the physical calibration from bare cuts remain open.
+
+## 12 December 2026 — How one relation changes a crossing response
+
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) asks for the same step calibration around either side of a rectangle. Within a smooth two-direction class, a focusing rule, a closed extra pair of readings, exchange symmetry and the splitting of one affine stretch fix the mixed coefficients. The result agrees with the marked classical Einstein–Maxwell reduction. A three-cut formula tests the focusing assumption. Removing the split test leaves different possible area laws.
+
+[H255](papers/native-transported-relation-spin/THEOREM.md) gives the crossing response as a unitary two-component map plus a shift. Two incoming histories with the same geometry, calibration and final potential give opposite marked spin curvature at a common arrival, of magnitude at least 1/8 in the specified example. With a reference crossing input the squared spin contrast determines the QG-R1 return defect of those orders. An isolated two-level receiver misses the overall sign at that setting. A different setting gives orthogonal outputs in an added coherent encoding.
+
+[H256](papers/native-three-history-shape-test/THEOREM.md) compares three histories with the same next input. Any fixed linear filter on Gram entries followed by scalar normalization preserves collinearity. The coupled response has a strictly negative leading determinant, including a vacuum term. The proof also bounds the number of fixed input features needed to cover multiple field strengths.
+
+The calibration already contains the directional null constraints under the physical interpretation. Its native origin, the initial extra pair, a physical receiver and the coupled quantum constraints remain open.
+
+## 12 December 2026 — An internal direction that can retain a record
+
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) assigns an internal two-channel state to the responding system. A normalized positive update turns a pure cut by a double commutator and gives a reciprocal alignment law when both sources move. A raw reversal of two inputs can leave a signal even after complete erasure of the first. With a common final input, five settings instead predict three more at fixed delay.
+
+The proposed [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) distinguishes the spectroscopy of a transient response from this conditional experiment. Ordinary optical transmission can reproduce the entire model. The physical carrier, exposure law and any link to gravity remain open.
+
+## 12 December 2026 — Matter as a record of moving cuts
+
+[H250](papers/native-matter-cut-order/THEOREM.md) transfers the two H248 orders to an allowed pair of matter quanta. Separate matter and shape states agree at handover. Every scalar spin-loop word also agrees. The subsequent coupled evolution gives opposite slopes for one terminal helicity probability and opposite angular recoil. At 45 degrees a zero-helicity check destroys the distinction even when its outcome is discarded. With no writing operations the same detector reads a signed radial current at cubic order in the clock interval.
+
+[H251](papers/native-helicity-observable-algebra/THEOREM.md) proves that arbitrary ordered products of the transported yes projector separate normal states at fixed nonzero momentum, winding and positive even occupation. [H252](papers/native-forward-matter-tomography/THEOREM.md) gives forward protocols on specified packet spaces. A known common radial envelope permits two matter phases and one terminal bit per run. The [schedule generator](papers/native-forward-matter-tomography/schedule.py) lists 43 settings for occupation two. A second protocol uses one coherent memory qubit for an unknown state in a finite radial space.
+
+The relative writing operations, controllable phases, calibrated clock and repeated preparations are explicit assumptions. The helical Einstein–Maxwell model supplies the propagation. Deriving that interaction from the native cut law, finite-resolution performance and the extension beyond the reduced sector remain open.
+
+## 12 December 2026 — A moving zero, a travelling record and its backreaction
+
+[H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a moving rank-two balance plane. Two three-step excursions, taken in either order, use the same directed links. Every prefix stays balanced. One fixed binary receiver separates the two orders perfectly at 45 degrees. Two longer words with identical full transport show why this passenger cannot authenticate an arbitrary history. The [streaming example](papers/native-moving-zero-passenger/passenger.py) passes only projectors to the passenger.
+
+[H249](papers/native-cut-passenger-backreaction/THEOREM.md) lets H246's quantum angles control those excursions coherently. A single arrival measurement has yes probabilities 3/4 and 1/4 on preparations with identical individual states. It reads the proposed force quadrature, preserves total momentum and raises the mean two-cut energy by twice the squared action scale. We give a sharp energy bound for a calibrated binary response. For weaker signal, visiting each source only once imposes a strictly higher lower bound than joint access.
+
+The transport rule, coherent controls and receiver calibration are explicit inputs. The force inference depends on H246's Hamiltonian. A physical source, independent detector and gravitational coupling are open.
+
+## 12 December 2026 — Two moving cuts and tests of their interaction
+
+[H246](papers/native-two-moving-cuts/THEOREM.md) uses the ordered R36 product on a shared response block. When the second cut supplies the moving reference for the CID-D2 potential, independent inertias give reciprocal accelerations proportional to the product of overlap and signed curvature. Equal signed curvature at 30 and 150 degrees gives opposite acceleration. A periodic quantum pair has identical one-cut states and energy distributions with opposite initial transfer and a finite interval of sign control.
+
+[H247](papers/native-cut-potential-and-inertia/THEOREM.md) separates the closed-work condition of Information Invariance v5 from the pooling rule that selects the potential. Matching two pulse sizes on each independent linear phase channel fixes the inertia in the stated normalization. Reusing H199's normalized tangent directions for the increments conflicts with that calibration by a finite lower bound of 1/8 at the specified pulse. Within a divergence-form quantization, separate energy tests identify potential shape and mixed inertia. The [offline comparison](papers/native-cut-potential-and-inertia/cut_explorer.html) shows the alternatives.
+
+The cut angles and operation parameter have no established physical calibration. The comparison with H205 uses its marked corner hypotheses. Neither paper derives the Einstein–Maxwell area condition, a universal gravitational coupling or the full quantum constraints.
+
 ## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
 
 [H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) constructs a second consistent helical Einstein–Maxwell sector with additional electric–magnetic duality winding. Stress preservation in this smooth marked setup forces affine winding. A pair with identical initial stress has distinct cubic metric derivatives, −4 and −12, at the same event. A rotation-invariant area-clock momentum reading also distinguishes them (−3/2 and −9/2).

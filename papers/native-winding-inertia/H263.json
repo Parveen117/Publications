@@ -1,0 +1,50 @@
+{
+  "chapter": "H263",
+  "evidence": {
+    "F_strict": [
+      "577/1000",
+      "73/125"
+    ],
+    "P2_strict": [
+      "669/100000",
+      "739/100000"
+    ],
+    "conditional_one_sided_tail_below": "1/10000",
+    "copies_per_setting": 4096,
+    "decision_cut": "43/80",
+    "integrated_residual_squared": "192455047455502900885810144854174141231350355726036733830697/45414170819297280000000000000000000000000000000000000000000000000",
+    "max_combined_bias": "1/160",
+    "norm_error_below": "103/50000",
+    "scope": "Finite arithmetic under the H263 written propagation argument.",
+    "separable_ceiling": "1/2",
+    "trial_F_bracket": [
+      "30593495782137822656728166013846442479318747421450448966201/52672757760000000000000000000000000000000000000000000000000",
+      "122373984113043695350147351759251508073547969548809267873967/210691031040000000000000000000000000000000000000000000000000"
+    ],
+    "trial_P2": "2059809212576937410744226805377229547108439288947/292626432000000000000000000000000000000000000000000"
+  },
+  "exact_groups": [
+    "radial_operator",
+    "time_recurrence",
+    "finite_bounds",
+    "logical_projector",
+    "sampling"
+  ],
+  "rejections": [
+    "overconfident pair lower bound",
+    "overconfident pair upper bound",
+    "inflated fidelity floor",
+    "underestimated residual",
+    "excess evolution uncertainty"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H262.md": "d0c60b64bda1a79992a37cdf12cad0673800e059c367680c50ae67421eee2358",
+    "H263.md": "c5ef013c15a9c5c13a7cf59f614e2c6a8df5b8cb003a7ea51225fddbc149d029",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "radial.py": "40b62ec89c5815be246637057e196ad14f15301e5ae204a6061313d84324b96e",
+    "verify_evolution.py": "f7c02692f3ba2ed7f565a30ecc5e367b7b7fc0c07a279d046e386cb1a37b97f3"
+  },
+  "status": "PASS"
+}

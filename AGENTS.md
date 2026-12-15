@@ -4,6 +4,21 @@
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
 
+## Continuing the quantum gravity programme
+
+Start with [the research direction](QUANTUM_GRAVITY_DIRECTION.md).
+Ask which relation is to be formed and what it distinguishes. How
+does forming AB change the possibilities or response at BC? A, B and C
+label roles. “First cut” refers to the order of construction. Leave
+the question of an earliest entity open.
+
+Check the [research record](QUANTUM_GRAVITY_RESEARCH.md) and
+[gate map](QUANTUM_GRAVITY_GATE_MAP.md) for the assumptions behind each
+result. Separate native information-curvature from metric curvature.
+Identify any physical clock, matter model or interaction supplied as
+input. A proposed carrier or experiment illustrates the question.
+Keep this starting point visible when adding dated results.
+
 ## Cross-repository reading and response rule
 
 This repository is one part of the Parveen117 Recognition Kernel research
