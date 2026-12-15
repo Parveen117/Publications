@@ -225,6 +225,8 @@ quantum state gates open.
 
 [H263](papers/native-winding-inertia/H263.md) establishes the evolution used by H262, tightens the numerical interval and derives a joint measurement with a separable ceiling. [Exact record](papers/native-winding-inertia/H263.json).
 
+[H264–H265](papers/native-winding-inertia/H264.md) distinguish diagonal agreement from entanglement and compare two copies without an absolute angle. [Translation-neutral model](papers/native-winding-inertia/H265.md) · [Replay](papers/native-winding-inertia/VERIFICATION.md).
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

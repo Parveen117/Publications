@@ -107,6 +107,8 @@ select that integer and preserve the measurement convention?
 
 **Which relation survives a joint measurement?** [H263](papers/native-winding-inertia/H263.md) gives the evolution for the marked shape and a finite separation from mixtures of product states. The joint projector preserves the combined angular charge. Its three local settings need phase references. Can a relational measurement realize that projector after the external marking is removed?
 
+**Can a copy supply its own reference?** [H264](papers/native-winding-inertia/H264.md) compares two shapes and two matter systems by their exchange signs. The same unknown rotation on both copies cancels. [H265](papers/native-winding-inertia/H265.md) removes the choice of origin for global circle translations in a two-mode sector. The open step is to obtain the controlled exchange from operations allowed by the constraints, with a bound on relative drift between preparations.
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or

@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 15 December 2026 — H264–H265 local exchange and circle translations
+
+[H264](papers/native-winding-inertia/H264.md) removes the need for an absolute measurement angle using two independently prepared copies with a fixed relative identification. [H265](papers/native-winding-inertia/H265.md) imposes zero momentum under global translations in a two-mode sector. Its neutral pair ladder has different matrix elements from the marked even ladder. Occupation and exchange bounds have [replayable finite checks](papers/native-winding-inertia/VERIFICATION.md).
+
+**Open.** Build the local exchange operations, establish independent copies and a realistic error budget, choose the physical sector and impose the remaining local gravitational constraints. The sign test does not measure H263 fidelity directly.
+
 ## 15 December 2026 — H263 marked shape evolution
 
 [H263](papers/native-winding-inertia/H263.md) supplies H262's positive-area propagator for its specified ordering and form closure. The same preparation gives a finite joint fidelity above the separability threshold. [Replay](papers/native-winding-inertia/VERIFICATION.md) checks the finite arithmetic. It leaves the functional analysis to the written proof.

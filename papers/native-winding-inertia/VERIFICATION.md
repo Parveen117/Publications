@@ -1,17 +1,17 @@
-# Replaying the H259–H263 prediction checks
+# Replaying the H259–H265 prediction checks
 
-15 December 2026 · Python 3.12 · 23 exact check groups · 25 rejection controls
+15 December 2026 · Python 3.12 · 32 exact check groups · 35 rejection controls
 
 These are reproducible checks on specified equations. The JSON files record calculated predictions and input hashes. There are no laboratory observations in this directory.
 
 ## Run from the Publications root
 
 ```sh
-python3.12 scripts/replay_native_qg_exact.py --only H259 H260 H261 H262 H263
+python3.12 scripts/replay_native_qg_exact.py --only H259 H260 H261 H262 H263 H264 H265
 python3.12 papers/native-winding-inertia/crosscheck.py
 ```
 
-The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The five registered verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. Before merging, all 95 previous registry entries passed locally. The five chapters above were then replayed together after adding H263. For the entire 96-entry registry, omit the selection flag and chapter IDs.
+The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The seven selected verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. For the entire 98-entry registry, omit the selection flag and chapter IDs.
 
 | Claim | Replay | What was checked |
 | --- | --- | --- |
@@ -20,6 +20,8 @@ The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The five
 | [H261](H261.json) | [verify_witness.py](verify_witness.py) | Four groups, five rejections. The matched moments, positive classical square, Gaussian Fourier derivatives, strict rational margin, error budget and synthetic decisions. |
 | [H262](H262.json) | [verify_shape.py](verify_shape.py) | Four groups, three rejections. The shape variation, pair phases and charge, exact radial integrals and finite norm-to-probability bound. |
 | [H263](H263.json) | [verify_evolution.py](verify_evolution.py) | Five groups, five rejections. Radial conjugation, time recursion, two integrated residual calculations, joint projector including leakage and conditional tail bound. |
+| [H264](H264.json) | [verify_swap.py](verify_swap.py) | Five groups, five rejections. Product and mixture controls, two-copy projectors, phase drift and correlated-copy traps, the marked tail and exact count bounds. |
+| [H265](H265.json) | [verify_neutral.py](verify_neutral.py) | Four groups, five rejections. Local source homogeneity, global circle charge, neutral pair ladder and full residual calculation by two time integrations. |
 
 [certificate.py](certificate.py) binds the selected inputs to the results by SHA-256. The winding paper is bound by its LaTeX source. Hashes detect changes relative to the recorded version. They do not authenticate an author. Keep line endings as committed. Only a maintainer intentionally rebuilding a reviewed baseline should call a chapter verifier with `--write`. A mismatch warrants investigation before regeneration. In temporary copies, editing the JSON or the H262 manuscript triggered a mismatch. Changing the kinetic coefficient from $1/10$ to $1/9$ failed the radial norm calculation itself.
 
@@ -41,6 +43,23 @@ The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The five
 
 **Separate numerical cross-check.** [crosscheck.py](crosscheck.py) evolves the lift $C$, two columns of the Maxwell potential, shear and log circumference with mpmath at 55 decimal digits. It reconstructs the moments from the field rather than integrating their closed ODE. It checks $\det C=r$ and compares with the printed enclosures for windings $1,-2$ and initial $E=1,4/5,0$ at the outer window endpoint. All six matched. This solver is a consistency check. The rigorous truncation and rounding bounds belong to the integer interval calculation.
 
+## Optional independent calculation of the exchange probabilities
+
+[Run the Galerkin cross-check](crosscheck_exchange.py) with NumPy and SciPy (tested with 2.3.5 and 1.17.0). These are optional dependencies outside the exact runner.
+
+```sh
+python3.12 papers/native-winding-inertia/crosscheck_exchange.py
+```
+
+The script constructs an orthonormal radial basis separately for each angular harmonic by two passes of Gram–Schmidt with 100-point Gauss–Laguerre quadrature. It uses the kinetic energy form and integrates the projected Schrödinger equation with DOP853. The calculation shares the stated physical model but uses neither the trial weights nor the polynomial residual recurrence. It checks four different radial dimensions and occupation cutoffs in each sector. The last two estimates must agree to within $10^{-9}$.
+
+| Model | Two excitations, one packet | Double minus, two copies |
+| --- | ---: | ---: |
+| Marked | 0.00702258774 | 0.00718218560 |
+| Neutral | 0.01376819999 | 0.01411743472 |
+
+The entries are approximate probabilities on a scale of zero to one. Agreement across cutoffs is a consistency check. The rigorous limits come from the residual calculations in H263 and H265.
+
 ## How a reading could disagree
 
 The following are **synthetic examples** of [audit_readings.py](audit_readings.py). The script accepts decimal or rational arguments. It cannot establish that an apparatus satisfies the required preparation, clocks, independence or error budgets.
@@ -58,5 +77,11 @@ python3.12 audit_readings.py witness -- -0.36788 -0.36788 -0.40601 -0.40601 1638
 - **H262** uses its own initial packet, shape Hamiltonian and fixed occupation basis. A sufficiently precise measured probability interval disjoint from $(1/500,1/64)$ at $r=11/10$ challenges that combination. [The calculation](H262.md) bounds evolution error only. It supplies no real apparatus or empirical error model.
 
 - **H263** uses the same packet as H262. The new bounds for occupation two are 0.669%–0.739%. The joint test requires coherent shape and matter measurements. [Section 5](H263.md#5-three-settings-no-discarded-events) gives the fixed decision and bias budget. No trial may be discarded on the basis of its projection outcome.
+
+- **H264–H265** compare exchange signs on two copies. [H264, section 5](H264.md#5-a-fixed-count-protocol-and-an-explicit-failure-budget) specifies 6,144 independent pairs and a maximum of two incorrectly labeled outcomes. The synthetic command below runs from the paper directory. Supply counts for ++, +−, −+, −− in that order, then the independent bound on relabelings. Do not use the rule for lost trials or unbounded drift. This is a separability test. Distinguishing the two [occupation and sign intervals](H265.md) needs its own precision analysis.
+
+```sh
+python3.12 swap_readout.py 6125 1 1 17 2
+```
 
 The certificates test distinct conditional predictions. They cannot turn a mismatch into an attribution to one particular physical cause.

@@ -1,12 +1,16 @@
-# QG-H259–H263 · Winding, effective inertia and quantum shape
+# QG-H259–H265 · Winding, effective inertia and quantum shape
 
 15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
 
 [Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
 
+**[H264 · What survives a change of diagonal?](H264.md)** Matching readings can arise from a shared classical bit. Two independent copies allow a stronger test using local exchange signs. It needs stable relative alignment. [Count protocol](swap_readout.py) · [Certificate](H264.json).
+
+**[H265 · No chosen circle origin](H265.md)** retains the sine and cosine amplitudes, then projects onto zero circle momentum. For this two-mode vacuum, the probability of one neutral pair at area 11/10 lies between 1.270% and 1.507%. The two-copy double-minus probability lies between 1.253% and 1.592%. The marked and neutral models use different vacua. [Certificate](H265.json).
+
 **[H263 · Evolution and a joint test](H263.md)** supplies the positive-area evolution used in H262 and narrows its probability interval to 0.669%–0.739%. Joint fidelity with a specified target exceeds 0.577. Separable mixtures cannot exceed 0.5 for these operators. [Python verifier](verify_evolution.py) · [Exact record](H263.json).
 
-**Evidence status.** Five Python verifiers cover 23 exact groups and 25 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
+**Evidence status.** Seven Python verifiers cover 32 exact groups and 35 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 
@@ -65,7 +69,7 @@ A classical ensemble with the same second moments on a common mean metric can re
 
 - A probe with $\ell=0$ stays null in the reduced metric even for a wound source. A probe with $\ell\ne0$ has effective inertia even with zero source winding.
 - The three-reading classifier at $r=4,5,6$ assumes the classical H258 initialization. The two-preparation comparison on page 8 has a different interval and tests a different distinction.
-- A compact direction, the metric identification and field dynamics are inputs. The integer, action scale, operator ordering and choice of reduced quantum sector require physical justification. The calculation leaves the gravitational degrees of freedom classical.
-- Next, test whether a second independent mode and a specified stress subtraction preserve a measurable inequality. Establish a physical reference for the four H261 settings and test the H262 reduction when translations are unmarked.
+- A compact direction, the metric identification and field dynamics are inputs. The integer, action scale, operator ordering and choice of reduced quantum sector require physical justification. H259–H261 use classical geometry. H262–H265 quantize the transverse shape in specified sectors.
+- Next, derive coherent local swaps with constrained operations, bound relative phase drift and test stability under additional modes and stress subtraction.
 
 These are analytical model results. No laboratory data, universal rest-mass law or full quantum-gravity solution is claimed.

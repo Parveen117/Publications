@@ -26,6 +26,8 @@ The momentum contribution from a circle is standard Kaluza–Klein kinematics. S
 
 ## Follow-up work
 
+- [H264](H264.md) uses the local exchange projectors studied by [Mintert and Buchleitner](https://arxiv.org/abs/quant-ph/0605250) and the H263 packet. It gives a conditional sign ceiling and an integer count test. [H265](H265.md) changes the marked reduction by imposing global translations after quantizing both Maxwell amplitudes. The common-domain argument uses the theorem cited in H263. Its [radial code](neutral.py) changes the ladder, channel normalization and norm integral.
+
 - [H263](H263.md) applies the Kisyński common-form theorem to the marked H262 model and its packet, then bounds two projectors. [Radial arithmetic](radial.py) and [Python checks](verify_evolution.py) verify the finite calculations. The domain argument and physical interpretation require separate review.
 
 - [H261](H261.md) uses the same one-pair commutator at a different state preparation. It compares four field quadrature settings using an explicit positive-square test. See its section 4 for prior work on phase-space tests.

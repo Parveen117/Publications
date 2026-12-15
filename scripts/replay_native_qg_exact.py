@@ -111,6 +111,8 @@ CHECKS = (
     ("H261", "native-winding-inertia", "verify_witness.py"),
     ("H262", "native-winding-inertia", "verify_shape.py"),
     ("H263", "native-winding-inertia", "verify_evolution.py"),
+    ("H264", "native-winding-inertia", "verify_swap.py"),
+    ("H265", "native-winding-inertia", "verify_neutral.py"),
 )
 
 parser = argparse.ArgumentParser(description=__doc__)
