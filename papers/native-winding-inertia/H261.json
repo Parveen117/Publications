@@ -1,0 +1,44 @@
+{
+  "chapter": "H261",
+  "evidence": {
+    "conditional_one_sided_tail_below": "1/2500",
+    "data": "Analytic inputs and synthetic controls only",
+    "decision_cut": "-1/16",
+    "ideal_W_rational_bracket": [
+      "-458560194298814755596342911/3234656375100891772975049089",
+      "-781620530367978227864502843911/5513504798057187214044011972089"
+    ],
+    "max_bias_per_setting": "1/240",
+    "settings": [
+      "2U",
+      "2V",
+      "2(U+V)",
+      "2(U-V)"
+    ],
+    "shots_per_setting": 16384
+  },
+  "exact_groups": [
+    "preparation",
+    "projection_square",
+    "margin",
+    "decision_controls"
+  ],
+  "rejections": [
+    "missing setting",
+    "non-cosine input",
+    "sample shortfall",
+    "bias over budget",
+    "negative reading uncertainty"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H261.md": "45e5e1bc8d31a335d5a92fa7dc508d074c9d58da032de0af8a53cc65e8651533",
+    "audit_readings.py": "e2c0cae7778cf036a50ca63cc4ac85c03f34ee17ddc34a1e147045248a5249ab",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "enclose.py": "feb76900dae66f7a74a913314766f038481bea76bc6b011a5f125b4849b7552e",
+    "verify_witness.py": "c7fb2d4301e75b8ea28f61e951eab1e687a8ca6c99615a53503810f2fd37f37c",
+    "winding.tex": "82844c5f0b1ed010248c2d13fa9e431b2ef3b054194a1bf1cda68fbd5260468e"
+  },
+  "status": "PASS"
+}

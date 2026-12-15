@@ -1,6 +1,10 @@
-# QG-H259–H260 · Winding, gravity and effective inertia
+# QG-H259–H262 · Winding, effective inertia and quantum shape
 
-15 December 2026 · Written derivations · One periodic Einstein–Maxwell sector
+15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
+
+[Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
+
+**Evidence status.** Four Python verifiers cover 18 exact groups and 20 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 
@@ -49,11 +53,17 @@ A classical ensemble with the same second moments on a common mean metric can re
 | 7–8 | H260-T4–T5 | The moment equations close, preserve the determinant and admit a changed metric. A finite interval comparison controls the sign and size of the effect. |
 | 9 | H260-T6 | The reduced particle action, dispersion and projected force agree. The scalar wave check tracks the same circle scale. |
 
+## Two further tests
+
+[H261](H261.md) changes the source state while retaining the same mean geometry as a classical Gaussian ensemble. For a particular excited preparation, four quadrature settings give $W=1-2/e-3/e^2<-1/8$. Every common positive distribution with the stated projection rule gives $W\ge0$. This test needs direct access to the source. The squeezed Gaussian example in H260 does not yield the violation.
+
+[H262](H262.md) promotes the transverse shape to a quantum variable with an external area clock. Starting from a specified radial packet and a reference vacuum, the probability of occupation two lies strictly between $1/500$ and $1/64$ at area $11/10$ under the stated Hamiltonian and evolution assumptions. This model uses a marked phase and leaves the full spatial constraints open.
+
 ## Controls and open questions
 
 - A probe with $\ell=0$ stays null in the reduced metric even for a wound source. A probe with $\ell\ne0$ has effective inertia even with zero source winding.
 - The three-reading classifier at $r=4,5,6$ assumes the classical H258 initialization. The two-preparation comparison on page 8 has a different interval and tests a different distinction.
 - A compact direction, the metric identification and field dynamics are inputs. The integer, action scale, operator ordering and choice of reduced quantum sector require physical justification. The calculation leaves the gravitational degrees of freedom classical.
-- Next, test whether a second independent mode and a specified stress subtraction preserve a measurable inequality. A measurement sensitive to more than the shared second moments would be needed to distinguish the quantum state from a classical ensemble.
+- Next, test whether a second independent mode and a specified stress subtraction preserve a measurable inequality. Establish a physical reference for the four H261 settings and test the H262 reduction when translations are unmarked.
 
 These are analytical model results. No laboratory data, universal rest-mass law or full quantum-gravity solution is claimed.

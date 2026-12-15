@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 15 December 2026 — Source discrimination and a finite shape transition
+
+[H259–H262 Python records](papers/native-winding-inertia/VERIFICATION.md) cover 18 check groups and 20 rejection controls. [H261](papers/native-winding-inertia/H261.md) separates a specific excited state from a positive common projection model at matched mean geometry. [H262](papers/native-winding-inertia/H262.md) derives a conditional finite occupation interval by bounding the residual of a trial trajectory in the joint shape and matter space.
+
+**Open.** Establish physical quadrature and phase references, construct the H262 propagator with the required domain, recover the full spatial constraints and connect either protocol to observations. Occupation alone cannot identify quantum gravity.
+
 ## 15 December 2026 — Winding and inertia
 
 [H259–H260](papers/native-winding-inertia/README.md) give a classical winding test, the energy and instantaneous spacing of a reduced Maxwell source, a conditional obstruction to preserving both classical metric sources and a changed semiclassical solution. The finite comparison fixes the sign of the circumference and reduced inertia differences at matched area. Written proofs in [the paper](papers/native-winding-inertia/winding.pdf).

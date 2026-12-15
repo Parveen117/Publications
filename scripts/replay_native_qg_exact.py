@@ -5,6 +5,7 @@ are finite, symbolic controls for the precise propositions in their papers.
 """
 
 from pathlib import Path
+import argparse
 import subprocess
 import sys
 
@@ -105,7 +106,18 @@ CHECKS = (
     ("H254", "native-common-calibration-mixed-law", "verify_exact.py"),
     ("H255", "native-transported-relation-spin", "verify_exact.py"),
     ("H256", "native-three-history-shape-test", "verify_exact.py"),
+    ("H259", "native-winding-inertia", "verify_inverse.py"),
+    ("H260", "native-winding-inertia", "verify_exact.py"),
+    ("H261", "native-winding-inertia", "verify_witness.py"),
+    ("H262", "native-winding-inertia", "verify_shape.py"),
 )
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--only", nargs="+", choices=[label for label, _, _ in CHECKS],
+                    help="run just the specified chapter IDs, in registry order")
+requested = parser.parse_args().only
+if requested is not None:
+    CHECKS = tuple(check for check in CHECKS if check[0] in requested)
 
 for label, directory, script in CHECKS:
     path = ROOT / "papers" / directory / script

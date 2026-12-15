@@ -215,6 +215,8 @@ quantum state gates open.
 
 [H259–H260](papers/native-winding-inertia/README.md) follow source winding through the metric to a separate probe. The [paper](papers/native-winding-inertia/winding.pdf) derives a three-reading test, a semiclassical feedback model and a finite bound for changing effective inertia.
 
+[H261–H262](papers/native-winding-inertia/VERIFICATION.md) add a source test with four quadrature settings, a finite transition bound with quantum transverse shape and Python certificates for H259 through H262.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

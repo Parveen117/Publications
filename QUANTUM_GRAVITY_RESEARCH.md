@@ -5,6 +5,10 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — Prediction checks and a quantum transverse shape
+
+[H259–H262 verification](papers/native-winding-inertia/VERIFICATION.md) adds four Python certificates, including exact fourth-order response algebra, 40 interval comparisons and six separate numerical cross-checks. [H261](papers/native-winding-inertia/H261.md) gives four source measurements that distinguish a specific excited state from a common positive projection model, even when a Gaussian ensemble reproduces the mean geometry. [H262](papers/native-winding-inertia/H262.md) quantizes the transverse shape in a marked sector with an external area clock. Under its stated dynamics and packet, the occupation-two probability at area $11/10$ lies strictly between $1/500$ and $1/64$. These are conditional calculations without observational data.
+
 ## 15 December 2026 — Winding, gravity and effective inertia
 
 [H259](papers/native-winding-inertia/README.md) derives opposite integer phases on a regular cylinder with a homogeneous marked transverse Gram. In the classical H258 preparation, three circumference readings distinguish zero from nonzero winding. A full trace criterion recovers the absolute integer.

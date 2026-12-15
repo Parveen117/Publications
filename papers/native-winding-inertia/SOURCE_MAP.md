@@ -22,4 +22,9 @@ The momentum contribution from a circle is standard Kaluza–Klein kinematics. S
 2. **One quantized source.** The sine phase is fixed by preparation. The invariant graph gives a nondegenerate pair. The effective action unit incorporates the stress and cell normalization. Matching the physical value of Planck's constant needs a unit map.
 3. **Semiclassical feedback.** The state sources the geometry through unsubtracted, symmetrically ordered quadratic moments. The lower bound follows from positivity. A classical distribution on the same mean metric also propagates those moments. A quantum interpretation needs independent information.
 4. **Independent probe.** Fixed circle momentum is a separate preparation. The finite comparison holds at matched area and small positive area increment. It gives no identification of the source harmonic with a particle species.
-5. **Verification.** The proofs, controls and assumptions are in [winding.tex](winding.tex) and [winding.pdf](winding.pdf). No executable verifier, certificate replay, fitted data or experiment accompanies these results.
+5. **Verification.** The proofs, controls and assumptions are in [winding.tex](winding.tex) and [winding.pdf](winding.pdf). [Python replay and error controls](VERIFICATION.md) cover selected identities and finite predictions. No experimental observations or fits are included.
+
+## Follow-up work
+
+- [H261](H261.md) uses the same one-pair commutator at a different state preparation. It compares four field quadrature settings using an explicit positive-square test. See its section 4 for prior work on phase-space tests.
+- [H262](H262.md) uses H260's marked pair and shape equation to choose a reduced action. The coupled shape quantization draws on [H234](../native-helical-quantum-area-clock/THEOREM.md) and [H245](../native-duality-winding-quantum-area-clock/THEOREM.md). Those chapters impose spatial constraints in other sectors. The new probability bound assumes a marked reference and regular area evolution.
