@@ -5,6 +5,10 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — Śūnya as mirror and the sign of tidal acceleration
+
+[H266](papers/native-winding-inertia/H266.md) shows that mirror equality permits either sign of longitudinal tidal acceleration and zero. Under the H259 equations this acceleration equals the product of transverse expansion rates. Three H260 probe mass readings recover a weighted mean of squared shape speed. A full proper-time reflection faces a separate nonnegative-energy constraint. [Exact checks](papers/native-winding-inertia/H266.json).
+
 ## 15 December 2026 — Comparison without an absolute readout angle
 
 [H264](papers/native-winding-inertia/H264.md) derives a two-copy exchange test for the H263 packet, with a sharp conditional ceiling of one third for independent pairs with a separable member. The common angle cancels. Relative phase drift and correlations across copies are explicit failure controls. [H265](papers/native-winding-inertia/H265.md) restores both spatial phases before quantization and imposes the global translation constraint. At area 11/10 the probability of one neutral pair is between 1.270% and 1.507%. Its two-copy double-minus rate is between 1.253% and 1.592%. These bounds concern a different vacuum from H263. [H264 certificate](papers/native-winding-inertia/H264.json) · [H265 certificate](papers/native-winding-inertia/H265.json).

@@ -2,6 +2,10 @@
 
 The incoming project sources are on the [H258 revision](https://github.com/Parveen117/Publications/tree/0c945f3b50cf64b44e9826d635a087f5b907684b). All references below use paths in this repository unless marked external.
 
+## Mirror calculation
+
+[H266](H266.md) uses [H259-T2 and H260](winding.tex) for the area clock, parallel lift, source balance and reduced probe. It changes the initial data for the independent vacuum comparison and drops the area clock for the full reflection test.
+
 ## Project dependencies
 
 | Source | Use | Additional step in this note |

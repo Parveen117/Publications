@@ -1,5 +1,9 @@
 # Research closure ledger
 
+## 15 December 2026 — Śūnya as mirror and the sign of tidal acceleration
+
+[H266](papers/native-winding-inertia/H266.md) shows that mirror equality permits either sign of longitudinal tidal acceleration and zero. Under the H259 equations this acceleration equals the product of transverse expansion rates. Three H260 probe mass readings recover a weighted mean of squared shape speed. A full proper-time reflection faces a separate nonnegative-energy constraint. [Exact checks](papers/native-winding-inertia/H266.json).
+
 ## 15 December 2026 — H264–H265 local exchange and circle translations
 
 [H264](papers/native-winding-inertia/H264.md) removes the need for an absolute measurement angle using two independently prepared copies with a fixed relative identification. [H265](papers/native-winding-inertia/H265.md) imposes zero momentum under global translations in a two-mode sector. Its neutral pair ladder has different matrix elements from the marked even ladder. Occupation and exchange bounds have [replayable finite checks](papers/native-winding-inertia/VERIFICATION.md).
