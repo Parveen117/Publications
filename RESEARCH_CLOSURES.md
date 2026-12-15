@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 15 December 2026 — Euler phase and common calibration
+
+[H257](papers/native-euler-cut-inverse/THEOREM.md) gives necessary and sufficient local compatibility tests for the H254 classical field on a smooth rectangular patch with nonzero expansions and mixed product. For fixed compatible strengths the remaining fields differ by a constant opposite phase, with potential and calibration integration constants. Examples separate the magnitude and phase tests and the response of two indistinguishable transverse geometries. Written derivation only.
+
+**Open.** The evolved Gram is supplied. The half-turn does not select the forward law, incoming field, physical step units, inertial mass or quantum dynamics.
+
 ## 12 December 2026 — How one relation changes a crossing response
 
 [H254](papers/native-common-calibration-mixed-law/THEOREM.md) classifies mixed responses under stated local calibration and compatibility conditions. [H255](papers/native-transported-relation-spin/THEOREM.md) identifies a sufficient affine transport record and an opposite-sign curvature test on a smooth characteristic strip. Its referenced spin measurements recover the relative return defect under the stated preparation and frame choices. [H256](papers/native-three-history-shape-test/THEOREM.md) excludes a fixed projective Gram response and gives a sharp dimension lower bound for precomputed features under its output restrictions.

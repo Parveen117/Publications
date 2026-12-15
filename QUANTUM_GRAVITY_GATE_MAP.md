@@ -1,4 +1,4 @@
-# Quantum gravity gate map — 12 December 2026
+# Quantum gravity gate map — 15 December 2026
 
 This map keeps the *same-sector* requirements visible. A sourced loop,
 a repaired constraint on one branch, and a centerless auxiliary algebra
@@ -28,6 +28,7 @@ The [native-current bridge](papers/native-helical-stokes-information-bridge/THEO
 | One calibration at the shared role | [H254](papers/native-common-calibration-mixed-law/THEOREM.md) fixes the area, shape and extra-field equations in a stated local class and gives counterfamilies when assumptions are relaxed. | Derive or test the focusing rule, closed pair and affine split condition independently of the gravity comparison. |
 | Which history reaches the next cut | [H255](papers/native-transported-relation-spin/THEOREM.md) gives a unitary matrix and shift, opposite metric spin for matched incoming geometries, a reconstruction of the QG-R1 return defect and a separate two-level discrimination test. | Select the incident field and realize a calibrated receiver. This does not quantize the geometry. |
 | Three-history filter test | [H256](papers/native-three-history-shape-test/THEOREM.md) derives an exact axis response, a signed determinant and a finite feature lower bound. | Calibrate finite spacings and separate the vacuum contribution before inferring field strength. |
+| Euler half-turn and calibration | [H257](papers/native-euler-cut-inverse/THEOREM.md) reconstructs possible strengths from an evolved transverse shape. An additional marked response can select a branch. | Derive this datum from admitted inputs, handle vanishing channels and assess stability under measurement errors. |
 | A moving cut with finite retention | [H253](papers/native-dynamic-cut-retention/THEOREM.md) separates a surviving first input from a change of final input and predicts two angle responses under a specified alignment law. | The [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) requires calibration and controls against purely optical effects. No gravity coupling follows. |
 | Order carried by matter | [H250](papers/native-matter-cut-order/THEOREM.md) gives equal separate states, a nonzero arrival contrast, an erasure test and a separate cubic response to radial motion. | Generate and calibrate the writing operations, verify the clock and test the signal against noise. |
 | Which states one matter question can distinguish | [H251](papers/native-helicity-observable-algebra/THEOREM.md) gives all bounded operators in the von Neumann sense at fixed positive even occupation and fixed clock parameters. | Arbitrary product expectations require extra access. A handedness-blind detector retains the reflection ambiguity. |

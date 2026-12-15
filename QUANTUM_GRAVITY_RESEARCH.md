@@ -5,6 +5,12 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — What the Euler half-turn retains
+
+[H257](papers/native-euler-cut-inverse/THEOREM.md) inverts H254 on regular transverse Gram patches using the modulus and phase of the mixed residual. Two independent real equations give the only candidate strengths, with a further consistency test. One corner strength suffices even when this linear system degenerates. The [worked examples](papers/native-euler-cut-inverse/EXAMPLES.md) give zero, one, two and continuously many strength assignments, and exhibit a nonsingular H199 corner. The two-answer case gives a fourfold difference in the leading squared response to a marked H255 probe.
+
+This is a written classical inverse result with evolved data. The half-turn alone leaves the motion arbitrary. Selection of the incoming field and the physical calibration from bare cuts remain open.
+
 ## 12 December 2026 — How one relation changes a crossing response
 
 [H254](papers/native-common-calibration-mixed-law/THEOREM.md) asks for the same step calibration around either side of a rectangle. Within a smooth two-direction class, a focusing rule, a closed extra pair of readings, exchange symmetry and the splitting of one affine stretch fix the mixed coefficients. The result agrees with the marked classical Einstein–Maxwell reduction. A three-cut formula tests the focusing assumption. Removing the split test leaves different possible area laws.

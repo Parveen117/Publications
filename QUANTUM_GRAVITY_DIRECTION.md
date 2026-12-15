@@ -85,6 +85,15 @@ from referenced metric responses under a stated calibration. [H256](papers/nativ
 tests whether a fixed filter on the visible cut can reproduce the
 response.
 
+**Euler trial.** [H257](papers/native-euler-cut-inverse/THEOREM.md) asks the inverse question with access to a
+whole evolved transverse Gram patch. Three marked diameters recover
+the Gram. Within H254 the modulus and phase tests can fix the two field
+strengths and the calibration slopes. Even identical transverse shapes
+can give a fourfold difference in the leading squared response of a
+marked H255 probe. See the [worked examples](papers/native-euler-cut-inverse/EXAMPLES.md). A single
+calibrated slope at the corner selects the strength branch when one
+exists. The physical source of this reading remains open.
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or
