@@ -5,6 +5,10 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — Comparison without an absolute readout angle
+
+[H264](papers/native-winding-inertia/H264.md) derives a two-copy exchange test for the H263 packet, with a sharp conditional ceiling of one third for independent pairs with a separable member. The common angle cancels. Relative phase drift and correlations across copies are explicit failure controls. [H265](papers/native-winding-inertia/H265.md) restores both spatial phases before quantization and imposes the global translation constraint. At area 11/10 the probability of one neutral pair is between 1.270% and 1.507%. Its two-copy double-minus rate is between 1.253% and 1.592%. These bounds concern a different vacuum from H263. [H264 certificate](papers/native-winding-inertia/H264.json) · [H265 certificate](papers/native-winding-inertia/H265.json).
+
 ## 15 December 2026 — Evolution and a joint shape–matter measurement
 
 [H263](papers/native-winding-inertia/H263.md) establishes the evolution required by H262 for the chosen Friedrichs realization at positive area. A finite polynomial trial with an integrated residual bound narrows the occupation-two probability to 0.669%–0.739% for the H262 packet at area 11/10. A joint fidelity lies between 0.577 and 0.584 against a separable ceiling of 0.5. The [Python record](papers/native-winding-inertia/H263.json) checks two exact integrations and projection bounds. The propagation proof is analytic. A physical subsystem split and reference for the measurements remain open.

@@ -27,7 +27,7 @@ Explore the [research index](PUBLIC_RESEARCH_INDEX.md) or start with the [45° s
 
 > **[Quantum gravity](QUANTUM_GRAVITY_DIRECTION.md)** · Which relation are we trying to form, and how does it change the next one? [Research record](QUANTUM_GRAVITY_RESEARCH.md) · [Open questions](QUANTUM_GRAVITY_GATE_MAP.md)
 >
-> **[Latest quantum gravity result · H263](papers/native-winding-inertia/H263.md)** · At a fixed area step in a reduced model, the predicted joint fidelity of transverse shape and matter exceeds 0.577. Separable states cannot exceed 0.5 with the specified measurements. [Replay the Python checks](papers/native-winding-inertia/VERIFICATION.md) · [Exact record](papers/native-winding-inertia/H263.json). This is a model prediction. No experimental data are claimed.
+> **[Quantum gravity · Does matching along a diagonal imply entanglement?](papers/native-winding-inertia/H264.md)** A classical pair can match perfectly. A comparison between two copies tests what survives a common rotation. [H265](papers/native-winding-inertia/H265.md) retains both spatial phases and imposes zero circle momentum. [Earlier joint test](papers/native-winding-inertia/H263.md) · [Python checks and bounds](papers/native-winding-inertia/VERIFICATION.md). These are model predictions without experimental data.
 
 Latest RH continuation: [BRT-T64--T74 — complete-source positivity through L=1](RH_BOUNDARY_REGULAR_TRIAL.md#brt-t64-a-width-dependent-complement-comparison-with-boundary-energy-allocation).
 
