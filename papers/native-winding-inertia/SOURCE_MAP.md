@@ -1,0 +1,25 @@
+# Source map for winding and inertia
+
+The incoming project sources are on the [H258 revision](https://github.com/Parveen117/Publications/tree/0c945f3b50cf64b44e9826d635a087f5b907684b). All references below use paths in this repository unless marked external.
+
+## Project dependencies
+
+| Source | Use | Additional step in this note |
+| --- | --- | --- |
+| [H199](../native-mixed-cut-electrovac-feedback-lift/THEOREM.md) and [H254](../native-common-calibration-mixed-law/THEOREM.md), equations (1), (2), (7) | Marked metric, transverse potential, normalized stress, two null calibrations and mixed law | Restrict to a homogeneous marked Gram on a cylinder. Use the same normalization for the matter action per unit marked transverse area. |
+| [H257](../native-euler-cut-inverse/THEOREM.md) | Rescaled complex fields, mixed product and reconstruction of strengths | Use regularity and periodicity to remove the local strength freedom in this sector. |
+| [H258 manuscript](../native-generalized-euler-return/return.tex) and [Generalized Euler source comparison](../native-generalized-euler-return/SOURCE_MAP.md) | Unit initial preparation, periodic fields, shear balance, zero-turn solution and retained intensity | Recover the winding magnitude from circumference alone and derive proper-time, energy and probe consequences. The scalar Euler sign is unchanged for integer winding. |
+| [H241](../native-duality-helical-einstein-maxwell-sector/THEOREM.md) | Related rigidity of a duality phase in a rotating spatial metric | H259 treats a spatially constant transverse Gram. It proves the reduction directly, without dividing by a spatial rotation number. |
+| [H234](../native-helical-quantum-area-clock/THEOREM.md) | Comparison with the quantized coupled helical sector | H260 keeps the metric classical and reduces the Maxwell cosine sector at a fixed phase before quantization. Its Hamiltonian and constraint scope differ. |
+
+## External comparison
+
+The momentum contribution from a circle is standard Kaluza–Klein kinematics. See [Extra Dimensions, sections 3.1–3.2, equation (10)](https://www.physics.ucla.edu/~yasuda/Lecture%20Notes/Notes/qft/extra-dimensions.pdf#page=7) for a fixed-radius scalar example. Page 9 derives the reduced ray action and the common wave correction in this moving geometry. The circle is one of the spatial directions already present in the H258 metric.
+
+## Checks on interpretation
+
+1. **Classical inverse problem.** The trace criterion fixes the initial field strength and shear. Its converse constructs a solution within that family. It makes no uniqueness claim over arbitrary spacetimes.
+2. **One quantized source.** The sine phase is fixed by preparation. The invariant graph gives a nondegenerate pair. The effective action unit incorporates the stress and cell normalization. Matching the physical value of Planck's constant needs a unit map.
+3. **Semiclassical feedback.** The state sources the geometry through unsubtracted, symmetrically ordered quadratic moments. The lower bound follows from positivity. A classical distribution on the same mean metric also propagates those moments. A quantum interpretation needs independent information.
+4. **Independent probe.** Fixed circle momentum is a separate preparation. The finite comparison holds at matched area and small positive area increment. It gives no identification of the source harmonic with a particle species.
+5. **Verification.** The proofs, controls and assumptions are in [winding.tex](winding.tex) and [winding.pdf](winding.pdf). No executable verifier, certificate replay, fitted data or experiment accompanies these results.

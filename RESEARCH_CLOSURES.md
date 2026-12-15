@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 15 December 2026 — Winding and inertia
+
+[H259–H260](papers/native-winding-inertia/README.md) give a classical winding test, the energy and instantaneous spacing of a reduced Maxwell source, a conditional obstruction to preserving both classical metric sources and a changed semiclassical solution. The finite comparison fixes the sign of the circumference and reduced inertia differences at matched area. Written proofs in [the paper](papers/native-winding-inertia/winding.pdf).
+
+**Open.** Derive the compact direction, mode selection and physical normalization. Test the effect of added modes and stress subtraction. A classical ensemble can give the same second moments. The calculation keeps gravity classical and leaves universal rest mass and the full quantum constraints open.
+
 ## 15 December 2026 — Generalized Euler return
 
 [H258](papers/native-generalized-euler-return/README.md) gives a phase-period test and an analytic finite-step separation in a classical family with imposed winding. The original phase identity, cost convention and the new conditional derivation are separated in the [source map](papers/native-generalized-euler-return/SOURCE_MAP.md). Written proof only.

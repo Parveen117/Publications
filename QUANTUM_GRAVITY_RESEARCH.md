@@ -5,6 +5,12 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 15 December 2026 — Winding, gravity and effective inertia
+
+[H259](papers/native-winding-inertia/README.md) derives opposite integer phases on a regular cylinder with a homogeneous marked transverse Gram. In the classical H258 preparation, three circumference readings distinguish zero from nonzero winding. A full trace criterion recovers the absolute integer.
+
+[H260](papers/native-winding-inertia/winding.pdf) reduces the nonzero Maxwell harmonic to a canonical pair. Under a stated semiclassical prescription its intensity and shear source obey a strict uncertainty bound. The coupled moments admit a changed classical geometry. At equal initial energy and winding, the two circumferences first differ at fourth order in the area increment. Page 8 gives a finite comparison. For a test ray at fixed circle momentum, the effective mass times circumference stays constant. The same mean geometry can arise from a classical ensemble. [LaTeX](papers/native-winding-inertia/winding.tex) · [Assumptions and sources](papers/native-winding-inertia/SOURCE_MAP.md).
+
 ## 15 December 2026 — Generalized Euler return and a finite probe
 
 [H258](papers/native-generalized-euler-return/README.md) derives the parity condition for a global lift of the H257 phase pair. Under the H254 equations, a prescribed periodic phase gives an area-dependent strength with an exact balance including accumulated shear. Two ordinary periodic inputs return to the same scalar sign. With matched initial shape derivatives and strengths, zero and one turn give opposite sides of the finite H255 threshold $1/320$ at area four and step $1/64$. [Derivation](papers/native-generalized-euler-return/return.pdf) · [LaTeX](papers/native-generalized-euler-return/return.tex).

@@ -101,6 +101,8 @@ the second component lies on opposite sides of $1/320$ for zero and
 one turn. The model supplies the winding. Can a prior native operation
 select that integer and preserve the measurement convention?
 
+**From the source to a second measurement.** [H259–H260](papers/native-winding-inertia/README.md) ask what the winding leaves available to an independent probe. A particular quantized Maxwell mode changes the shear at fixed initial energy under a stated feedback rule. The circle then grows differently. A test ray at fixed circle momentum measures a changing effective inertia whose product with the circumference is conserved. A classical ensemble can mimic the mean response. Which additional measurement could distinguish the two preparations?
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or

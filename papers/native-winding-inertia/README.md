@@ -1,0 +1,59 @@
+# QG-H259–H260 · Winding, gravity and effective inertia
+
+15 December 2026 · Written derivations · One periodic Einstein–Maxwell sector
+
+[Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
+
+**Can a relation keep its identity while the mass an observer measures changes?** Take a massless ray on a spacetime with one periodic direction. A reduced observer keeps the momentum $\ell$ around the circle and sees an effective inertia $m_\ell$. Write $\mathcal C=2\pi a$ for the proper circumference. Then
+
+$$
+m_\ell=\frac{|\ell|}{a},\qquad
+\boxed{m_\ell\,\mathcal C=2\pi|\ell|}.
+$$
+
+The mass varies as the circle expands. The product survives. The source has its own integer winding $\nu$, which can change how the circle grows. The two labels can be varied separately.
+
+## A test that joins the source to the probe
+
+Start with [H258](../native-generalized-euler-return/README.md). Prepare the same nonzero winding, initial geometry, initial geometric rates and initial matter energy in two ways. The first uses a single classical field. The second quantizes a specific pair of Maxwell amplitudes and lets their symmetrically ordered second moments source a classical metric. The calculation uses a normalized transverse cell, an effective action unit $h>0$ and no vacuum subtraction.
+
+Write $A$ for the normalized intensity that enters the focusing equation and $E$ for the complex source of transverse shear. The quantity
+
+$$
+\Delta^2=A^2-|E|^2
+$$
+
+is conserved in both evolutions. A single classical field gives zero. The chosen quantum prescription requires $\Delta^2\ge(h\nu/\pi)^2$. At equal intensity the maximum shear is therefore smaller. With $A(1)=1$ a centered squeezed state attains the bound whenever $0<h|\nu|/\pi\le1$.
+
+At the same marked area $r=1+x$ with $0<x\le1/(2|\nu|)$, the paper proves
+
+$$
+\frac{\Delta^2x^4}{576(1+x)^2}
+\le \log\frac{\mathcal C_q}{\mathcal C_c}
+= \log\frac{m_{\ell,c}}{m_{\ell,q}}
+\le \frac{\Delta^2x^4}{144}.
+$$
+
+Here $q,c$ denote the second and first preparations. The mass comparison uses the same nonzero $|\ell|$ in both. The first three area derivatives of the circumference agree initially. **The circumference difference first appears at fourth order.** Page 8 gives the finite bound and its resolution requirement. Equal area need not mean equal elapsed proper time.
+
+A classical ensemble with the same second moments on a common mean metric can reproduce this response. The test distinguishes a single coherent classical configuration from one with a positive determinant. The geometry alone cannot certify that the state was quantum.
+
+## Where to check the derivations
+
+| Pages | Result | Decisive check |
+| --- | --- | --- |
+| 1–2 | H259-T1–T2 | On the regular homogeneous transverse sector, periodicity forces opposite integer phases. Three circumference readings distinguish zero from nonzero winding in the classical preparation. |
+| 3 | H259-T3 | A necessary and sufficient trace test recovers the magnitude of the integer. Conjugation hides its sign. |
+| 4 | H260-T1 | Energy per marked transverse cell decays. Its product with proper time tends to $2\pi$ for nonzero classical winding and to zero for zero winding in these units. |
+| 5–6 | H260-T2–T3 | The reduced Maxwell pair has instantaneous level spacing $h|\nu|/a$. Quantum uncertainty prevents simultaneous matching of the single-field focusing and shear sources. |
+| 7–8 | H260-T4–T5 | The moment equations close, preserve the determinant and admit a changed metric. A finite interval comparison controls the sign and size of the effect. |
+| 9 | H260-T6 | The reduced particle action, dispersion and projected force agree. The scalar wave check tracks the same circle scale. |
+
+## Controls and open questions
+
+- A probe with $\ell=0$ stays null in the reduced metric even for a wound source. A probe with $\ell\ne0$ has effective inertia even with zero source winding.
+- The three-reading classifier at $r=4,5,6$ assumes the classical H258 initialization. The two-preparation comparison on page 8 has a different interval and tests a different distinction.
+- A compact direction, the metric identification and field dynamics are inputs. The integer, action scale, operator ordering and choice of reduced quantum sector require physical justification. The calculation leaves the gravitational degrees of freedom classical.
+- Next, test whether a second independent mode and a specified stress subtraction preserve a measurable inequality. A measurement sensitive to more than the shared second moments would be needed to distinguish the quantum state from a classical ensemble.
+
+These are analytical model results. No laboratory data, universal rest-mass law or full quantum-gravity solution is claimed.

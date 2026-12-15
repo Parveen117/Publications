@@ -213,6 +213,8 @@ quantum state gates open.
 
 [H258](papers/native-generalized-euler-return/README.md) tests the original Generalized Euler phase rule on a cylinder and separates two closed windings by a common finite probe.
 
+[H259–H260](papers/native-winding-inertia/README.md) follow source winding through the metric to a separate probe. The [paper](papers/native-winding-inertia/winding.pdf) derives a three-reading test, a semiclassical feedback model and a finite bound for changing effective inertia.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains
