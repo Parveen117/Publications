@@ -2,6 +2,12 @@
 
 The incoming project sources are on the [H258 revision](https://github.com/Parveen117/Publications/tree/0c945f3b50cf64b44e9826d635a087f5b907684b). All references below use paths in this repository unless marked external.
 
+## Relations across three cuts
+
+- [H267](H267.md) takes the parallel lift and probe from [H266](H266.md) and the moment flow from [H260](winding.tex). It derives the finite response inequality.
+- [H268](H268.md) and [H269](H269.md) use the normalized first cut. [triangle.py](triangle.py) extends the [H260 Taylor series](enclose.py) with the normalized lift. The signed example requires an oriented comparison.
+- [H270](H270.md) chooses general initial data in the real coherent sector at zero winding. [H271](H271.md) keeps zero winding and allows mixed moments. The mixed witnesses use the same interval solver with real inputs. The optional independent [numerical check](crosscheck_memory.py) uses SciPy.
+
 ## Mirror calculation
 
 [H266](H266.md) uses [H259-T2 and H260](winding.tex) for the area clock, parallel lift, source balance and reduced probe. It changes the initial data for the independent vacuum comparison and drops the area clock for the full reflection test.

@@ -27,6 +27,8 @@ Explore the [research index](PUBLIC_RESEARCH_INDEX.md) or start with the [45° s
 
 > **[Quantum gravity](QUANTUM_GRAVITY_DIRECTION.md)** · Which relation are we trying to form, and how does it change the next one? [Research record](QUANTUM_GRAVITY_RESEARCH.md) · [Open questions](QUANTUM_GRAVITY_GATE_MAP.md)
 >
+> **[What must the mirror remember?](papers/native-winding-inertia/H270.md)** Two paths with identical endpoint readings give opposite tidal signs. One intermediate bit resolves the coherent example. [Mixed sources need more information](papers/native-winding-inertia/H271.md). [Python checks](papers/native-winding-inertia/VERIFICATION.md).
+
 > **[Quantum gravity · Śūnya as mirror](papers/native-winding-inertia/H266.md)** Three exact vacuum geometries agree at the diagonal and differ in their tidal acceleration. [Python certificate](papers/native-winding-inertia/H266.json).
 
 > **[Quantum gravity · Does matching along a diagonal imply entanglement?](papers/native-winding-inertia/H264.md)** A classical pair can match perfectly. A comparison between two copies tests what survives a common rotation. [H265](papers/native-winding-inertia/H265.md) retains both spatial phases and imposes zero circle momentum. [Earlier joint test](papers/native-winding-inertia/H263.md) · [Python checks and bounds](papers/native-winding-inertia/VERIFICATION.md). These are model predictions without experimental data.

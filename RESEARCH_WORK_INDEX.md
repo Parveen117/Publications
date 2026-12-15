@@ -229,6 +229,8 @@ quantum state gates open.
 
 [H266](papers/native-winding-inertia/H266.md) shows that mirror equality permits either sign of longitudinal tidal acceleration and zero. Under the H259 equations this acceleration equals the product of transverse expansion rates. Three H260 probe mass readings recover a weighted mean of squared shape speed. A full proper-time reflection faces a separate nonnegative-energy constraint. [Exact checks](papers/native-winding-inertia/H266.json).
 
+[H267](papers/native-winding-inertia/H267.md) bounds a change of shape direction by a change of mass ratios. [H268](papers/native-winding-inertia/H268.md) encloses a dimensionless source gap from finite readings. [H269](papers/native-winding-inertia/H269.md) uses a handed comparison to distinguish opposite rotations. [H270](papers/native-winding-inertia/H270.md) shows that identical endpoint records can conceal opposite tidal signs. The side of an interior comparison selects the coherent diagonal history. [H271](papers/native-winding-inertia/H271.md) gives a mixed family where the side alone fails and the amount restores uniqueness in a specified box. [Replays](papers/native-winding-inertia/VERIFICATION.md) check conditional equations. Absolute mass and the selection of a gravity law remain open.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

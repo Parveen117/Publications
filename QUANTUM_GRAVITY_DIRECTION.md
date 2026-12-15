@@ -25,6 +25,17 @@ $AB$ leaves available for $BC$. “Next” means order of composition.
 A physical clock, a particle, a field or a spacetime metric calls for
 a separate construction or an explicit model assumption.
 
+### Translate a research question before choosing an equation
+
+| Target | Question in relations |
+| --- | --- |
+| Mass | Keeping the same probe comparison, what changes in the ratio of its readings from AB to BC? Which rescaling remains invisible? |
+| Gravity | If AB agrees in two histories, which retained comparison predicts the next relative acceleration of neighbouring readings? |
+| Source | Can different preparations change the turn at B while the scale ratios agree? |
+| Memory | Does retaining the side of an earlier deviation suffice, or does its magnitude change the continuation? |
+
+Specify the shared calibration and the admissible histories. Derive the response or exhibit two histories that the proposed record fails to distinguish. Translate the result back to the original target with each physical input visible.
+
 ## What the terms mean here
 
 | Term | Working meaning and test |
@@ -77,6 +88,10 @@ can change the reading even after the earlier input was completely
 erased. The liquid-water proposal is one possible test of retention.
 
 ## Where to resume
+
+**What must be kept between cuts?** [H267](papers/native-winding-inertia/H267.md) bounds a change of shape direction by a change of mass ratios. [H268](papers/native-winding-inertia/H268.md) encloses a dimensionless source gap from finite readings. [H269](papers/native-winding-inertia/H269.md) uses a handed comparison to distinguish opposite rotations. [H270](papers/native-winding-inertia/H270.md) shows that identical endpoint records can conceal opposite tidal signs. The side of an interior comparison selects the coherent diagonal history. [H271](papers/native-winding-inertia/H271.md) gives a mixed family where the side alone fails and the amount restores uniqueness in a specified box. [Replays](papers/native-winding-inertia/VERIFICATION.md) check conditional equations. Absolute mass and the selection of a gravity law remain open.
+
+**Next comparison.** For two moving transverse axes, which finite record predicts BC when the orientation of the source is allowed to change? Compare complete and reflection-blind records at the same resolution.
 
 **Current result.** [H254](papers/native-common-calibration-mixed-law/THEOREM.md) makes a specific choice of what has to agree
 at $B$ and derives the mixed rule under that choice. [H255](papers/native-transported-relation-spin/THEOREM.md) exhibits

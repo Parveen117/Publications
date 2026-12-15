@@ -1,8 +1,16 @@
-# QG-H259–H266 · Winding, effective inertia and quantum shape
+# QG-H259–H271 · Winding, effective inertia and quantum shape
 
 15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
 
 [Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
+
+### What must the mirror remember?
+
+[H270](H270.md) gives two histories that agree at both ends of a comparison. They arrive at the same mirror with opposite tidal signs. In this coherent diagonal sector the next inertia ratios are about 0.2643 and 0.4131 in the worked example. One intermediate comparison selects the branch. [H271](H271.md) shows why the magnitude matters when mixed sources are admitted. [Exact pair](H270.json) · [Mixed witnesses](H271.json).
+
+[H267](H267.md) bounds how far BC can turn from AB. [H268](H268.md) uses three cuts to enclose a dimensionless source invariant. [H269](H269.md) tests whether opposite windings can be distinguished after reflection. [Try the rounded example](example_triangle.json) with [the reader](gap_readout.py).
+
+### Earlier comparisons
 
 **[H266 · Śūnya as mirror](H266.md)** tests whether equal readings determine inertia and gravity. Three vacuum solutions distinguish the signs of tidal acceleration. [Certificate](H266.json).
 
@@ -12,7 +20,7 @@
 
 **[H263 · Evolution and a joint test](H263.md)** supplies the positive-area evolution used in H262 and narrows its probability interval to 0.669%–0.739%. Joint fidelity with a specified target exceeds 0.577. Separable mixtures cannot exceed 0.5 for these operators. [Python verifier](verify_evolution.py) · [Exact record](H263.json).
 
-**Evidence status.** Eight Python verifiers cover 38 exact groups and 41 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
+**Evidence status.** Thirteen Python verifiers cover 64 exact groups and 72 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 
