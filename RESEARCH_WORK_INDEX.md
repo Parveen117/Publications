@@ -211,6 +211,8 @@ quantum state gates open.
 
 [H257](papers/native-euler-cut-inverse/THEOREM.md) tests when the evolved transverse geometry fixes the extra pair and calibration up to residual freedoms. The [worked examples](papers/native-euler-cut-inverse/EXAMPLES.md) include a marked response that separates two branches.
 
+[H258](papers/native-generalized-euler-return/README.md) tests the original Generalized Euler phase rule on a cylinder and separates two closed windings by a common finite probe.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

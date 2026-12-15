@@ -1,0 +1,303 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt,headsep=7mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage{xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{122941}
+\definecolor{accent}{HTML}{00685E}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\textcolor{accent}{\textsf{QG-H258 \quad GENERALIZED EULER RETURN}}}
+\rhead{\small\textsf{15 DECEMBER 2026}}
+\lfoot{\footnotesize\textsf{Publications \quad|\quad Conditional classical model}}
+\rfoot{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\head}[1]{\par{\Large\bfseries\color{ink}#1}\par}
+\newcommand{\sub}[1]{\par{\bfseries\color{accent}#1}\quad}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\e}{\mathrm e}
+\newcommand{\R}{\mathbb R}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\argd}{\dd\operatorname{arg}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\bE}{\mathcal E}
+\begin{document}
+\raggedbottom
+\linespread{1.055}\selectfont
+{\LARGE\bfseries\color{ink} What survives a complete turn?}\par
+{\large Generalized Euler closure and the next crossing response}
+
+Two preparations can have the same scalar Euler return, the same initial
+shape and the same initial channel strengths. In the family below the
+winding retained by the pair separates their later responses. At area
+four the two ranges are disjoint. The comparison uses the mixed equations
+of H254 and the receiver of H255. All readings are dimensionless.
+
+\sub{1. The scalar identity and its missing information}
+Use the integer seam convention. For component phases $\phi_j$ and
+seam counts $\kappa_j\in\mathbb Z$, the finite generalized Euler product is
+\begin{equation}
+ \bE_N=\prod_{j=1}^N\e^{\ii\phi_j}\,
+     \exp\!\left(\frac{\ii\pi}{2}\sum_{j=1}^N\kappa_j\right)
+      =\e^{\ii\Theta_N},\qquad
+ \Theta_N=\sum_{j=1}^N(\phi_j+\pi\kappa_j/2).
+ \label{scalar}
+\end{equation}
+Hence $\bE_N=(-1)^m$ exactly when $\Theta_N=m\pi$ for some integer
+$m$. One phase $\pi$ with zero seam gives $\e^{\ii\pi}+1=0$.
+Adding $2\pi k$ with integer $k$ preserves the sign. Adding $\pi k$
+reverses it for odd $k$. A test for membership in $\{+1,-1\}$ alone
+cannot detect that factor-of-two error.
+
+\sub{Infinite refinement}
+Absolute summability of both sequences suffices for a finite lifted angle.
+For integer seams it implies only finitely many nonzero charges.
+For a target angle $\Theta$ the subdivision $\phi_j=\Theta/2^j$,
+$\kappa_j=0$, gives
+\begin{equation}
+ \Theta_N=\Theta(1-2^{-N}),\qquad
+ |\bE_N-\e^{\ii\Theta}|=2|\sin(\Theta/2^{N+1})|
+ \le |\Theta|2^{-N}.                                           \label{tail}
+\end{equation}
+An infinite Taylor series at a fixed angle and an infinite chain of cuts
+are distinct constructions. If angles are recorded only modulo $2\pi$,
+the real lift must be specified for a refinement statement.
+
+For arbitrary increments, convergence to a specified sign $\epsilon=\e^{\ii\beta}$
+is equivalent to $\operatorname{dist}(\Theta_N-\beta,2\pi\mathbb Z)\to0$,
+by the chord formula. For instance $\phi_j=3\pi/2,\ \kappa_j=1$
+gives $\bE_N=1$ for all $N$ and winding $N$. No finite real lift
+converges for that prescribed history.
+
+\sub{Scale and cost}
+For real log-scale steps $\sigma_j$ and nonnegative costs $c_j$ set
+$Z_N=\exp(\sum_{j\le N}(\sigma_j-c_j))\bE_N$.
+By the modulus, a unit sign limit requires the real sum to tend to zero
+in addition to the phase test. For $c_j=C(1-q)q^{j-1}$ with
+$C>0,\ 0<q<1$, zero scale input leaves modulus $\e^{-C}$.
+Finite cost alone supplies neither a unit return nor phase convergence.
+For $q=\e^{-\lambda}$ the exact integral of $R\e^{-\lambda t}$ over
+$[j-1,j]$ uses $C=R/\lambda$. Sampling the left endpoint uses
+$C=R/(1-q)$ instead. These are separate schedules.
+
+\sub{Which invariant is being claimed?}
+The operation on the line of log-scales becomes multiplication after
+exponentiation. A half-turn on the phase circle has angle $\pi$.
+Neither convention supplies a conservation law. Below we derive a
+conserved combination from a coupled model and give a finite test of
+its effect. All scalar products in this section commute. Ordered matrix
+turns need their own composition law.
+
+\newpage
+\head{2. From a scalar return to two transported fields}
+
+Work in H257's oriented two-channel model with commuting coordinate
+derivatives $u,v$. They label ordered changes. No external time unit is
+used. For $G=C^{\mathsf T}C>0$ take $\rho=\det C>0$ and decompose
+\[
+ C_jC^{-1}=\tfrac12((\partial_j\log\rho)I+H(z_j))+\alpha_j J,\qquad
+ H(a+\ii b)=\begin{pmatrix}a&b\\b&-a\end{pmatrix},\quad
+ J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Here $C_j=\partial_j C$, $(z_u,z_v)=(z,Z)$ names the shears,
+$(s,t)=((\log\rho)_u,(\log\rho)_v)$, and
+$D_j=\partial_j-\ii d\alpha_j$ at rotation weight $d$.
+Assume a smooth global oriented lift and periodic coefficients on a
+cylinder, with $st\ne0$. Adopt $\rho_{uv}=0$ and the H254 transport laws
+\begin{equation}
+ E=-\rho(2D_vz+tz+sZ)=xy,\qquad
+ D_vx=z\bar y/2,\qquad D_uy=Z\bar x/2.                       \label{transport}
+\end{equation}
+The shears have weight two, $x=\sqrt\rho\,w,\ y=\sqrt\rho\,W$ weight one.
+Require $E\ne0$ and global positive strengths $X=|x|^2,Y=|y|^2$
+passing H257's local compatibility tests. Work on the cover when necessary.
+
+\sub{Scale and relative phase}
+The normalized ratio and its logarithm of modulus are
+\[
+ Q=\frac{tx}{sy},\qquad \lambda=\log|Q|,\qquad
+ \frac{X}{\rho s^2}=\frac{|E|}{\rho|st|}\e^\lambda,\qquad
+ \frac{Y}{\rho t^2}=\frac{|E|}{\rho|st|}\e^{-\lambda}.
+\]
+The factors $s,t$ cancel independent positive relabellings. A common
+frame turn cancels as well. The reciprocal factors are an algebraic
+identity. The common scale may vary. No physical mass is assigned.
+
+\sub{H258-T1. Global phase lift}
+Put $a=z\bar E,\ b=Z\bar E$, $\dd\phi=\im(\dd E/E)$. The one-form
+\begin{equation}
+ \eta=(\phi_u-2\alpha_u-\im b/Y)\,\dd u+
+       (-\phi_v+2\alpha_v+\im a/X)\,\dd v                     \label{eta}
+\end{equation}
+equals $\argd Q$ locally. Indeed, writing $\theta=\arg x$,
+(\ref{transport}) gives $\theta_v=\alpha_v+\im a/(2X)$ and
+$\theta_u=\phi_u-\alpha_u-\im b/(2Y)$. Subtraction gives
+$\eta=2\dd\theta-\dd\phi$. Thus $\eta$ is closed by local compatibility.
+A constant change of opposite phases shifts $\arg Q$ by a constant.
+
+On an oriented generator of the cylinder let
+$n_E=\oint\dd\phi/(2\pi)\in\mathbb Z$ and $m=\oint\eta/(2\pi)$.
+Then $Q$ returns iff $m\in\mathbb Z$. The return of $x$ is
+\begin{equation}
+ \boxed{\epsilon_x=\exp\{\ii\pi(n_E+m)\}},\qquad
+ \epsilon_y=\epsilon_x^{-1}.                                \label{parity}
+\end{equation}
+Consequently the fields are single-valued precisely when
+$n_E+m\in2\mathbb Z$. This follows by integrating
+$2\dd\theta=\eta+\dd\phi$ on the cover. A frame of winding $k$ shifts
+$n_E$ by $2k$, preserving the test. A global potential and calibration
+also require the periods of their own closed forms to vanish.
+
+\sub{Reading the original seam rule}
+On a subdivided generating loop the continuous increments for $x$ are
+$\tfrac12\int(\eta+\dd\phi)$. If a separate quarter-turn seam
+identification of total integer charge $k$ is declared for $x$ and
+the opposite one for $y$, the first sign test uses
+$n_E+m+k/2\in\mathbb Z$ and ordinary return of the adjusted phase
+requires an even integer. This changes the gluing data. The example
+below uses $k=0$ throughout.
+
+\newpage
+\head{3. A family with the same initial geometry and return}
+
+Put $r=1+u+v$ and $\tau=u-v$, and identify $\tau\sim\tau+2\pi$
+at fixed $r$. Work from $r=1$ towards increasing area. Prescribe a real
+winding rate $\nu$ on the cover and solve
+\begin{equation}
+ p'=-f^2/2,\qquad
+ f'=\ii\nu f+\frac{p\bar f}{2r},\qquad p(1)=0,\quad f(1)=1.    \label{odes}
+\end{equation}
+Primes denote derivatives with respect to $r$. Take
+\[
+ C'=\frac{I+H(p)}{2r}C,\quad C(1)=I,\qquad
+ x=f(r)\e^{\ii\nu\tau},\qquad y=f(r)\e^{-\ii\nu\tau}.
+\]
+Real and imaginary parts give a smooth ODE at $r>0$. The trace yields
+$\rho=r$. Thus $s=t=1/r$, $z=Z=p/r$, and both connection components
+vanish. The residual $E=-2p'=f^2$ follows from (\ref{transport}).
+Also $x_v=(f'-\ii\nu f)\e^{\ii\nu\tau}=z\bar y/2$, and similarly
+$y_u=Z\bar x/2$. These computations derive (\ref{odes}) from the
+specified winding ansatz and H254, leaving the choice of $\nu$ free.
+
+\sub{H258-T2. Which returns are allowed?}
+On a circle $Q=\e^{2\ii\nu\tau}$, $n_E=0$, $m=2\nu$.
+For half-odd-integer $\nu$, the ratio returns but each field changes
+sign. These are cover solutions excluded by ordinary periodic boundary
+conditions. For integer $\nu$ the full fields return. In this case
+the closed potential form $C^{\mathsf T}(w\,\dd u+W\,\dd v)$
+has zero period. Its tangential coefficient is $C^{\mathsf T}(x-y)/(2\sqrt r)$,
+with zero average for nonzero integer modes and zero identically for
+$\nu=0$. The calibration from H257 (7) has
+\[
+ M_u=M_v=\frac{1-|p|^2}{2r}-\frac{|f|^2}{2}.
+\]
+It integrates globally as a function of $r$. Its derivative with respect
+to $r$ on the right is $(|p|^2-1)/(2r^2)$ by (\ref{odes}), the required
+mixed equation. Thus no missing potential or calibration period accounts
+for the effect below.
+
+\sub{Can another strength assignment remove the sign?}
+Write $A=|f|^2$. At $r=1$, $A=1,\ A'=0,\ A''=-1/2$ by
+(\ref{odes}). H257 gives $X_v=Y_u=A'$ for any candidate.
+On a neighbourhood of the initial circle,
+$X=A+F(u)$ and $Y=A+B(v)$ locally. The product $XY=A^2$
+forces both corrections to vanish if one vanishes anywhere on a rectangle.
+Otherwise $1/A=-1/F-1/B$, contradicting
+$\partial_{uv}(1/A)=1/2$ at $r=1$. Thus the strengths are unique
+on a collar, and H257-T2 propagates uniqueness across overlapping regular
+rectangles. A constant opposite phase cannot change (\ref{parity}).
+
+The initial $C,C',C''$, strengths, and normalized calibration at $r=1$
+agree for all modes. The third derivative of the lift can already differ,
+since $p''(1)=-\ii\nu$. Equivalently in the parallel frame
+$\im(E'/E)(1)=2\nu$. The preparations are distinguishable by their
+initial field phase along the circle.
+
+\sub{What can be recovered from a moving shape?}
+In the fixed area labels the phase rate is determined by the geometry
+through the frame-independent expression
+\[
+ \nu=\tfrac12\im\big((\partial_r-2\ii\alpha_r)E/E\big)_{r=1}.
+\]
+Here $\partial_r$ holds $\tau$ fixed and $\alpha_r=(\alpha_u+\alpha_v)/2$.
+The formula follows in the parallel frame above, and both numerator
+and denominator rotate by the same doubled angle. It uses an evolved
+third derivative and the stipulated initial shear. It does not
+infer the winding from an initial midpoint.
+
+\newpage
+\head{4. A distinction inside the model}
+
+\sub{H258-T3. Transport to arbitrarily large area}
+Set $A=|f|^2$, $B=|p|^2$, and $J_*=A+B/r$. Direct differentiation gives
+\begin{equation}
+ A'=\re(p\bar f^2)/r,\quad B'=-rA',\quad
+ J_*'=-B/r^2,\quad
+ \frac{\dd}{\dd r}\big(\im(p\bar f^2)-2\nu B\big)=0.           \label{balances}
+\end{equation}
+For the last identity differentiate $p\bar f^2$. The result is
+$-A^2/2-2\ii\nu p\bar f^2+BA/r$. Its imaginary part is $2\nu B'$.
+Thus an exact constant can be maintained by changing channels and a
+retained integral,
+\begin{equation}
+ \boxed{A(r)+B(r)/r+\int_1^r B(s)/s^2\,\dd s=1.}             \label{budget}
+\end{equation}
+The bounds $A\le1,\ B\le r$ prevent finite-area blowup. The linear
+lift stays invertible. If $f$ vanished at finite area, uniqueness of
+(\ref{odes}) backwards from $f=0$ would contradict $f(1)=1$.
+
+For $\nu\ne0$ the last conserved quantity in (\ref{balances}) is zero,
+so $2|\nu|\sqrt B\le A$, including at $B=0$. Therefore
+\[
+ (1/J_*)'=\frac{B}{r^2J_*^2}\le\frac{1}{4\nu^2 r^2},\qquad
+ A\ge\frac{J_*}{1+1/(4\nu^2r)}.
+\]
+The second inequality uses $B\le A^2/(4\nu^2)$ and $A\le1$.
+Integration and $B/r\to0$ yield
+\begin{equation}
+ A(r)\ge
+ \frac{1}{(1+(1-1/r)/(4\nu^2))(1+1/(4\nu^2r))},
+ \qquad
+ 1>\lim_{r\to\infty} A(r)\ge\frac{4\nu^2}{1+4\nu^2}.          \label{retain}
+\end{equation}
+Strict upper loss follows from $p'(1)=-1/2$ and (\ref{budget}).
+For $\nu=0$ the solution stays real. Differentiation gives the first
+integral $rA+(1+p)^2=2$, so $A\le 2/r\to0$.
+
+\sub{One common test}
+Use the H255 difference probe of H257 (9) with a unit initial
+first component and zero second component. At a chosen area let
+$\mathcal R=\lim_{\delta\to0}|\xi_2(\delta)|^2/\delta^2=A/(4r)$,
+where $\delta$ is a step in the fixed $u$ label. At $r=4$,
+\[
+ \boxed{\nu=0:\ \mathcal R\le 1/32,\qquad
+        \nu\in\mathbb Z\setminus\{0\}:\ \mathcal R\ge 4/85.}
+\]
+The latter uses $J_*\ge4/5$ and $1+1/(4\nu^2r)\le17/16$.
+Both cases have scalar Euler return $+1$. Both unscaled responses
+vanish as $r\to\infty$. Only the area-normalized $4r\mathcal R$
+retains the separation in that limit. This probe cannot distinguish
+$\nu$ from $-\nu$ by complex conjugation. The result concerns a
+classical model with supplied winding, with no inference of varying
+rest mass or of a universal gravitational constant.
+
+\sub{Finite step for zero versus one full turn}
+Take $\nu=0$ or $|\nu|=1$. For a forward step from $r=4$ at fixed $v$,
+$|w|\le1/2$ and
+\[
+ |\partial_u w|\le
+ (2|\nu|+1/(2\sqrt r)+1/(2r))/\sqrt r\le19/16.
+\]
+This follows from (\ref{odes}) and $|p|\le\sqrt r$.
+H255 gives $\xi_2'=\bar w\xi_1/2$, $\xi_1'=-w\xi_2/2$ and
+$\|\xi\|=1$. Hence $|\xi_2''|\le19/32+1/16<1$.
+For $\delta=1/64$, Taylor's integral remainder bounds
+$\big||\xi_2(\delta)|/\delta-\sqrt{\mathcal R}\big|$ by $1/128$.
+Since $1/\sqrt{32}+1/128<1/5<2/\sqrt{85}-1/128$, the
+finite magnitude $|\xi_2(1/64)|$ falls below $1/320$ for zero turns
+and above it for one turn in either direction.
+\end{document}

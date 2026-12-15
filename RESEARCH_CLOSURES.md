@@ -1,5 +1,11 @@
 # Research closure ledger
 
+## 15 December 2026 — Generalized Euler return
+
+[H258](papers/native-generalized-euler-return/README.md) gives a phase-period test and an analytic finite-step separation in a classical family with imposed winding. The original phase identity, cost convention and the new conditional derivation are separated in the [source map](papers/native-generalized-euler-return/SOURCE_MAP.md). Written proof only.
+
+**Open.** Recover the phase preparation from native relations. The area-normalized strength has no derived identification with rest mass. No quantum constraint or experimental claim is added.
+
 ## 15 December 2026 — Euler phase and common calibration
 
 [H257](papers/native-euler-cut-inverse/THEOREM.md) gives necessary and sufficient local compatibility tests for the H254 classical field on a smooth rectangular patch with nonzero expansions and mixed product. For fixed compatible strengths the remaining fields differ by a constant opposite phase, with potential and calibration integration constants. Examples separate the magnitude and phase tests and the response of two indistinguishable transverse geometries. Written derivation only.

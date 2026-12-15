@@ -94,6 +94,13 @@ marked H255 probe. See the [worked examples](papers/native-euler-cut-inverse/EXA
 calibrated slope at the corner selects the strength branch when one
 exists. The physical source of this reading remains open.
 
+**From a phase to its winding.** [H258](papers/native-generalized-euler-return/README.md) extends H257 to a cylinder.
+Two preparations with the same Euler endpoint and initial strengths
+can give different finite responses. At the specified area and step,
+the second component lies on opposite sides of $1/320$ for zero and
+one turn. The model supplies the winding. Can a prior native operation
+select that integer and preserve the measurement convention?
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or
