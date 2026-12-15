@@ -7,7 +7,7 @@ manuscripts and private filenames are not reproduced.
 ## Earlier manuscripts
 
 Three LaTeX sources match the SHA-256 entries in the public
-[phase and seam manifest](https://github.com/Parveen117/quantum-classical-provisional/blob/965108b26e7c0626228db893736256ea0cfa3754/phase_seam_foundation/source_manifest.json).
+[phase and seam manifest](https://github.com/Parveen117/quantum-classical-provisional/blob/7b797fea1d2bf80f5d45684b359c6056b4aba926/phase_seam_foundation/source_manifest.json).
 A fourth matches Draft A in the [GE1 source pins](../generalized-euler-evolution/certificates/GE1_SOURCE_PINS.json).
 The hashes identify the sources. The derivation here uses the following limited parts.
 
