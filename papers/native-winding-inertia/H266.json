@@ -1,0 +1,42 @@
+{
+  "chapter": "H266",
+  "evidence": {
+    "0": {
+      "a0_squared_K": "1/4",
+      "mass_ratio_at_16": "2"
+    },
+    "1": {
+      "a0_squared_K": "0",
+      "mass_ratio_at_16": "1"
+    },
+    "2": {
+      "a0_squared_K": "-3/4",
+      "mass_ratio_at_16": "1/8"
+    }
+  },
+  "exact_groups": [
+    "shape",
+    "gram",
+    "fields_and_probe",
+    "window",
+    "vacuum",
+    "full_reflection"
+  ],
+  "rejections": [
+    "same diagonal fixes tide",
+    "moving mirror always flat",
+    "probe independent mass",
+    "log of zero mass",
+    "reversed finite difference sign",
+    "unit speed full mirror in vacuum"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H266.md": "33394362b2b66ae20b518a0bcd3e75073d1c9d745e7a014bcde164dc159b5c3b",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "verify_mirror.py": "edba74ee2eea9df8640eff85d2339482377e70697fca59f5f20fbf214aff1b5f",
+    "winding.tex": "82844c5f0b1ed010248c2d13fa9e431b2ef3b054194a1bf1cda68fbd5260468e"
+  },
+  "status": "PASS"
+}

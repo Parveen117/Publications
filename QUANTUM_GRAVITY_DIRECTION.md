@@ -109,6 +109,8 @@ select that integer and preserve the measurement convention?
 
 **Can a copy supply its own reference?** [H264](papers/native-winding-inertia/H264.md) compares two shapes and two matter systems by their exchange signs. The same unknown rotation on both copies cancels. [H265](papers/native-winding-inertia/H265.md) removes the choice of origin for global circle translations in a two-mode sector. The open step is to obtain the controlled exchange from operations allowed by the constraints, with a bound on relative drift between preparations.
 
+**Does the diagonal select the rate?** [H266](papers/native-winding-inertia/H266.md) shows that mirror equality permits either sign of longitudinal tidal acceleration and zero. Under the H259 equations this acceleration equals the product of transverse expansion rates. Three H260 probe mass readings recover a weighted mean of squared shape speed. A full proper-time reflection faces a separate nonnegative-energy constraint. [Exact checks](papers/native-winding-inertia/H266.json).
+
 **Next question.** Can the common calibration and closed extra pair
 be obtained from the native record? Start with the three-cut comparison
 in H254 (2a). Test whether the admitted steps force that balance or
