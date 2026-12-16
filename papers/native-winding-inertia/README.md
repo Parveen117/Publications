@@ -1,8 +1,10 @@
-# QG-H259–H271 · Winding, effective inertia and quantum shape
+# QG-H259–H272 · Winding, effective inertia and quantum shape
 
 15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
 
 [Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
+
+[H272 · Observation as a map of relations](H272.md) shows how to read midpoint memory after changes of reference. For a physically turning path the sum of two comparisons corrects the magnitude inferred from their difference. [Certificate](H272.json).
 
 ### What must the mirror remember?
 
@@ -20,7 +22,7 @@
 
 **[H263 · Evolution and a joint test](H263.md)** supplies the positive-area evolution used in H262 and narrows its probability interval to 0.669%–0.739%. Joint fidelity with a specified target exceeds 0.577. Separable mixtures cannot exceed 0.5 for these operators. [Python verifier](verify_evolution.py) · [Exact record](H263.json).
 
-**Evidence status.** Thirteen Python verifiers cover 64 exact groups and 72 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
+**Evidence status.** Fourteen Python verifiers cover 69 exact groups and 78 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 

@@ -89,6 +89,8 @@ erased. The liquid-water proposal is one possible test of retention.
 
 ## Where to resume
 
+**When the observer changes, which predictions survive?** [H272](papers/native-winding-inertia/H272.md) models observation as a map from a history to retained readings. Calibrated comparisons recover the H270 branch and the H271 midpoint amount in changing local frames. For a turning path the sum and difference of two comparisons separate axial displacement from unsigned bending. The side of a physical turn needs an oriented reference. [Python record](papers/native-winding-inertia/H272.json).
+
 **What must be kept between cuts?** [H267](papers/native-winding-inertia/H267.md) bounds a change of shape direction by a change of mass ratios. [H268](papers/native-winding-inertia/H268.md) encloses a dimensionless source gap from finite readings. [H269](papers/native-winding-inertia/H269.md) uses a handed comparison to distinguish opposite rotations. [H270](papers/native-winding-inertia/H270.md) shows that identical endpoint records can conceal opposite tidal signs. The side of an interior comparison selects the coherent diagonal history. [H271](papers/native-winding-inertia/H271.md) gives a mixed family where the side alone fails and the amount restores uniqueness in a specified box. [Replays](papers/native-winding-inertia/VERIFICATION.md) check conditional equations. Absolute mass and the selection of a gravity law remain open.
 
 **Next comparison.** For two moving transverse axes, which finite record predicts BC when the orientation of the source is allowed to change? Compare complete and reflection-blind records at the same resolution.
