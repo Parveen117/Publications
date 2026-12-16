@@ -2,6 +2,10 @@
 
 The incoming project sources are on the [H258 revision](https://github.com/Parveen117/Publications/tree/0c945f3b50cf64b44e9826d635a087f5b907684b). All references below use paths in this repository unless marked external.
 
+## Observation and calibration
+
+[H272](H272.md) uses [CRC-1](../native-cut-record-completeness/THEOREM.md) for factorization, [H267](H267.md) for shape distances, [H269](H269.md) for orientation, and the H270 and H271 records for tests. Frame links are supplied.
+
 ## Relations across three cuts
 
 - [H267](H267.md) takes the parallel lift and probe from [H266](H266.md) and the moment flow from [H260](winding.tex). It derives the finite response inequality.
