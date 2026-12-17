@@ -5,6 +5,12 @@ distinction does forming a relation make possible, and what changes
 for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
 separates the open physical questions from the dated results below.
 
+## 17 December 2026 — Tidal signs from uncertain comparisons
+
+[H273](papers/native-winding-inertia/H273.md) uses the denominator sqrt(2(Z_AB-1)) to propagate endpoint half-trace, adjacent-reading, area-spacing and optional midpoint-location errors simultaneously. Within the H271 positive mixed-source box, a weighted-average comparison gives p_B between (L-4a)/h-(51/128)h^2 and (L-4a)/h. Strict interval margins therefore certify a tidal sign without reconstructing the entire initial triple. The original reference comparison also extends to variable h, v and d.
+
+Both inherited H271 witness signs survive joint budgets eta_A=eta_B=5e-9, epsilon_z=1e-8 and tau=1e-7. With adjacent errors increased to 1e-6, the direct rule still certifies both signs while the reference reconstruction rule abstains. Eight small-spacing analytic family controls reach h=1e-12; a separate common uncertainty box contains opposite-sign histories and must abstain. The [new certificate](papers/native-winding-inertia/H273.json) has eight groups and fifteen rejection controls, including 108 joint-error cases. H271/H272 sources are hash-checked and reused without replaying their suites or regenerating their witnesses. This is conditional observer mathematics under the supplied moment law, with no native-dynamics or physical-validation claim.
+
 ## 16 December 2026 — Observation as a map of relations
 
 [H272](papers/native-winding-inertia/H272.md) models observation as a map from a history to retained readings. Calibrated comparisons recover the H270 branch and the H271 midpoint amount in changing local frames. For a turning path the sum and difference of two comparisons separate axial displacement from unsigned bending. The side of a physical turn needs an oriented reference. [Python record](papers/native-winding-inertia/H272.json).

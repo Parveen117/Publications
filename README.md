@@ -53,6 +53,8 @@ Explore the [research index](PUBLIC_RESEARCH_INDEX.md) or start with the [45° s
 
 > **[Quantum gravity](QUANTUM_GRAVITY_DIRECTION.md)** · Which relation are we trying to form, and how does it change the next one? [Research record](QUANTUM_GRAVITY_RESEARCH.md) · [Open questions](QUANTUM_GRAVITY_GATE_MAP.md)
 >
+> **[Uncertain readings and the tidal sign](papers/native-winding-inertia/H273.md)** Joint endpoint, adjacent-reading and area-spacing bounds now support a direct sign test in the H271 diagonal model. Near-degenerate boxes can retain a sign or contain both signs; the certificate distinguishes these cases.
+>
 > **[When the observer changes axes](papers/native-winding-inertia/H272.md)** Which comparisons still predict the tidal sign? Two calibrated readings recover the diagonal record. A physical turn supplies a separate ambiguity.
 
 > **[What must the mirror remember?](papers/native-winding-inertia/H270.md)** Two paths with identical endpoint readings give opposite tidal signs. One intermediate bit resolves the coherent example. [Mixed sources need more information](papers/native-winding-inertia/H271.md). [Python checks](papers/native-winding-inertia/VERIFICATION.md).
