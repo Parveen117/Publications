@@ -233,6 +233,8 @@ quantum state gates open.
 
 [H272](papers/native-winding-inertia/H272.md) models observation as a map from a history to retained readings. Calibrated comparisons recover the H270 branch and the H271 midpoint amount in changing local frames. For a turning path the sum and difference of two comparisons separate axial displacement from unsigned bending. The side of a physical turn needs an oriented reference. [Python record](papers/native-winding-inertia/H272.json).
 
+[H273](papers/native-winding-inertia/H273.md) propagates simultaneous endpoint, adjacent-reading and area-spacing errors, including an optional midpoint-location allowance. A direct tidal-sign bound improves the sufficient margins on the H271 witnesses; a separate contraction comparison covers variable endpoint data. Near-degenerate examples distinguish resolvable signs from a common error box containing opposite signs. [Reader](papers/native-winding-inertia/uncertain_observer.py) · [Certificate](papers/native-winding-inertia/H273.json). The supplied diagonal moment flow and physical-calibration obligations remain explicit.
+
 ## Vault transfer status
 
 The [Vault LaTeX inventory](verified/vault-latex/SOURCE_AUDIT.md) explains

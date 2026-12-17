@@ -4,6 +4,8 @@ The incoming project sources are on the [H258 revision](https://github.com/Parve
 
 ## Observation and calibration
 
+[H273](H273.md) extends the H272 diagonal observer by finite uncertainty intervals. The H271 uniform bounds and witness records are reused from [Publications at 82ccdc7729fe351f6402de13449aab05a22b1ab1](https://github.com/Parveen117/Publications/tree/82ccdc7729fe351f6402de13449aab05a22b1ab1). The new proofs supply simultaneous error budgets, the weighted-average tidal remainder, variable-spacing reference stability and a near-degenerate uncertainty obstruction. [The reader](uncertain_observer.py) uses the unchanged integer interval primitives in `enclose.py`; [the new verifier](verify_uncertain_observer.py) checks old source pins without regenerating H271/H272 evidence. The physical link budgets and the underlying moment law remain supplied assumptions.
+
 [H272](H272.md) uses [CRC-1](../native-cut-record-completeness/THEOREM.md) for factorization, [H267](H267.md) for shape distances, [H269](H269.md) for orientation, and the H270 and H271 records for tests. Frame links are supplied.
 
 ## Relations across three cuts

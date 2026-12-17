@@ -1,17 +1,25 @@
-# Replaying the H259–H272 prediction checks
+# Replaying the H259–H273 prediction checks
 
-16 December 2026 · Python 3.12 · 69 exact check groups · 78 rejection controls
+17 December 2026 · Python 3.12 · H273: 8 new groups and 15 rejection controls
 
 These are reproducible checks on specified equations. The JSON files record calculated predictions and input hashes. There are no laboratory observations in this directory.
 
-## Run from the Publications root
+## H273: joint uncertainty and a direct sign decision
+
+Run only the new stage with `python3.12 scripts/replay_native_qg_exact.py --only H273`. Its eight groups cover unchanged source pins, exact outward elementary functions, the weighted-average and parameter bounds, 108 finite joint-error cases, area and midpoint propagation, H271 witness margins, eight small-spacing family controls, and strict boundaries. Fifteen rejection controls cover invalid inputs, unsupported sectors and unsafe arithmetic. All sign arithmetic uses rational bounds; the symbolic weight identities use SymPy 1.14.0. The supported runtime is Python 3.12.16.
+
+The [new certificate](H273.json) includes the direct tidal intervals for both H271 witnesses with simultaneous errors. It also records a common noisy box containing opposite-sign histories. Run the [reader](uncertain_observer.py) on [the rational example](example_uncertain_observer.json) with `python3.12 -B papers/native-winding-inertia/uncertain_observer.py papers/native-winding-inertia/example_uncertain_observer.json`. A zero exit code means a conditional strict sign; exit code 2 means unresolved or rejected. Passing necessary consistency checks does not prove existence of a compatible history.
+
+H273 reuses H271/H272 through their unchanged hashes. Their predecessor suites and ODE witnesses are not rerun or regenerated for this extension. The 69 groups and 78 rejection controls below belong to the recorded H259–H272 baseline, not to a new cumulative replay. The registry now contains 106 entries; use `--only H273` for this scoped change.
+
+## Recorded H259–H272 baseline commands
 
 ```sh
 python3.12 scripts/replay_native_qg_exact.py --only H259 H260 H261 H262 H263 H264 H265 H266 H267 H268 H269 H270 H271 H272
 python3.12 papers/native-winding-inertia/crosscheck.py
 ```
 
-The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The fourteen selected verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. For the entire 105-entry registry, omit the selection flag and chapter IDs.
+The recorded baseline development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The fourteen selected verifiers recompute their records, compare the exact bytes with the committed JSON and fail on any discrepancy. They also ran read-only under Python optimization. No Python `assert` statement is needed for failure. The additional high-precision cross-check is separate. For the current 106-entry registry, omit the selection flag and chapter IDs.
 
 | Claim | Replay | What was checked |
 | --- | --- | --- |
@@ -29,6 +37,7 @@ The development run used Python 3.12.16, SymPy 1.14.0 and mpmath 1.3.0. The four
 | [H270](H270.json) | [verify_memory.py](verify_memory.py) | Five groups, six rejections. Coherent inverse, opposite tidal signs and 282 rational pairs. |
 | [H271](H271.json) | [verify_amount.py](verify_amount.py) | Four groups, five rejections. Contraction, midpoint weights and mixed-source interval witnesses. |
 | [H272](H272.json) | [verify_observer.py](verify_observer.py) | Five groups, six rejections. Fifty frame pairs, coherent side, mixed sign margins and a reflected turn. |
+| [H273](H273.json) | [verify_uncertain_observer.py](verify_uncertain_observer.py) | Eight new groups, fifteen rejections. Joint finite errors, direct tidal remainder, variable-data reference margins and near-degenerate controls. |
 
 [certificate.py](certificate.py) binds the selected inputs to the results by SHA-256. The winding paper is bound by its LaTeX source. Hashes detect changes relative to the recorded version. They do not authenticate an author. Keep line endings as committed. Only a maintainer intentionally rebuilding a reviewed baseline should call a chapter verifier with `--write`. A mismatch warrants investigation before regeneration. In temporary copies, editing the JSON or the H262 manuscript triggered a mismatch. Changing the kinetic coefficient from $1/10$ to $1/9$ failed the radial norm calculation itself.
 

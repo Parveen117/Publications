@@ -1,8 +1,10 @@
-# QG-H259–H272 · Winding, effective inertia and quantum shape
+# QG-H259–H273 · Winding, effective inertia and quantum shape
 
-15 December 2026 · Written derivations and Python certificates · Marked periodic sectors
+17 December 2026 · Written derivations and Python certificates · Marked periodic sectors
 
 [Replay and prediction checks](VERIFICATION.md) · [H261 field test](H261.md) · [H262 quantum shape](H262.md)
+
+[H273 · Uncertain comparisons and the tidal sign](H273.md) includes endpoint half-trace, adjacent-reading and area-spacing errors in one finite certificate. A direct target bound retains both H271 signs at an adjacent-error budget where the reference reconstruction test withholds them. Near-degenerate examples include both resolvable and provably ambiguous records. [Exact reader](uncertain_observer.py) · [Example](example_uncertain_observer.json) · [Certificate](H273.json).
 
 [H272 · Observation as a map of relations](H272.md) shows how to read midpoint memory after changes of reference. For a physically turning path the sum of two comparisons corrects the magnitude inferred from their difference. [Certificate](H272.json).
 
@@ -22,7 +24,7 @@
 
 **[H263 · Evolution and a joint test](H263.md)** supplies the positive-area evolution used in H262 and narrows its probability interval to 0.669%–0.739%. Joint fidelity with a specified target exceeds 0.577. Separable mixtures cannot exceed 0.5 for these operators. [Python verifier](verify_evolution.py) · [Exact record](H263.json).
 
-**Evidence status.** Fourteen Python verifiers cover 69 exact groups and 78 rejection controls. The finite model calculations include 40 bounded circumference comparisons. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
+**Evidence status.** The H259–H272 baseline reports fourteen Python verifiers, 69 exact groups and 78 rejection controls, including 40 bounded circumference comparisons. H273 adds eight groups and fifteen rejection controls; its source-pin checks reuse the inherited witnesses without regenerating them. The H273 run does not claim a fresh replay of the baseline. No laboratory data are used. H259–H260 are the nine-page paper. H261 and H262 are separate extensions with distinct preparations.
 
 [Read the nine-page paper](winding.pdf) · [LaTeX](winding.tex) · [Equations and sources](SOURCE_MAP.md) · [Research direction](../../QUANTUM_GRAVITY_DIRECTION.md)
 
