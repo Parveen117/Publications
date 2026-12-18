@@ -1,0 +1,737 @@
+{
+  "schema": "rh-private-source-review-v1",
+  "review_date": "2026-12-18",
+  "source_repository": "Parveen117/RH-Framework",
+  "source_visibility_at_review": "private",
+  "source_authorization": "Owner requested all-branch comparison and useful missing material with explicit private-repository provenance.",
+  "public_comparison": {
+    "Parveen117/Publications": "6f8c92b33da4589bde995cf7dfa1ba651c68a1bf",
+    "Parveen117/Recognition-Kernel-Framework": "016dfeda7f5711e8c06944d15e11fd6dc66600f7"
+  },
+  "coverage": {
+    "current_source_branches": 34,
+    "distinct_source_branch_heads": 31,
+    "unique_git_blobs": 657,
+    "utf8_blobs_retrieved_and_git_hash_checked": 639,
+    "pyc_blobs_excluded_from_text_review": 18,
+    "scope": "All current branch-head tree inventories; selected close content review. Not all historical commits/deleted branches/every proof."
+  },
+  "evidence_policy": "Original source bytes and historical evidence preserved. No scientific suite, certificate replay, Lean rebuild or workflow dispatch in this audit. Imported PROVED/PASS remain source-reported scoped historical statements.",
+  "files": [
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T09_DIAGONAL_T03_COMPLETION_SCHEDULE.md",
+      "source_git_blob": "4cc88018e8ee50077b690b04dfcdd244e4730bd9",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T09_DIAGONAL_T03_COMPLETION_SCHEDULE.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T09_DIAGONAL_T03_COMPLETION_SCHEDULE.md",
+      "sha256": "cdee3a8753f4a047320e6f5e8f6cb90b8812a50d96043775bb474e18a554ac00",
+      "bytes": 3506,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T10_ADAPTIVE_E5_NUMERICAL_REFINEMENT.md",
+      "source_git_blob": "cd7ddfd14dcc1c40501227521e075ccdabdd5933",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T10_ADAPTIVE_E5_NUMERICAL_REFINEMENT.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T10_ADAPTIVE_E5_NUMERICAL_REFINEMENT.md",
+      "sha256": "d2116ad2a7143b24c191cd73344a52c4b115608e5e158d1f4e7a1f5af65b70ec",
+      "bytes": 2926,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_UNIFORM_SCALED_GRAM_SOLVE_MODULUS.md",
+      "source_git_blob": "8e8311af782496dcd9d7ce76d63d986843f37cf6",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_UNIFORM_SCALED_GRAM_SOLVE_MODULUS.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_UNIFORM_SCALED_GRAM_SOLVE_MODULUS.md",
+      "sha256": "6c06cce24c854f5565e0f541237f29c94a54cd33fbe7caf86f91a6ba5213bf58",
+      "bytes": 3155,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_SOURCE_PIN_CONTRACT.md",
+      "source_git_blob": "24834cbb6665c2cfb364a11f1086541f22525a8c",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_SOURCE_PIN_CONTRACT.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_SOURCE_PIN_CONTRACT.md",
+      "sha256": "8535c14b807ae418d563e49b2a33d81ad8346a3d4f0d09b7dda6f58de43e89d7",
+      "bytes": 727,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_NATIVE_NORM_NOTE.md",
+      "source_git_blob": "a52dc78817f8d9d64a25814c0e3afcb7dfbb9672",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_NATIVE_NORM_NOTE.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_NATIVE_NORM_NOTE.md",
+      "sha256": "2b31ac5cce866fab173a714e32c60495854c955e01c676e05e1a66c1f1ebaca4",
+      "bytes": 499,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_CLAIM_BOUNDARY.md",
+      "source_git_blob": "f6f13e06142a6f9a2d3a47a0e5f13390c6354d29",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_CLAIM_BOUNDARY.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_CLAIM_BOUNDARY.md",
+      "sha256": "5b59e1ccc541c2e5d5e760266f35a6c282750eea8ca81f0ea4ccc0d56be40c95",
+      "bytes": 656,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_NO_GO_FIXED_RTOL.md",
+      "source_git_blob": "17ae6e188e5be075edb82e2ca0151434d80890ee",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_NO_GO_FIXED_RTOL.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_NO_GO_FIXED_RTOL.md",
+      "sha256": "ccd412348679b26a458ecfca931ab307f00a9adb82e293f1e05545a959caea8f",
+      "bytes": 415,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_NEXT_MP_EXPORT.md",
+      "source_git_blob": "37ff39e0d25e33d59fc2c80e26240b45dfc9b4cf",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_NEXT_MP_EXPORT.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_NEXT_MP_EXPORT.md",
+      "sha256": "108f305ee299bf2169719085ea802230ccce86cc5e30e1e526979b49de2b3b68",
+      "bytes": 707,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "docs/T11_VALIDATION_BOUNDARY.md",
+      "source_git_blob": "b5976e91db800a7b2a12f1cf2ce12a0c2500d402",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/docs/T11_VALIDATION_BOUNDARY.md",
+      "destination": "papers/rh-private-source-review/sources/t11/docs/T11_VALIDATION_BOUNDARY.md",
+      "sha256": "22b518549d1209ac6c123ede03363b2c83c05ddee6ac0a5ba7e7a28eff135149",
+      "bytes": 498,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "src/rh_framework/t11_uniform_scaled_gram_solve_modulus.py",
+      "source_git_blob": "cb05e5c6cf8042b1bfd084ab4202b1582babd07e",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/src/rh_framework/t11_uniform_scaled_gram_solve_modulus.py",
+      "destination": "papers/rh-private-source-review/sources/t11/src/rh_framework/t11_uniform_scaled_gram_solve_modulus.py",
+      "sha256": "aa4141407983d9c5986c823c12422f28494fb49afdf3bc8f5153ac800abea093",
+      "bytes": 11942,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "t11",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/t11-uniform-scaled-gram-solve-modulus"
+      ],
+      "source_commit": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "source_path": "tests/test_t11_uniform_scaled_gram_solve_modulus.py",
+      "source_git_blob": "824e1757bc91a771855c3e332c011c97a74d0273",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a/tests/test_t11_uniform_scaled_gram_solve_modulus.py",
+      "destination": "papers/rh-private-source-review/sources/t11/tests/test_t11_uniform_scaled_gram_solve_modulus.py",
+      "sha256": "3a806d7fde9c907290821cceb4cebbb7059326168ccba322bc136372191b4043",
+      "bytes": 4939,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical conditional T09-T11 theorem/schedule and source-pin contract; already cited publicly by YM75. This code is not a validated native residual consumer."
+    },
+    {
+      "packet": "num1",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/num1-cut-packet-arithmetic"
+      ],
+      "source_commit": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "source_path": "claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_PACKET_INTEGER_ORDER.md",
+      "source_git_blob": "c2d9364265564310c886cccd12e2153e1cde63b6",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/b61a5189d7f017b74a6011bddeabec7cd6689235/claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_PACKET_INTEGER_ORDER.md",
+      "destination": "papers/rh-private-source-review/sources/num1/claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_PACKET_INTEGER_ORDER.md",
+      "sha256": "1094aea6f5f044c20e191e612867c7dbd1d28dd97d053648ee12f4f9cd236306",
+      "bytes": 5188,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Internal inductive packet-natural and oriented-integer Lean witness. Rational localization/ordered-field kernel is K2-open. The historical Lean run was inspected; no new Lean build."
+    },
+    {
+      "packet": "num1",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/num1-cut-packet-arithmetic"
+      ],
+      "source_commit": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "source_path": "claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_CERTIFICATE.json",
+      "source_git_blob": "2942acebcdc00323c189911562fc2a482aa0d5a2",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/b61a5189d7f017b74a6011bddeabec7cd6689235/claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_CERTIFICATE.json",
+      "destination": "papers/rh-private-source-review/sources/num1/claude_lab/num1_cut_packet_arithmetic/NUM1_K1_LEAN_CERTIFICATE.json",
+      "sha256": "1286421a5ce01349d5ab2830f306ca69eb956db587acd5446f8e5777a90c84a6",
+      "bytes": 1676,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Internal inductive packet-natural and oriented-integer Lean witness. Rational localization/ordered-field kernel is K2-open. The historical Lean run was inspected; no new Lean build."
+    },
+    {
+      "packet": "num1",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/num1-cut-packet-arithmetic"
+      ],
+      "source_commit": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "source_path": "claude_lab/num1_cut_packet_arithmetic/lean_num1a/PacketArithmetic.lean",
+      "source_git_blob": "78417fc85ae0a870b25612da7e14df9144e31f74",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/b61a5189d7f017b74a6011bddeabec7cd6689235/claude_lab/num1_cut_packet_arithmetic/lean_num1a/PacketArithmetic.lean",
+      "destination": "papers/rh-private-source-review/sources/num1/claude_lab/num1_cut_packet_arithmetic/lean_num1a/PacketArithmetic.lean",
+      "sha256": "25fe1d5750c4a8beaa4c38eef7cb608a8fe886adac56f115262de9d5ee9a561b",
+      "bytes": 9098,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Internal inductive packet-natural and oriented-integer Lean witness. Rational localization/ordered-field kernel is K2-open. The historical Lean run was inspected; no new Lean build."
+    },
+    {
+      "packet": "num1",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/num1-cut-packet-arithmetic"
+      ],
+      "source_commit": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "source_path": "claude_lab/num1_cut_packet_arithmetic/lean_num1a/lakefile.lean",
+      "source_git_blob": "ca6d955df501825b9c894b896d0d4b88c7f66979",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/b61a5189d7f017b74a6011bddeabec7cd6689235/claude_lab/num1_cut_packet_arithmetic/lean_num1a/lakefile.lean",
+      "destination": "papers/rh-private-source-review/sources/num1/claude_lab/num1_cut_packet_arithmetic/lean_num1a/lakefile.lean",
+      "sha256": "3444318e2b3b577091ab72e6ce992f0e55ebd8067f5413385840307d4067841d",
+      "bytes": 87,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Internal inductive packet-natural and oriented-integer Lean witness. Rational localization/ordered-field kernel is K2-open. The historical Lean run was inspected; no new Lean build."
+    },
+    {
+      "packet": "num1",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/num1-cut-packet-arithmetic"
+      ],
+      "source_commit": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "source_path": "claude_lab/num1_cut_packet_arithmetic/lean_num1a/lean-toolchain",
+      "source_git_blob": "4ef27c472e460c0dbcd8429d822a77a00b95e6b1",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/b61a5189d7f017b74a6011bddeabec7cd6689235/claude_lab/num1_cut_packet_arithmetic/lean_num1a/lean-toolchain",
+      "destination": "papers/rh-private-source-review/sources/num1/claude_lab/num1_cut_packet_arithmetic/lean_num1a/lean-toolchain",
+      "sha256": "780c5b3424b12629ebe77451eda1ac2a2079bc7b81b6fa37969892afb8d32c0e",
+      "bytes": 24,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Internal inductive packet-natural and oriented-integer Lean witness. Rational localization/ordered-field kernel is K2-open. The historical Lean run was inspected; no new Lean build."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "src/rh_framework/l0_finite_shadow_demand.py",
+      "source_git_blob": "00672c7717643d59af5a23dbdb62a6ff46911b2f",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/src/rh_framework/l0_finite_shadow_demand.py",
+      "destination": "papers/rh-private-source-review/sources/l0/src/rh_framework/l0_finite_shadow_demand.py",
+      "sha256": "db4a8e58caf4c33aa3831d70e20ddfda1ed01239b67dd2649cd22bd5689abac1",
+      "bytes": 16119,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "src/rh_framework/l0_rank_one_seam_jet.py",
+      "source_git_blob": "6bd96fbf08267dd2a0a84c4ff612cf16c560709a",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/src/rh_framework/l0_rank_one_seam_jet.py",
+      "destination": "papers/rh-private-source-review/sources/l0/src/rh_framework/l0_rank_one_seam_jet.py",
+      "sha256": "342b9def446f7c3ccc76e406f54530d937f38de8d271b36d11ba8db641e80d22",
+      "bytes": 10562,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "src/rh_framework/d03_compact_seam_integer.py",
+      "source_git_blob": "d11c3e6c44395b8c7228fd52f21706e4bd8df6d1",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/src/rh_framework/d03_compact_seam_integer.py",
+      "destination": "papers/rh-private-source-review/sources/l0/src/rh_framework/d03_compact_seam_integer.py",
+      "sha256": "eb746e6d86e55d9b7bd2b037d1fb7f946e07d2a129f0cd41266af8f2c869fd2a",
+      "bytes": 27851,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "src/rh_framework/native_summability.py",
+      "source_git_blob": "77011e37ebfe42d916ab465cfe5666038a4ad7cb",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/src/rh_framework/native_summability.py",
+      "destination": "papers/rh-private-source-review/sources/l0/src/rh_framework/native_summability.py",
+      "sha256": "c35b67e5eeedcb4dfc3532cc7073c30d889113cbf1421cef1cfc753d9d3843b7",
+      "bytes": 13787,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "provenance/d04/D04_LADDER_ARRAYS_FABLE_PIN.json",
+      "source_git_blob": "bbf024f9f788529d27af6098a4644807108b49c4",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/provenance/d04/D04_LADDER_ARRAYS_FABLE_PIN.json",
+      "destination": "papers/rh-private-source-review/sources/l0/provenance/d04/D04_LADDER_ARRAYS_FABLE_PIN.json",
+      "sha256": "0cad392e3499ae03616cd7b5d10647dd7de8aa4ca248f8a6907d796849a8f064",
+      "bytes": 68693,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "theorems/docks/L0_FINITE_SHADOW_EXACT_DEMAND_AUDIT.md",
+      "source_git_blob": "872e54509fb4b869e823cd07b8a4ecb7f5e36dd5",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/theorems/docks/L0_FINITE_SHADOW_EXACT_DEMAND_AUDIT.md",
+      "destination": "papers/rh-private-source-review/sources/l0/theorems/docks/L0_FINITE_SHADOW_EXACT_DEMAND_AUDIT.md",
+      "sha256": "216d7feec194ddf58585bf890fa9e3746b4d3b9a7aadc3cb12087bf0f2d54d1f",
+      "bytes": 4967,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "theorems/docks/L0_RANK_ONE_SEAM_JET_SCHUR_EXACT_CORE.md",
+      "source_git_blob": "5d0f3a7ca89cd76a3f63ea8e3f25875667ee49d1",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/theorems/docks/L0_RANK_ONE_SEAM_JET_SCHUR_EXACT_CORE.md",
+      "destination": "papers/rh-private-source-review/sources/l0/theorems/docks/L0_RANK_ONE_SEAM_JET_SCHUR_EXACT_CORE.md",
+      "sha256": "a51c264f148e2a877020995380a2841f0bd32c6919b96c0c4d625ba4839d2fa1",
+      "bytes": 4056,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "tests/test_l0_finite_shadow_demand.py",
+      "source_git_blob": "6e1216d6caf9d167b8875f5e40e15cb72294acdd",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/tests/test_l0_finite_shadow_demand.py",
+      "destination": "papers/rh-private-source-review/sources/l0/tests/test_l0_finite_shadow_demand.py",
+      "sha256": "ee39eb733aa5c2a9c757842d7107fc5a553018ef7115692d198db824d5845810",
+      "bytes": 4372,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "tests/test_l0_rank_one_seam_jet.py",
+      "source_git_blob": "4c5c9e90e0a0f9de03b1859b124180b7653463e9",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/tests/test_l0_rank_one_seam_jet.py",
+      "destination": "papers/rh-private-source-review/sources/l0/tests/test_l0_rank_one_seam_jet.py",
+      "sha256": "3551d88fd0854d8e9657cf3014acbdbb5340624ae6712cdb70ca17c4a1044c38",
+      "bytes": 5600,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "tools/verify_l0_finite_shadow_demand.py",
+      "source_git_blob": "8ce3595c478419b336fd727a1a4982d14e3ff4c7",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/tools/verify_l0_finite_shadow_demand.py",
+      "destination": "papers/rh-private-source-review/sources/l0/tools/verify_l0_finite_shadow_demand.py",
+      "sha256": "1868a00fcf5f3aacb63f39d7ac50e7ab55c71e9f9cdd4d1f131152ed3fed5dfc",
+      "bytes": 877,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "l0",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/l0-rank-one-seam-jet-schur"
+      ],
+      "source_commit": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "source_path": "tools/verify_l0_rank_one_seam_jet.py",
+      "source_git_blob": "b308bfa25977f8ccb124bc0cbce3ddc2f4d59e21",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588/tools/verify_l0_rank_one_seam_jet.py",
+      "destination": "papers/rh-private-source-review/sources/l0/tools/verify_l0_rank_one_seam_jet.py",
+      "sha256": "9685ce042e22a3d25c072c1ad648f612dbd1a5dc93e05f4259ce60c88ff955eb",
+      "bytes": 917,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact binary/decimal embeddings of a six-node real-symmetric finite shadow. Already informed public YM7. Full complex/continuum and current-source identification remain open."
+    },
+    {
+      "packet": "d04",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/d04-near-zero-coercivity-audit"
+      ],
+      "source_commit": "4c3359668f8957c7e4de75cecb292a64465e0d74",
+      "source_path": "theorems/docks/D04_NEAR_ZERO_COERCIVITY_REOPEN_AUDIT.md",
+      "source_git_blob": "764027ecc4eb801ceeec2227823c6cab665befd7",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/4c3359668f8957c7e4de75cecb292a64465e0d74/theorems/docks/D04_NEAR_ZERO_COERCIVITY_REOPEN_AUDIT.md",
+      "destination": "papers/rh-private-source-review/sources/d04/theorems/docks/D04_NEAR_ZERO_COERCIVITY_REOPEN_AUDIT.md",
+      "sha256": "884e564cbf59c4aea75cc43caecd846c9b3543166b10552fa6463667953d6c66",
+      "bytes": 5201,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Historical near-zero calibration audit reopening route (d). The conditional coefficient is unpromoted; same-carrier and outward far-slot bindings remain open."
+    },
+    {
+      "packet": "mb5",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/membrane_binding/MB_4_REPAIR_REPIN_CLEAN_PASS.md",
+      "source_git_blob": "7d3a00120219b7441a2448312351ea7243c37ebe",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/membrane_binding/MB_4_REPAIR_REPIN_CLEAN_PASS.md",
+      "destination": "papers/rh-private-source-review/sources/mb5/claude_lab/membrane_binding/MB_4_REPAIR_REPIN_CLEAN_PASS.md",
+      "sha256": "072560e583a3bc9570413c4aab66457e143d280713ef185ad8287edf2ad2483b",
+      "bytes": 3542,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Real-symmetrized binary-embedded finite arrays only. Rank/projector defects are not exact full complex or continuum statements. Read CURRENT_REVIEW before source docstrings."
+    },
+    {
+      "packet": "mb5",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/membrane_binding/MB_5_REAL_CARRIER_REPRESENTATIVES.md",
+      "source_git_blob": "93dd4d1553ed5dc803e997cab5b1c438b94d4f16",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/membrane_binding/MB_5_REAL_CARRIER_REPRESENTATIVES.md",
+      "destination": "papers/rh-private-source-review/sources/mb5/claude_lab/membrane_binding/MB_5_REAL_CARRIER_REPRESENTATIVES.md",
+      "sha256": "d18814e05b426f5252cf6bd98f883a0fbc07c7989028cbf6a845270ff9c20adc",
+      "bytes": 4046,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Real-symmetrized binary-embedded finite arrays only. Rank/projector defects are not exact full complex or continuum statements. Read CURRENT_REVIEW before source docstrings."
+    },
+    {
+      "packet": "mb5",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/membrane_binding/mb5_real_carrier_witness.py",
+      "source_git_blob": "ba8ca70556c8b431c755202ca3a4ca25be1a7abd",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/membrane_binding/mb5_real_carrier_witness.py",
+      "destination": "papers/rh-private-source-review/sources/mb5/claude_lab/membrane_binding/mb5_real_carrier_witness.py",
+      "sha256": "25201c50138d3f0358211a0e7089878ada646532055707af13dfa91a3011e668",
+      "bytes": 14780,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Real-symmetrized binary-embedded finite arrays only. Rank/projector defects are not exact full complex or continuum statements. Read CURRENT_REVIEW before source docstrings."
+    },
+    {
+      "packet": "mb5",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/membrane_binding/mb5_actual_arrays.json",
+      "source_git_blob": "cd4e693df551af80c7c2ca40a72a2d4444ac4bda",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/membrane_binding/mb5_actual_arrays.json",
+      "destination": "papers/rh-private-source-review/sources/mb5/claude_lab/membrane_binding/mb5_actual_arrays.json",
+      "sha256": "ef0e85782cf6ab7f6bea87e8fdf77ddff0db0d02c52876ffcc48baab112788c1",
+      "bytes": 51985,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Real-symmetrized binary-embedded finite arrays only. Rank/projector defects are not exact full complex or continuum statements. Read CURRENT_REVIEW before source docstrings."
+    },
+    {
+      "packet": "mb5",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/membrane_binding/test_mb5_real_carrier.py",
+      "source_git_blob": "ced29a024e01e0a8e7f2b0a86d4a245d228fa53c",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/membrane_binding/test_mb5_real_carrier.py",
+      "destination": "papers/rh-private-source-review/sources/mb5/claude_lab/membrane_binding/test_mb5_real_carrier.py",
+      "sha256": "10a80a9b5dadc540e97c89a5c934f8933f110e2cd7321421511351ef70828a7a",
+      "bytes": 3123,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Real-symmetrized binary-embedded finite arrays only. Rank/projector defects are not exact full complex or continuum statements. Read CURRENT_REVIEW before source docstrings."
+    },
+    {
+      "packet": "aperture",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/cross_audit_f08/capsule.md",
+      "source_git_blob": "abb104737003b9656c808736aa041c5e9426ca94",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/cross_audit_f08/capsule.md",
+      "destination": "papers/rh-private-source-review/sources/aperture/claude_lab/cross_audit_f08/capsule.md",
+      "sha256": "ddb0dbf4cc930ef210fdb60f8a35cca8c7c9ec8abf4ea50da4ab139f5ceea8c1",
+      "bytes": 3501,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Finite off-diagonal-Gram counterexample: raw coordinate projections need not be native-dagger self-adjoint. Later MB5 qualifies earlier rank/radical language."
+    },
+    {
+      "packet": "aperture",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/cross_audit_f08/xa3_f08_amplitude_witness.py",
+      "source_git_blob": "493d35089e5a4c4d1d89679a3501ef4a9e3537a9",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/cross_audit_f08/xa3_f08_amplitude_witness.py",
+      "destination": "papers/rh-private-source-review/sources/aperture/claude_lab/cross_audit_f08/xa3_f08_amplitude_witness.py",
+      "sha256": "abdc89dcb3285ef9664eb4c1d1fe37fd34375da7b9e4b5fc5d499b3ea804c3b3",
+      "bytes": 9355,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Finite off-diagonal-Gram counterexample: raw coordinate projections need not be native-dagger self-adjoint. Later MB5 qualifies earlier rank/radical language."
+    },
+    {
+      "packet": "aperture",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "claude/t01d-adapter-lab",
+        "t01d-adapter-lab"
+      ],
+      "source_commit": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "source_path": "claude_lab/cross_audit_f08/test_xa3_f08.py",
+      "source_git_blob": "bac464cbffbf80787ac3f92010c45dca36a1e604",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/97be08b476b42395298b3fd7d88c460710e31c9b/claude_lab/cross_audit_f08/test_xa3_f08.py",
+      "destination": "papers/rh-private-source-review/sources/aperture/claude_lab/cross_audit_f08/test_xa3_f08.py",
+      "sha256": "99ed8f54bbc3a4e0a277c8965812bdc37dd3d70b4866a4218234d0e79b0aa0a0",
+      "bytes": 2546,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Finite off-diagonal-Gram counterexample: raw coordinate projections need not be native-dagger self-adjoint. Later MB5 qualifies earlier rank/radical language."
+    },
+    {
+      "packet": "tail_correction",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "corrections/native-prerequisites-2026-09-25"
+      ],
+      "source_commit": "e12f9b019ae1595f371022a775f7ce189be03fbb",
+      "source_path": "theorems/T01_E4_NATIVE_FUNCTION_COMPLETION.md",
+      "source_git_blob": "9add5ead2d7eeeb8b39c866d2942ebfb1b66f929",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/e12f9b019ae1595f371022a775f7ce189be03fbb/theorems/T01_E4_NATIVE_FUNCTION_COMPLETION.md",
+      "destination": "papers/rh-private-source-review/sources/tail_correction/theorems/T01_E4_NATIVE_FUNCTION_COMPLETION.md",
+      "sha256": "ab54abb4b7e1681e9504164c0cb62d236c5c2d2b6fbd58cbca929240ca1e3e6b",
+      "bytes": 7984,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Corrected T01-E4 archival theorem: scalar-tail submultiplicativity. This principle is already public in N07 and YM75; use this revision instead of private main's older equality."
+    },
+    {
+      "packet": "evidence_roots",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/generic-adapter-independence-engine"
+      ],
+      "source_commit": "6895fda784a8c679f4ff13fc7001b0444c8e546b",
+      "source_path": "theorems/GENERIC_ADAPTER_INDEPENDENCE_ENGINE.md",
+      "source_git_blob": "81698d571e0b9ba21d54800e0d1552fe52176094",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/6895fda784a8c679f4ff13fc7001b0444c8e546b/theorems/GENERIC_ADAPTER_INDEPENDENCE_ENGINE.md",
+      "destination": "papers/rh-private-source-review/sources/evidence_roots/theorems/GENERIC_ADAPTER_INDEPENDENCE_ENGINE.md",
+      "sha256": "e965f54c0612ff819462585f68ac0dc9a3f97af5638bd29d797613bbeb79191b",
+      "bytes": 4632,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact declared evidence-root overlap accounting. Beta is not a correctness probability, external peer review or a spectral positivity margin. E6C-specific runtime is not bundled."
+    },
+    {
+      "packet": "evidence_roots",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/generic-adapter-independence-engine"
+      ],
+      "source_commit": "6895fda784a8c679f4ff13fc7001b0444c8e546b",
+      "source_path": "src/rh_framework/adapter_independence.py",
+      "source_git_blob": "7e856301de9dd7d628eef76cff179f3b273551ab",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/6895fda784a8c679f4ff13fc7001b0444c8e546b/src/rh_framework/adapter_independence.py",
+      "destination": "papers/rh-private-source-review/sources/evidence_roots/src/rh_framework/adapter_independence.py",
+      "sha256": "431193f4adb4ba9361033bea13a6471234b2d0c6d643facccc94ff4825ab128f",
+      "bytes": 10976,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact declared evidence-root overlap accounting. Beta is not a correctness probability, external peer review or a spectral positivity margin. E6C-specific runtime is not bundled."
+    },
+    {
+      "packet": "evidence_roots",
+      "source_repository": "Parveen117/RH-Framework",
+      "source_visibility": "private",
+      "source_branch_aliases": [
+        "agent/generic-adapter-independence-engine"
+      ],
+      "source_commit": "6895fda784a8c679f4ff13fc7001b0444c8e546b",
+      "source_path": "tests/test_adapter_independence.py",
+      "source_git_blob": "fc8fbab8b22dfcf27dbfa719891000f1eba59541",
+      "source_url": "https://github.com/Parveen117/RH-Framework/blob/6895fda784a8c679f4ff13fc7001b0444c8e546b/tests/test_adapter_independence.py",
+      "destination": "papers/rh-private-source-review/sources/evidence_roots/tests/test_adapter_independence.py",
+      "sha256": "63251545ecaa1187c59c3eda2e562bd17540fb16fa068dc14db8adab731a9518",
+      "bytes": 7506,
+      "treatment": "byte-for-byte frozen historical source",
+      "current_scope": "Exact declared evidence-root overlap accounting. Beta is not a correctness probability, external peer review or a spectral positivity margin. E6C-specific runtime is not bundled."
+    }
+  ],
+  "local_packaging_files": [
+    {
+      "destination": "papers/rh-private-source-review/sources/t11/src/rh_framework/__init__.py",
+      "treatment": "new sparse-package initializer, not upstream source",
+      "reason": "Avoid unrelated eager dependencies in the original initializer."
+    },
+    {
+      "destination": "papers/rh-private-source-review/sources/l0/src/rh_framework/__init__.py",
+      "treatment": "new sparse-package initializer, not upstream source",
+      "reason": "Avoid unrelated eager dependencies in the original initializer."
+    },
+    {
+      "destination": "papers/rh-private-source-review/sources/evidence_roots/src/rh_framework/__init__.py",
+      "treatment": "new sparse-package initializer, not upstream source",
+      "reason": "Avoid unrelated eager dependencies in the original initializer."
+    }
+  ],
+  "historical_num1_workflow_read": {
+    "id": 31628465454,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "67cab3475bc5b5a3c5776b9b4be41d1a5f53d0c8",
+    "name": "NUM-1 K1 Lean Kernel",
+    "event": "push",
+    "url": "https://github.com/Parveen117/RH-Framework/actions/runs/31628465454",
+    "created_at": "2026-08-12T18:36:07Z"
+  }
+}
