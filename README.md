@@ -68,6 +68,14 @@ A new [reversible mirror-comparator model](papers/native-thermodynamic-curvature
 
 [2,122 new exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/DYNAMIC_REALIZATION_CERTIFICATE.json) passed (8,226 across the six model certificates). Difference coupling, complete transfer, perfect same-carrier discrimination and quadratic command-cost metric with independent fresh tag gates remain explicit apparatus requirements. Conservative dynamics alone cannot select them. No claim of a universal physical law, measured material energy or experimental breakthrough.
 
+### NTO-43–48 continuation: why perfect recognition need not be selected
+
+The new [selection identifiability theorem and fidelity–resource frontier](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/THEOREM.md) proves a boundary: the same conservative mirror-equivariant native family admits odd-only, even-only, both-channel or no comparator routing. A faithful minimal mirror-difference readout uniquely identifies the differential comparator after parity/normalization calibration; connected mixing calibration reduces the controller-form nullspace from three scales to one. Neither fixes a physical cost/error-price by itself.
+
+In the calibrated frozen balanced controller model, **the minimum-resource word changes from one to two blocks at a normalized complementary transfer load between 67.22% and 67.24%**, below the one-block geometric ceiling of 75%. No finite quadratic unresolved-load penalty forces exact event recognition: a finite slightly imperfect two-block word always lowers the total objective relative to the best perfect word. A hard exact-recognition contract or a sufficient absolute-amplitude penalty can select perfect exchange. These are exact model discriminators, not universal constants, empirical measurements or a claim that nature always optimizes perfect recognition.
+
+[1,270 new exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/SELECTION_BOUNDARY_CERTIFICATE.json) pass (9,496 across seven model certificates). Reproduce and test the independently calibrated comparison target, connected controller-unit links and measured cost/error-price before attributing physical significance.
+
 <!-- research-ecosystem:start -->
 **How does a missing measurement become geometry?**
 
