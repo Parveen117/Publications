@@ -93,6 +93,8 @@ Onsager readout require declared maps; physical curvature remains open.
 
 [Native thermodynamic return and Onsager reciprocity (NTO-1–6)](papers/native-thermodynamic-curvature/ONSAGER_RETURN_CUT.md) adds a written conditional bridge from independently calibrated ordered transport to crossed response, a quantitative near-return detectability bound, and complementary even/skew readouts that distinguish a hidden half-turn. The transduction law is a new model assumption; physical selection, reversal measurements and execution remain open.
 
+[NTO-7–12: native λ constitutive response](papers/native-thermodynamic-curvature/lambda-constitutive/THEOREM.md) derives the selected Hessian and curvature from actual source λ layers, the matched probe from its Jacobian, and the ordered cross-coefficients from a stationary quadratic cut, native Cayley midpoint and fixed dual readout. Same equilibrium source and transport with a co-moving detector instead give symmetric response, proving a kinetic-selection obstruction. [265 exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/LAMBDA_CONSTITUTIVE_CERTIFICATE.json) pass for the declared fixtures; material selection and physical reversal/measurements remain open.
+
 ## Open-problem programmes and applications
 
 | # | Work | Starting point | Current scope |
