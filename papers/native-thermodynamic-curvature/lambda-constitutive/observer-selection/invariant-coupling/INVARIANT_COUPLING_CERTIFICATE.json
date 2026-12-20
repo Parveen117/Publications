@@ -1,0 +1,237 @@
+{
+  "arithmetic": "Python Fraction, frozen NTO-7 and NTO-13 controls, contextual jets",
+  "check_name_list_sha256": "4d93cf8c2e4bdc9bf171d7ca9b0bda33bbd038d664482c6399b061e7be771f95",
+  "count": 947,
+  "parent_commit": "1f8060668d324b0bde218493339c88c9f4beec63",
+  "schema": "publications.nto-invariant-coupling.v1",
+  "scope": "orthogonal-additive, isotropic, span-normalized cut-word ledger and declared feedback graph/protocol; no unique material law or absolute constants",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "-1": {
+      "complement": "9/13",
+      "cut_overlap": "4/13",
+      "first_cut": [
+        [
+          "11/13",
+          "-11/26"
+        ],
+        [
+          "-4/13",
+          "2/13"
+        ]
+      ],
+      "observer_fraction": "4/21",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "158031905850/828067184093",
+      "source_fraction": "17/21"
+    },
+    "-2": {
+      "complement": "1/2",
+      "cut_overlap": "1/2",
+      "first_cut": [
+        [
+          "2/3",
+          "-2/3"
+        ],
+        [
+          "-1/3",
+          "1/3"
+        ]
+      ],
+      "observer_fraction": "1/4",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "9391200/15441169",
+      "source_fraction": "3/4"
+    },
+    "-5": {
+      "complement": "1/5",
+      "cut_overlap": "4/5",
+      "first_cut": [
+        [
+          "1/3",
+          "-5/6"
+        ],
+        [
+          "-4/15",
+          "2/3"
+        ]
+      ],
+      "observer_fraction": "4/13",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "5718456250/2773812893",
+      "source_fraction": "9/13"
+    },
+    "0": {
+      "complement": "9/10",
+      "cut_overlap": "1/10",
+      "first_cut": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "-1/5",
+          "0"
+        ]
+      ],
+      "observer_fraction": "1/12",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "0",
+      "source_fraction": "11/12"
+    },
+    "1": {
+      "complement": "1",
+      "cut_overlap": "0",
+      "first_cut": [
+        [
+          "1",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "observer_fraction": "0",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "3600/11689",
+      "source_fraction": "1"
+    },
+    "2": {
+      "complement": "9/10",
+      "cut_overlap": "1/10",
+      "first_cut": [
+        [
+          "4/5",
+          "4/5"
+        ],
+        [
+          "1/5",
+          "1/5"
+        ]
+      ],
+      "observer_fraction": "1/12",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "11367108000/11340213001",
+      "source_fraction": "11/12"
+    },
+    "4": {
+      "complement": "1/2",
+      "cut_overlap": "1/2",
+      "first_cut": [
+        [
+          "1/3",
+          "2/3"
+        ],
+        [
+          "1/3",
+          "2/3"
+        ]
+      ],
+      "observer_fraction": "1/4",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "40200/19981",
+      "source_fraction": "3/4"
+    },
+    "5": {
+      "complement": "9/25",
+      "cut_overlap": "16/25",
+      "first_cut": [
+        [
+          "1/5",
+          "1/2"
+        ],
+        [
+          "8/25",
+          "4/5"
+        ]
+      ],
+      "observer_fraction": "16/57",
+      "second_cut": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "skew12": "385922974500000/168009442279681",
+      "source_fraction": "41/57"
+    },
+    "flat_source_memory": {
+      "overlap": "1/10",
+      "skew12": "-5804990496000/45158249910121"
+    },
+    "m1_structural_zero_contact_jet": {},
+    "quartic_zero_point_contact_jet": {
+      "(0, 2)": "16/9",
+      "(1, 1)": "16/5",
+      "(2, 0)": "36/25"
+    }
+  }
+}

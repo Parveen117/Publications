@@ -26,6 +26,36 @@ Read this repository's existing README together with the shared **30 application
 The operational layer supports CSV templates, isolated previews, atomic imports, exact reports and retained review. These checks evaluate supplied evidence against declared policies; independent field validation remains a separate step.
 <!-- GLOBAL_APPLICATIONS:END -->
 
+## Research update — 20 December 2026: signed observer cut and interaction word
+
+**Attention to earlier readers and cloners:** this repository has been extended since the earlier snapshots and clones. The new NTO-1–30 development is a separate research revision, not part of the older October Zenodo snapshot or a clone made before this update. Local clones, forks and pinned archives do not automatically acquire it. For a clean local checkout of `main`, run:
+
+```sh
+git switch main
+git pull --ff-only origin main
+git rev-parse HEAD
+```
+
+Record the actual commit used in any review or AI analysis. Re-read the new results and replay their certificates rather than relying on an older summary.
+
+### New exact findings and prospective falsifier
+
+- **Signed 45° observer-cut selection:** from the nonzero oriented, rank-two lambda-derived curvature `J` and source cut `P`, the unique maximizer of the declared signed seam objective is `Q = (I + [J,P])/2`. Its dimensionless contact is exactly 1/2. The complementary channel is necessary for the full invariant observer carrier; a rank-one aperture alone is not a lawful full quotient.
+- **Equal curvature does not determine interaction:** in the explicit TLM source at the same base point, `m=+1` and `m=-1` have identical source curvature but their original source/observer port overlap is respectively 0 and 4/13. The normalized recognition graph therefore predicts distinct generator loading and relative response. This is a concrete discriminator between curvature-only and cut-sensitive coupling under the stated adapter.
+- **Sharp relative-word threshold:** with normalized one-pass anchors, zero memory, frozen paired Cayley generators and a declared positive-skew target, the minimum relative word contains 1, 2 or 3 blocks depending on contact. At contact 1/2 (the selected signed seam), a single block cannot reach the quarter-turn: its relative angle is bounded by 60°. Two equal 45° relative returns reach the target exactly. At orthogonal contact a single block suffices. The minimum amplitude within the selected catalogue is derived, rather than fitted.
+- **Falsifier:** independently reconstruct and calibrate the source curvature, port metric, contact and force/flux map; predeclare the signed seam and frozen-memory return protocol; retain both complementary channels and actual source/observer histories. Test the predicted equal-curvature contact contrast, one-block ceiling and two-block saturation, opposite signed and flat controls, and uncertainty. A reproducible failure under those conditions rejects the proposed physical adapter/selection rule. Do not use an output-fitted amplitude as independent evidence.
+
+[Return and Onsager boundary (NTO-1–6)](papers/native-thermodynamic-curvature/ONSAGER_RETURN_CUT.md) · [Lambda-derived constitutive model (NTO-7–12)](papers/native-thermodynamic-curvature/lambda-constitutive/THEOREM.md) · [Joint observer/source selection (NTO-13–18)](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/THEOREM.md) · [Invariant coupling (NTO-19–24)](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/THEOREM.md) · [Signed cut, exact word and falsification protocol (NTO-25–30)](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/THEOREM.md).
+
+**Reproduction:** 3,845 exact finite controls across the four derived model certificates (265 + 1,926 + 947 + 707), separate from the 30 synthetic application examples. [Latest Python certificate](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/WORD_SELECTION_CERTIFICATE.json).
+
+```sh
+python3.12 -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/verify_word_selection.py --check
+```
+
+These are scoped mathematical results and prospective physical tests, not established empirical discoveries or a claim of Onsager-Casimir violation in graphene. The signed-seam objective, minimum-word target, permitted physical protocol, absolute calibration and independent experimental validation remain open. No universal theory of observer action or new dimensional constant is claimed.
+
+
 <!-- research-ecosystem:start -->
 **How does a missing measurement become geometry?**
 

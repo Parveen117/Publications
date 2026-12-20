@@ -1,0 +1,42 @@
+name: Native thermodynamic observer certificates
+
+on:
+  pull_request:
+    paths:
+      - 'papers/native-thermodynamic-curvature/**'
+      - 'global_applications.py'
+      - 'README.md'
+      - '.github/workflows/native-thermodynamic-observer.yml'
+  push:
+    branches:
+      - main
+      - 'research/onsager-cut-holonomy-*'
+    paths:
+      - 'papers/native-thermodynamic-curvature/**'
+      - 'global_applications.py'
+      - 'README.md'
+      - '.github/workflows/native-thermodynamic-observer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Application-first controls
+        run: python -IB global_applications.py
+      - name: Lambda constitutive certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/verify_lambda_constitutive.py --check
+      - name: Joint source-observer certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/verify_observer_selection.py --check
+      - name: Invariant coupling certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/verify_invariant_coupling.py --check
+      - name: Signed cut and minimal word certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/verify_word_selection.py --check
