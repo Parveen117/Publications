@@ -95,6 +95,8 @@ Onsager readout require declared maps; physical curvature remains open.
 
 [NTO-7–12: native λ constitutive response](papers/native-thermodynamic-curvature/lambda-constitutive/THEOREM.md) derives the selected Hessian and curvature from actual source λ layers, the matched probe from its Jacobian, and the ordered cross-coefficients from a stationary quadratic cut, native Cayley midpoint and fixed dual readout. Same equilibrium source and transport with a co-moving detector instead give symmetric response, proving a kinetic-selection obstruction. [265 exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/LAMBDA_CONSTITUTIVE_CERTIFICATE.json) pass for the declared fixtures; material selection and physical reversal/measurements remain open.
 
+[NTO-13–18: joint native source–observer selection](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/THEOREM.md) derives a stationary two-generator law from independently recorded local quadratic probe mismatches, with explicit loading/backreaction, memory anchoring, relative Cayley return and identifiable load ratios. The same current flat λ source can yield nonzero relative skew from retained memory, while opposing memory may hide a half-turn. [1,926 exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/OBSERVER_SELECTION_CERTIFICATE.json) verify the selected model and source-layer lifts; physical cost, memory handoff and calibration selection remain open.
+
 ## Open-problem programmes and applications
 
 | # | Work | Starting point | Current scope |
