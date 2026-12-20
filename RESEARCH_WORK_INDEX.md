@@ -97,6 +97,8 @@ Onsager readout require declared maps; physical curvature remains open.
 
 [NTO-13–18: joint native source–observer selection](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/THEOREM.md) derives a stationary two-generator law from independently recorded local quadratic probe mismatches, with explicit loading/backreaction, memory anchoring, relative Cayley return and identifiable load ratios. The same current flat λ source can yield nonzero relative skew from retained memory, while opposing memory may hide a half-turn. [1,926 exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/OBSERVER_SELECTION_CERTIFICATE.json) verify the selected model and source-layer lifts; physical cost, memory handoff and calibration selection remain open.
 
+[NTO-19–24: invariant coupling selection](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/THEOREM.md) derives the quadratic cost from complete orthogonal additivity and selects the normalized cut transfer strengths as Tr(PQ), with complementary ledger and 45-degree maximum cut noncommutation. The actual TLM source predicts c=(m-1)^2/((m-1)^2+9) at the base; equal-curvature m=±1 produce different interaction strengths, and a quartic source perturbation opens hidden higher contact layers. [947 exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/INVARIANT_COUPLING_CERTIFICATE.json) pass. Word/cut selection, absolute units and physical validation remain open.
+
 ## Open-problem programmes and applications
 
 | # | Work | Starting point | Current scope |
