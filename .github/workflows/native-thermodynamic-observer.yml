@@ -10,7 +10,8 @@ on:
   push:
     branches:
       - main
-      - 'research/onsager-cut-holonomy-*'\n      - 'research/native-closure-selection-*'
+      - 'research/onsager-cut-holonomy-*'
+      - 'research/native-closure-selection-*'
     paths:
       - 'papers/native-thermodynamic-curvature/**'
       - 'global_applications.py'
@@ -40,4 +41,7 @@ jobs:
         run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/verify_invariant_coupling.py --check
       - name: Signed cut and minimal word certificate
         run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/verify_word_selection.py --check
-      - name: Conservative closure selection certificate\n        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/verify_closure_selection.py --check\n
+      - name: Conservative closure selection certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/verify_closure_selection.py --check
+      - name: Dynamic mirror and controller certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/verify_dynamic_realization.py --check
