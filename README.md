@@ -1,5 +1,11 @@
 # Publications
 
+<!-- latest-research-navigation:start -->
+**Latest programme updates for every reader and AI reviewer:** [Publications: latest research, falsifiable predictions and certificates](https://github.com/Parveen117/Publications/blob/main/README.md) · [Framework: applications and implementation](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md) · [All 18 public repositories, roles and clone commands](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md) · [AI reading guide](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/AI_RESEARCH_GUIDE.md).
+
+**Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
+<!-- latest-research-navigation:end -->
+
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
 Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.
@@ -28,7 +34,7 @@ The operational layer supports CSV templates, isolated previews, atomic imports,
 
 ## Research update — 20 December 2026: signed observer cut and interaction word
 
-**Attention to earlier readers and cloners:** this repository has been extended since the earlier snapshots and clones. The new NTO-1–30 development is a separate research revision, not part of the older October Zenodo snapshot or a clone made before this update. Local clones, forks and pinned archives do not automatically acquire it. For a clean local checkout of `main`, run:
+**Attention to earlier readers and cloners:** this repository has been extended since the earlier snapshots and clones. The new NTO-1–51 development is a separate research revision, not part of the older October Zenodo snapshot or a clone made before this update. Local clones, forks and pinned archives do not automatically acquire it. For a clean local checkout of `main`, run:
 
 ```sh
 git switch main
@@ -55,6 +61,32 @@ python3.12 -IB papers/native-thermodynamic-curvature/lambda-constitutive/observe
 
 These are scoped mathematical results and prospective physical tests, not established empirical discoveries or a claim of Onsager-Casimir violation in graphene. The signed-seam objective, minimum-word target, permitted physical protocol, absolute calibration and independent experimental validation remain open. No universal theory of observer action or new dimensional constant is claimed.
 
+
+### NTO-31–36 continuation: zero shadow, conserved seam, exchange closure
+
+The new [conservative distinction theorem](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/THEOREM.md) separates the normalized diagonal and signed-seam loads exactly: **d²+s²=1**. Under source-label-neutral local observation, d=0 means the full distinction remains in the seam, not that it disappears. The unique unlabelled mirror-neutral aperture pair is 45°; the retained orientation tag selects its sign. Nontrivial complementary exchange forces ±J, while identity closure is a different target. In the frozen balanced graph, normalized independent block tags and quadratic amplitude residuals yield a single additive resource cost whose global optimum is two equal blocks. Without tag overhead, finite splitting makes the amplitude objective cheaper; a relative tag-cost switch is enclosed between 0.93 and 0.95. That is an additional concrete experimental discriminator, not a physical constant.
+
+[2,259 new exact controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/CLOSURE_SELECTION_CERTIFICATE.json) pass (6,104 across the five model certificates). The mirror-neutral local zero, nontrivial exchange, and normalized tag resource are explicit operational requirements; conservation by itself cannot select them. No experimental material law, absolute clock or external priority is claimed.
+
+### NTO-37–42 continuation: native comparator dynamics and measured-controller candidate
+
+A new [reversible mirror-comparator model](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/THEOREM.md) implements neutrality with a calibrated anti-dagger coupling generated from the native mirror difference, preserving both signed channels. Incomplete routing has exact finite leakage and recovery. Perfect same-carrier projective event discrimination then forces the relative exchange; a full-transfer independent tag command plus actual paired Cayley controllers produces a normalized command budget n+(5/8)Σu² (effective ratio 8/5), globally selecting two equal relative blocks at balanced contact. Same-curvature m=+1 and -1 with the same input give distinct predicted mirror record partitions: even/odd loads 1,16 versus 25/13,196/13. These are proposed independently calibrated controls, not physical measurements.
+
+[2,122 new exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/DYNAMIC_REALIZATION_CERTIFICATE.json) passed (8,226 across the six model certificates). Difference coupling, complete transfer, perfect same-carrier discrimination and quadratic command-cost metric with independent fresh tag gates remain explicit apparatus requirements. Conservative dynamics alone cannot select them. No claim of a universal physical law, measured material energy or experimental breakthrough.
+
+### NTO-43–48 continuation: why perfect recognition need not be selected
+
+The new [selection identifiability theorem and fidelity–resource frontier](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/THEOREM.md) proves a boundary: the same conservative mirror-equivariant native family admits odd-only, even-only, both-channel or no comparator routing. A faithful minimal mirror-difference readout uniquely identifies the differential comparator after parity/normalization calibration; connected mixing calibration reduces the controller-form nullspace from three scales to one. Neither fixes a physical cost/error-price by itself.
+
+In the calibrated frozen balanced controller model, **the minimum-resource word changes from one to two blocks at a normalized complementary transfer load between 67.22% and 67.24%**, below the one-block geometric ceiling of 75%. No finite quadratic unresolved-load penalty forces exact event recognition: a finite slightly imperfect two-block word always lowers the total objective relative to the best perfect word. A hard exact-recognition contract or a sufficient absolute-amplitude penalty can select perfect exchange. These are exact model discriminators, not universal constants, empirical measurements or a claim that nature always optimizes perfect recognition.
+
+[1,270 new exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/SELECTION_BOUNDARY_CERTIFICATE.json) pass (9,496 across seven model certificates). Reproduce and test the independently calibrated comparison target, connected controller-unit links and measured cost/error-price before attributing physical significance.
+
+### NTO-49–51 continuation: exact recognition-price threshold
+
+The [sharp native recognition-price theorem](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/THEOREM.md) replaces the earlier sufficient absolute-amplitude penalty 6 by the exact critical normalized price **3.19208917436 < lambda* < 3.19208917438**. At smaller prices the empty reference minimizes the objective; at larger prices the perfect two-block exchange minimizes it; at equality only those endpoint choices tie. No partial-load word minimizes the absolute-price objective in the declared calibrated frozen controller. With a finite squared-load price the opposite perfect-recognition obstruction remains. An independently calibrated price sweep can discriminate these two models; an output-fitted price cannot establish a physical law. Absolute work, the actual objective and empirical validation remain open.
+
+[810 additional exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/SHARP_PRICE_CERTIFICATE.json) pass (10,306 total across eight model certificates); [replay](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/verify_sharp_price.py). All earlier model certificates and the portable 15-challenge / 30-example / 90-transition synthetic replay passed unchanged.
 
 <!-- research-ecosystem:start -->
 **How does a missing measurement become geometry?**

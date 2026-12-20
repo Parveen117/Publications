@@ -1,0 +1,83 @@
+{
+  "arithmetic": "Fraction, actual contextual source jets, exact invariant-form rank, formal quadratic-ring sign comparisons",
+  "check_name_list_sha256": "69606037c33d3b162752659aeb56bbad8e6b9d345968282413d69b68ab545faa",
+  "count": 1270,
+  "parent_commit": "bd79cbafa7b8edd77c71a75a893bacef2e8c2cf7",
+  "schema": "publications.nto-selection-boundary.v1",
+  "scope": "conditional comparator and calibration selection; exact fidelity-resource frontier and finite squared-penalty non-selection; no universal material law",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "-1": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "-2": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "-5": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "1": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "2": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "4": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "5": {
+      "metric_invariant_dimensions": [
+        3,
+        2,
+        1
+      ]
+    },
+    "reward_tradeoff": {
+      "connected_metric_dimensions": [
+        3,
+        2,
+        1
+      ],
+      "fidelity_switch_open_rational_bounds": [
+        "3361/5000",
+        "1681/2500"
+      ],
+      "finite_squared_error_weights_rejected": [
+        "0",
+        "1/10",
+        "1",
+        "10",
+        "100",
+        "1000",
+        "1000000"
+      ],
+      "minimum_word_at_perfect": 2,
+      "peak_one_block_fidelity": "3/4",
+      "sufficient_absolute_amplitude_penalty": "6"
+    }
+  }
+}

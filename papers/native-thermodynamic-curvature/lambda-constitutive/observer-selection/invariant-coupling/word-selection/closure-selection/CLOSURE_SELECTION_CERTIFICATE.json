@@ -1,0 +1,77 @@
+{
+  "arithmetic": "Fraction, contextual rational jets, exact formal quadratic rings and signed rational root brackets",
+  "check_name_list_sha256": "2a80137f49110757826c528a47e69fbfb1a7d5195275d7bb1c0fedb5c6c89dcf",
+  "count": 2259,
+  "parent_commit": "1df24ff0f1630038a87a1929c906bd8e035a7cfe",
+  "schema": "publications.nto-closure-selection.v1",
+  "scope": "rank-two conservative ledger, declared source-label neutrality and exchange closure, conditional tagged resource objective; no universal material law",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "-1": {
+      "old_contact": "4/13",
+      "old_diagonal_information": "25/169",
+      "old_seam_information": "144/169",
+      "old_signed_bias": "-5/13",
+      "old_signed_seam": "12/13"
+    },
+    "-2": {
+      "old_contact": "1/2",
+      "old_diagonal_information": "0",
+      "old_seam_information": "1",
+      "old_signed_bias": "0",
+      "old_signed_seam": "1"
+    },
+    "-5": {
+      "old_contact": "4/5",
+      "old_diagonal_information": "9/25",
+      "old_seam_information": "16/25",
+      "old_signed_bias": "3/5",
+      "old_signed_seam": "4/5"
+    },
+    "1": {
+      "old_contact": "0",
+      "old_diagonal_information": "1",
+      "old_seam_information": "0",
+      "old_signed_bias": "-1",
+      "old_signed_seam": "0"
+    },
+    "2": {
+      "old_contact": "1/10",
+      "old_diagonal_information": "16/25",
+      "old_seam_information": "9/25",
+      "old_signed_bias": "-4/5",
+      "old_signed_seam": "-3/5"
+    },
+    "4": {
+      "old_contact": "1/2",
+      "old_diagonal_information": "0",
+      "old_seam_information": "1",
+      "old_signed_bias": "0",
+      "old_signed_seam": "-1"
+    },
+    "5": {
+      "old_contact": "16/25",
+      "old_diagonal_information": "49/625",
+      "old_seam_information": "576/625",
+      "old_signed_bias": "7/25",
+      "old_signed_seam": "-24/25"
+    },
+    "balanced_resource": {
+      "E2_minus_E3_open_bounds": [
+        "933869/1000000",
+        "470593/500000"
+      ],
+      "half_unit_tag_cost_two_not_optimal": true,
+      "u2_open_rational_bounds": [
+        "122/125",
+        "977/1000"
+      ],
+      "u3_open_rational_bounds": [
+        "71/125",
+        "569/1000"
+      ],
+      "unit_tag_cost_minimum_blocks": 2,
+      "zero_tag_cost_split_improves": true
+    }
+  }
+}
