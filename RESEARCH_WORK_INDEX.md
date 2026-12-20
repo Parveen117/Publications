@@ -91,6 +91,8 @@ show that even all cyclic lags cannot reconstruct every sample vector and
 no sample-only observable resolves an unrestricted alias. EMK transport and
 Onsager readout require declared maps; physical curvature remains open.
 
+[Native thermodynamic return and Onsager reciprocity (NTO-1–6)](papers/native-thermodynamic-curvature/ONSAGER_RETURN_CUT.md) adds a written conditional bridge from independently calibrated ordered transport to crossed response, a quantitative near-return detectability bound, and complementary even/skew readouts that distinguish a hidden half-turn. The transduction law is a new model assumption; physical selection, reversal measurements and execution remain open.
+
 ## Open-problem programmes and applications
 
 | # | Work | Starting point | Current scope |
