@@ -1,0 +1,67 @@
+{
+  "arithmetic": "Fraction, exact source jets and quadratic-ring sign comparisons",
+  "check_name_list_sha256": "ffc8d7eb957a67ca982048ca499b5e90134b755a464aebef377880cf429aa3f8",
+  "count": 2122,
+  "parent_commit": "8b94d60fecb8aa7104662da07e910b54a467f113",
+  "schema": "publications.nto-dynamic-realization.v1",
+  "scope": "reversible differential mirror comparator, perfect projective record discrimination and disjoint fresh-controller resource model; not a universal physical law",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "-1": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "25/13",
+      "odd_channel_squared_norm": "196/13",
+      "source_omega": "5/108"
+    },
+    "-2": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "9/2",
+      "odd_channel_squared_norm": "25/2",
+      "source_omega": "5/27"
+    },
+    "-5": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "49/5",
+      "odd_channel_squared_norm": "36/5",
+      "source_omega": "125/108"
+    },
+    "1": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "1",
+      "odd_channel_squared_norm": "16",
+      "source_omega": "5/108"
+    },
+    "2": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "49/10",
+      "odd_channel_squared_norm": "121/10",
+      "source_omega": "5/27"
+    },
+    "4": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "25/2",
+      "odd_channel_squared_norm": "9/2",
+      "source_omega": "20/27"
+    },
+    "5": {
+      "comparison_input_squared_norm": "17",
+      "even_channel_squared_norm": "361/25",
+      "odd_channel_squared_norm": "64/25",
+      "source_omega": "125/108"
+    },
+    "actuator_cost": {
+      "drive_coefficient": "5/8",
+      "minimum_blocks": 2,
+      "tag_charge": "1",
+      "tag_to_drive_ratio": "8/5",
+      "three_block_cost_open_bounds": [
+        "90123/25000",
+        "5771283/1600000"
+      ],
+      "two_block_cost_open_bounds": [
+        "9971/3125",
+        "2554529/800000"
+      ]
+    }
+  }
+}
