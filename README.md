@@ -133,6 +133,12 @@ Explore the [research index](PUBLIC_RESEARCH_INDEX.md) or start with the [45° s
 
 > **[Quantum gravity · Does matching along a diagonal imply entanglement?](papers/native-winding-inertia/H264.md)** A classical pair can match perfectly. A comparison between two copies tests what survives a common rotation. [H265](papers/native-winding-inertia/H265.md) retains both spatial phases and imposes zero circle momentum. [Earlier joint test](papers/native-winding-inertia/H263.md) · [Python checks and bounds](papers/native-winding-inertia/VERIFICATION.md). These are model predictions without experimental data.
 
+**[RH private-source reviewer supplement](papers/rh-private-source-review/README.md) · 18 December 2026.**
+All 34 RH-Framework branches were compared with the public RH sources. Selected
+formal artifacts, calibration audits and already-cited source packets are now
+available with explicit private-repository provenance, immutable pins and current
+correction notes. This transfer does not change the RH claim boundary.
+
 Latest RH continuation: [BRT-T64--T74 — complete-source positivity through L=1](RH_BOUNDARY_REGULAR_TRIAL.md#brt-t64-a-width-dependent-complement-comparison-with-boundary-energy-allocation).
 
 The working computer-assisted result is **q_L[g] >= 4.0*10^(-33)||g||^2

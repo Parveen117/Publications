@@ -1,0 +1,43 @@
+{
+  "schema": "rh-framework-num1-k1-lean-certificate-v1",
+  "status": "PASS_NUM1_K1_LEAN_PACKET_INTEGER_ORDER",
+  "certificate_sha256": "43c77fa1ce926d24cc66472f4496f37ba43ce1d6829eea67cf2571ec37df935f",
+  "workflow": {
+    "name": "NUM-1 K1 Lean Kernel",
+    "run_id": 31628465454,
+    "event": "push",
+    "head_commit": "67cab3475bc5b5a3c5776b9b4be41d1a5f53d0c8",
+    "conclusion": "SUCCESS"
+  },
+  "kernel": {
+    "toolchain": "leanprover/lean4:v4.9.0",
+    "lean_version": "4.9.0",
+    "lean_commit": "8f9843a4a5fe",
+    "source_path": "claude_lab/num1_cut_packet_arithmetic/lean_num1a/PacketArithmetic.lean",
+    "source_blob_sha": "78417fc85ae0a870b25612da7e14df9144e31f74",
+    "proof_placeholder_scan": "PASS",
+    "exit_code": 0
+  },
+  "proved_interfaces": [
+    "PacketNat successor never equals zero",
+    "PacketNat successor injective",
+    "PacketNat full structural induction schema",
+    "PacketNat addition commutative and associative",
+    "PacketNat multiplication commutative and associative",
+    "PacketNat left and right distributivity",
+    "PacketInt common-shift Grothendieck equivalence",
+    "PacketInt additive inverse by orientation swap",
+    "PacketInt exact cancellation sign reversal",
+    "PacketInt sign-value compatibility",
+    "PacketInt trichotomy",
+    "PacketInt order translation invariance"
+  ],
+  "claim_boundary": {
+    "packet_nat_peano_semiring_core": "PROVED_BY_LEAN_KERNEL",
+    "oriented_packet_integer_order_core": "PROVED_BY_LEAN_KERNEL",
+    "rational_localization_quotient": "OPEN_NUM1_K2",
+    "ordered_rational_field_kernel": "OPEN_NUM1_K2",
+    "real_completion": "NOT_DERIVED",
+    "d03_or_rh_modified": false
+  }
+}
