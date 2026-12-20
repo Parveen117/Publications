@@ -1,5 +1,11 @@
 # Publications
 
+<!-- latest-research-navigation:start -->
+**Latest programme updates for every reader and AI reviewer:** [Publications: latest research, falsifiable predictions and certificates](https://github.com/Parveen117/Publications/blob/main/README.md) · [Framework: applications and implementation](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md) · [All 18 public repositories, roles and clone commands](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md) · [AI reading guide](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/AI_RESEARCH_GUIDE.md).
+
+**Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
+<!-- latest-research-navigation:end -->
+
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
 Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.
@@ -28,7 +34,7 @@ The operational layer supports CSV templates, isolated previews, atomic imports,
 
 ## Research update — 20 December 2026: signed observer cut and interaction word
 
-**Attention to earlier readers and cloners:** this repository has been extended since the earlier snapshots and clones. The new NTO-1–30 development is a separate research revision, not part of the older October Zenodo snapshot or a clone made before this update. Local clones, forks and pinned archives do not automatically acquire it. For a clean local checkout of `main`, run:
+**Attention to earlier readers and cloners:** this repository has been extended since the earlier snapshots and clones. The new NTO-1–51 development is a separate research revision, not part of the older October Zenodo snapshot or a clone made before this update. Local clones, forks and pinned archives do not automatically acquire it. For a clean local checkout of `main`, run:
 
 ```sh
 git switch main
@@ -75,6 +81,12 @@ The new [selection identifiability theorem and fidelity–resource frontier](pap
 In the calibrated frozen balanced controller model, **the minimum-resource word changes from one to two blocks at a normalized complementary transfer load between 67.22% and 67.24%**, below the one-block geometric ceiling of 75%. No finite quadratic unresolved-load penalty forces exact event recognition: a finite slightly imperfect two-block word always lowers the total objective relative to the best perfect word. A hard exact-recognition contract or a sufficient absolute-amplitude penalty can select perfect exchange. These are exact model discriminators, not universal constants, empirical measurements or a claim that nature always optimizes perfect recognition.
 
 [1,270 new exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/SELECTION_BOUNDARY_CERTIFICATE.json) pass (9,496 across seven model certificates). Reproduce and test the independently calibrated comparison target, connected controller-unit links and measured cost/error-price before attributing physical significance.
+
+### NTO-49–51 continuation: exact recognition-price threshold
+
+The [sharp native recognition-price theorem](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/THEOREM.md) replaces the earlier sufficient absolute-amplitude penalty 6 by the exact critical normalized price **3.19208917436 < lambda* < 3.19208917438**. At smaller prices the empty reference minimizes the objective; at larger prices the perfect two-block exchange minimizes it; at equality only those endpoint choices tie. No partial-load word minimizes the absolute-price objective in the declared calibrated frozen controller. With a finite squared-load price the opposite perfect-recognition obstruction remains. An independently calibrated price sweep can discriminate these two models; an output-fitted price cannot establish a physical law. Absolute work, the actual objective and empirical validation remain open.
+
+[810 additional exact Python controls](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/SHARP_PRICE_CERTIFICATE.json) pass (10,306 total across eight model certificates); [replay](papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/verify_sharp_price.py). All earlier model certificates and the portable 15-challenge / 30-example / 90-transition synthetic replay passed unchanged.
 
 <!-- research-ecosystem:start -->
 **How does a missing measurement become geometry?**
