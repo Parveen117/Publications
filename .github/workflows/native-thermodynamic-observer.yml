@@ -47,3 +47,5 @@ jobs:
         run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/verify_dynamic_realization.py --check
       - name: Native selection boundary and fidelity frontier certificate
         run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/verify_selection_boundary.py --check
+      - name: Sharp native recognition-price certificate
+        run: python -IB papers/native-thermodynamic-curvature/lambda-constitutive/observer-selection/invariant-coupling/word-selection/closure-selection/dynamic-realization/endogenous-selection/sharp-price/verify_sharp_price.py --check
