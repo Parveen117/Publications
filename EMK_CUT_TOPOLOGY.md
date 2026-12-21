@@ -19,6 +19,10 @@ The native construction order is documented in the [native primitive order](http
 | 5. Geometry, numbers, calculus | Read the order-sensitive EMK algebra, UGD phase/scale/seam data, geometric representations and connection calculus with their own metric or representation hypotheses. | [EMK/UGD](papers/emk-ugd-algebra/README.md) · [EMK geometry](papers/emk-recognition-geometry/README.md) · [Connection calculus](papers/emk-ugd-algebra/CONNECTION_CALCULUS.md) · [Morphic foundations](MATHEMATICAL_FOUNDATION.md) |
 | 6. Arithmetic and applications | RST-2 checks the finite arithmetic/transfer/fusion spine with separate zero-identification and sign gates. Domain applications need their own source, observer and evidence contracts. | [RST-2](papers/recognition-seam-topology/README.md#rst-2--arithmetic-and-fusion-spine-814-certified) · [certificate](papers/recognition-seam-topology/certificates/rst2_arithmetic_fusion_spine.py) |
 
+## Bridge to classical recovery: Cut-First Equivalence
+
+The separate [Cut-First Equivalence programme](papers/cut-first-equivalence/README.md) is a concrete example of the direction from cut-first construction to a conventional description. CFE-1, CFE-2 and CFE-U certify the memoryless reduction, loop-residue identity, surjectivity onto the declared classical response algebra, and uniqueness of the obstruction **on the witness equation of state and its declared finite response algebra**. Its response complex has H¹ = 0, whereas the example in EMK-TOP-1 has H¹ rank 1: closed non-exact classes depend on the chosen complex and cannot be assumed universal. CFE-Q is a separately scoped dissipative-qubit witness, not a derivation of general quantum mechanics or gravity. Use these as examples of explicit cut-to-classical bridges and of how to state their boundaries.
+
 ## A first worked distinction: closure is not identity
 
 In the declared homology model the pre-cut carrier has one cycle and the post-cut carrier has two independent cycles, represented by `(g, m)`, where `g` is the geometric winding and `m` is the cut-memory coordinate. Define the join `J(g,m)=g` and section `S(g)=(g,0)`. Then
