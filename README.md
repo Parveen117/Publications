@@ -5,6 +5,8 @@
 
 **Foundational mathematics — [EMK Topology (Cut Topology)](EMK_CUT_TOPOLOGY.md).** The programme begins with a typed cut (a distinction), not an assumed metric space or a primitive geometric point. Its topology asks what remains invariant under admissible cuts, how seams and sheet rotation retain distinctions, and when visible closure fails to imply full-state closure. Read it alongside Morphic Algebra and Calculus, EMK geometry, UGD and recognition-seam calculus. The linked sources include exact cut/join, seam-cohomology, winding and index results with their declared hypotheses; universal derivation of mathematics or physics is a research direction, not a certified theorem.
 
+**Find your research field — [Specialist Research Atlas](SPECIALIST_RESEARCH_ATLAS.md).** 63 public-source routes for experimentalists, mathematicians, physicists, AI and software researchers, engineers, linguists and other collaborators. Each route identifies its evidence, exact source and a testable next task; start with the six laboratory priorities if you want an independent experiment.
+
 **20 December 2026 — [latest verified and falsifiable research results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) (start here):**
 
 - **Relational Intelligence / model adequacy:** independent confirmation reduced false admissions from **3,623 to 1** in 4,096 materially off-model simulated quantum trials; matched conventional validation also admitted one, with extra measurements and lower coverage. [Exact counterexample, experiment and Python replay](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/6ef0bd9f2194867ad6c889739f1003a62233f003/applications/external_benchmarks/MODEL_ADEQUACY.md).
