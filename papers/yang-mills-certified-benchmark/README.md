@@ -15,7 +15,15 @@ boundaries. HCM-3 derives root-free common-gain recovery from the coprime rate
 pair and rational reference corrections with explicit noise/clock-error budgets.
 This evaluates a free single-site observer, not YM49's full interacting row.
 
-## Current continuation: YM-82
+## Current continuation: YM83–85 — actual vacuum, physical response and energy
+
+- [YM83 — actual vacuum conditional gaps and global response](YM83_ACTUAL_VACUUM_CONDITIONAL_RESPONSE.md): exterior-uniform conditional local Poincare bound at fixed finite coupling and conditional global assembly by maximal correlations. The global correlation estimate and continuum scaling remain open.
+- [YM84 — gauge-resolved response and continuum scale](YM84_GAUGE_RESOLVED_CONTINUUM_SCALING.md): actual open-path response has a growing omitted-channel tail; bare markers vanish under Gauss projection. The isolated plaquette is a controlled comparison, not the full lattice.
+- [YM85 — exterior frames and physical energy](YM85_EXTERIOR_FRAMES_AND_PHYSICAL_ENERGY.md): exterior gauge dressing restores the full conditional norm for the declared finite-lattice single-link test, while selected dressed markers have divergent full electric form cost. This distinguishes recovering an observation channel from admitting a finite-energy physical state.
+
+**Current boundary:** energy-restricted physical response, weak-coupling bounds, a nontrivial covariant continuum construction and the positive four-dimensional mass gap remain open. See the [specialist deep-reading index](../../SPECIALIST_DEEP_READING.md) for related observer and operator work.
+
+## Earlier continuation: YM-82
 
 [YM-82's nonlinear lattice spectral gaps](YM82_NONLINEAR_LATTICE_SPECTRAL_GAPS.md)
 extends the existing bounded-interaction argument with weighted,
