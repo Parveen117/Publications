@@ -15,13 +15,20 @@ boundaries. HCM-3 derives root-free common-gain recovery from the coprime rate
 pair and rational reference corrections with explicit noise/clock-error budgets.
 This evaluates a free single-site observer, not YM49's full interacting row.
 
-## Current continuation: YM83–85 — actual vacuum, physical response and energy
+## Current continuation: YM83–93 — actual vacuum, physical response, energy and memory
 
-- [YM83 — actual vacuum conditional gaps and global response](YM83_ACTUAL_VACUUM_CONDITIONAL_RESPONSE.md): exterior-uniform conditional local Poincare bound at fixed finite coupling and conditional global assembly by maximal correlations. The global correlation estimate and continuum scaling remain open.
+**Start with [YM93 — Local Bochner control and a fourfold Wilson continuation window](YM93_BOCHNER_CONTINUATION.md).** For the original finite Wilson model, the source proves a volume-uniform gap floor `d93(theta)=1/2-32 theta-520 theta^2 >=16/125` for `0 <= theta <= 1/100`, and a relative dynamic-memory upper bound below one quarter uniformly in finite volume and straight-path block factor. The dimensionless theta interval is the specified strong gauge-coupling regime, not a physical continuum trajectory. The all-finite-coupling local ground-state gradient bound is not itself a gap theorem at arbitrary coupling.
+
+Read the intervening results in dependency order:
+
+- [YM83 — actual vacuum conditional gaps and global response](YM83_ACTUAL_VACUUM_CONDITIONAL_RESPONSE.md): exterior-uniform conditional local Poincare bound; conditional global assembly by maximal correlations.
 - [YM84 — gauge-resolved response and continuum scale](YM84_GAUGE_RESOLVED_CONTINUUM_SCALING.md): actual open-path response has a growing omitted-channel tail; bare markers vanish under Gauss projection. The isolated plaquette is a controlled comparison, not the full lattice.
-- [YM85 — exterior frames and physical energy](YM85_EXTERIOR_FRAMES_AND_PHYSICAL_ENERGY.md): exterior gauge dressing restores the full conditional norm for the declared finite-lattice single-link test, while selected dressed markers have divergent full electric form cost. This distinguishes recovering an observation channel from admitting a finite-energy physical state.
+- [YM85 — exterior frames and physical energy](YM85_EXTERIOR_FRAMES_AND_PHYSICAL_ENERGY.md): exterior gauge dressing restores the full conditional norm for the declared finite-lattice single-link test, while selected dressed markers have divergent full electric form cost.
+- [YM86 — smooth finite-energy measurements](YM86_FINITE_ENERGY_RESPONSE.md) and [YM87 — conditional energy transport](YM87_CONDITIONAL_ENERGY_TRANSPORT.md): complete-cutoff response tails on an energy class, Poisson-resolvent bounds and conditional block-sweep criterion. Energy-constrained norms cannot stand in for unrestricted norms.
+- [YM88 — spatial score contraction](YM88_SPATIAL_SCORE_CONTRACTION.md), [YM89 — gauge block contraction](YM89_GAUGE_BLOCK_CONTRACTION.md), and [YM90 — gauge-selected dynamic memory](YM90_GAUGE_MEMORY_BOUND.md): at `0 <= theta <= 1/400`, a uniform gap floor, static coarse-vacuum score decay and relative dynamic-memory bound under the retained straight-link blocking geometry.
+- [YM91 — conditional memory flux](YM91_CONDITIONAL_MEMORY_FLUX.md), [YM92 — Wilson flux corrector](YM92_WILSON_FLUX_CORRECTOR.md), and [YM93 — Bochner continuation](YM93_BOCHNER_CONTINUATION.md): actual-vacuum response tensors, controlled nonlinear flux correction and enlarged strong-coupling window.
 
-**Current boundary:** energy-restricted physical response, weak-coupling bounds, a nontrivial covariant continuum construction and the positive four-dimensional mass gap remain open. See the [specialist deep-reading index](../../SPECIALIST_DEEP_READING.md) for related observer and operator work.
+**Current boundary:** actual weak-gauge-coupling estimates, energy-restricted physical state survival, a nontrivial covariant four-dimensional continuum construction and its positive mass gap remain open. See the [specialist deep-reading index](../../SPECIALIST_DEEP_READING.md) for related observer and operator work.
 
 ## Earlier continuation: YM-82
 
