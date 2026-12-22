@@ -20,6 +20,12 @@
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Invariants of incomplete observation and measure theory
+
+**[When do partial rotations reveal a hidden response?](papers/invariants-of-incomplete-observation/README.md)** Two ensembles agree on the first two loop readings at every angular setting, then separate at the third. [IO-4](papers/invariants-of-incomplete-observation/THEOREM.md#5-io-4-sharp-depth-and-the-calibration-boundary) proves the minimum worst-case depth under balanced two-axis scalar observations. [Python certificate](papers/invariants-of-incomplete-observation/certificate.json) · [Conventional comparisons](papers/invariants-of-incomplete-observation/PRIOR_ART.md). Matched cosine moments give the same decision. Physical replication remains open.
+
+**[Native measure theory and simple integrals](MEASURE_THEORY.md)** follows T01-E1–E5 from refinement counting through function completion and the rational UGD action. Includes the E4 correction, the [finite-content replay](papers/invariants-of-incomplete-observation/check_content.py) and the limits of countable-additivity claims.
+
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
 Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.
