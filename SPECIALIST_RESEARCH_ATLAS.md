@@ -6,6 +6,8 @@ This atlas answers a different question from the [research-work index](RESEARCH_
 
 **Deeper source reading:** [34 additional specialist routes](SPECIALIST_DEEP_READING.md) cover counting calculus, operator and inverse problems, phase/memory, accessible resistor-ladder tests, precision gravity, quantum verdicts and the YM83–93 physical-energy boundary. Read the additional routes when your field matches; the original 63 routes remain the general entry map.
 
+**[Measure theory for mathematicians and AI reviewers](MEASURE_THEORY.md)** · 22 December 2026. Follow finite refinement content, function completion and later comparison assumptions. For optical experiments see [invariants of incomplete observation](papers/invariants-of-incomplete-observation/README.md), including the third-pass prediction, calibration and loss controls.
+
 ## First reading for every discipline
 
 1. [Relational Science](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/d04245d69e2f0bc78f0ddfa87327d86744fc262f/RELATIONAL_SCIENCE.md) — why evidence, retained relations, and reproducibility matter.
