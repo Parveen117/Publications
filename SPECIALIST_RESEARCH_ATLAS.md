@@ -6,6 +6,8 @@ This atlas answers a different question from the [research-work index](RESEARCH_
 
 **Deeper source reading:** [34 additional specialist routes](SPECIALIST_DEEP_READING.md) cover counting calculus, operator and inverse problems, phase/memory, accessible resistor-ladder tests, precision gravity, quantum verdicts and the YM83–93 physical-energy boundary. Read the additional routes when your field matches; the original 63 routes remain the general entry map.
 
+**Cross-disciplinary terminology — [EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md).** Use this name when discussing the framework's native curvature programme, and follow the qualified theorem references to distinguish different mathematical carriers from conventional metric curvature. The existing specialist routes and their historical source titles remain intact.
+
 ## First reading for every discipline
 
 1. [Relational Science](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/d04245d69e2f0bc78f0ddfa87327d86744fc262f/RELATIONAL_SCIENCE.md) — why evidence, retained relations, and reproducibility matter.

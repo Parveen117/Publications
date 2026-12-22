@@ -4,6 +4,8 @@ Author: Monty Dabas. Updated: 17 October 2026.
 
 The common mathematical foundation is **Morphic operator algebra and its recognition/cut calculus**. In standard subject terms this crosses associative noncommutative algebra, graded algebra, representation/module theory, Lie derivations, cocycle/path memory and noncommutative differential geometry. Completion adds functional analysis under stated norms. UGD adds a structured numeral and conserved-ledger layer. These are connected layers, not competing replacements for one another.
 
+**[EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md)** is the controlled public name for the framework's cut-graded ordered-transport curvature programme. The linked source map distinguishes the exact connection, observer, memory-relative and distributional objects, the conditional Hessian/Riemann bridge, and their existing Python certificates.
+
 ## What the existing sources already provide
 
 | Mathematical layer | Source and exact role |
