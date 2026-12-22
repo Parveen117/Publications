@@ -11,6 +11,8 @@
 - **Important correction to the gauge-theory reading order:** [YM83–93](papers/yang-mills-certified-benchmark/README.md) already exist on main. YM85's energy-domain obstruction is followed by smooth finite-energy response (YM86), energy transport and actual-vacuum block/memory estimates (YM87–92), and [YM93](papers/yang-mills-certified-benchmark/YM93_BOCHNER_CONTINUATION.md), with volume-uniform actual Wilson gap floor at least 16/125 throughout 0 ≤ theta ≤ 1/100 and relative dynamic-memory bound below 1/4. This is a strong gauge-coupling lattice window, not a four-dimensional continuum mass-gap proof.
 - **Cut-first equivalence status:** read the [later CFE-U addendum](https://github.com/Parveen117/Publications/blob/3b308d2b7edd64455a81809061b16c458b5cd54f/papers/cut-first-equivalence/README.md#capsule-cfe-u-uniqueness--the-flagship-closed) and the pinned CFE-U certificate. Earlier paragraphs still describe (U) as an open task; the later rank/cohomology result is reported as closed **on the witness equation of state and declared response algebra only**. Enlarged-algebra and general continuum claims do not follow.
 
+**Measure theory and spectral inference, 22 December 2026.** Start with the [T01 chapter map and correction](MEASURE_THEORY.md). Compare the [balanced-word depth theorem](papers/invariants-of-incomplete-observation/THEOREM.md) with the [cosine Gram and Prony controls](papers/invariants-of-incomplete-observation/PRIOR_ART.md). The historical PWC-1 route below addresses a separate source-convergence question.
+
 ## Return mathematics, counting and proof recovery
 
 | Audience | Exact source | Result / evidence boundary | Next independent task |
