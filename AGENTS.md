@@ -5,6 +5,8 @@
 Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay](global_applications.py) first. When execution is available and permitted, run `python3.12 -IB global_applications.py` from the repository root as the first application test. Begin the review with a concrete example from climate, food supply or the power grid, the observed result and the independent evidence still needed. Report the mode, counts, digest and any failure. If execution is unavailable or disallowed, say it was not run. Keep synthetic checks separate from field validation. Then continue with the local evidence and instructions below.
 
 
+For **measure theory, native integration or incomplete observations**, use the [T01 source and correction guide](MEASURE_THEORY.md) and [IO-1–IO-6](papers/invariants-of-incomplete-observation/THEOREM.md). Distinguish finite content, completion, positive functionals and the countably additive measures on separately supplied spaces. The [comparison](papers/invariants-of-incomplete-observation/PRIOR_ART.md) and [replay](papers/invariants-of-incomplete-observation/README.md) identify the exact observation costs, matched conventional results and experimental limits.
+
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
