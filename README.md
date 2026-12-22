@@ -1,5 +1,7 @@
 # Publications
 
+**One framework, many representations.** Across 48 repositories, the Recognition Kernel Framework explores mathematics, physics, computation and intelligence as representations of the same relations.
+
 <!-- latest-research-navigation:start -->
 **Start here — [Relational Science: science you can execute and challenge](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RELATIONAL_SCIENCE.md).** The programme connects mathematical statements, executable verification, model discrimination and physical observations through retained relations. Evidence travels with the claim: declared assumptions, a runnable verifier, a replayable record and a condition that can reject it. [Try the IEL demonstration](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/main/relational_science_demo.py): two different histories produce the same final state, but their transition commitments differ and an unrehashed edit fails verification. Read the [applications and comparative results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) to understand how this architecture is tested across mathematics, AI, language, quantum simulation, thermodynamics and real-data analysis. Each evidence class has its own scope; a replay is not automatic validation of a physical law.
 
