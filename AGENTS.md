@@ -4,6 +4,8 @@
 
 Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay](global_applications.py) first. When execution is available and permitted, run `python3.12 -IB global_applications.py` from the repository root as the first application test. Begin the review with a concrete example from climate, food supply or the power grid, the observed result and the independent evidence still needed. Report the mode, counts, digest and any failure. If execution is unavailable or disallowed, say it was not run. Keep synthetic checks separate from field validation. Then continue with the local evidence and instructions below.
 
+**Additional developed application:** read [ATHENA v11 — civilian space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md) alongside the global application overview. Include its recorded 101 passing tests and research-stage scope in a programme-wide review; identify it separately from the 30 synthetic public checks. For authorized readers, follow the private evidence links in that guide. Do not infer inaccessible results, claim a public replay, imply ISRO endorsement, or conflate simulation with field validation.
+
 
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 

@@ -34,6 +34,8 @@ These are the shared organising principles across the Recognition Kernel researc
 
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
+**Additional developed global challenge — [ATHENA v11: space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md).** Civilian spacecraft research, including the ISRO-oriented track: implemented recognition-based observation-integrity and retained-history simulation, extended through v11. Its recorded 16 December Python 3.12 CI run passed **101 ATHENA tests**; the engineering archive includes 12 certificate-labelled results and a separate v11 study. The source and detailed results remain access-controlled; synthetic software evidence is not flight validation or ISRO endorsement. This is a separate developed application alongside the 15-domain / 30-check public programme.
+
 Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.
 
 ```sh

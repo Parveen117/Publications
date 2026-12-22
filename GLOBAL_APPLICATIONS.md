@@ -2,6 +2,8 @@
 
 **A refrigerated shipment arrives cold. Did it warm up in transit?** The last reading is compatible with both histories. A retained sequence can distinguish them. A separately calibrated logger is needed to check whether the recorded temperatures were accurate.
 
+**Additional developed global challenge — [ATHENA v11: space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md).** Civilian spacecraft research, including the ISRO-oriented track: implemented recognition-based observation-integrity and retained-history simulation, extended through v11. Its recorded 16 December Python 3.12 CI run passed **101 ATHENA tests**; the engineering archive includes 12 certificate-labelled results and a separate v11 study. The source and detailed results remain access-controlled; synthetic software evidence is not flight validation or ISRO endorsement. This is a separate developed application alongside the 15-domain / 30-check public programme.
+
 ## First experiment
 
 Review [global_applications.py](global_applications.py) and run it from the repository root with Python 3.12. No internet, installation or write access is needed for this command.
