@@ -1,5 +1,7 @@
 # Yang–Mills certified programme
 
+**New reader? [Yang–Mills research reading map](RESEARCH_READING_MAP.md)** connects the numbered continuation, historical carrier and transfer work, native compact gauge results, nonlinear spectral blindness, metric interface and heat-observer memory. Its claims are indexed by carrier and evidence scope; it is not a further numbered theorem.
+
 ## Observer application: HCM-1/2/3
 
 [HCM-1](../native-heat-observer-memory/README.md) applies the shared cut-record

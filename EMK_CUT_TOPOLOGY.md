@@ -2,6 +2,8 @@
 
 **Read this alongside Morphic Algebra, Morphic Calculus, EMK geometry, UGD and recognition-seam calculus.** The organising premise is that a typed cut is the first operation of distinction: before identifying a point, distance, coordinate or visible object, declare what separates or recognizes the alternatives. The programme constructs the relevant topological and geometric structures on an admitted carrier and retains the complement and history of that cut. It does not make a metric or an ordinary Hilbert space primitive. This is the cut-first research architecture; each construction must still establish its own hypotheses and compatibility maps.
 
+**Next foundation — [Recognition Residue Calculus (RRC)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RECOGNITION_RESIDUE_CALCULUS.md).** The typed cut separates recognized and complementary channels. The companion guide explains the public parent recognition/residue/memory logic and links to the exact clock-free transition differential, composition-residue law and morphic memory theorems. Neither the topology nor the calculus removes the obligation to prove each later algebraic, analytic or physical bridge.
+
 ## Why topology matters before geometry
 
 Geometry measures and transports a specified structure. Topology asks which distinctions and equivalence classes survive admissible changes, which paths close, and which winding or seam data remain even when a projected reading returns. EMK Cut Topology is where these questions meet the recognition operator. In particular, seam rotation can retain orientation information that ordinary gluing discards. A visible quotient is not automatically the complete state.
