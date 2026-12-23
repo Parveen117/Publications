@@ -8,6 +8,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 
 **Developed applications (hardware and empirical data):** read [the evidence index](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/DEVELOPED_ENGINEERING_APPLICATIONS.md) alongside the global challenges. Distinguish the three-backend physical quantum circuit record, the six-cell CALCE preregistered trend test, and the common-nucleus historical FRDM comparison; report their comparators, abstentions, adverse results and limits. These are previously recorded outcomes, not a new replay or field-deployment claim.
 
+**Wireless energy:** review [WPT-02/02A](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/84a40577d8aa9e0a8616dddf65facf2558ec7f35/applications/external_benchmarks/wireless_energy_transmission/README.md), exact Python certificates and source dataset. Keep synthetic passive phase-capture tests distinct from archived receiver readouts; include matched classical ties, modeled overhead, stale-channel counterexample and no new field validation. This is separate from the 30 portable synthetic examples.
+
 
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
