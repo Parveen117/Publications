@@ -49,6 +49,10 @@ a separate construction or an explicit model assumption.
 
 [IF-7–11](papers/emk-einstein/MUTUAL.md) selects [alternation](papers/emk-einstein/SCHEDULE.md) under a response deadline. The [one-contact gain](papers/emk-einstein/GAIN.md) depends on a marked receiving port. Preserving the earlier linear reading fixes a [return impulse](papers/emk-einstein/RECOIL.md) within the stated joint model. Giving both sources the same status leads to a [squared-area comparison](papers/emk-einstein/RECIPROCAL.md) and an [invertible next-pair decision](papers/emk-einstein/ROUTING.md). The test distinguishes fixed angular sensitivity from a response that changes with source size. The choice of physical contact law, preparation and scale remains open.
 
+### When does collective feedback give an inverse-square response?
+
+[IF-12–16](papers/emk-einstein/COLLECTIVE.md) constructs a network from [matched contact readings](papers/emk-einstein/CONTACTS.md). Two records of past choices give pointwise balance under a specified allocation. [First arrivals and stationary readings](papers/emk-einstein/FRONT.md) test that balance independently. A change of initial weights preserves all cut totals and breaks both pointwise laws. A hidden record changes [inertia](papers/emk-einstein/INERTIA.md) without changing the static source. In a [two-source test](papers/emk-einstein/ATTRACTION.md), every first move shortens the distance for one source yet its four changes in mixed cost vanish. A universal rule for joint motion remains open.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
