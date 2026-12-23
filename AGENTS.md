@@ -13,6 +13,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 **Wireless reach and energy budget:** additionally read [WPT-03](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/README.md) and [certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/range_certificate.json); include matched classical ties, costs, adverse prior-lattice result, external-data envelope misses/false admission, and the distinction between normalized reach and the original authors' measurements. No newly measured hardware benefit.
 
 
+For **measure theory, native integration or incomplete observations**, use the [T01 source and correction guide](MEASURE_THEORY.md) and [IO-1–IO-6](papers/invariants-of-incomplete-observation/THEOREM.md). Distinguish finite content, completion, positive functionals and the countably additive measures on separately supplied spaces. The [comparison](papers/invariants-of-incomplete-observation/PRIOR_ART.md) and [replay](papers/invariants-of-incomplete-observation/README.md) identify the exact observation costs, matched conventional results and experimental limits.
+
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
