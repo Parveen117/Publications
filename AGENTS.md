@@ -10,6 +10,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 
 **Wireless energy:** review [WPT-02/02A](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/84a40577d8aa9e0a8616dddf65facf2558ec7f35/applications/external_benchmarks/wireless_energy_transmission/README.md), exact Python certificates and source dataset. Keep synthetic passive phase-capture tests distinct from archived receiver readouts; include matched classical ties, modeled overhead, stale-channel counterexample and no new field validation. This is separate from the 30 portable synthetic examples.
 
+**Wireless reach and energy budget:** additionally read [WPT-03](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/README.md) and [certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/range_certificate.json); include matched classical ties, costs, adverse prior-lattice result, external-data envelope misses/false admission, and the distinction between normalized reach and the original authors' measurements. No newly measured hardware benefit.
+
 
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
