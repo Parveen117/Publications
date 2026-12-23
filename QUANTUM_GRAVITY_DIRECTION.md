@@ -41,6 +41,10 @@ a separate construction or an explicit model assumption.
 
 [RC-1–5](papers/emk-einstein/ORIGIN.md) starts with parity and exchange. The [signed response](papers/emk-einstein/RESTORATION.md) follows from a repeated isometric comparison. The routes may still disagree indefinitely. A [memory test](papers/emk-einstein/MEMORY.md) distinguishes two ways of continuing a pooled record. [Connected comparisons](papers/emk-einstein/NETWORK.md) determine how many steps can hide a loop. [Joint correction](papers/emk-einstein/REPAIR.md) measures the smallest change to the relations that makes all paths agree. Which change nature makes remains open.
 
+### What changes at the shared role after a winding?
+
+[IF-1–6](papers/emk-einstein/FEEDBACK.md) derives a [pair update](papers/emk-einstein/INTERACTION.md) that changes the next reflection. The [alternating TVSP schedule](papers/emk-einstein/WINDING.md) retains signed turns at exact precision. [Sparse observations](papers/emk-einstein/OBSERVATIONS.md) can hide the count. [Positive balance](papers/emk-einstein/DEFLECTION.md) prevents refocusing of initially diverging paths. A [signed comparison of successive lines](papers/emk-einstein/TIDES.md) permits refocusing and has a vacuum plane-wave realization in a specified limit. Its constant-gain history is constrained by a circle test. The universal physical choice of update and the backreaction of the probe remain open.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
