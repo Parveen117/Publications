@@ -25,6 +25,10 @@ $AB$ leaves available for $BC$. “Next” means order of composition.
 A physical clock, a particle, a field or a spacetime metric calls for
 a separate construction or an explicit model assumption.
 
+### Can the same seam have two continuations?
+
+[Einstein equations in EMK variables](papers/emk-einstein/README.md) compares a tagged R12 observation with a direct-product spacetime. A matched seam curvature leaves two possible continuations under different matter assumptions. At a second distance the constant-coefficient pair is separated from the quadratic profile by a [finite length test](papers/emk-einstein/STRANDS.md). A reconstructed field-dependent coefficient recovers the profile exactly. Determine the source law independently before using this test to draw a conclusion about gravity.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |

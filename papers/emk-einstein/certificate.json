@@ -1,0 +1,209 @@
+{
+  "checks": 1071,
+  "records": {
+    "algebra": {
+      "Lorentz_kernel": 6,
+      "bias_corrected_time_gain": "8/3",
+      "checks": 440,
+      "cut_ranks": [
+        9,
+        10,
+        11
+      ],
+      "groups": {
+        "NP1": 16,
+        "bianchi": 2,
+        "bias": 3,
+        "blind": 1,
+        "bracket": 36,
+        "complement": 1,
+        "false_curvature": 1,
+        "frame": 1,
+        "frame_bracket": 3,
+        "kernel": 6,
+        "metric": 1,
+        "metric_rank": 1,
+        "mixed": 1,
+        "no_hidden_grade": 24,
+        "oriented_trace": 256,
+        "residual_return": 30,
+        "reverse_connection": 4,
+        "right_inverse": 10,
+        "skew": 4,
+        "spin_return": 6,
+        "torsion": 16,
+        "trace": 16,
+        "volume": 1
+      },
+      "metric_rank": 10
+    },
+    "calculus": {
+      "checks": 95,
+      "groups": {
+        "area": 4,
+        "box_norm": 4,
+        "finite_obstruction": 22,
+        "finite_recovery": 20,
+        "invalid_levels": 5,
+        "jet": 7,
+        "signed_cut": 6,
+        "squared_warp": 24,
+        "winding": 3
+      },
+      "hidden_return_entry": "-9/16",
+      "seam_cases": [
+        {
+          "levels": [
+            "1"
+          ],
+          "unit_box_gain": "5"
+        },
+        {
+          "levels": [
+            "1",
+            "2"
+          ],
+          "unit_box_gain": "41/6"
+        },
+        {
+          "levels": [
+            "1/2",
+            "1",
+            "3"
+          ],
+          "unit_box_gain": "613537/25200"
+        },
+        {
+          "levels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "unit_box_gain": "5413/630"
+        }
+      ],
+      "wrapped_K0_pair": [
+        0,
+        1
+      ]
+    },
+    "geometry": {
+      "FLRW": "arbitrary a(t), k, Lambda",
+      "checks": 75,
+      "groups": {
+        "areal": 3,
+        "coframe": 4,
+        "continuity": 1,
+        "contracted_bianchi": 16,
+        "friedmann": 1,
+        "metric_compatibility": 16,
+        "product": 3,
+        "reverse": 3,
+        "spin_return": 24,
+        "static_control": 1,
+        "trace_control": 1,
+        "wave": 2
+      },
+      "product": "G^a_b=diag(-K_S,-K_S,-K_L,-K_L)",
+      "wave": "arbitrary P(u), X(u), D(u), G_uu=-2D, R=0"
+    },
+    "helix": {
+      "checks": 110,
+      "example": {
+        "A4_GR_pair": "5/64",
+        "A4_R12": "-3/64",
+        "A4_equal_error_radius_strict": "1/16",
+        "C": "1/4",
+        "K_second_GR_pair": "-1/16",
+        "K_second_R12": "1/16",
+        "Lambda": "-3/8",
+        "W_gap_lower_bound_at_v2": "1/12",
+        "b": "1/8",
+        "sigma_ratio_at_v2": "23/12"
+      },
+      "groups": {
+        "R12": 2,
+        "R12_control": 3,
+        "action_variation": 10,
+        "alternative_tensor": 1,
+        "alternative_trace": 1,
+        "anisotropic_control": 1,
+        "bilateral": 2,
+        "blind_phase": 1,
+        "constant_curvature": 1,
+        "deck": 49,
+        "descent": 3,
+        "difference": 1,
+        "first_integral": 1,
+        "fixture": 4,
+        "fourth_jet": 1,
+        "full_return": 1,
+        "gap": 2,
+        "harmonic": 2,
+        "inverse": 2,
+        "iota": 1,
+        "isotropic": 2,
+        "lost_record": 1,
+        "null": 2,
+        "plane": 2,
+        "response_cubic": 1,
+        "reverse": 2,
+        "sigma_control": 1,
+        "sigma_inverse": 2,
+        "sigma_matter": 3,
+        "sigma_return": 3,
+        "stress": 2
+      },
+      "nonidentifiability": [
+        "signed winding from stress",
+        "C from fourth jet at b=0"
+      ]
+    },
+    "kerr": {
+      "checks": 351,
+      "electrovac": "Lambda=0, R_rr=-Q^2/(Sigma Delta), scalar=0",
+      "field": "QQ(r,x,M,a,Q), x=cos(theta)",
+      "groups": {
+        "charge_reversal": 16,
+        "charged_vacuum_rejection": 1,
+        "coframe_pairing": 16,
+        "einstein_maxwell": 16,
+        "field_reversal": 16,
+        "flat_oblate": 96,
+        "frame_curvature_return": 96,
+        "frame_inverse": 16,
+        "inverse": 16,
+        "maxwell_closed": 4,
+        "maxwell_divergence": 4,
+        "nonflat_kerr": 1,
+        "reverse": 3,
+        "schwarzschild": 16,
+        "spin_reversal": 16,
+        "trace": 1,
+        "vacuum_ricci": 16,
+        "volume": 1
+      },
+      "kerr": "Q=0, Ricci=0, R^r_xrx=-M/r at x=0",
+      "reverse": "M, oriented a, Q^2 in the fixed chart where 2Mr-Q^2 != 0"
+    }
+  },
+  "schema": 1,
+  "scope": "Local identities and conditional models. No empirical data.",
+  "sha256_lf": {
+    "CALCULUS.md": "878b8ea86b81b4f353eaf88bf4c74666df729503545f292c9e1c6040bd4bcb52",
+    "KERR.md": "bcfd14f001b7e7d897cfa7557c449441c23c325d4d118606fc8fe65e7d26a954",
+    "README.md": "1b49b08f30df6c979fe2263eef9a3f5f30d7b0924aeec151a09b6a9c7ee8628f",
+    "SOLUTIONS.md": "673f26cd01dceb3ba681d48f587e7bf42883f2bf41f14807a4382ba975798735",
+    "SOURCES.md": "1c7068c0f957c8fa08ee14dba4bccf83dca3b16b18526624dee4738c59464293",
+    "STRANDS.md": "b2b07643f8cfff425c8e65e43f3cd94a11a9b5926a45404c8a1eda014594768c",
+    "TRANSLATION.md": "4935a72a93d002782ae8c4e9c2fdbbccedcf12c763484ec17ed702fe542f062a",
+    "algebra.py": "799d31eeba93ceafb592615cee662e45ba32840eb18740639189df54b57da62a",
+    "calculus.py": "a5ac1cef360364d993dd68d94bfbc75eaf350021bba21c857e43314142908728",
+    "geometry.py": "41b1b88ab744ce48ba50799019c6558ca20ec60d49dbc230d42b77777ce11dda",
+    "helix.py": "592e167151e9bc34002bf97ca0c835a6100663dba744249b3819eeb9feffe264",
+    "kerr.py": "524e504dbe7bed51d95e1f70ddd475bdc36721c179469fe588fafbb28662a764",
+    "sources.json": "23b943ce787269dae813c7bb87fbebdfb7d4923886ef3e49c616b0740b40024a",
+    "verify.py": "e7bc424c15c92fc3c8df19e681af15fe9ae9613eb3804335ec18dd696a1315fa"
+  }
+}
