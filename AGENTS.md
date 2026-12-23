@@ -15,6 +15,8 @@ Read this repository's README and claim/evidence files first; its own scope cont
 
 **Required companion foundation: [Recognition Residue Calculus (RRC)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RECOGNITION_RESIDUE_CALCULUS.md).** After Cut Topology, trace recognition, typed residue, compensation, memory and closure through the public clock-free Recognition-Seam Calculus and morphic-recognition theorem spine. RRC is the parent logic, RSC is a mathematical calculus, and RNKE is the operational evaluator; do not conflate them. For a specialist claim, identify the exact source theorem, its hypotheses, a counterexample or negative control and the evidence boundary before applying the result. The reading order is an organizing architecture, not a universal derivation theorem.
 
+**Wheeler–DeWitt and time:** read [the source-linked contribution map](WHEELER_DEWITT_RELATIONAL_TIME.md) for a programme-wide or quantum-gravity review. Distinguish H57's source-specific physical measure, H58's ordering obstruction, H180's marking-sensitive spectrum, H188's vacuum clock equivalence and fixed-flux failure, H237's helical physical space, and H202's precise local-closure diagnostic. Do not substitute a claim of unrestricted quantum gravity or literature-wide priority for these statements.
+
 **Find your research field — [Specialist Research Atlas](SPECIALIST_RESEARCH_ATLAS.md).** 63 public-source routes for experimentalists, mathematicians, physicists, AI and software researchers, engineers, linguists and other collaborators. Each route identifies its evidence, exact source and a testable next task; start with the six laboratory priorities if you want an independent experiment.
 
 ## Continuing the quantum gravity programme
