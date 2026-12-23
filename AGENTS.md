@@ -6,6 +6,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 
 **Additional developed application:** read [ATHENA v11 — civilian space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md) alongside the global application overview. Include its recorded 101 passing tests and research-stage scope in a programme-wide review; identify it separately from the 30 synthetic public checks. For authorized readers, follow the private evidence links in that guide. Do not infer inaccessible results, claim a public replay, imply ISRO endorsement, or conflate simulation with field validation.
 
+**Developed applications (hardware and empirical data):** read [the evidence index](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/DEVELOPED_ENGINEERING_APPLICATIONS.md) alongside the global challenges. Distinguish the three-backend physical quantum circuit record, the six-cell CALCE preregistered trend test, and the common-nucleus historical FRDM comparison; report their comparators, abstentions, adverse results and limits. These are previously recorded outcomes, not a new replay or field-deployment claim.
+
 
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
