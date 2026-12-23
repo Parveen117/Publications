@@ -13,6 +13,12 @@ These values are exact predictions under a two-mode model. The two explanations 
 
 [Theorems IO-1–IO-6](THEOREM.md) · [Prior art and matched conventional methods](PRIOR_ART.md) · [Certificate](certificate.json) · [Native measure theory](../../MEASURE_THEORY.md)
 
+## How much error can hide a third strength?
+
+The [IO-5 bounded-error addendum](IO5_NOISE.md) gives a test for any finite rank threshold. For the synthetic report **(1/2, 5/6, 1/2, 1/2, 1/2)**, every compatible mixture needs at least three positive strengths when the absolute error bound on each echo is strictly below **(√201 − 14)/30 ≈ 0.005914896**. At equality an explicit two-strength mixture fits. This sharp boundary assumes unknown common gain or unit gain with a silent population allowed. It applies to this report. For planning with equal uncertainty on either hypothesis, the guaranteed separation budget is half as large.
+
+The addendum shows when a single error pattern settles the full matrix test, how a shared blank can imitate extra responses, and where a classical two-node fit fails. [Exact checks](io5_certificate.json) · [Example input](io5_example.json) · [Python verifier](verify_io5_noise.py). Optical validation remains open.
+
 ## Which measurement is necessary?
 
 A block is a rotation about either of two fixed axes. The basic loop goes around a commutator with four blocks. Each reading is a scalar mean trace defect. The experiment may change the angles and order and may choose later settings adaptively. Each allowed word balances both axes separately. The target counts distinct positive squared sines of the axis angle, so several components may still look identical.
@@ -34,6 +40,8 @@ From the repository root, use a clean Python 3.12 environment.
 cd papers/invariants-of-incomplete-observation
 python3.12 -IB verify.py
 python3.12 -IB check_content.py
+python3.12 -IB verify_io5_noise.py
+python3.12 -IB io5_noise.py io5_example.json
 ```
 
 The default recheck needs only the standard library. It compares the computed results and executable hashes with the stored certificate. For the full SU(2) matrix and symbolic replay, use a virtual environment with SymPy 1.14.0.
@@ -45,7 +53,7 @@ python -m pip install sympy==1.14.0
 python -IB verify.py --matrices
 ```
 
-The full check includes 5,264 standard-library checks, 228 additional symbolic and matrix equalities and two expected blind-setting rejections. To generate a new copy use `python -IB verify.py --matrices --write /tmp/new-loop-certificate.json` with a fresh output path. A pass means the finite checks agree. The [general proofs](THEOREM.md) are written arguments.
+The noise addendum runs 1,107 separate checks. The original full check includes 5,264 standard-library checks, 228 additional symbolic and matrix equalities and two expected blind-setting rejections. To generate a new copy use `python -IB verify.py --matrices --write /tmp/new-loop-certificate.json` with a fresh output path. A pass means the finite checks agree. The [general proofs](THEOREM.md) are written arguments.
 
 | File | What to inspect |
 |---|---|
