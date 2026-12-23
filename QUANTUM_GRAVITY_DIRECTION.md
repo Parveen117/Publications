@@ -29,6 +29,10 @@ a separate construction or an explicit model assumption.
 
 [Einstein equations in EMK variables](papers/emk-einstein/README.md) compares a tagged R12 observation with a direct-product spacetime. A matched seam curvature leaves two possible continuations under different matter assumptions. At a second distance the constant-coefficient pair is separated from the quadratic profile by a [finite length test](papers/emk-einstein/STRANDS.md). A reconstructed field-dependent coefficient recovers the profile exactly. Determine the source law independently before using this test to draw a conclusion about gravity.
 
+### What is lost if each observer has a different zero?
+
+[The EFE-8–12 continuation](papers/emk-einstein/CONTINUATION.md) separates a conditional [derivation of the field equation](papers/emk-einstein/SELECTION.md) from [recovery of curvature](papers/emk-einstein/COMPASS.md). With one unknown common offset per triad, ten triads retain the Weyl tensor and trace-free Ricci. The missing scalar can be fixed by one absolute plane at the event. The [field-cost prediction](papers/emk-einstein/TARGET.md), [warped geometry](papers/emk-einstein/WARP.md) and [paired winding and wave tests](papers/emk-einstein/INVERSE.md) give independent ways to examine the assumed source law. No physical calibration has been supplied.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
