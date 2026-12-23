@@ -33,6 +33,10 @@ a separate construction or an explicit model assumption.
 
 [The EFE-8–12 continuation](papers/emk-einstein/CONTINUATION.md) separates a conditional [derivation of the field equation](papers/emk-einstein/SELECTION.md) from [recovery of curvature](papers/emk-einstein/COMPASS.md). With one unknown common offset per triad, ten triads retain the Weyl tensor and trace-free Ricci. The missing scalar can be fixed by one absolute plane at the event. The [field-cost prediction](papers/emk-einstein/TARGET.md), [warped geometry](papers/emk-einstein/WARP.md) and [paired winding and wave tests](papers/emk-einstein/INVERSE.md) give independent ways to examine the assumed source law. No physical calibration has been supplied.
 
+### Does a freely falling probe stay on the seam?
+
+[The path tests](papers/emk-einstein/PATHS.md) compare two ideas. The first signed coefficient of [opposite clock rates](papers/emk-einstein/CLOCKS.md) vanishes in every direction precisely in free fall. In the [two-polarization vacuum model](papers/emk-einstein/SEAM.md), the same equal-length seam and transverse history can require different accelerations. A signed derivative across the seam distinguishes them. The [permanent seam theorem](papers/emk-einstein/PERSISTENCE.md) uses periodicity and one polarization. [Two null laws](papers/emk-einstein/EVOLUTION.md) force the vacuum evolution in the inhomogeneous polarized sector and leave an explicit missing equation in the homogeneous sector.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
