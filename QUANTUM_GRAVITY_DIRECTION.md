@@ -45,6 +45,10 @@ a separate construction or an explicit model assumption.
 
 [IF-1–6](papers/emk-einstein/FEEDBACK.md) derives a [pair update](papers/emk-einstein/INTERACTION.md) that changes the next reflection. The [alternating TVSP schedule](papers/emk-einstein/WINDING.md) retains signed turns at exact precision. [Sparse observations](papers/emk-einstein/OBSERVATIONS.md) can hide the count. [Positive balance](papers/emk-einstein/DEFLECTION.md) prevents refocusing of initially diverging paths. A [signed comparison of successive lines](papers/emk-einstein/TIDES.md) permits refocusing and has a vacuum plane-wave realization in a specified limit. Its constant-gain history is constrained by a circle test. The universal physical choice of update and the backreaction of the probe remain open.
 
+### Which relation is chosen after the sources react?
+
+[IF-7–11](papers/emk-einstein/MUTUAL.md) selects [alternation](papers/emk-einstein/SCHEDULE.md) under a response deadline. The [one-contact gain](papers/emk-einstein/GAIN.md) depends on a marked receiving port. Preserving the earlier linear reading fixes a [return impulse](papers/emk-einstein/RECOIL.md) within the stated joint model. Giving both sources the same status leads to a [squared-area comparison](papers/emk-einstein/RECIPROCAL.md) and an [invertible next-pair decision](papers/emk-einstein/ROUTING.md). The test distinguishes fixed angular sensitivity from a response that changes with source size. The choice of physical contact law, preparation and scale remains open.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |

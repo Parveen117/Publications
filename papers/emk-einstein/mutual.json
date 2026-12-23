@@ -1,0 +1,323 @@
+{
+  "checks": 477,
+  "records": {
+    "gain": {
+      "checks": 67,
+      "drift_polynomials": {
+        "1": [
+          [
+            "-1",
+            "2",
+            "1"
+          ],
+          [
+            "-5/13",
+            "0",
+            "2"
+          ],
+          [
+            "-335613/134693",
+            "-10/13",
+            "21/13"
+          ]
+        ],
+        "1/2": [
+          [
+            "1/2",
+            "2",
+            "1"
+          ],
+          [
+            "5/26",
+            "3",
+            "7/2"
+          ],
+          [
+            "-600147/269386",
+            "44/13",
+            "87/13"
+          ],
+          [
+            "-1440781364811/6031585135706",
+            "-144263/134693",
+            "2114435/269386"
+          ],
+          [
+            "-17747029076133730434499/3995690119627241944298",
+            "-4670847390634/3015792567853",
+            "19720771040089/3015792567853"
+          ],
+          [
+            "129327853108334592146732997918917/42054552493855516248099115096954",
+            "-20841283463518484599421/1997845059813620972149",
+            "2192946858644447939531/3995690119627241944298"
+          ]
+        ]
+      },
+      "first_unit_drift_meetings": {
+        "1": [
+          3,
+          "1/2",
+          "3/4"
+        ],
+        "1/2": [
+          6,
+          "1/19",
+          "1/18"
+        ]
+      },
+      "groups": {
+        "agreement": 5,
+        "blind": 2,
+        "blind_sign": 9,
+        "bracket": 2,
+        "count": 9,
+        "even": 9,
+        "match": 5,
+        "minimum": 7,
+        "noise": 1,
+        "port": 5,
+        "projection": 1,
+        "reading": 3,
+        "shared": 2,
+        "weighted": 5,
+        "zero": 1,
+        "zero_gain": 1
+      },
+      "receiver": "1/2",
+      "sender": "-1/2"
+    },
+    "reciprocal": {
+      "checks": 100,
+      "example_impulse": [
+        "3/2",
+        "0",
+        "-3/4",
+        "3/4",
+        "-3/4",
+        "-3/4"
+      ],
+      "example_squared_size": "9/2",
+      "groups": {
+        "action": 3,
+        "angular": 8,
+        "balance": 2,
+        "common": 8,
+        "cross_weight": 8,
+        "drift": 1,
+        "example": 1,
+        "exchange": 9,
+        "frame": 4,
+        "momentum_size": 1,
+        "obstruction": 1,
+        "parallel": 4,
+        "primitive": 3,
+        "radial": 1,
+        "reciprocity": 1,
+        "rotation": 3,
+        "split": 24,
+        "symplectic": 3,
+        "torque": 1,
+        "translation": 4,
+        "undo": 8,
+        "variable_gain": 1,
+        "zero": 1
+      },
+      "mixed_derivative_failure": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3/2",
+          "0"
+        ]
+      ]
+    },
+    "recoil": {
+      "checks": 128,
+      "groups": {
+        "angular": 30,
+        "blind": 15,
+        "canonical": 5,
+        "drift": 1,
+        "fixture": 2,
+        "forward": 15,
+        "gradient": 1,
+        "held": 15,
+        "invalid_line": 2,
+        "one_way": 4,
+        "perpendicular": 1,
+        "reverse": 15,
+        "rotation": 1,
+        "separation": 3,
+        "subdivision": 3,
+        "undo": 15
+      },
+      "impulse": [
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "-1/2"
+      ],
+      "next_line_first_entries": [
+        "-8/17",
+        "8/17"
+      ]
+    },
+    "routing": {
+      "checks": 100,
+      "coupled_clearance": "11/8 - sqrt(5)/8",
+      "groups": {
+        "angular": 12,
+        "attainment": 8,
+        "common": 12,
+        "contrast": 8,
+        "counterfactual": 6,
+        "distance": 8,
+        "exchange": 12,
+        "history": 1,
+        "margin": 2,
+        "orthogonal": 8,
+        "reverse": 12,
+        "signed": 1,
+        "start": 1,
+        "tag": 3,
+        "threshold": 6
+      },
+      "next_selector_no_kick": "-1/2",
+      "next_selector_with_kick": "29/8",
+      "next_start_signs_at_h_1_10": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "raw_clearance": "-1/4 + sqrt(5)/4",
+      "threshold": "-4/3 + 2*sqrt(5)/3"
+    },
+    "schedule": {
+      "checks": 82,
+      "erased_branch_scores": [
+        "21/16",
+        "-21/8"
+      ],
+      "four_visits_A_to_C_C_to_A_worst": {
+        "UUUU": [
+          "0",
+          "0",
+          "0"
+        ],
+        "UUUV": [
+          "1/4",
+          "0",
+          "0"
+        ],
+        "UUVU": [
+          "1/2",
+          "1/4",
+          "0"
+        ],
+        "UUVV": [
+          "1",
+          "0",
+          "0"
+        ],
+        "UVUU": [
+          "1/4",
+          "1/2",
+          "0"
+        ],
+        "UVUV": [
+          "13/16",
+          "1/4",
+          "1/4"
+        ],
+        "UVVU": [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        "UVVV": [
+          "1/4",
+          "0",
+          "0"
+        ],
+        "VUUU": [
+          "0",
+          "1/4",
+          "0"
+        ],
+        "VUUV": [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        "VUVU": [
+          "1/4",
+          "13/16",
+          "1/4"
+        ],
+        "VUVV": [
+          "1/2",
+          "1/4",
+          "0"
+        ],
+        "VVUU": [
+          "0",
+          "1",
+          "0"
+        ],
+        "VVUV": [
+          "1/4",
+          "1/2",
+          "0"
+        ],
+        "VVVU": [
+          "0",
+          "1/4",
+          "0"
+        ],
+        "VVVV": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "groups": {
+        "collision": 2,
+        "earliest": 3,
+        "exchange": 1,
+        "fixed": 1,
+        "gain": 1,
+        "interventions": 30,
+        "isometry": 30,
+        "phase": 1,
+        "score": 2,
+        "stream": 9,
+        "three": 1,
+        "tie": 1
+      }
+    }
+  },
+  "schema": 1,
+  "scope": "Conditional schedules, calibrated receiver gains and two reciprocal EMK updates. No spacetime or measured data.",
+  "sha256_lf": {
+    "GAIN.md": "4666d50a40cd551c3ed80046104e7368ebe9a9134794973d6854cf5dad610c84",
+    "MUTUAL.md": "d82dba1a64eb9cec2c4e9b7d6547e8fb7a28530b4e4f57f5bf9df5fffcc11edd",
+    "RECIPROCAL.md": "1c3bad9184050c403ca9c81a7707535c8d9f0592cd66bc258e806b2ede031e58",
+    "RECOIL.md": "c28b0049a2b503dd6c0365c0f16c4f24a1dd36702c9b8feba2d53e04a409457a",
+    "ROUTING.md": "835686f817a5a56ed6368bfb9d9353d075538922b9366d678133f5a28e6c874a",
+    "SCHEDULE.md": "ba01e734b4ec7d2b8c1a98c2195b5d535b3877bac7b54dc6fcd18fe75836ad52",
+    "gain.py": "e370afde9cb066a500b5a3014f73e4219fed9d397f1f159899ddefed1d86430d",
+    "reciprocal.py": "c1207114311cfc713d489b66d7559a593d9cd39fed34f66ef6c0f5ae3b40feb6",
+    "recoil.py": "7fb71fb94984421098ff93b07903762a8a2430ccc5297bbf1fc098eb8fbf3ff5",
+    "routing.py": "8b73b26c6d0d8f07172b1774b815a761f1ff7b73e27de3d435e6acaaa6fac99b",
+    "schedule.py": "d35e2fce0a7bfd444e95e77c3a760e1d986a638a4ebaacead7fc8efe5d0368b5",
+    "verify_mutual.py": "a2ebe39d683ba6be2296a2e5fe66785edbec69db34be534d239786e3491b1dc1"
+  }
+}
