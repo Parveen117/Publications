@@ -24,6 +24,8 @@
 
 **[When do partial rotations reveal a hidden response?](papers/invariants-of-incomplete-observation/README.md)** Two ensembles agree on the first two loop readings at every angular setting, then separate at the third. [IO-4](papers/invariants-of-incomplete-observation/THEOREM.md#5-io-4-sharp-depth-and-the-calibration-boundary) proves the minimum worst-case depth under balanced two-axis scalar observations. [Python certificate](papers/invariants-of-incomplete-observation/certificate.json) · [Conventional comparisons](papers/invariants-of-incomplete-observation/PRIOR_ART.md). Matched cosine moments give the same decision. Physical replication remains open.
 
+**[How much measurement error can hide a third strength?](papers/invariants-of-incomplete-observation/IO5_NOISE.md)** For a specified five-echo record, IO-5 gives the exact error at which two strengths can explain the data. The addendum proves a bounded-error test for any finite rank threshold and shows how a shared blank can mimic extra responses. [Example](papers/invariants-of-incomplete-observation/io5_example.json) · [1,107 exact checks](papers/invariants-of-incomplete-observation/io5_certificate.json).
+
 **[Native measure theory and simple integrals](MEASURE_THEORY.md)** follows T01-E1–E5 from refinement counting through function completion and the rational UGD action. Includes the E4 correction, the [finite-content replay](papers/invariants-of-incomplete-observation/check_content.py) and the limits of countable-additivity claims.
 
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
