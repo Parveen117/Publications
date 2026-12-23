@@ -1,5 +1,7 @@
 # Publications
 
+**One framework, many representations.** Across 48 repositories, the Recognition Kernel Framework explores mathematics, physics, computation and intelligence as representations of the same relations.
+
 <!-- latest-research-navigation:start -->
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
