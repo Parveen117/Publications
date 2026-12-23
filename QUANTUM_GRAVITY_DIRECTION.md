@@ -37,6 +37,10 @@ a separate construction or an explicit model assumption.
 
 [The path tests](papers/emk-einstein/PATHS.md) compare two ideas. The first signed coefficient of [opposite clock rates](papers/emk-einstein/CLOCKS.md) vanishes in every direction precisely in free fall. In the [two-polarization vacuum model](papers/emk-einstein/SEAM.md), the same equal-length seam and transverse history can require different accelerations. A signed derivative across the seam distinguishes them. The [permanent seam theorem](papers/emk-einstein/PERSISTENCE.md) uses periodicity and one polarization. [Two null laws](papers/emk-einstein/EVOLUTION.md) force the vacuum evolution in the inhomogeneous polarized sector and leave an explicit missing equation in the homogeneous sector.
 
+### What can the comparisons tell us before we choose a measured component?
+
+[RC-1–5](papers/emk-einstein/ORIGIN.md) starts with parity and exchange. The [signed response](papers/emk-einstein/RESTORATION.md) follows from a repeated isometric comparison. The routes may still disagree indefinitely. A [memory test](papers/emk-einstein/MEMORY.md) distinguishes two ways of continuing a pooled record. [Connected comparisons](papers/emk-einstein/NETWORK.md) determine how many steps can hide a loop. [Joint correction](papers/emk-einstein/REPAIR.md) measures the smallest change to the relations that makes all paths agree. Which change nature makes remains open.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
