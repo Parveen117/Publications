@@ -1,4 +1,4 @@
-# ES-1–12 · Can a different screen reveal what the same cut hides?
+# ES-1–18 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -13,6 +13,28 @@ The main result separates **how far a screen has to move** from **how a family o
 | What if the screen cannot grow? | Paired EMK apertures attain the sharp worst-case error at a fixed squared chordal cost, even against adaptive competitors. | [ES-3–4](THEOREM.md) |
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
+
+## ES-13–18 · Which quantities can be derived before setting a target?
+
+[Continuation and accuracy](AUTONOMY.md) start from the primitive quarter-turn and a visible cut. Any representation that carries the action and the same visible distinction must separate the complementary branch. For a unit-normalized turn the intrinsic hidden-to-visible gain and the sharp prediction ambiguity follow from the branch order defect. A choice of acceptable error or hardware scale remains additional data.
+
+[Autonomous comparison](SELF_RESPONSE.md) first keeps the earlier receiver access. A smooth screen driven solely by the visible ray has zero local two-form away from the origin. We then allow the full current signal to form a quarter-turned reference **before compression**. This extra interaction gives a closed screen evolution with no preset gain, tolerance or noise. A control with an unturned reference has the same signed curvature and zero projected signal.
+
+| At input $(3,4,12)$ | Exact result |
+|---|---|
+| Displayed pair and recovered third coordinate | $(5,60/13)$ gives $12$ |
+| Frozen and fully responding sensitivities | $5/13$ and $(5/13)^3$ |
+| Distance to unbounded inversion in the output plane | $5/(13\sqrt{2})$ |
+| Curvature over one four-step cycle at fixed laboratory axes | $(12,3,-12,-3)/2197$ |
+
+[Model](autonomous.py) · [Verifier](verify_autonomous.py) · [390 checks in 28 groups](autonomous.json)
+
+```bash
+python3.12 -IB papers/emk-evolving-screen/verify_autonomous.py
+python3.12 -IOB papers/emk-evolving-screen/verify_autonomous.py
+```
+
+The packet uses Python 3.12 and SymPy 1.14.0. The tests check exact algebra, differentiated projectors, matrix transport, inverse bounds, finite controls and a four-turn orbit. The general necessity and nonuniqueness statements are proved in the text. The three suites total 1,073 checks, including related identities and synthetic witnesses. This is a conditional law for receiver geometry. Neither the reference interaction nor a physical gravity law is selected by the primitive algebra.
 
 ## ES-8–12 · Can the screen start with no stored past?
 
