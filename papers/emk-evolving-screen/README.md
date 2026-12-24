@@ -1,4 +1,4 @@
-# ES-1–7 · Can a different screen reveal what the same cut hides?
+# ES-1–12 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -14,13 +14,30 @@ The main result separates **how far a screen has to move** from **how a family o
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
 
-## One exact experiment
+## ES-8–12 · Can the screen start with no stored past?
+
+[ES-8–10](PRESENT.md) replace the earlier two-exposure protocol by one current signal. No old reading is supplied. A quarter-turn sends the previous first coordinate into the present third coordinate. Two preparations now display $(2,4)$ yet their next first readings are $-1$ and $+1$. A predictor restricted to the visible pair needs one scalar delay. A receiver that can use the current third channel can read the missing distinction directly.
+
+At gain $3/5$ and terminal error radius $1/100$, the best guaranteed absolute error is $1/60$. Attaining it forces the screen plane to contain the present visible vector. A noiseless oblique control recovers the scalar without that property. The first result uses a bounded-noise objective and exact instantaneous steering. It concerns the geometry of the aperture. The output alone need not retain the vector's azimuth.
+
+[ES-11–12](WINDING.md) derive winding even under a weaker finite-error condition. A smooth family of independently calibrated screens has integrated order response $2\pi/5$ between gains $3/5$ and $4/5$ under the stated hypotheses. The derivation uses current settings only. An observed rotation would require an extra transport experiment.
+
+[Current receiver](present.py) · [Exact verifier](verify_present.py) · [378 checks in 31 groups](present.json)
+
+```bash
+python3.12 -IB papers/emk-evolving-screen/verify_present.py
+python3.12 -IOB papers/emk-evolving-screen/verify_present.py
+```
+
+The additional replay uses the same Python and SymPy versions as ES-1–7. It checks symbolic identities, noise-disk witnesses, different current histories, static projector comparisons and negative controls. The universal ambiguity formula, interval argument and winding obstruction are written proofs. No material implementation or temporal irreversibility is inferred. The original ES-1–7 proof files and certificate are unchanged.
+
+## ES-1–7 · One exact two-exposure experiment
 
 Let each reading have Euclidean error at most $1/100$. Require the hidden coordinate to be accurate to $3/100$. The cheapest second setting has squared chordal cost $9/25$. For a first record $(3,4)$ retain the unit row $(3/5,4/5,0)$ and take the new row $(-16/25,12/25,3/5)$. On the input $(3,4,2)$ this row reads $6/5$. Divide by $3/5$ to recover $2$. The first record determines the two rows before the third component is measured.
 
 A second experiment carries an oriented marker while the direction of the first record makes one positive turn. At that same cost the fixed, following and reflected rules predict returns of $0^\circ$, $+72^\circ$ and $-72^\circ$ respectively in the selected transport. Only the following rule preserves all first vectors. This comparison holds the upstream cut, the target and error budgets fixed. It measures the receiving protocol.
 
-## Exact replay
+## Exact replay of ES-1–7
 
 In Python 3.12 with SymPy 1.14.0 installed, run from the repository root.
 
