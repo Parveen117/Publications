@@ -1,4 +1,4 @@
-# ES-1–36 · Can a different screen reveal what the same cut hides?
+# ES-1–42 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -13,6 +13,30 @@ The main result separates **how far a screen has to move** from **how a family o
 | What if the screen cannot grow? | Paired EMK apertures attain the sharp worst-case error at a fixed squared chordal cost, even against adaptive competitors. | [ES-3–4](THEOREM.md) |
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
+
+## ES-37–42 · Do the records themselves follow geodesics?
+
+[Metric, paths and two connections](RELATION_METRIC.md) start with equal-weight EMK records modulo translation, scale and common phase. Requiring every available quarter-turn of a connected graph to preserve a smooth Riemannian metric fixes the metric up to scale. A free law depending only on position and velocity, covariant under these contacts and invariant under reversal of its parameter, then follows geodesics. An actively repeated contact selects a moving geodesic only at contrast share $1/2$ on the normalized space.
+
+[Relative acceleration and finite controls](RELATIVE_ACCELERATION.md) distinguish a marker rotation, curvature of the relation space and the acceleration imposed by a drive. Two four-role preparations agree on both initial shares and the signed component $C$. Their sectional curvatures are $7/4$ and $4$. Keeping the **sum** of the same two opposite-turn readings distinguishes them. For a second matched pair the free paths meet while a common drive preserves their separation exactly.
+
+| What changes? | What the test shows |
+|---|---|
+| Marker transport alone | Its curvature density can be positive, zero or negative at a fixed preparation with unchanged metric curvature. |
+| Retain the size $\sqrt M$ | Three-role angular sectional curvature becomes $3/M$ and radial planes have value zero. |
+| Keep the full centered vectors and their common phase | The original vector metric is flat. |
+
+These are geometric and dynamical comparisons in a space of records. The parameter has no calibration to physical time. An empirical tidal force remains open.
+
+[Exact path and inverse code](geodesic.py) · [Verifier](verify_geodesic.py) · [270 checks in 42 groups](geodesic.json)
+
+```bash
+cd papers/emk-evolving-screen
+python3.12 -IB verify_geodesic.py
+python3.12 -IOB verify_geodesic.py
+```
+
+Seven suites total 2,004 checks using Python 3.12 and SymPy 1.14.0, including related identities and synthetic controls. The all-rank symmetry argument and geometric proofs are in the notes.
 
 ## ES-31–36 · Does orientation return with the records?
 
@@ -30,7 +54,7 @@ python3.12 -IB verify_orientation.py
 python3.12 -IOB verify_orientation.py
 ```
 
-The six suites total 1,734 checks with Python 3.12 and SymPy 1.14.0, including dependent identities and synthetic controls. The general arguments are in the notes. The examples include complete source return, reversal, orthogonal jumps, a sparse-contact failure and signed-gap uncertainty.
+The ES-1–36 suites total 1,734 checks with Python 3.12 and SymPy 1.14.0, including dependent identities and synthetic controls. The general arguments are in the notes. The examples include complete source return, reversal, orthogonal jumps, a sparse-contact failure and signed-gap uncertainty.
 
 ## ES-25–30 · What is the minimum structure needed to follow a turn?
 
