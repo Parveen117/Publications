@@ -1,4 +1,4 @@
-# ES-1–24 · Can a different screen reveal what the same cut hides?
+# ES-1–30 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -13,6 +13,26 @@ The main result separates **how far a screen has to move** from **how a family o
 | What if the screen cannot grow? | Paired EMK apertures attain the sharp worst-case error at a fixed squared chordal cost, even against adaptive competitors. | [ES-3–4](THEOREM.md) |
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
+
+## ES-25–30 · What is the minimum structure needed to follow a turn?
+
+Suppose three real input coordinates can turn inside a larger signal space. One fixed continuous receiver produces three real numbers. The decoder knows the angle. Somewhere during a half-turn, two opposite inputs produce **exactly the same reading**. Four appropriately chosen real readings suffice at every angle. The input subspace can be arbitrary within the active EMK blocks.
+
+[Odd and even screens](PARITY.md) derive the sharp two-setting leakage bound for the normalized anticommuting pair, characterize equality and test the effect of repeated projections. A screen that intervenes can reduce the discarded signal while changing the motion.
+
+[The extra channel](EXTRA_CHANNEL.md) proves the nonlinear collision for every odd input dimension $k$, constructs a fixed $k+1$ row receiver and bounds its worst noise amplification by $\sqrt2$. The construction can change all rows. A finite menu has an exact error law in terms of its largest gap.
+
+A moving receiver with only $k$ outputs must distinguish orientations even when the geometric subspace returns. For unit inputs, bounded output noise $\varepsilon>0$ and required worst error $\tau<1$ with $\tau>0$, the smallest possible normalized return change is $\varepsilon/\tau$ when feasible. A signed angle supplied before measurement can provide the distinction. The mathematics leaves its physical origin open.
+
+[Receiver design](parity.py) · [Verifier](verify_parity.py) · [234 checks across 33 groups](parity.json)
+
+```bash
+cd papers/emk-evolving-screen
+python3.12 -IB verify_parity.py
+python3.12 -IOB verify_parity.py
+```
+
+All five suites total 1,467 checks including related identities and synthetic controls. The general proofs are in the notes. The tests use Python 3.12 and SymPy 1.14.0.
 
 ## ES-19–24 · Is a small residual safe to ignore?
 
@@ -33,7 +53,7 @@ python3.12 -IOB verify_residue.py
 
 Use exact integers or quoted rational numbers. Each sample specifies order and two control signs, a reading and its absolute error bound. The positive gain range, residual contrast drift bound and omission tolerance must be justified independently. The optional loop forecast uses the nonnegative coefficient interval for one fixed ES-21 loop without reset. Without that option the code tests the single contrast alone. The synthetic example gives a positive sign, unresolved single-reading acceptance and an excessive two-loop departure at tolerance $1/4$.
 
-The additional verifier uses SymPy 1.14.0. All four suites total 1,233 checks including related identities and synthetic controls. The equations and extremal proofs are in the two notes. No measured gravitational anomaly, physical minimum length, free energy or laboratory validation is claimed.
+The additional verifier uses SymPy 1.14.0. The ES-1–24 suites total 1,233 checks including related identities and synthetic controls. The equations and extremal proofs are in the two notes. No measured gravitational anomaly, physical minimum length, free energy or laboratory validation is claimed.
 
 ## ES-13–18 · Which quantities can be derived before setting a target?
 
