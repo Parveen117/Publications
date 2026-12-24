@@ -31,6 +31,8 @@ ker E ⊆ ker Π.
 
 If not, the minimum number of supplementary scalar linear observations is `rank(Π restricted to ker E)`. This specifies a mathematical requirement on the next reading; it does not require guessing a missing state. [MR-04 — Future-complete linear recognition](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/04_future_complete_linear_recognition.md) treats future response memory on its stated linear action carrier. [Memory certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/MEMORY_CERTIFICATE.json).
 
+**[ES-1–7 · An evolving screen with a fixed cut](papers/emk-evolving-screen/README.md)** asks what a receiver can recover from the same incoming signal. [The two-reading theorem](papers/emk-evolving-screen/THEOREM.md) gives a minimum geometric cost under bounded errors. [The curvature comparison](papers/emk-evolving-screen/CURVATURE.md) holds that cost fixed and varies how the receiver follows its first reading. The order response can vanish or have either sign. [Exact Python record](papers/emk-evolving-screen/certificate.json).
+
 ## 4. Geometry, measure and measurement
 
 | Result | What the observer contributes | Evidence |
