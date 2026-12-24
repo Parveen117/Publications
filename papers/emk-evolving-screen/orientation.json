@@ -1,0 +1,188 @@
+{
+  "checks": 267,
+  "groups": {
+    "Cauchy_Binet": 4,
+    "IF10": 2,
+    "IF2": 2,
+    "alternation": 2,
+    "closed_form": 12,
+    "collective_bound": 6,
+    "collective_gaps": 4,
+    "compare_raw": 24,
+    "contact": 10,
+    "contraction": 2,
+    "disjoint": 1,
+    "finite_response": 3,
+    "flux": 5,
+    "gap_bounds": 3,
+    "horizontal": 2,
+    "interval_corners": 4,
+    "invalid": 25,
+    "measured_carry": 10,
+    "mode_basis": 2,
+    "noncommuting": 1,
+    "observe": 6,
+    "order_four": 2,
+    "overlap_floor": 1,
+    "pair_mass": 24,
+    "primitive": 3,
+    "projected_return": 6,
+    "projector_curvature": 1,
+    "quotient": 6,
+    "real_contact": 4,
+    "reconstruct": 10,
+    "reverse": 24,
+    "reverse_loop": 12,
+    "sampling": 3,
+    "shared_role": 2,
+    "smooth_chart": 3,
+    "source_return": 6,
+    "sparse": 3,
+    "sphere": 5,
+    "stationary_axis": 3,
+    "surface": 2,
+    "symbolic_update": 2,
+    "transition": 1,
+    "two_gaps": 3,
+    "unwrap": 8,
+    "winding": 3
+  },
+  "results": {
+    "bridge": {
+      "area_interval": [
+        "9/10",
+        "11/10"
+      ],
+      "potential_interval": [
+        "81/200",
+        "121/200"
+      ]
+    },
+    "collective": {
+      "line": "0",
+      "six": "139/375",
+      "sparse": "2/9",
+      "square": "1/4"
+    },
+    "contact": {
+      "primitive_min_squared_overlap": "1/2",
+      "relative_cosine": "-1/8"
+    },
+    "readings": {
+      "agreement_AB": {
+        "AB": [
+          "0",
+          "3/4",
+          "0"
+        ],
+        "initial": [
+          "0",
+          "3/4",
+          "0"
+        ]
+      },
+      "equilateral": {
+        "AB": [
+          "1/2",
+          "sqrt(3)/4 + 1/2",
+          "0"
+        ],
+        "initial": [
+          "1/2",
+          "1/2",
+          "sqrt(3)/4"
+        ]
+      },
+      "line": {
+        "AB": [
+          "1/4",
+          "5/8",
+          "3/8"
+        ],
+        "initial": [
+          "1/4",
+          "1/4",
+          "0"
+        ]
+      },
+      "mirror": {
+        "AB": [
+          "3/8",
+          "3/16",
+          "3/16"
+        ],
+        "initial": [
+          "3/8",
+          "3/8",
+          "-3/8"
+        ]
+      },
+      "opposition_AB": {
+        "AB": [
+          "1",
+          "1/4",
+          "0"
+        ],
+        "initial": [
+          "1",
+          "1/4",
+          "0"
+        ]
+      },
+      "positive": {
+        "AB": [
+          "3/8",
+          "15/16",
+          "3/16"
+        ],
+        "initial": [
+          "3/8",
+          "3/8",
+          "3/8"
+        ]
+      }
+    },
+    "return": {
+      "0": [
+        "1",
+        "0"
+      ],
+      "1": [
+        "1",
+        "0"
+      ],
+      "1/2": [
+        "-1",
+        "0"
+      ],
+      "1/4": [
+        "7/25",
+        "-24/25"
+      ],
+      "1/5": [
+        "161/289",
+        "-240/289"
+      ],
+      "3/4": [
+        "7/25",
+        "24/25"
+      ]
+    },
+    "smooth": {
+      "connection_flux": "2*pi",
+      "parallel_winding": "-1",
+      "smooth_quarter_share": [
+        "0",
+        "-1"
+      ]
+    }
+  },
+  "scope": "ES-31 to ES-36, symbolic identities and exact synthetic witnesses. Universal transport arguments are in the notes.",
+  "sha256_utf8_lf": {
+    "COLLECTIVE_SCREEN.md": "6b8f9dac54d7803f8c74d0a5b293d10618847e36f8787eaaa5d20f18a0afdf0a",
+    "RETURN_WINDING.md": "d7afe496587b6320fa99af2066ce433848175ae9357c50f67b9c1be70bc12a6f",
+    "autonomous.py": "3eab62f3663ee783687e6561d4512add159329172deb198b0cf9f08a4acf092c",
+    "orientation.py": "563f77a00ffb10d3f155bfaf09cfc9e639cf25be668231ecb97c8f1f7dd47bc0",
+    "verify_orientation.py": "42c4396a274bbd773ee5cec87d6dac519cc7e00e3ff52e7249e30279b80d2634"
+  }
+}

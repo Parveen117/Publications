@@ -1,4 +1,4 @@
-# ES-1–30 · Can a different screen reveal what the same cut hides?
+# ES-1–36 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -13,6 +13,24 @@ The main result separates **how far a screen has to move** from **how a family o
 | What if the screen cannot grow? | Paired EMK apertures attain the sharp worst-case error at a fixed squared chordal cost, even against adaptive competitors. | [ES-3–4](THEOREM.md) |
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
+
+## ES-31–36 · Does orientation return with the records?
+
+Start with three two-coordinate records and turn the difference at AB by a quarter-turn, keeping the pair mean fixed. Compare the squared gap at BC on opposite turns. Their signed difference measures a component of screen curvature. The square recovers the earlier [IF-10 reciprocal potential](https://github.com/Parveen117/Publications/blob/3c23403224ba785e866fcfd3a74cbdc359d353ff/papers/emk-einstein/RECIPROCAL.md) at its stated calibration.
+
+[Collective screen evolution](COLLECTIVE_SCREEN.md) gives the update and inverse in three scalar coordinates with one constraint. Two mirror preparations have identical pair lengths. The next normalized BC readings are $15/16$ and $3/16$. The missing sign distinguishes them.
+
+[The four-contact return](RETURN_WINDING.md) separates source return, transported orientation and smooth curvature. Repeat the same AB contact four times. The original records return exactly. For every continuous local rule that respects incoming phase and leaves a stationary screen alone on the specified domain, some preparation returns the carried axis reversed. Over the full sphere of centered three-role rays, smooth phase transport has integrated connection curvature $2\pi$. These are results about a chosen space of comparisons. They supply no spacetime metric or law of gravitation.
+
+[Exact operations](orientation.py) · [Verifier](verify_orientation.py) · [267 checks in 45 groups](orientation.json)
+
+```bash
+cd papers/emk-evolving-screen
+python3.12 -IB verify_orientation.py
+python3.12 -IOB verify_orientation.py
+```
+
+The six suites total 1,734 checks with Python 3.12 and SymPy 1.14.0, including dependent identities and synthetic controls. The general arguments are in the notes. The examples include complete source return, reversal, orthogonal jumps, a sparse-contact failure and signed-gap uncertainty.
 
 ## ES-25–30 · What is the minimum structure needed to follow a turn?
 
@@ -34,7 +52,7 @@ python3.12 -IB verify_parity.py
 python3.12 -IOB verify_parity.py
 ```
 
-All five suites total 1,467 checks including related identities and synthetic controls. The general proofs are in the notes. The tests use Python 3.12 and SymPy 1.14.0.
+The ES-1–30 suites total 1,467 checks including related identities and synthetic controls. The general proofs are in the notes. The tests use Python 3.12 and SymPy 1.14.0.
 
 ## ES-19–24 · Is a small residual safe to ignore?
 
