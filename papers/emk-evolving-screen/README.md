@@ -1,4 +1,4 @@
-# ES-1–18 · Can a different screen reveal what the same cut hides?
+# ES-1–24 · Can a different screen reveal what the same cut hides?
 
 **24 December 2026 · Mathematical research draft**
 
@@ -13,6 +13,27 @@ The main result separates **how far a screen has to move** from **how a family o
 | What if the screen cannot grow? | Paired EMK apertures attain the sharp worst-case error at a fixed squared chordal cost, even against adaptive competitors. | [ES-3–4](THEOREM.md) |
 | How can a reading choose the next setting? | Preserve its direction and couple the orthogonal port to the missing component. | [ES-5](CURVATURE.md) |
 | Is minimum change itself curvature? | No. The ordered response depends on how tilt and direction vary together. Boundary winding and unequal boundary costs give a sharp flux bound. | [ES-6–7](CURVATURE.md) |
+
+## ES-19–24 · Is a small residual safe to ignore?
+
+[Order, error and repeated flow](RESIDUE.md) use eight signed settings to measure what is lost by dropping the three-way interaction. The smallest possible uniform discrepancy of the reduced model is exactly the absolute value of that contrast. Separate instrumental bounds give three decisions for a chosen tolerance. An omitted effect may be acceptable for one step and unacceptable after repetition.
+
+For a repeatable EMK loop with coefficient $201/10100$, a single reading departs from one by less than two percent. The same initial input yields a reading strictly between $7.2$ and $7.3$ after 100 loops. The controls allow arbitrarily small nonzero coefficients. A required gain and a fixed horizon set a conditional minimum.
+
+[Finite screen and two-source test](TWO_SOURCES.md) derive the exact step response $\chi=h^2r^2/(r^2+h^2)^2$. A finite probe can make an inverse-square coefficient appear 36 percent smaller. Two steps fit a common gain and radius. A third tests the fit. Newtonian interaction follows with a calibrated Euclidean distance, inertial masses, clock and signed radial coupling. An anisotropic control keeps the inverse-square scaling and full sphere flux but gives nonzero closed-path work.
+
+[Analysis code](residue.py) · [Synthetic readings](synthetic_loop.json) · [Verifier](verify_residue.py) · [160 checks across 25 groups](residue.json)
+
+```bash
+cd papers/emk-evolving-screen
+python3.12 -IB residue.py synthetic_loop.json --loops 2
+python3.12 -IB verify_residue.py
+python3.12 -IOB verify_residue.py
+```
+
+Use exact integers or quoted rational numbers. Each sample specifies order and two control signs, a reading and its absolute error bound. The positive gain range, residual contrast drift bound and omission tolerance must be justified independently. The optional loop forecast uses the nonnegative coefficient interval for one fixed ES-21 loop without reset. Without that option the code tests the single contrast alone. The synthetic example gives a positive sign, unresolved single-reading acceptance and an excessive two-loop departure at tolerance $1/4$.
+
+The additional verifier uses SymPy 1.14.0. All four suites total 1,233 checks including related identities and synthetic controls. The equations and extremal proofs are in the two notes. No measured gravitational anomaly, physical minimum length, free energy or laboratory validation is claimed.
 
 ## ES-13–18 · Which quantities can be derived before setting a target?
 
@@ -34,7 +55,7 @@ python3.12 -IB papers/emk-evolving-screen/verify_autonomous.py
 python3.12 -IOB papers/emk-evolving-screen/verify_autonomous.py
 ```
 
-The packet uses Python 3.12 and SymPy 1.14.0. The tests check exact algebra, differentiated projectors, matrix transport, inverse bounds, finite controls and a four-turn orbit. The general necessity and nonuniqueness statements are proved in the text. The three suites total 1,073 checks, including related identities and synthetic witnesses. This is a conditional law for receiver geometry. Neither the reference interaction nor a physical gravity law is selected by the primitive algebra.
+The packet uses Python 3.12 and SymPy 1.14.0. The tests check exact algebra, differentiated projectors, matrix transport, inverse bounds, finite controls and a four-turn orbit. The general necessity and nonuniqueness statements are proved in the text. The ES-1–18 suites total 1,073 checks, including related identities and synthetic witnesses. This is a conditional law for receiver geometry. Neither the reference interaction nor a physical gravity law is selected by the primitive algebra.
 
 ## ES-8–12 · Can the screen start with no stored past?
 
