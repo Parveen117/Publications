@@ -1,0 +1,106 @@
+{
+  "checks": 160,
+  "groups": {
+    "actual_planes": 6,
+    "alias": 1,
+    "anisotropy": 5,
+    "assessment": 2,
+    "bias": 4,
+    "blind": 1,
+    "central": 3,
+    "contrast": 3,
+    "control": 5,
+    "decision": 4,
+    "exponential": 2,
+    "fixture": 8,
+    "horizon": 13,
+    "interval_fit": 5,
+    "invalid": 15,
+    "loop": 6,
+    "power": 2,
+    "pullback": 12,
+    "raw_minimum": 6,
+    "repetition": 35,
+    "signed_planes": 11,
+    "spectral": 3,
+    "step_prediction": 4,
+    "two_sources": 3,
+    "zero_control": 1
+  },
+  "results": {
+    "decision": {
+      "decision": "unresolved",
+      "error_budget": "3/200",
+      "maximum_possible": "53/196",
+      "minimum_undiscardable": "47/204",
+      "observed": "1/4",
+      "sign": "+",
+      "signed_interval": [
+        "47/204",
+        "53/196"
+      ]
+    },
+    "loops": {
+      "fourfold_one_loop_threshold": "3/2",
+      "hundred_loop_reading_open_bounds": [
+        "36/5",
+        "73/10"
+      ],
+      "one_loop_blind_z": 2,
+      "small_loop": "201/10100",
+      "verified_loop_counts": [
+        1,
+        4,
+        9,
+        16,
+        25,
+        64,
+        144
+      ]
+    },
+    "squared_radius_fit": {
+      "r_squared": [
+        "41/3",
+        "19"
+      ],
+      "status": "bounded",
+      "vertices": [
+        [
+          "123/32",
+          "9/32"
+        ],
+        [
+          "31/8",
+          "1/4"
+        ],
+        [
+          "33/8",
+          "1/4"
+        ],
+        [
+          "133/32",
+          "7/32"
+        ]
+      ]
+    },
+    "two_body": {
+      "anisotropic_sector_integral": "-7/8",
+      "potential": "-6/5",
+      "relative_acceleration": [
+        "-3/25",
+        "-4/25",
+        "0"
+      ],
+      "sphere_flux": "4*pi"
+    }
+  },
+  "scope": "ES-19 to ES-24, exact model and synthetic controls, no observations",
+  "sha256_utf8_lf": {
+    "RESIDUE.md": "cd319c0939a60548d6d0ee4eaa1463d98e5b6f7fe82ccf7f48e2621422a080e9",
+    "TWO_SOURCES.md": "4cc4c8bfcae6d40f1c7ae5aff2e81b258426a6ed8544670ec41a8f58a3936174",
+    "autonomous.py": "3eab62f3663ee783687e6561d4512add159329172deb198b0cf9f08a4acf092c",
+    "residue.py": "ee140b29f607d26d98287e012a841b67d8013d55d8df51234b8db178e4ceeca8",
+    "synthetic_loop.json": "f8e412d9a7b8a2f0bf88b213f3f99cb8b5d473340b6af23d55c23c3ae1403e30",
+    "verify_residue.py": "30bc33dc026f872ed6fcd433fe8325ddced0c88470020b401a28bb8fc5f32938"
+  }
+}

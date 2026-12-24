@@ -1,0 +1,76 @@
+{
+  "checks": 378,
+  "groups": {
+    "alignment_threshold": 3,
+    "angle_alias": 2,
+    "baseline_control": 2,
+    "compressed_commutator": 1,
+    "elimination": 4,
+    "erasure": 2,
+    "finite_order": 3,
+    "fixed_blind": 1,
+    "flux": 1,
+    "independent chart": 4,
+    "invalid_inputs": 6,
+    "inverse": 24,
+    "minimal_rank": 6,
+    "modulus": 3,
+    "native": 3,
+    "noise_extremum": 42,
+    "noise_floor": 2,
+    "oblique": 7,
+    "oblique_extremum": 3,
+    "past_from_present": 84,
+    "ports": 42,
+    "preservation": 21,
+    "quarter_covariance": 7,
+    "recurrence": 24,
+    "spectator": 24,
+    "strip_gap": 1,
+    "subdivision": 4,
+    "touching_disks": 45,
+    "visible_alias": 3,
+    "whole_turn_alias": 3,
+    "winding_insufficient": 1
+  },
+  "results": {
+    "ambiguity": {
+      "aligned_radius_at_length_2": "27/20",
+      "oblique_attained_radius": "sqrt(34)/300"
+    },
+    "dynamics": {
+      "next_first_coordinates": [
+        -1,
+        1
+      ],
+      "quarter_turn_additional_visible_delays": 1,
+      "same_current_visible": [
+        2,
+        4
+      ]
+    },
+    "geometry": {
+      "finite_order_coefficient": "252/3125",
+      "flux_in_turns": "1/5",
+      "quarter_equivariant_degrees": [
+        1,
+        -3,
+        5
+      ]
+    },
+    "receiver": {
+      "error_bound": "1/100",
+      "gain": "3/5",
+      "noiseless_oblique_noise_gain_squared": "34/9",
+      "optimal_radius": "1/60"
+    }
+  },
+  "scope": "ES-8 to ES-12, mathematical checks and synthetic controls",
+  "sha256_utf8_lf": {
+    "PRESENT.md": "0cb28a766268f1d1b2880ae0d8cb6ae26a69b7532f32bd73a6a8ed648a3cd6b4",
+    "WINDING.md": "276bc6955e64e0a4ddcd2d2232581be554e056b12cea2544d6428e82ba359f1c",
+    "present.py": "72c0aa1f79c6f9881bcff82905942cfa1c091bfde2768e154ef968e5f498f662",
+    "screen.py": "0e1f51891e46b091cf66480dbcd4fa8473b43ac9f195503a9192ab0dc839de8e",
+    "verify_present.py": "195e47c003856bc33751626fbf6e259d454e4439149d6c0dfad0361c1a9131f8"
+  }
+}

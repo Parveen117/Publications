@@ -1,0 +1,87 @@
+{
+  "checks": 390,
+  "groups": {
+    "axis": 1,
+    "blind_control": 16,
+    "branches": 7,
+    "calibration": 4,
+    "closed_screen": 48,
+    "completion": 4,
+    "controls": 2,
+    "example": 4,
+    "finite_controls": 4,
+    "finite_orbit": 7,
+    "gain": 48,
+    "interval": 2,
+    "invalid": 9,
+    "inverse": 32,
+    "operator_transport": 4,
+    "ports": 48,
+    "projector_field": 6,
+    "propagation": 6,
+    "radius": 48,
+    "ray_flat": 2,
+    "reference": 8,
+    "return": 8,
+    "scaling": 48,
+    "sensitivity": 4,
+    "shears": 4,
+    "signed_order": 2,
+    "turns": 6,
+    "wedge": 8
+  },
+  "results": {
+    "branch_order": {
+      "AB_visible": -1,
+      "BA_visible": 0,
+      "loop_coefficient": 1
+    },
+    "closure": {
+      "minimum_worst_case_error": "12/5",
+      "visible_futures": [
+        "0",
+        "24/5"
+      ]
+    },
+    "geometry": {
+      "curvature_components": "(x,y,z)/norm(w)^3",
+      "orbit_period_divides": 4
+    },
+    "orbit_margin": {
+      "squared_unit_margins": [
+        "1/10",
+        "1/10"
+      ],
+      "states": 4
+    },
+    "trial": {
+      "frozen_gain": "5/13",
+      "input": [
+        3,
+        4,
+        12
+      ],
+      "outputs": [
+        "5",
+        "60/13"
+      ],
+      "stability_radius": "5*sqrt(2)/26",
+      "total_gain": "125/2197",
+      "xy_orbit": [
+        "12/2197",
+        "3/2197",
+        "-12/2197",
+        "-3/2197"
+      ]
+    }
+  },
+  "scope": "ES-13 to ES-18, exact algebra and finite controls only",
+  "sha256_utf8_lf": {
+    "AUTONOMY.md": "53dba3dd8c566bf377d81ba6551a0083cadb1f0e2828b93543554533a30a97b9",
+    "SELF_RESPONSE.md": "56dbe5700694bfdaa22258cacfbc9add388fca49053c649a2b1a883b061c4f65",
+    "autonomous.py": "3eab62f3663ee783687e6561d4512add159329172deb198b0cf9f08a4acf092c",
+    "present.py": "72c0aa1f79c6f9881bcff82905942cfa1c091bfde2768e154ef968e5f498f662",
+    "screen.py": "0e1f51891e46b091cf66480dbcd4fa8473b43ac9f195503a9192ab0dc839de8e",
+    "verify_autonomous.py": "3ef61918128b9f3d1178ebef2b9a653a6c8188c072664ee1084453ecd0fda744"
+  }
+}

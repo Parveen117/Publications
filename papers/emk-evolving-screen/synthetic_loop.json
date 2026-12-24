@@ -1,0 +1,66 @@
+{
+  "samples": [
+    {
+      "order": -1,
+      "first": -1,
+      "second": -1,
+      "reading": "13/16",
+      "error_bound": "1/100"
+    },
+    {
+      "order": -1,
+      "first": -1,
+      "second": 1,
+      "reading": "21/16",
+      "error_bound": "1/100"
+    },
+    {
+      "order": -1,
+      "first": 1,
+      "second": -1,
+      "reading": "21/16",
+      "error_bound": "1/100"
+    },
+    {
+      "order": -1,
+      "first": 1,
+      "second": 1,
+      "reading": "13/16",
+      "error_bound": "1/100"
+    },
+    {
+      "order": 1,
+      "first": -1,
+      "second": -1,
+      "reading": "5/4",
+      "error_bound": "1/100"
+    },
+    {
+      "order": 1,
+      "first": -1,
+      "second": 1,
+      "reading": "3/4",
+      "error_bound": "1/100"
+    },
+    {
+      "order": 1,
+      "first": 1,
+      "second": -1,
+      "reading": "3/4",
+      "error_bound": "1/100"
+    },
+    {
+      "order": 1,
+      "first": 1,
+      "second": 1,
+      "reading": "5/4",
+      "error_bound": "1/100"
+    }
+  ],
+  "gain": [
+    "49/50",
+    "51/50"
+  ],
+  "drift_bound": "1/200",
+  "tolerance": "1/4"
+}
