@@ -22,7 +22,9 @@ Suppose three real input coordinates can turn inside a larger signal space. One 
 
 [The extra channel](EXTRA_CHANNEL.md) proves the nonlinear collision for every odd input dimension $k$, constructs a fixed $k+1$ row receiver and bounds its worst noise amplification by $\sqrt2$. The construction can change all rows. A finite menu has an exact error law in terms of its largest gap.
 
-A moving receiver with only $k$ outputs must distinguish orientations even when the geometric subspace returns. For unit inputs, bounded output noise $\varepsilon>0$ and required worst error $\tau<1$ with $\tau>0$, the smallest possible normalized return change is $\varepsilon/\tau$ when feasible. A signed angle supplied before measurement can provide the distinction. The mathematics leaves its physical origin open.
+A moving receiver with only $k$ outputs must distinguish orientations even when the geometric subspace returns. For inputs in the unit ball, bounded output noise $\varepsilon>0$ and required worst error $\tau<1$ with $\tau>0$, the smallest possible normalized return change is $\varepsilon/\tau$ when feasible. A signed angle supplied before measurement can provide the distinction. The mathematics leaves its physical origin open.
+
+The range of possible inputs matters. If a scalar input is known to be exactly $+1$ or $-1$, a signed moving receiver of gain $1/50$ followed by a sign decision is exact under noise $1/100$. The full unit interval also contains small inputs whose signs are ambiguous at that gain. Its best worst error is $1/2$ under the same return constraint.
 
 [Receiver design](parity.py) · [Verifier](verify_parity.py) · [234 checks across 33 groups](parity.json)
 
