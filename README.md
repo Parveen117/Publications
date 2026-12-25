@@ -42,6 +42,10 @@ These are the shared organising principles across the Recognition Kernel researc
 
 **[Native measure theory and simple integrals](MEASURE_THEORY.md)** follows T01-E1–E5 from refinement counting through function completion and the rational UGD action. Includes the E4 correction, the [finite-content replay](papers/invariants-of-incomplete-observation/check_content.py) and the limits of countable-additivity claims.
 
+## Which earlier states can return?
+
+**[EMK cut feedback · SQ-1–6](papers/emk-cut-feedback/README.md)** Two coupled squares give 256 → 128 → 64 possible settings when every comparison uses the same preparation. Recomputing after each flip preserves all 256. On five squares, even the entire answer stream can hide whether the starting state will return. [An exact criterion](papers/emk-cut-feedback/OBSERVERS.md) specifies which extra observations resolve it. [Python replay](papers/emk-cut-feedback/verify.py) · [Certificate](papers/emk-cut-feedback/certificate.json) · [Assumptions and classical comparisons](papers/emk-cut-feedback/SOURCES.md). The update schedule is an explicit input.
+
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
 **Additional developed global challenge — [ATHENA v11: space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md).** Civilian spacecraft research, including the ISRO-oriented track: implemented recognition-based observation-integrity and retained-history simulation, extended through v11. Its recorded 16 December Python 3.12 CI run passed **101 ATHENA tests**; the engineering archive includes 12 certificate-labelled results and a separate v11 study. The source and detailed results remain access-controlled; synthetic software evidence is not flight validation or ISRO endorsement. This is a separate developed application alongside the 15-domain / 30-check public programme.
