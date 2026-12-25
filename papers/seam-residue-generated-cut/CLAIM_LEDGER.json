@@ -1,0 +1,34 @@
+{
+  "schema": "SRC-claim-boundary-v1",
+  "date": "2026-12-25",
+  "target": "finite relational profile recognition",
+  "premises": [
+    "nonempty finite role carrier and matching pairing",
+    "persistent comparison response A (reciprocal in primary examples)",
+    "current unordered recognition partition and its block-constant algebra",
+    "static exact recovery of old readings and all present A-responses; least adequate refinement",
+    "successor iteration or maximal strict local repair is the declared mathematical dynamics, not a consequence of source reciprocity"
+  ],
+  "results": [
+    {"id":"SRC-1","status":"proved_under_hypotheses","claim":"unique minimal next cut and projector from typed complementary seam; equivariance; nonlinear pointwise algebra closure"},
+    {"id":"SRC-2","status":"proved_under_hypotheses","claim":"finite least fixed-point closure, sharp rank bound, confluence for maximal local repair"},
+    {"id":"SRC-3","status":"proved_under_hypotheses","claim":"strict recognition order, noninjective successor if active, explicit collision of two active predecessors"},
+    {"id":"SRC-4","status":"proved_under_hypotheses","claim":"no globally faithful finite reversible quotient or indefinite one-orbit reversible model; sharp terminal-fiber bound H-d+1 through finite horizon H"},
+    {"id":"SRC-5","status":"proved_countermodels","claim":"full residue not sufficient for future, retention not forced by residue, symmetric individual outcome and occurrence obstructions"},
+    {"id":"SRC-6","status":"exact_witness","claim":"negative-square orientation lift generates a conditional refinement sequence different from the flat lift; transport itself stays reversible"},
+    {"id":"SRC-7","status":"exact_witness_and_written_argument","claim":"nonlinear profile closure can strictly exceed linear closure rank"}
+  ],
+  "not_established": [
+    "absolute first distinction before any admitted relation",
+    "a law selecting the underlying persistent relation A",
+    "actual physical commitment rather than holding or immediate static closure",
+    "unique selected physical outcome or probability law",
+    "irreversibility of complete physical state, thermodynamic entropy production, physical time or spacetime",
+    "literature priority, formal proof assistant verification, independent peer review, or experimental validation"
+  ],
+  "fresh_exact_checks": 1546922,
+  "check_groups": 36,
+  "record": "certificate.json",
+  "prior_counts_included": false,
+  "archived_replay_performed": false
+}
