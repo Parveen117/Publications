@@ -1,0 +1,125 @@
+{
+  "exact_checks": 293601,
+  "groups": {
+    "all-in-ball-transitions": 51216,
+    "class-integrality": 880,
+    "completion-fiber-balance": 240,
+    "continued-winding-sign-blindness": 108,
+    "count-signed": 189,
+    "count-total": 189,
+    "cut-truth": 1,
+    "decode-prefix": 25662,
+    "encoding-injective": 54,
+    "fiber-formula": 189,
+    "gauge-invariant-square": 16,
+    "geometry-balanced-readout": 2,
+    "geometry-centrality": 9,
+    "geometry-clifford": 9,
+    "geometry-curvature": 20,
+    "geometry-curvature-square": 20,
+    "geometry-inverse": 1,
+    "geometry-metric": 20,
+    "geometry-octant": 2,
+    "geometry-projection-norm": 16,
+    "geometry-projector": 4,
+    "geometry-quarter-turn": 1,
+    "geometry-squared-intensities": 2,
+    "inverse": 106576,
+    "last-letter-transfer": 880,
+    "lift-component-size": 16,
+    "lift-reciprocity": 192,
+    "mixed-difference": 24,
+    "one-loop-horizon": 1,
+    "partial-injective": 120,
+    "permutation": 120,
+    "same-length-commutator-blindness": 1,
+    "sharp-known-length": 189,
+    "sharp-unknown-length": 54,
+    "sign-covariance": 106576,
+    "two-loop-anchor": 1,
+    "zero-rank": 1
+  },
+  "horizon_alphabets_N0_to_N5": {
+    "rank1-negative0": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "rank1-negative1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rank2-negative0": [
+      1,
+      5,
+      17,
+      53,
+      161,
+      485
+    ],
+    "rank2-negative1": [
+      1,
+      3,
+      10,
+      28,
+      85,
+      247
+    ],
+    "rank2-negative2": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+    ],
+    "rank3-negative0": [
+      1,
+      7,
+      37,
+      187,
+      937,
+      4687
+    ],
+    "rank3-negative1": [
+      1,
+      5,
+      19,
+      100,
+      484,
+      2345
+    ],
+    "rank3-negative2": [
+      1,
+      4,
+      20,
+      99,
+      472,
+      2364
+    ],
+    "rank3-negative3": [
+      1,
+      6,
+      31,
+      156,
+      781,
+      3906
+    ]
+  },
+  "schema": "SH-1-exact-controls-v1",
+  "scope": "finite exact integer controls; general proof is written, no physical validation",
+  "source_sha256": {
+    "GEOMETRY.md": "a83e334e2bde4ea920a06530ebd1d6671d5372469daebe61c5a96caa1a63652b",
+    "THEOREM.md": "e7d1063fe8155d91174dc4feb4e3d81d8ed526be3e7f37aab11dfdb4a514c25f",
+    "geometry.py": "065d68bcd4d8aca7a47937a017905be73702017cd6c4928829ab11db8d23020c",
+    "verify.py": "0f40e9e2b94326d12ec5d9d680c06e20802af7bad0c054b3a6421dc0680d7f88"
+  },
+  "truth": "0111001001001110"
+}
