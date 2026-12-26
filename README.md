@@ -34,6 +34,14 @@ These are the shared organising principles across the Recognition Kernel researc
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Which full turn makes a unitary path shortest?
+
+**[Four results on winding and distance in U(n)](papers/unitary-winding/README.md)** · [Mathematical proofs](papers/unitary-winding/THEOREM.md) · [Python verifier](papers/unitary-winding/verify_winding.py) · [Exact certificate](papers/unitary-winding/certificate.json)
+
+[Gabriel Larotonda](https://arxiv.org/abs/2610.31535v1) asked whether the principal logarithm always minimizes length under conjugation-invariant costs. [The Omega Institute](https://www.trureturing.org/research/larotonda-principal-log-distance/) refuted that extension. In their three-angle example, subtracting a turn from **72°** gives a cost of **1089/200**. Subtracting it from **81°** gives the global minimum of **1049/200**. Both figures are squared lengths divided by π².
+
+The paper proves a finite winding search, both example minima, a sharp safe radius for the trace-coupled family and an exact test for when every principal lift minimizes. The Python checks replay finite cases. The general proofs are available for independent review.
+
 ## Invariants of incomplete observation and measure theory
 
 **[When do partial rotations reveal a hidden response?](papers/invariants-of-incomplete-observation/README.md)** Two ensembles agree on the first two loop readings at every angular setting, then separate at the third. [IO-4](papers/invariants-of-incomplete-observation/THEOREM.md#5-io-4-sharp-depth-and-the-calibration-boundary) proves the minimum worst-case depth under balanced two-axis scalar observations. [Python certificate](papers/invariants-of-incomplete-observation/certificate.json) · [Conventional comparisons](papers/invariants-of-incomplete-observation/PRIOR_ART.md). Matched cosine moments give the same decision. Physical replication remains open.
