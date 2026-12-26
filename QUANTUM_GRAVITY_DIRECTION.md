@@ -25,6 +25,34 @@ $AB$ leaves available for $BC$. “Next” means order of composition.
 A physical clock, a particle, a field or a spacetime metric calls for
 a separate construction or an explicit model assumption.
 
+### Can the same seam have two continuations?
+
+[Einstein equations in EMK variables](papers/emk-einstein/README.md) compares a tagged R12 observation with a direct-product spacetime. A matched seam curvature leaves two possible continuations under different matter assumptions. At a second distance the constant-coefficient pair is separated from the quadratic profile by a [finite length test](papers/emk-einstein/STRANDS.md). A reconstructed field-dependent coefficient recovers the profile exactly. Determine the source law independently before using this test to draw a conclusion about gravity.
+
+### What is lost if each observer has a different zero?
+
+[The EFE-8–12 continuation](papers/emk-einstein/CONTINUATION.md) separates a conditional [derivation of the field equation](papers/emk-einstein/SELECTION.md) from [recovery of curvature](papers/emk-einstein/COMPASS.md). With one unknown common offset per triad, ten triads retain the Weyl tensor and trace-free Ricci. The missing scalar can be fixed by one absolute plane at the event. The [field-cost prediction](papers/emk-einstein/TARGET.md), [warped geometry](papers/emk-einstein/WARP.md) and [paired winding and wave tests](papers/emk-einstein/INVERSE.md) give independent ways to examine the assumed source law. No physical calibration has been supplied.
+
+### Does a freely falling probe stay on the seam?
+
+[The path tests](papers/emk-einstein/PATHS.md) compare two ideas. The first signed coefficient of [opposite clock rates](papers/emk-einstein/CLOCKS.md) vanishes in every direction precisely in free fall. In the [two-polarization vacuum model](papers/emk-einstein/SEAM.md), the same equal-length seam and transverse history can require different accelerations. A signed derivative across the seam distinguishes them. The [permanent seam theorem](papers/emk-einstein/PERSISTENCE.md) uses periodicity and one polarization. [Two null laws](papers/emk-einstein/EVOLUTION.md) force the vacuum evolution in the inhomogeneous polarized sector and leave an explicit missing equation in the homogeneous sector.
+
+### What can the comparisons tell us before we choose a measured component?
+
+[RC-1–5](papers/emk-einstein/ORIGIN.md) starts with parity and exchange. The [signed response](papers/emk-einstein/RESTORATION.md) follows from a repeated isometric comparison. The routes may still disagree indefinitely. A [memory test](papers/emk-einstein/MEMORY.md) distinguishes two ways of continuing a pooled record. [Connected comparisons](papers/emk-einstein/NETWORK.md) determine how many steps can hide a loop. [Joint correction](papers/emk-einstein/REPAIR.md) measures the smallest change to the relations that makes all paths agree. Which change nature makes remains open.
+
+### What changes at the shared role after a winding?
+
+[IF-1–6](papers/emk-einstein/FEEDBACK.md) derives a [pair update](papers/emk-einstein/INTERACTION.md) that changes the next reflection. The [alternating TVSP schedule](papers/emk-einstein/WINDING.md) retains signed turns at exact precision. [Sparse observations](papers/emk-einstein/OBSERVATIONS.md) can hide the count. [Positive balance](papers/emk-einstein/DEFLECTION.md) prevents refocusing of initially diverging paths. A [signed comparison of successive lines](papers/emk-einstein/TIDES.md) permits refocusing and has a vacuum plane-wave realization in a specified limit. Its constant-gain history is constrained by a circle test. The universal physical choice of update and the backreaction of the probe remain open.
+
+### Which relation is chosen after the sources react?
+
+[IF-7–11](papers/emk-einstein/MUTUAL.md) selects [alternation](papers/emk-einstein/SCHEDULE.md) under a response deadline. The [one-contact gain](papers/emk-einstein/GAIN.md) depends on a marked receiving port. Preserving the earlier linear reading fixes a [return impulse](papers/emk-einstein/RECOIL.md) within the stated joint model. Giving both sources the same status leads to a [squared-area comparison](papers/emk-einstein/RECIPROCAL.md) and an [invertible next-pair decision](papers/emk-einstein/ROUTING.md). The test distinguishes fixed angular sensitivity from a response that changes with source size. The choice of physical contact law, preparation and scale remains open.
+
+### When does collective feedback give an inverse-square response?
+
+[IF-12–16](papers/emk-einstein/COLLECTIVE.md) constructs a network from [matched contact readings](papers/emk-einstein/CONTACTS.md). Two records of past choices give pointwise balance under a specified allocation. [First arrivals and stationary readings](papers/emk-einstein/FRONT.md) test that balance independently. A change of initial weights preserves all cut totals and breaks both pointwise laws. A hidden record changes [inertia](papers/emk-einstein/INERTIA.md) without changing the static source. In a [two-source test](papers/emk-einstein/ATTRACTION.md), every first move shortens the distance for one source yet its four changes in mixed cost vanish. A universal rule for joint motion remains open.
+
 ### Translate a research question before choosing an equation
 
 | Target | Question in relations |
