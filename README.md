@@ -34,6 +34,16 @@ These are the shared organising principles across the Recognition Kernel researc
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Einstein vacuum and Yang–Mills | What can an observer certify?
+
+**[Three results with proofs](papers/einstein-wilson-observations/README.md)** · [Truth Mines and sources](papers/einstein-wilson-observations/SOURCES.md) · [Python replay](papers/einstein-wilson-observations/verify.py) · [Exact certificate](papers/einstein-wilson-observations/certificate.json)
+
+- **[Einstein vacuum](papers/einstein-wilson-observations/EINSTEIN.md)** — Nine signed light directions recover local slice deformation. We derive an averaged test for [Truth Mines #993](https://github.com/tomato414941/truth-mines/pull/993) and a flat-space example showing how observations can miss concentration.
+- **[Yang–Mills survival](papers/einstein-wilson-observations/SURVIVAL.md)** — A local SU(2) plaquette retains more than **21/100** spectral weight between energies 2 and 4 in the stated small-coupling window, even with growing spatial volumes as the time step vanishes.
+- **[Wilson transfer](papers/einstein-wilson-observations/TRANSFER.md)** — The YM93 gap gives a lower bound of **8/125** under an explicit anisotropic time-step schedule. A [separate pressure estimate](papers/einstein-wilson-observations/PRESSURE.md) verifies the premise of [Truth Mines #1247](https://github.com/tomato414941/truth-mines/pull/1247) at isotropic strong coupling.
+
+The Einstein test assumes a controlled foliation. The gauge results keep spatial lattice spacing fixed. Generic gravitational collapse and the four-dimensional continuum mass gap remain open here.
+
 ## Which full turn makes a unitary path shortest?
 
 **[Four results on winding and distance in U(n)](papers/unitary-winding/README.md)** · [Mathematical proofs](papers/unitary-winding/THEOREM.md) · [Python verifier](papers/unitary-winding/verify_winding.py) · [Exact certificate](papers/unitary-winding/certificate.json)

@@ -1,0 +1,75 @@
+{
+  "E": {
+    "critical_scaling_powers": 13,
+    "deletion_controls": 9,
+    "error_vertices": 512,
+    "inverse_basis": 9,
+    "kasner_exponents": [
+      "-1/3",
+      "2/3",
+      "2/3"
+    ],
+    "link_upper": "409/448",
+    "sharp_norm_squared": "81/2",
+    "shell_upper": "437/420"
+  },
+  "M": {
+    "degree_zero_edge": "4/9",
+    "dual_norm": "343/32",
+    "fourth_difference": "1/432",
+    "noise_vertices": 128,
+    "prefix_families": 16,
+    "restored_stationary": "1/10",
+    "scores": [
+      "1/11664",
+      "-19/93312"
+    ],
+    "shared": [
+      "1",
+      "1/2",
+      "5/18",
+      "1/6"
+    ],
+    "sharp_contrast": "7/32",
+    "strict_delta": "2/250047"
+  },
+  "P": {
+    "admissible_exponent": "1/4",
+    "beta_example": "1/36",
+    "incidence_count": 18,
+    "pressure_prefactor": 96,
+    "q_upper": "1/2",
+    "slab_rows": 1096
+  },
+  "S": {
+    "all_fixed_theta_example_at_one": [
+      "9/1088",
+      "288320/9",
+      "81/78423040"
+    ],
+    "contrast_at_quarter": "7/300",
+    "free_mass": "1/4",
+    "plaquettes": 36,
+    "small_window_mass": "13143/62500"
+  },
+  "T": {
+    "conjugation": "2/5",
+    "free_modes": 256,
+    "gap_cases": 15,
+    "least_lower": "8/125",
+    "shifted_cost": "31/12",
+    "side5_endpoint_step": "1/1024000"
+  },
+  "schema": "einstein-wilson-observations/v1",
+  "scope": "Exact finite controls only. Analytic proofs are in the linked papers.",
+  "sources_sha256": {
+    "EINSTEIN.md": "2153757a05cb4d6ce8bd7af7e96faa49d30cab5bff6b07ace0bbe682127f00a0",
+    "MOMENTS.md": "e789c42e8f0951c585593aa8a49f79eb276ab8f9259f09bd0d7541bd681dae0d",
+    "PRESSURE.md": "30db9bbcd5efe41904c74e4da7ca5dd13b813fd2b1541212698fd40ac30da8a5",
+    "SOURCES.md": "5f6dcebf6f06a0c716219754b8bf22d4f93b06e063b7f26b8927ae8e65443ed8",
+    "SURVIVAL.md": "aad95e41a93fca9a6ec6ca924a72fc8c39da191bbcdada4a7db7682e43481fc1",
+    "TRANSFER.md": "57ce1542c6b53807d777dd08589288ff321d0d9daa08ee357f81dc23db1ce7c8",
+    "test_verify.py": "5108125ea432bcdb2b903de8433982a91e8491f86ec325792f5089fbce09962c",
+    "verify.py": "91976294cc0a8678492c80827a0e678914d0454dd4b7d70b9e992129b02f60ec"
+  }
+}
