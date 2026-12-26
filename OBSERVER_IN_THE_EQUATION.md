@@ -31,6 +31,10 @@ ker E ⊆ ker Π.
 
 If not, the minimum number of supplementary scalar linear observations is `rank(Π restricted to ker E)`. This specifies a mathematical requirement on the next reading; it does not require guessing a missing state. [MR-04 — Future-complete linear recognition](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/04_future_complete_linear_recognition.md) treats future response memory on its stated linear action carrier. [Memory certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/MEMORY_CERTIFICATE.json).
 
+### 3a. Can observation generate causal order and an internal recognition clock?
+
+[OCT-1–7 — Observation, causal precedence and time from recognition residue](papers/observation-causal-time/THEOREM.md) (26 December): a nonconstant row-sum response generates the first distinction from an unmarked cut; a constant row sum does not. The least adequate retained cut supplies minimal logical prerequisite sets. Counterfactual blocking gives necessary causal precedence, while alternative sufficient supports retain further dependencies. Logical depth, an additive event-count clock and a finite dependency cone are derived without a primitive time, clock mark, or selected event order. Exact five-role and EMK lifted-square witnesses, together with 13,020,921 overlapping fresh finite assertions, are in the [certificate](papers/observation-causal-time/CERTIFICATE.md). **A complete logical recognition model mandates its assertions; it does not force physical occurrence.** Order and additive count do not fix physical durations, even with normalized endpoints. See the [source audit](papers/observation-causal-time/SOURCE_AUDIT.md) for the difference from older clock and observer papers.
+
 ## 4. Geometry, measure and measurement
 
 | Result | What the observer contributes | Evidence |
