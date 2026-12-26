@@ -1,6 +1,6 @@
 # Sources, dependencies and attribution
 
-Reviewed 26 December 2026. The names E, S, T, M and P refer only to sections
+Reviewed 26 December 2026. The names E, S, T, M, P, G, U and J refer only to sections
 of this manuscript. These are proposed written arguments and finite checks.
 There is no claim of literature-wide priority, external endorsement or a Lean
 formalization of the new steps.
@@ -37,6 +37,19 @@ for the separate issue of spatial smearing and continuum survival and the
 [reading map](../yang-mills-certified-benchmark/RESEARCH_READING_MAP.md)
 for which results use which mathematical spaces. These papers have their
 own evidence. This replay checks the new finite record only.
+
+## Earlier results revisited for this continuation
+
+The [first PR revision](https://github.com/Parveen117/Publications/tree/53b2cfb39ec74c054af950b56a35858c8f688ed6/papers/einstein-wilson-observations)
+records the original comparison, local moment and deformation results.
+The following source paths are unchanged from the base revision above.
+
+| Earlier proof | Use and remaining distinction |
+| --- | --- |
+| [H26, T3](../native-local-shape-tomography/THEOREM.md) and [H27, T2](../native-two-channel-metric-reconstruction/THEOREM.md) | Frozen angular scores measure shape. G2 replaces a separate time-resolved trace by an averaged estimate with explicit vacuum and chart hypotheses. |
+| [YM62, T2–T3](../yang-mills-certified-benchmark/YM62_GAUGE_LATTICE_GAP.md) | The link incidence count and path coupling motivate U. The earlier heat-kernel bridge estimate is replaced by a direct Wilson column calculation. |
+| [YM65, T6](../yang-mills-certified-benchmark/YM65_SPATIAL_RESPONSE_LOCALITY.md) and [YM66, T3–T4](../yang-mills-certified-benchmark/YM66_LOCAL_VACUUM_LIMIT.md) | Spatial separation and deleting distant faces motivate J. The earlier local algebra is broader. The present proof treats bounded multiplication histories and a joint Wilson step limit. |
+| [YM77, equations 1–3](../yang-mills-certified-benchmark/YM77_PHYSICAL_SMEARING_AND_CONTINUUM_SURVIVAL.md) and [YM84](../yang-mills-certified-benchmark/YM84_GAUGE_RESOLVED_CONTINUUM_SCALING.md) | The clock calibration and distinction between full and physical sectors are essential to interpreting the new bounds. The spatial refinement obstruction is conditional on the stated scaling. |
 
 ## Classical and external context
 

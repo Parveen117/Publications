@@ -1,4 +1,4 @@
-"""Exact finite checks for E1-E5, T2-T4, S1-S6, M1-M4 and P2.
+"""Exact finite checks for E, T, S, M, P and the G, U, J extensions.
 
 python3.12 -IB verify.py compares fresh bytes. --emit prints JSON.
 The analytic estimates in the papers are separate mathematical proofs.
@@ -6,6 +6,7 @@ The analytic estimates in the papers are separate mathematical proofs.
 
 import argparse
 import hashlib
+import importlib.util
 import json
 from fractions import Fraction as Q
 from itertools import product
@@ -14,7 +15,11 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CERTIFICATE = HERE / "certificate.json"
-PAPERS = ("EINSTEIN.md", "SURVIVAL.md", "TRANSFER.md", "PRESSURE.md", "MOMENTS.md")
+SPEC = importlib.util.spec_from_file_location("continuation", HERE / "continuation.py")
+extension = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(extension)
+PAPERS = ("EINSTEIN.md", "SURVIVAL.md", "TRANSFER.md", "PRESSURE.md", "MOMENTS.md",
+          "SHEAR.md", "UNIFORM_GAP.md", "JOINT_LIMIT.md")
 PAIRS = ((0, 1), (0, 2), (1, 2))
 ZERO = (Q(0),) * 9
 C_UP = Q(51, 8)
@@ -332,12 +337,12 @@ def pressure():
 
 
 def generate():
-    return {"schema": "einstein-wilson-observations/v1",
+    return {"schema": "einstein-wilson-observations/v2",
             "scope": "Exact finite controls only. Analytic proofs are in the linked papers.",
             "sources_sha256": {n: hashlib.sha256((HERE/n).read_bytes()).hexdigest()
-                               for n in (*PAPERS, "SOURCES.md", "verify.py", "test_verify.py")},
+                               for n in (*PAPERS, "SOURCES.md", "verify.py", "test_verify.py", "continuation.py")},
             "E": einstein(), "T": transfer(), "S": survival(),
-            "M": finite_moments(), "P": pressure()}
+            "M": finite_moments(), "P": pressure(), **extension.generate()}
 
 
 def encode(item):
@@ -366,7 +371,7 @@ def main():
         print(canonical(result).decode("ascii"), end="")
     else:
         verify(CERTIFICATE.read_bytes(), result)
-        print("PASS E T S M P | exact finite checks and source hashes match")
+        print("PASS E T S M P G U J | exact finite checks and source hashes match")
 
 
 if __name__ == "__main__":

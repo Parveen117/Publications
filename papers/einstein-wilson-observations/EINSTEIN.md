@@ -32,6 +32,9 @@ derived from native curvature. The comparison with [H270](../native-winding-iner
 and [H273](../native-winding-inertia/H273.md) concerns lost signs and uncertainty.
 Their endpoint data do not supply the differential readings below.
 
+For a different test using H26 shape measurements across scales and the
+vacuum equation for the volume rate, see [G1–G3](SHEAR.md).
+
 ## E1. Minimal number of fixed signed readings
 
 Use an orthonormal frame $(T,e_1,e_2,e_3)$ at one event. Set

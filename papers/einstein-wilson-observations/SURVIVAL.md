@@ -252,11 +252,14 @@ The constants deteriorate as $\theta$ grows. There is no assertion for
 $\theta$ increasing with the cutoff. At $\theta=0$ the exact answer is
 $\nu=\tfrac14\delta_3$ since the vacuum is constant, a check on all factors.
 
-## S7. What remains
+## S7. What this argument leaves to a separate proof
 
 This proves survival for a specific bounded local observable with **fixed
 spatial spacing** and time measured in the chosen Hamiltonian units. No
-uniqueness of the spatial limit was needed. One visible band can coexist
+uniqueness of the spatial limit was needed. For the small-coefficient range
+[U1](UNIFORM_GAP.md) now gives a direct gap without the T4 schedule and
+[J2–J4](JOINT_LIMIT.md) prove local uniqueness and distinguish the spatial
+refinement obstruction. One visible band can coexist
 with arbitrarily low energies. For a relativistic four-dimensional result one
 still needs a spatial scaling theory, matched renormalized observables, common
 limiting correlations with the required symmetries and a physical lower gap

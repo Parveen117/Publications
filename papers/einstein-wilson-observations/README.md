@@ -8,9 +8,23 @@ correlations, must they have the same gap? Both questions have counterexamples.
 The next question is which additional reading or regularity estimate rules
 out the ambiguity.
 
-[Sources and credit to Truth Mines](SOURCES.md) · [Python verifier](verify.py) · [Exact certificate](certificate.json) · [Regression tests](test_verify.py)
+[Sources and credit to Truth Mines](SOURCES.md) · [Python verifier](verify.py) · [Continuation controls](continuation.py) · [Exact certificate](certificate.json) · [Regression tests](test_verify.py)
 
-## Three results
+## What changed after checking the earlier papers?
+
+| Previous result | Extension here | What it requires |
+| --- | --- | --- |
+| H26 sees five shape rates. H27 uses volume to recover the full tangent. | [G1–G3](SHEAR.md) use vacuum evolution to bound the missing trace in the continuation average. | In a synchronous window, control the five calibrated scores over successive shells. A general ADM chart needs the stated lapse and shift bounds. |
+| T4 transfers the YM93 gap for a volume-dependent time step. | [U1–U5](UNIFORM_GAP.md) give a direct gap of **16/125** with one step bound for all volumes. | The anisotropic Wilson action, $0<\varepsilon\le1/100$ and face coefficients of absolute value at most $1/100$. |
+| S1 controls the plaquette spectrum along subsequences. | [J1–J3](JOINT_LIMIT.md) give one limiting law for the plaquette and convergence of bounded local multiplication words. | Local profiles agree eventually, the spatial boundary recedes and the vacuum in time is taken first. |
+| YM77 fixes the relation of the physical clock to the spatial spacing. | [J4](JOINT_LIMIT.md) excludes a surviving bounded physical energy band if the small-coefficient bounds persist under that scaling. | The calibration and spatial refinement stated there. The large-coupling trajectory is unresolved. |
+
+The five-score argument uses data over time. At one event a pure volume
+change is still invisible to all five scores. The direct gap proof uses
+one whole temporal history per spatial link. It removes the shrinking
+step schedule for this conclusion without assuming the YM93 gap.
+
+## Three starting results
 
 1. **[Einstein vacuum continuation](EINSTEIN.md).** Nine fixed signed
    directional readings recover the norm of the slice-normal derivative
@@ -55,8 +69,9 @@ out the ambiguity.
 Einstein calculations use a chosen metric, foliation and observer frame.
 The mesh and averaged criteria each have independent regularity hypotheses.
 The Yang–Mills calculations use a fixed spatial lattice, specified Wilson
-action and vacuum boundary in time. The volume-independent survival statement
-does not give uniqueness of a spatial limit. No generic censorship theorem,
+action and vacuum boundary in time. The survival statement alone
+leaves uniqueness open. J2 proves it for the specified local words inside
+the smaller coupling window. No generic censorship theorem,
 isotropic weak-coupling gap, or construction of the full four-dimensional
 continuum theory is asserted.
 
@@ -75,6 +90,9 @@ record and do not authenticate authorship.
 
 | Record | Exact finite evidence |
 | --- | --- |
+| G | Five shape inversions, 32 error corners, 729 trace controls and 972 shell sequences |
+| U | Message and spectral-tail constants, rational contraction and 834 clipped temporal rows |
+| J | 504 boundary propagation controls, calibrated gap factor and rejection of an invalid step or coefficient |
 | E | Nine inversions and deletion controls, 512 error corners, link and mesh budgets, Kasner normalization and critical scaling powers |
 | S | Quaternion gradient and Laplacian identities on 36 fixtures, time factors, energy and contrast constants |
 | T | 256 electric-mode bounds and 15 gap budgets, with a separate noncommuting matrix identity test |

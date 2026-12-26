@@ -181,6 +181,11 @@ the resolvents. These functions converge uniformly for times tending to $s$
 on $[0,(c-v)^{-1}]$ by joint continuity on a compact positive time interval.
 This justifies the time limit for bounded insertions at fixed volume.
 
+**Further result.** [U1–U5](UNIFORM_GAP.md) give an independent gap
+of 16/125 at steps up to 1/100 throughout this coupling range. The stronger
+step range there concerns a gap estimate. It does not improve the error
+bound for the full resolvent comparison above.
+
 ## T5. Boundary of the comparison
 
 This is a vacuum transfer on a spatial lattice. To identify it with a periodic

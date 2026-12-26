@@ -36,13 +36,13 @@ These are the shared organising principles across the Recognition Kernel researc
 
 ## Einstein vacuum and Yang–Mills | What can an observer certify?
 
-**[Three results with proofs](papers/einstein-wilson-observations/README.md)** · [Truth Mines and sources](papers/einstein-wilson-observations/SOURCES.md) · [Python replay](papers/einstein-wilson-observations/verify.py) · [Exact certificate](papers/einstein-wilson-observations/certificate.json)
+**[Proofs and assumptions](papers/einstein-wilson-observations/README.md)** · [Truth Mines and prior work](papers/einstein-wilson-observations/SOURCES.md) · [Python replay](papers/einstein-wilson-observations/verify.py) · [Exact certificate](papers/einstein-wilson-observations/certificate.json)
 
-- **[Einstein vacuum](papers/einstein-wilson-observations/EINSTEIN.md)** — Nine signed light directions recover local slice deformation. We derive an averaged test for [Truth Mines #993](https://github.com/tomato414941/truth-mines/pull/993) and a flat-space example showing how observations can miss concentration.
-- **[Yang–Mills survival](papers/einstein-wilson-observations/SURVIVAL.md)** — A local SU(2) plaquette retains more than **21/100** spectral weight between energies 2 and 4 in the stated small-coupling window, even with growing spatial volumes as the time step vanishes.
-- **[Wilson transfer](papers/einstein-wilson-observations/TRANSFER.md)** — The YM93 gap gives a lower bound of **8/125** under an explicit anisotropic time-step schedule. A [separate pressure estimate](papers/einstein-wilson-observations/PRESSURE.md) verifies the premise of [Truth Mines #1247](https://github.com/tomato414941/truth-mines/pull/1247) at isotropic strong coupling.
+- **[Five shear scores and vacuum continuation](papers/einstein-wilson-observations/SHEAR.md).** In a synchronous vacuum window, the H26 shape readings over successive scales can control the contribution of the missing volume rate. This supplies a sufficient criterion for [Truth Mines #993](https://github.com/tomato414941/truth-mines/pull/993). [Nine null readings](papers/einstein-wilson-observations/EINSTEIN.md) solve a different, instantaneous problem.
+- **[A uniform SU(2) transfer gap](papers/einstein-wilson-observations/UNIFORM_GAP.md).** For spatial sides at least four, absolute face coefficients at most 1/100 and time step at most 1/100, the logarithmic Wilson transfer has a gap of at least **16/125** in Hamiltonian units. The step bound is independent of spatial volume.
+- **[One limit for local observations](papers/einstein-wilson-observations/JOINT_LIMIT.md).** With spatial spacing fixed, the time step can vanish and the box grow in either order under the stated interior conditions. A [plaquette signal](papers/einstein-wilson-observations/SURVIVAL.md) survives. Under YM77 physical scaling inside this same coupling window, centered signals at fixed positive physical time vanish for polynomially bounded readouts.
 
-The Einstein test assumes a controlled foliation. The gauge results keep spatial lattice spacing fixed. Generic gravitational collapse and the four-dimensional continuum mass gap remain open here.
+A separate [isotropic pressure estimate](papers/einstein-wilson-observations/PRESSURE.md) verifies the premise of [Truth Mines #1247](https://github.com/tomato414941/truth-mines/pull/1247) at strong coupling. Generic gravitational collapse and the four-dimensional continuum mass gap remain open here.
 
 ## Which full turn makes a unitary path shortest?
 
