@@ -34,6 +34,16 @@ These are the shared organising principles across the Recognition Kernel researc
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Einstein vacuum and Yang–Mills | What can an observer certify?
+
+**[Proofs and assumptions](papers/einstein-wilson-observations/README.md)** · [Truth Mines and prior work](papers/einstein-wilson-observations/SOURCES.md) · [Python replay](papers/einstein-wilson-observations/verify.py) · [Exact certificate](papers/einstein-wilson-observations/certificate.json)
+
+- **[Five shear scores and vacuum continuation](papers/einstein-wilson-observations/SHEAR.md).** In a synchronous vacuum window, the H26 shape readings over successive scales can control the contribution of the missing volume rate. This supplies a sufficient criterion for [Truth Mines #993](https://github.com/tomato414941/truth-mines/pull/993). [Nine null readings](papers/einstein-wilson-observations/EINSTEIN.md) solve a different, instantaneous problem.
+- **[A uniform SU(2) transfer gap](papers/einstein-wilson-observations/UNIFORM_GAP.md).** For spatial sides at least four, absolute face coefficients at most 1/100 and time step at most 1/100, the logarithmic Wilson transfer has a gap of at least **16/125** in Hamiltonian units. The step bound is independent of spatial volume.
+- **[One limit for local observations](papers/einstein-wilson-observations/JOINT_LIMIT.md).** With spatial spacing fixed, the time step can vanish and the box grow in either order under the stated interior conditions. A [plaquette signal](papers/einstein-wilson-observations/SURVIVAL.md) survives. Under YM77 physical scaling inside this same coupling window, centered signals at fixed positive physical time vanish for polynomially bounded readouts.
+
+A separate [isotropic pressure estimate](papers/einstein-wilson-observations/PRESSURE.md) verifies the premise of [Truth Mines #1247](https://github.com/tomato414941/truth-mines/pull/1247) at strong coupling. Generic gravitational collapse and the four-dimensional continuum mass gap remain open here.
+
 ## Which full turn makes a unitary path shortest?
 
 **[Four results on winding and distance in U(n)](papers/unitary-winding/README.md)** · [Mathematical proofs](papers/unitary-winding/THEOREM.md) · [Python verifier](papers/unitary-winding/verify_winding.py) · [Exact certificate](papers/unitary-winding/certificate.json)
