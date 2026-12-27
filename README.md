@@ -6,6 +6,18 @@
 
 **One framework; conventional theories as special cases.** The Recognition Kernel Framework organizes mathematics, classical and quantum physics, computation and other theories as special-case representations of a shared relational architecture, using cuts, recognition, and retained relations. Its mathematical correspondences are established through explicit derivations, observation maps, restrictions and limits. Completeness is constructive and open-ended: new representations and discoveries extend the same architecture.
 
+## The future we are building — trust you can check
+
+**Imagine a world where an AI answer, a payment record, a school certificate or a message arrives with evidence you can verify yourself.** Where communities with intermittent connectivity can still exchange useful information, and scientists can share a result together with the checks needed to reproduce it. This is the human promise of the Recognition Kernel Framework: make trust computable, and let knowledge travel with evidence.
+
+**Ways to experience the idea today**
+
+- **An Internet that uses shared knowledge.** [Relational Internet](https://github.com/Parveen117/quantum-classical-provisional/blob/f821d4cb6cdcf23a55fd1a981f171c68003739d3/rta/README.md) delivers note revisions through local SETU clients, supports offline reconstruction in a standalone browser receiver, and lets people inspect and replay delivery evidence. Its phase lab explores exact quantum-calculator information transport using simulated receiver readings. [Application branch and checks](https://github.com/Parveen117/quantum-classical-provisional/pull/26).
+- **AI that can ask for the missing fact.** The [Covariant IEL AI release interface](https://github.com/Parveen117/Artificial-intelligence/blob/18fae953d40f4643c46ea9debc559fb0ab7f71cc/ai_trust_enablement/IEL_RELEASE.md) releases a registered numeric value only when the declared evidence forces it. It can reject a contradiction or request another relevant observation, with a receipt for every decision. [AI application branch](https://github.com/Parveen117/Artificial-intelligence/pull/26).
+- **Verifiable decisions across sectors.** [Evidence before action](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/343299ca7ecaa84d58caf1017660dc7ba11ac415/covariant/APPLICATION_GATE.md) takes the same mathematical rule into twelve runnable synthetic cases across AI, finance, education, energy, climate and networking. The new exact gate preserves the decision's evidence contract and replayable mathematical witness. [Covariant IEL development](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/pull/3).
+
+These applications show the direction in software. Their verification applies to the declared evidence and mathematical models. The larger vision is digital services in which people can inspect how an answer, document or decision was verified, with independently authenticated sources and reliable transport.
+
 ## Trust is computable — make trust verifiable
 
 **Do not ask people or machines to trust a result blindly. Let the result travel with evidence that can be checked.** The framework makes scoped trust decisions computable: declare the claim, evidence and verification rules; check the required distinctions and retained history; issue a replayable certificate or leave the claim unresolved. This is a shift from confidence alone to verifiable assurance.
