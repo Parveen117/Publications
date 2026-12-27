@@ -10,7 +10,7 @@
 
 **Imagine a world where an AI answer, a payment record, a school certificate or a message arrives with evidence you can verify yourself.** Where communities with intermittent connectivity can still exchange useful information, and scientists can share a result together with the checks needed to reproduce it. This is the human promise of the Recognition Kernel Framework: make trust computable, and let knowledge travel with evidence.
 
-**Company vision — Celextrix Private Limited:** [A coherence-based civilization — beyond the seam (27 cinematic scenes)](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine matter, energy, knowledge, intelligence and trust evolving together through a common relational foundation. A long-horizon cinematic vision reflecting the framework's scope, separate from demonstrated results.
+**Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
 **Ways to experience the idea today**
 
