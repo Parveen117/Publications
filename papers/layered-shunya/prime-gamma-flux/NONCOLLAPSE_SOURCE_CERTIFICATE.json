@@ -1,0 +1,24 @@
+{
+  "status": "FINITE_SIGNED_CURVATURE_ONLY",
+  "source_extract_sha256": "baf11b6ff424c54a35258dd6988e0c4f484874b4177468f5d6292edc70c97d71",
+  "records": [
+    {
+      "s": 29,
+      "requested_dimension": 40,
+      "certified_dimension": 36,
+      "prime_cutoff": 65536,
+      "retained_primes": 6542,
+      "retained_prime_powers": 6635,
+      "prior_wave_overlaps": 64,
+      "relative_diagonal_controls": 630,
+      "tail_M_upper_T": "93865267754883/1000000000000000000000000000000",
+      "tail_M_upper_U": "37546107101953/100000000000000000000000000000",
+      "deficit_upper": "37546107101953/200000000000000000000000000000",
+      "shifted_deficit_upper_r0": "37546107101953/200000000000000000000000000000",
+      "shifted_decay_base_upper": "62500000000000000000033847223/1000000000000000000000000000000",
+      "Q_intervals_sha256": "4387e76da2f0368fdbe6fb7b29877c41373331e57804826b1c4b2fa56889a63f",
+      "basis_sha256": "d2198bb274315fa8430935bf1a023b7e42930eda9eb8fbe879037c4e56006e2e"
+    }
+  ],
+  "all_order_RH": false
+}
