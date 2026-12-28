@@ -74,6 +74,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Exact proofs](prime-gamma-flux/ORTHOGONAL_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_orthogonal_convergence.py) · [Certificate](prime-gamma-flux/ORTHOGONAL_CONVERGENCE_CERTIFICATE.json). Actual prime-power squared energy has unconditional exact half-rate threshold and higher derivative pole orders; explicit arbitrary-phase finite-window orthogonality and exact weighted cut; actual arithmetic/Gamma/native EMK reconstruction; joint higher-power incomplete-Gamma convergence. Exact local-vs-global and finite-pole blindness. 21 prime–Gamma and three EMK comparisons replayed. RH and sharp fixed-ray K_T remain open.
 
+## Prime change as object — PCO singularity calculus
+
+[Exact proof](prime-gamma-flux/PRIME_CHANGE_OBJECT.md) · [Python](prime-gamma-flux/verify_prime_change_object.py) · [Certificate](prime-gamma-flux/PRIME_CHANGE_OBJECT_CERTIFICATE.json). Uses T24, T59, SC-05, MR-01 and F00H to reconstruct the actual von Mangoldt source via finite-prime factorial cuts. Both nonnegative change-current channels decrease under insertion, and the first omitted prime seam has an exact one-sided defect. Signed monotonicity fails for the actual same prime insertion at x=14 and x=35. Sharp fixed-prime-block worst-sign growth is of order √x log x despite exact local divisor cancellation. No RH closure or arbitrary-sign global bound is claimed.
+
 ## Thin-seam RH closure audit (unresolved)
 
 [Proof attempt and exact bounds](prime-gamma-flux/THIN_SEAM_CLOSURE_AUDIT.md) · [Python](prime-gamma-flux/verify_thin_seam.py) · [Certificate](prime-gamma-flux/THIN_SEAM_CERTIFICATE.json). RH closure attempt, not a proof: zero-thickness distributional trace, exact complementary Poisson defect and integrated total Λ real shear (Poisson–Jensen/BSY relation); ordinary thin-defect limit zero unconditionally, but normalized rate only bounded by <1.5e−12 through actual prime–Gamma and published count inputs. Explicit counter-control of the zero-thickness inference. RH and fixed-ray K_T remain unresolved.
