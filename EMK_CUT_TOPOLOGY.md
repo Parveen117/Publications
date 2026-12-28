@@ -4,6 +4,8 @@
 
 **Next foundation — [Recognition Residue Calculus (RRC)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RECOGNITION_RESIDUE_CALCULUS.md).** The typed cut separates recognized and complementary channels. The companion guide explains the public parent recognition/residue/memory logic and links to the exact clock-free transition differential, composition-residue law and morphic memory theorems. Neither the topology nor the calculus removes the obligation to prove each later algebraic, analytic or physical bridge.
 
+**[EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md).** The preferred public name for the native curvature programme is EMK Seam Curvature; distinguish the cut-loop coefficient, connection curvature, Smriti-relative curvature, and the SC-03 distributional seam current. Classical metric curvature is a separately typed target; see the theorem and certificate map.
+
 ## Why topology matters before geometry
 
 Geometry measures and transports a specified structure. Topology asks which distinctions and equivalence classes survive admissible changes, which paths close, and which winding or seam data remain even when a projected reading returns. EMK Cut Topology is where these questions meet the recognition operator. In particular, seam rotation can retain orientation information that ordinary gluing discards. A visible quotient is not automatically the complete state.
