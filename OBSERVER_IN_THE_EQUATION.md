@@ -31,6 +31,8 @@ ker E ⊆ ker Π.
 
 If not, the minimum number of supplementary scalar linear observations is `rank(Π restricted to ker E)`. This specifies a mathematical requirement on the next reading; it does not require guessing a missing state. [MR-04 — Future-complete linear recognition](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/04_future_complete_linear_recognition.md) treats future response memory on its stated linear action carrier. [Memory certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/MEMORY_CERTIFICATE.json).
 
+**New conditional step: [SRC — a seam-generated next recognition cut](papers/seam-residue-generated-cut/README.md).** Rather than a supplied next probe from an action alphabet, the full typed corner `QAP` on a declared finite relation and pointwise recognition algebra uniquely determines the least adequate next cut preserving old and new readings. This gives a strictly growing recognition order and noninjective successor, with eventual closure independent of the admissible local repair route. The source relation and static recovery contract remain inputs; a same-residue/different-future counterexample, symmetry obstruction to a single child and finite reversible-quotient barrier identify exactly why this is not yet a physical outcome or arrow-of-time law. [Written proof](papers/seam-residue-generated-cut/THEOREM.md) · [Source-bound exact certificate](papers/seam-residue-generated-cut/certificate.json).
+
 ## 4. Geometry, measure and measurement
 
 | Result | What the observer contributes | Evidence |
