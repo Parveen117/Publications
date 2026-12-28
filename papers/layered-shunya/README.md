@@ -86,6 +86,11 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md) · [Python](prime-gamma-flux/verify_shunya_scale_correlation.py) · [Certificate](prime-gamma-flux/SHUNYA_SCALE_CORRELATION_CERTIFICATE.json). Exact common-mode prime insertion preserves the signed difference and has zero cutoff holonomy; dyadic scale innovation cancels the linear bulk and has a finite actual prime-power kernel. Exact normalized cross-correlation and quadratic flux reconstruct the seam from innovations; the intrinsic innovation exponent equals PSC's zero-displacement exponent. Exponentially weighted innovation/correlation summability is equivalent to RH, not yet proved. Mellin non-erasure and modified-bulk negative control show preservation alone cannot force contraction. 2,303 exact finite controls; no RH proof.
 
+## Śūnya variation completion — SVC-T1–7
+
+[Proof](prime-gamma-flux/SHUNYA_VARIATION_COMPLETION.md) · [Python](prime-gamma-flux/verify_shunya_variation_completion.py) · [Certificate](prime-gamma-flux/SHUNYA_VARIATION_COMPLETION_CERTIFICATE.json). Exact signed projective completion and spectral amplification; actual cancellation transport gives an entropic summability criterion, and aggregate native CEM curvature has the same exponential rate as total variation. Using archived ILC source norm and published verified-height/count inputs, fixed-anchor negative mass <1.1e−10 at every depth n≤10^46, with cumulative gate cost <4.4e−10 (analytic finite-horizon bound, not a 10^46-layer computation). Uniform moving-anchor bound and exact transfer expose the missing fixed-anchor completion. 10,802 exact assertions, including actual 136 source weights; all-depth bound and RH remain open.
+
+
 
 
 ## Thin-seam RH closure audit (unresolved)
