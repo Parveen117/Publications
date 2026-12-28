@@ -9,6 +9,7 @@ The actual archived source at original s=29 supplies 16 derivative-layer interva
 - [Frozen actual source interval extract](source_intervals.json)
 - [Additional symbolic verifier (optional SymPy)](verify_symbolic.py)
 - [Stationary cut-action verifier](verify_cut_action.py)
+- [Directional information flatness (DIF-T1–7)](../directional-information-flatness/THEOREM.md): unconditional faithful comparison-tail operator-norm flatness, conditional square-summable positive-source directional curvature innovation, and an actual finite directional rebound despite decreasing normalized trace. Global order-flatness remains RH-equivalent.
 
 Run from the repository root:
 
