@@ -1,0 +1,95 @@
+{
+  "EM_remainder": "1125/7340032",
+  "K_upper": "9999999/10000000",
+  "actual_archived_recovery_pairs": 308,
+  "actual_zero_free_t_interval": [
+    "2849/100",
+    "2851/100"
+  ],
+  "actual_zeta_imag_interval": [
+    "-148157009293038661375810283829/79228162514264337593543950336",
+    "-85238821319251182435726139571/79228162514264337593543950336"
+  ],
+  "actual_zeta_real_interval": [
+    "131576932841774943197431025023/79228162514264337593543950336",
+    "48624700236033248590160709581/19807040628566084398385987584"
+  ],
+  "counts": {
+    "ACT_block_exponent": 1,
+    "EM_modulus": 1,
+    "EM_remainder_small": 1,
+    "actual_archived_recovery": 308,
+    "actual_low_curvature_mean_floor": 1,
+    "actual_low_mass_floor": 1,
+    "actual_maxK_gap": 2,
+    "actual_nonzero_curvature_variance": 1,
+    "actual_positive_curvature_moments": 1,
+    "actual_record": 1,
+    "actual_zero_free_interval": 1,
+    "entropic_loss_comparison": 289,
+    "exact_recovery_multiplier": 24497,
+    "exponential_elementary_upper": 1,
+    "factorial_source_readout": 680,
+    "interval_hash": 1,
+    "log_bound": 64,
+    "normalized_damping_ratio": 1,
+    "normalized_excess_constant": 1,
+    "normalized_mass_floor": 1,
+    "positive_control_K_tie": 1,
+    "positive_control_original_mass_not_restored": 24,
+    "positive_control_tilt_TV_bound": 24,
+    "positive_control_tilt_exact_mass": 24,
+    "raw_damping_ratio": 1,
+    "raw_ratio_prefactor": 1,
+    "recognition_root_lift_contraction": 289,
+    "sharp_edge_multiplier": 2145,
+    "source_C0_interval": 1,
+    "source_hash": 1,
+    "source_independent_polynomial_recovery": 1547,
+    "source_q_floor": 1,
+    "tail_A": 1
+  },
+  "diagonal_block": "9500000000000000000000000000000000000000000000000",
+  "interval_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+  "normalization_floor_b": "3/4",
+  "normalized_damping_ratio_upper": "3/5",
+  "normalized_excess_upper": "3/10^30 * (3/5)^m",
+  "normalized_original_mismatch_proved": true,
+  "original_K_variance_lower": "3/50",
+  "positive_tilt_controls": [
+    {
+      "lost_channel_fraction": "2/11",
+      "m": 1,
+      "raw_mass": "352/1875"
+    },
+    {
+      "lost_channel_fraction": "16/259",
+      "m": 4,
+      "raw_mass": "4243456/29296875"
+    },
+    {
+      "lost_channel_fraction": "4096/1598419",
+      "m": 12,
+      "raw_mass": "439370069139521536/4470348358154296875"
+    },
+    {
+      "lost_channel_fraction": "16777216/847305386659",
+      "m": 24,
+      "raw_mass": "16005146234853466550739351849926656/266453525910037569701671600341796875"
+    }
+  ],
+  "predecessor": "88697696587809703324161cf2c47be3a6b9a423",
+  "schema": "SCRE_T1_7_SHUNYA_CURVATURE_RECOVERY_V1",
+  "scope": {
+    "actual_local_zero_exclusion": true,
+    "fixed_insertion_polynomial_recovery_proved": true,
+    "new_zero_height_verification": false,
+    "normalized_diagonal_completion_proved": true,
+    "original_source_polynomial_bound_proved": false,
+    "raw_relative_polynomial_recovery_disproved": true,
+    "rh_proved": false
+  },
+  "source_sha256": "1affc1af472425ebaeffbbdb2c637871bb8227494785d2b7d99b08c1455d186d",
+  "status": "PASS_RAW_POLYNOMIAL_RECOVERY_IMPOSSIBLE_NORMALIZED_DIAGONAL_COMPLETION_ORIGINAL_GATE_OPEN",
+  "total_assertions": 29914
+}
