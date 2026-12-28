@@ -8,6 +8,8 @@ This atlas answers a different question from the [research-work index](RESEARCH_
 
 **[Measure theory for mathematicians and AI reviewers](MEASURE_THEORY.md)** · 22 December 2026. Follow finite refinement content, function completion and later comparison assumptions. For optical experiments see [invariants of incomplete observation](papers/invariants-of-incomplete-observation/README.md), including the third-pass prediction, calibration and loss controls.
 
+**[Entropy logic and entropic gates](papers/entropy-gates/README.md)** · 28 December 2026. [Recognition Entropy Gates v5](papers/entropy-gates/THEOREM.md) gives five checks, a sharp linear readout margin and a regenerative full-adder replay. The matched linear detector ties. A laboratory test needs calibrated interaction and error bounds, unseen inputs and measured rail restoration costs.
+
 ## First reading for every discipline
 
 1. [Relational Science](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/d04245d69e2f0bc78f0ddfa87327d86744fc262f/RELATIONAL_SCIENCE.md) — why evidence, retained relations, and reproducibility matter.

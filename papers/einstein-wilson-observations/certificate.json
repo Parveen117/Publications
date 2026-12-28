@@ -1,0 +1,105 @@
+{
+  "E": {
+    "critical_scaling_powers": 13,
+    "deletion_controls": 9,
+    "error_vertices": 512,
+    "inverse_basis": 9,
+    "kasner_exponents": [
+      "-1/3",
+      "2/3",
+      "2/3"
+    ],
+    "link_upper": "409/448",
+    "sharp_norm_squared": "81/2",
+    "shell_upper": "437/420"
+  },
+  "G": {
+    "kasner_shear_squared": "2/3",
+    "milne_norm_squared": 3,
+    "noise_vertices": 32,
+    "score_basis": 5,
+    "sharp_error_squared": "23/9",
+    "shell_histories": 972,
+    "trace_grid": 729
+  },
+  "J": {
+    "buffer_coordinates": 504,
+    "first_buffer": "1255/2109",
+    "floor": "16/125",
+    "physical_coefficient": "32/25"
+  },
+  "M": {
+    "degree_zero_edge": "4/9",
+    "dual_norm": "343/32",
+    "fourth_difference": "1/432",
+    "noise_vertices": 128,
+    "prefix_families": 16,
+    "restored_stationary": "1/10",
+    "scores": [
+      "1/11664",
+      "-19/93312"
+    ],
+    "shared": [
+      "1",
+      "1/2",
+      "5/18",
+      "1/6"
+    ],
+    "sharp_contrast": "7/32",
+    "strict_delta": "2/250047"
+  },
+  "P": {
+    "admissible_exponent": "1/4",
+    "beta_example": "1/36",
+    "incidence_count": 18,
+    "pressure_prefactor": 96,
+    "q_upper": "1/2",
+    "slab_rows": 1096
+  },
+  "S": {
+    "all_fixed_theta_example_at_one": [
+      "9/1088",
+      "288320/9",
+      "81/78423040"
+    ],
+    "contrast_at_quarter": "7/300",
+    "free_mass": "1/4",
+    "plaquettes": 36,
+    "small_window_mass": "13143/62500"
+  },
+  "T": {
+    "conjugation": "2/5",
+    "free_modes": 256,
+    "gap_cases": 15,
+    "least_lower": "8/125",
+    "shifted_cost": "31/12",
+    "side5_endpoint_step": "1/1024000"
+  },
+  "U": {
+    "clipped_rows": 834,
+    "conditional_upper": "46787/92500",
+    "deletion_cost": "251/1225",
+    "free_diameter": "5/16",
+    "gradient_margin": "13/9600",
+    "ordinary_row": "4016/6125",
+    "paired_blocks": "70560/12727",
+    "rate": "16/125",
+    "weighted_row": "7084224/7954375"
+  },
+  "schema": "einstein-wilson-observations/v2",
+  "scope": "Exact finite controls only. Analytic proofs are in the linked papers.",
+  "sources_sha256": {
+    "EINSTEIN.md": "2078d32394edf482c9ccc11f348c2861f7f1d6c45434da958863fd5eb2c6e90b",
+    "JOINT_LIMIT.md": "37dc74bc0ee2c50336046860f17199bc25e1b3a5b79047e82df9feb1517c061c",
+    "MOMENTS.md": "e789c42e8f0951c585593aa8a49f79eb276ab8f9259f09bd0d7541bd681dae0d",
+    "PRESSURE.md": "30db9bbcd5efe41904c74e4da7ca5dd13b813fd2b1541212698fd40ac30da8a5",
+    "SHEAR.md": "4e46b2138191d0ff9b61eeaf381d30f8b4d8cc5ae043ce759049e694026822ee",
+    "SOURCES.md": "eb6bd2507529ebea2ea102011d6ec95096fa726d19ea3d9f611783aa34c51c9a",
+    "SURVIVAL.md": "08bc1afc001fc8a092d783600e3933eef0ca22aaf8fa0c31b189331bcb943c29",
+    "TRANSFER.md": "f7b3ade3fe9ead6a9cc8e3050f0c475f965278707edce1ccb8f6c672ae9f0636",
+    "UNIFORM_GAP.md": "6c018ca22917cdad9e24e1acb2f3deacb7469f93586ea7dddc076e726fcdd2fd",
+    "continuation.py": "5273492855b5bbc0ea64edbe9bf43daec673d588f9f26fc462c7f8a6a9b51668",
+    "test_verify.py": "cabd59a6492e0e87028af758f4d9e740db1df5cc81e65fb3cb40bf8540ede57a",
+    "verify.py": "495ef9f3e9ed6285aa00b60099f2252483550822cae537ac3e5b63abddf0e1fb"
+  }
+}
