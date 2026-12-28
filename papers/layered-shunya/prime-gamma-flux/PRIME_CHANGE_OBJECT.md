@@ -143,8 +143,73 @@ The denominator uses k<=4x. This is an explicit terminal-cut witness even though
 
 **Consequence.** For every fixed P, arbitrary signs on the remaining support fail the sub-power PSC bound for every epsilon<1/2. The true Mobius signs are not arbitrary. The theorem does not obstruct a growing prime set P=P(x) with genuine cross-block arithmetic cancellation; the O_P constant and factors in (8)-(9) are not uniform in P. It also does NOT establish that actual J(x,2x) grows at the worst-sign rate. No equivalence is promoted to RH proof.
 
+## PCO-T5. Recognition-complete weighted change, and the exact integration loss
+
+For real s>1 define the weighted total variation of a signed current
+by ||A||_s=integral_(1,infty) x^(-s) d|A|(x). This is a norm on
+measures with finite weighted mass. Unlike the signed primitive,
+the two components of dF_P-dE are mutually singular positive atom
+excess and negative bulk excess. Write R_P(s)=sum_(gcd(k,P)=1) k^(-s).
+From (1)-(3), absolute summation of atom weights gives
+
+    sum_(n>=2) a_P(n)n^(-s) = -zeta'(s) prod_(p|P)(1-p^(-s)),
+    integral_1^infty b_P(x)x^(-s) dx = R_P(s)/(s-1).
+
+The second identity follows by Tonelli on the nonnegative sum.
+The actual atom sum is -zeta'/zeta(s) and the actual bulk integral
+is 1/(s-1). Therefore the recognition-completion error is EXACT:
+
+    ||dF_P-dE||_s =
+        [-zeta'(s)/zeta(s)+1/(s-1)] [R_P(s)-1].        (11)
+
+Every finite prime-insertion path P_0|P_1|...|P_m obeys
+
+    sum_i ||dF_(P_i)-dF_(P_(i-1))||_s =
+                                  ||dF_(P_m)-dF_(P_0)||_s,
+
+because each atom excess and each bulk excess has a definite
+orientation throughout the path. This is the typed monotone ledger,
+not an ordinary signed cancellation of two overlapping measures.
+It is independent of insertion order at fixed endpoints.
+
+In particular at the PSC derivative weight s=3/2 the explicit
+bound for first omitted prime q is
+
+    ||dF_P-dE||_(3/2) <= 7(q^(-3/2)+2 q^(-1/2)).       (12)
+
+Indeed Lambda(n)<=log n, and log t/t^(3/2) decreases for t>=2;
+sum_(n>=2) log(n)n^(-3/2)<=1+integral_1^infty
+log(t)t^(-3/2)dt=5. Add 1/(s-1)=2 and the tail bound used
+in T3. This is a global weighted recognition-Cauchy completion
+of the actual change current; not merely a finite-depth replay.
+Both typed channels converge. It realizes the T28 completion idea
+on this declared measure norm, without asserting the hypotheses
+for any stronger norm.
+
+Why does this NOT close the primitive signed seam? For 1<=u<=v,
+integration of the derivative current gives the exact kernel
+
+    J(u,v)=integral_(1,v] K_(u,v)(t) dE(t),
+    K_(u,v)(t)=2(max(u,t)^(-1/2)-v^(-1/2)).
+
+The same identity holds with F_P replacing E. This follows by
+Fubini on the finite interval, since E(1)=F_P(1)=0.
+For v=2u the norm of pairing with K on weighted signed measures is
+sup_(1<t<=2u) t^s |K_(u,2u)(t)|. The upper bound is
+2(2u)^(s-1/2). Evaluating at t=u>1 gives the lower bound
+2(1-1/sqrt(2)) u^(s-1/2); a scaled Dirac atom attains that
+reading. Thus the pairing has an unavoidable norm growth of
+order u^(s-1/2) on this full declared change space, including
+linear growth at s=3/2. This is an exact operator bound, not
+an assertion that the actual prime source attains it. The
+global completion (12) is unconditional but does not by itself
+supply a uniform seam-depth control. An arithmetic signed
+restriction stronger than this total-variation norm is necessary.
+This identifies the integration loss rather than assigning
+zero to the source's retained change.
+
 ## Replay and provenance
 
-Run `python -B verify_prime_change_object.py` next to this file. Uses exact rational arithmetic and formal prime logarithms (unique prime exponent vectors). Independently replays 1,785 cut/ledger comparisons, 255 complete-source comparisons, 635 atom insertions, 1,275 bulk/signed changes, 52 first omitted seam identities, the two exact opposite-sign controls and 16 terminal arbitrary-sign witnesses. [Certificate](PRIME_CHANGE_OBJECT_CERTIFICATE.json). The analytic all-order proof is written above; the finite tests do not prove an infinite-growth estimate by themselves.
+Run `python -B verify_prime_change_object.py` next to this file. Uses exact rational arithmetic and formal prime logarithms (unique prime exponent vectors). Independently replays 1,785 cut/ledger comparisons, 255 complete-source comparisons, 635 atom insertions, 1,275 bulk/signed changes, 52 first omitted seam identities, the two exact opposite-sign controls, 16 terminal arbitrary-sign witnesses and 12 weighted typed path equalities. [Certificate](PRIME_CHANGE_OBJECT_CERTIFICATE.json). The analytic all-order proof is written above; the finite tests do not prove an infinite-growth estimate by themselves.
 
 The direct proof target remains the actual signed sum in (7), rather than its worst sign supremum. The reusable advance is the componentwise positive, exact singularity evolution of actual arithmetic and a quantitative obstruction to replacing signed generation with magnitude-only recognition. The classical divisor identity, distributional differentiation, Euler product, and partial summation are used explicitly; no claim of priority for those classical tools.
