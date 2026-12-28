@@ -1,0 +1,39 @@
+{
+  "status": "PASS_UNBOUNDED_EXPONENTS_BOUNDED_SIGN_REVERSALS_NOT_RH",
+  "source_input": "Publications/papers/native-prime-observation-closure/sources/SE48.md Section 5",
+  "centre_ordinates": [
+    "2826945028347/200000000000",
+    "5255509909693/250000000000",
+    "12505428790073/500000000000",
+    "30424876126791/1000000000000",
+    "3293506172257/100000000000"
+  ],
+  "disk_radius": "1/1000000",
+  "verified_height": 3000000000000,
+  "synthetic_exact_checks": {
+    "sparse_and_cardinal_controls": 60,
+    "dense_sign_change_controls": 3,
+    "blind_annihilator_negative_control": 1
+  },
+  "actual_bounds": [
+    {
+      "s": 29,
+      "max_monomial_terms": 5,
+      "max_coefficient_sign_changes": 4,
+      "term_cap_for_sign_change_gate": null,
+      "exponent_cap": null,
+      "tail_over_protected_low_upper": "353686479249/1000000000000000000000000",
+      "one_minus_kappa_upper": "353686479249/500000000000000000000000"
+    },
+    {
+      "s": 31,
+      "max_monomial_terms": 5,
+      "max_coefficient_sign_changes": 4,
+      "term_cap_for_sign_change_gate": null,
+      "exponent_cap": null,
+      "tail_over_protected_low_upper": "15148357281/20000000000000000000000",
+      "one_minus_kappa_upper": "757417864049/500000000000000000000000"
+    }
+  ],
+  "all_order_RH": false
+}
