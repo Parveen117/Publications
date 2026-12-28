@@ -54,6 +54,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 [Full proofs](prime-gamma-flux/DIAGONAL_TANGENT.md) · [Exact verifier](prime-gamma-flux/verify_diagonal_tangent.py) · [Certificate](prime-gamma-flux/DIAGONAL_TANGENT_CERTIFICATE.json). Constant relative exponential change differs from constant absolute motion. The half-factor of the actual Λ anchor generator is exact, independently of RH. The normalized exponential shear is zero under RH and strictly decreasing at every finite anchor pair under not-RH. Its reciprocal has a piecewise-affine tangent envelope; the fixed-window growth bound improves the prior CWR subsequence detector. No actual-source reversal of that strict-decrease inequality, no all-depth sign, and no RH proof is established.
 
 
+## Śūnya heat-source sign coherence (SHC)
+
+[Exact proofs](prime-gamma-flux/HEAT_COHERENCE.md) · [Python](prime-gamma-flux/verify_heat_coherence.py) · [Certificate](prime-gamma-flux/HEAT_COHERENCE_CERTIFICATE.json). Actual heat source: all-order local complete monotonicity on 0<t≤10^-6; all-positive-time derivatives through 562500000000000000. Native-label Laplace convolution, arbitrary F count with bounded G count, and an RH-equivalent sharp prime-only heat-ray bound. Fresh exact moment/readout controls; unrestricted heat positivity and RH remain open.
+
 ## Śūnya conserved essence and complementary split defect (SCS)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
