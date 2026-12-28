@@ -76,7 +76,7 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 ## Prime change as object — PCO singularity calculus
 
-[Exact proof](prime-gamma-flux/PRIME_CHANGE_OBJECT.md) · [Python](prime-gamma-flux/verify_prime_change_object.py) · [Certificate](prime-gamma-flux/PRIME_CHANGE_OBJECT_CERTIFICATE.json). Uses T24, T59, SC-05, MR-01 and F00H to reconstruct the actual von Mangoldt source via finite-prime factorial cuts. Both nonnegative change-current channels decrease under insertion, and the first omitted prime seam has an exact one-sided defect. Signed monotonicity fails for the actual same prime insertion at x=14 and x=35. Sharp fixed-prime-block worst-sign growth is of order √x log x despite exact local divisor cancellation. No RH closure or arbitrary-sign global bound is claimed.
+[Exact proof](prime-gamma-flux/PRIME_CHANGE_OBJECT.md) · [Python](prime-gamma-flux/verify_prime_change_object.py) · [Certificate](prime-gamma-flux/PRIME_CHANGE_OBJECT_CERTIFICATE.json). Uses T24, T59, SC-05, MR-01 and F00H to reconstruct the actual von Mangoldt source via finite-prime factorial cuts. Both nonnegative change-current channels decrease under insertion, and the first omitted prime seam has an exact one-sided defect. Signed monotonicity fails for the actual same prime insertion at x=14 and x=35. Sharp fixed-prime-block worst-sign growth is of order √x log x despite exact local divisor cancellation. Global weighted change-current completion has an exact total-variation norm identity and a sharp integration loss at scale s=3/2. No RH closure or arbitrary-sign global bound is claimed.
 
 ## Thin-seam RH closure audit (unresolved)
 
