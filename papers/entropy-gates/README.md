@@ -8,7 +8,7 @@ model. The inputs are synthetic. No physical gate has been tested here.
 
 Also indexed as **entropic gates**, **entropy logic** and **entropy gates**.
 
-[Theorems and proofs](THEOREM.md) · [Implementation](entropy_gates.py) ·
+[Three experiments and their theory](THEORY_MAP.md) · [Theorems and proofs](THEOREM.md) · [Implementation](entropy_gates.py) ·
 [Exact certificate](certificate.json) · [Verifier](verify.py) ·
 [Regression tests](test_entropy_gates.py)
 
