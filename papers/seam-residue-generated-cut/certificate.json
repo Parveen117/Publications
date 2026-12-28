@@ -1,0 +1,218 @@
+{
+  "checks": {
+    "active-predecessor-collision": 1,
+    "active-rank-increases": 64052,
+    "adequate": 65330,
+    "dilation-permutation": 91,
+    "dilation-prefix": 91,
+    "equivariance": 65330,
+    "flat-lift-ranks": 1,
+    "full-residue-identical": 1,
+    "global-reversible-quotient-impossible": 3976,
+    "inflationary": 65330,
+    "invariant-complete-input": 1,
+    "isotone": 414609,
+    "last-predecessor-collision": 59888,
+    "least-stable": 65330,
+    "lift-switching-is-relabeling": 256,
+    "lift-whole-history-gauge-covariant": 256,
+    "linear-closure-two": 1,
+    "local-endpoint-confluence": 65330,
+    "local-schedule-ambiguity": 1,
+    "negative-lift-ranks": 1,
+    "nonlinear-cut-rank-four": 1,
+    "operator-projector": 1,
+    "projector-absorbs-old-seam": 3,
+    "residue-generates-same-cut": 65330,
+    "retention-not-forced-by-residue": 1,
+    "scalar-residue-blind": 1,
+    "second-cut-not-identified": 1,
+    "sharp-round-witness": 24,
+    "sharp-terminal-fiber": 91,
+    "sharp-upper-round-bound": 65330,
+    "simultaneous-vs-local": 65330,
+    "strict-sequence": 992,
+    "symmetric-single-child-obstruction": 1,
+    "universal-minimality": 414609,
+    "unmarked-lift-stationary": 1,
+    "zero-iff-fixed": 65330
+  },
+  "exact_checks": 1546922,
+  "finite_census": {
+    "binary_n1": {
+      "local_edges": 0,
+      "relation_cuts": 1,
+      "relations": 1
+    },
+    "binary_n2": {
+      "local_edges": 0,
+      "relation_cuts": 4,
+      "relations": 2
+    },
+    "binary_n3": {
+      "active_initial_cuts": 18,
+      "local_edges": 18,
+      "relation_cuts": 40,
+      "relations": 8
+    },
+    "binary_n4": {
+      "active_initial_cuts": 728,
+      "local_edges": 1280,
+      "relation_cuts": 960,
+      "relations": 64
+    },
+    "binary_n5": {
+      "active_initial_cuts": 49650,
+      "local_edges": 160950,
+      "relation_cuts": 53248,
+      "relations": 1024
+    },
+    "signed_n1": {
+      "local_edges": 0,
+      "relation_cuts": 1,
+      "relations": 1
+    },
+    "signed_n2": {
+      "local_edges": 0,
+      "relation_cuts": 6,
+      "relations": 3
+    },
+    "signed_n3": {
+      "active_initial_cuts": 78,
+      "local_edges": 96,
+      "relation_cuts": 135,
+      "relations": 27
+    },
+    "signed_n4": {
+      "active_initial_cuts": 9414,
+      "local_edges": 21114,
+      "relation_cuts": 10935,
+      "relations": 729
+    }
+  },
+  "schema": "SRC-exact-v1",
+  "scope": "exact finite combinatorial and rational checks; general proofs written; no physical validation",
+  "source_sha256": {
+    "SOURCE_AUDIT.md": "47adcc6a082b391ce96c86d184039386001d1b8f43233cce6a051c45f09cd110",
+    "THEOREM.md": "f36d60647de189cfaf6d72c8e486bb266e130ec7cda2c16ff1cbdcbb957d23b9",
+    "verify.py": "9397e4c1662500a2b032814b15a203e764a13b107dc97a1d9db1c07bc5be1440"
+  },
+  "witnesses": {
+    "degree_pair_terminal_ranks": [
+      3,
+      2
+    ],
+    "finite_dilation_cases": 91,
+    "flat_lift_ranks": [
+      2,
+      3,
+      4
+    ],
+    "negative_lift_ranks": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "scalar_norm_squared": "1/4",
+    "sharp_paths_n_rounds": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        17,
+        15
+      ],
+      [
+        18,
+        16
+      ],
+      [
+        19,
+        17
+      ],
+      [
+        20,
+        18
+      ],
+      [
+        21,
+        19
+      ],
+      [
+        22,
+        20
+      ],
+      [
+        23,
+        21
+      ],
+      [
+        24,
+        22
+      ],
+      [
+        25,
+        23
+      ]
+    ],
+    "vertex_gauge_cases": 256
+  }
+}

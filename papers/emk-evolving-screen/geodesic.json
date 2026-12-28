@@ -1,0 +1,206 @@
+{
+  "checks": 270,
+  "groups": {
+    "Christoffel": 3,
+    "IF10": 7,
+    "IF2": 5,
+    "Jacobi": 12,
+    "blind_display": 6,
+    "bounds": 3,
+    "cancellation": 3,
+    "curvature_split": 9,
+    "drive": 4,
+    "expected_contraction": 5,
+    "expected_section": 6,
+    "fan": 9,
+    "finite_contact": 5,
+    "free_equation": 5,
+    "free_meeting": 1,
+    "initial_velocity": 6,
+    "invalid": 20,
+    "inverse": 14,
+    "isotropy": 3,
+    "longitudinal": 1,
+    "marker_control": 4,
+    "match_break": 2,
+    "matched": 4,
+    "matched_separation": 4,
+    "metric_curvature": 2,
+    "orthogonal_arcs": 2,
+    "phase_free": 4,
+    "rank_abstention": 3,
+    "same_drive": 5,
+    "section_identity": 2,
+    "short_arc": 14,
+    "signed_repair": 3,
+    "size_IF10": 7,
+    "size_connection": 4,
+    "size_curvature": 3,
+    "size_path": 2,
+    "stationary_balanced": 9,
+    "sum_difference": 2,
+    "tangent_vs_reading": 25,
+    "tree": 36,
+    "tree_rank": 2,
+    "two_axes": 4
+  },
+  "results": {
+    "contact": {
+      "acceleration_squared": "3/64",
+      "noisy_range": [
+        "39/1024",
+        "55/1024"
+      ],
+      "share": "1/4"
+    },
+    "curvature": {
+      "chart_K": "4",
+      "drive_gradient": "1",
+      "marker_densities": [
+        "1",
+        "0",
+        "-1"
+      ]
+    },
+    "histories": {
+      "apparent_meeting_overlap_squared": [
+        "0",
+        "1"
+      ],
+      "common_chord": "3/5",
+      "free_at_pi_over_two": "3*(sqrt(5)-1)/20",
+      "meeting_parameter": "5*pi/8"
+    },
+    "inverse": {
+      "first": {
+        "C": "3/16",
+        "K": "7/4",
+        "contraction": "63/1024",
+        "delta": "9/256",
+        "outside": "1/2",
+        "r": "3/16",
+        "readings": [
+          "3/16",
+          "3/8",
+          "15/32",
+          "3/32"
+        ]
+      },
+      "five": {
+        "C": "0",
+        "K": "1",
+        "contraction": "3/128",
+        "delta": "3/128",
+        "outside": "1/2",
+        "r": "1/8",
+        "readings": [
+          "1/2",
+          "1/8",
+          "1/8",
+          "1/8"
+        ]
+      },
+      "no_AB": {
+        "C": "0",
+        "K": null,
+        "contraction": "0",
+        "delta": "0",
+        "outside": "0",
+        "r": "3/4",
+        "readings": [
+          "0",
+          "3/4",
+          "3/4",
+          "3/4"
+        ]
+      },
+      "outside_only": {
+        "C": "0",
+        "K": null,
+        "contraction": "0",
+        "delta": "0",
+        "outside": "1",
+        "r": "0",
+        "readings": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "real_dependent": {
+        "C": "0",
+        "K": null,
+        "contraction": "0",
+        "delta": "0",
+        "outside": "0",
+        "r": "1",
+        "readings": [
+          "1/4",
+          "1/4",
+          "5/8",
+          "5/8"
+        ]
+      },
+      "real_independent": {
+        "C": "0",
+        "K": "1",
+        "contraction": "9/2000",
+        "delta": "9/2000",
+        "outside": "3/5",
+        "r": "2/5",
+        "readings": [
+          "1/10",
+          "1/10",
+          "1/4",
+          "1/4"
+        ]
+      },
+      "second": {
+        "C": "3/16",
+        "K": "4",
+        "contraction": "9/256",
+        "delta": "9/1024",
+        "outside": "0",
+        "r": "15/16",
+        "readings": [
+          "3/16",
+          "3/8",
+          "27/32",
+          "15/32"
+        ]
+      }
+    },
+    "paths": {
+      "end_overlap_squared": [
+        "1",
+        "16/25"
+      ],
+      "transverse_squared_frequencies": [
+        4,
+        1
+      ]
+    },
+    "size": {
+      "angular_K": "3/rho**2",
+      "balanced_radial_drive": "-rho/4",
+      "radial_K": "0"
+    },
+    "symmetry": {
+      "path_star_ranks": [
+        8,
+        8
+      ],
+      "relative_trace": "-1/4",
+      "two_axis_gram_det": "3888"
+    }
+  },
+  "scope": "ES-37 to ES-42. Exact symbolic identities and synthetic controls. The general geometry and symmetry proofs are in the notes.",
+  "sha256_utf8_lf": {
+    "RELATION_METRIC.md": "762884c185096d7fd7ad65df872319df7e3497e3f66f281dd1fa8823a1f3e050",
+    "RELATIVE_ACCELERATION.md": "bbc140afc935e46066791556c73ec19e890d530793b197fcc5dc487c6131f881",
+    "geodesic.py": "f53321f8eb2748afdc2b5e2f6f20be4f6720ee5c11bf0c54acd17f13626cb0a7",
+    "orientation.py": "563f77a00ffb10d3f155bfaf09cfc9e639cf25be668231ecb97c8f1f7dd47bc0",
+    "verify_geodesic.py": "0f3006a6b93bf28a92f9b390783f4ae144bd8883727f8b331076e356a5d2f00b"
+  }
+}

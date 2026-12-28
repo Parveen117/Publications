@@ -1,0 +1,177 @@
+{
+  "checks": 234,
+  "groups": {
+    "ES13": 3,
+    "algebra": 4,
+    "all_angles": 7,
+    "angle_metric": 2,
+    "aperture": 4,
+    "append_fails": 3,
+    "blind_pencil": 2,
+    "commuting_control": 1,
+    "decoder": 14,
+    "design": 22,
+    "echo": 4,
+    "even_rounding": 3,
+    "gap": 12,
+    "half_turn": 7,
+    "insertion": 3,
+    "invalid": 15,
+    "line": 6,
+    "linear_sharpness": 2,
+    "midpoint": 6,
+    "moving": 4,
+    "noise": 18,
+    "nonlinear": 4,
+    "odd_rounding": 4,
+    "passive": 4,
+    "product_blind": 1,
+    "receiver": 14,
+    "return_budget": 8,
+    "return_decoder": 4,
+    "spectator": 2,
+    "spectrum": 7,
+    "stepped": 8,
+    "summed_loss": 6,
+    "twirl": 30
+  },
+  "results": {
+    "menus": [
+      {
+        "error_at_1_over_100": "1/100",
+        "gain": "1",
+        "line_pi": "0",
+        "menu_pi": [
+          "0"
+        ]
+      },
+      {
+        "error_at_1_over_100": "sqrt(2)/100",
+        "gain": "sqrt(2)/2",
+        "line_pi": "1/8",
+        "menu_pi": [
+          "0",
+          "1/2"
+        ]
+      },
+      {
+        "error_at_1_over_100": "1/50",
+        "gain": "1/2",
+        "line_pi": "1/6",
+        "menu_pi": [
+          "0",
+          "1/3",
+          "2/3"
+        ]
+      },
+      {
+        "error_at_1_over_100": "sqrt(2)/100",
+        "gain": "sqrt(2)/2",
+        "line_pi": "1/8",
+        "menu_pi": [
+          "0",
+          "1/6",
+          "1/2"
+        ]
+      },
+      {
+        "error_at_1_over_100": "sqrt(3)/150",
+        "gain": "sqrt(3)/2",
+        "line_pi": "0",
+        "menu_pi": [
+          "-1/6",
+          "1/6",
+          "5/6"
+        ]
+      },
+      {
+        "error_at_1_over_100": "1/(100*sqrt(1/2 - sqrt(2)/4))",
+        "gain": "sqrt(1/2 - sqrt(2)/4)",
+        "line_pi": "3/16",
+        "menu_pi": [
+          "0",
+          "1/4",
+          "1/2",
+          "3/4"
+        ]
+      }
+    ],
+    "orientation": {
+      "collision_reading": [
+        "1",
+        "1",
+        "2"
+      ],
+      "return_change_squared": "4*radius**2*gain**2"
+    },
+    "retained_squared": {
+      "1": "0",
+      "2": "1/4",
+      "3": "27/64",
+      "4": "(sqrt(2) + 2)**4/256"
+    },
+    "rounding": {
+      "even_distance_squared": "36/25",
+      "odd_distance_squared": "50/169",
+      "odd_excess": "50/169",
+      "product_blind_joint_loss": "4"
+    },
+    "settings": {
+      "balanced_line": [
+        "1/2",
+        "1/2"
+      ],
+      "rational_line": [
+        "9/25",
+        "16/25"
+      ]
+    },
+    "squared_gains": {
+      "line": [
+        "1"
+      ],
+      "mixed": [
+        "4/5",
+        "4/5",
+        "1"
+      ],
+      "positive_five": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "positive_three": [
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "relabelled": [
+        "4/5",
+        "4/5",
+        "1"
+      ],
+      "two_mixed_pairs": [
+        "9/13",
+        "9/13",
+        "4/5",
+        "4/5",
+        "1"
+      ],
+      "whole_plus_line": [
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  "scope": "ES-25 to ES-30, exact examples and identities. General proofs in notes.",
+  "sha256_utf8_lf": {
+    "EXTRA_CHANNEL.md": "91e63c05c471f9f7a98b492fe6e01cab4b3e10110c467a2f2a0c88f94d80fb5b",
+    "PARITY.md": "01c52cacc1c70c1781b03a0840dbbe447d8e11d367b01370aa345b0b087927dd",
+    "autonomous.py": "3eab62f3663ee783687e6561d4512add159329172deb198b0cf9f08a4acf092c",
+    "parity.py": "80cff3a1af9b8aca53737619a6dac62402bc969b8830fe89ca752eaf378d6fc8",
+    "verify_parity.py": "ceb612a958183cf366d297c1b1e472916809daefbf7de838578188531406ed43"
+  }
+}
