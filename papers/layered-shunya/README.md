@@ -86,6 +86,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md) · [Python](prime-gamma-flux/verify_shunya_scale_correlation.py) · [Certificate](prime-gamma-flux/SHUNYA_SCALE_CORRELATION_CERTIFICATE.json). Exact common-mode prime insertion preserves the signed difference and has zero cutoff holonomy; dyadic scale innovation cancels the linear bulk and has a finite actual prime-power kernel. Exact normalized cross-correlation and quadratic flux reconstruct the seam from innovations; the intrinsic innovation exponent equals PSC's zero-displacement exponent. Exponentially weighted innovation/correlation summability is equivalent to RH, not yet proved. Mellin non-erasure and modified-bulk negative control show preservation alone cannot force contraction. 2,303 exact finite controls; no RH proof.
 
+## Śūnya constructive inverse — SCI-T1–8
+
+[Proof](prime-gamma-flux/SHUNYA_CONSTRUCTIVE_INVERSE.md) · [Python](prime-gamma-flux/verify_shunya_constructive_inverse.py) · [Certificate](prime-gamma-flux/SHUNYA_CONSTRUCTIVE_INVERSE_CERTIFICATE.json) — Explicit diagonal finite-precision inverse with unconditional strong recovered-output convergence; exact complementary energy ledger and retained inner-channel gap. Actual line zero imposes inverse norm cost ≥1/(176000η). Fresh 16,384-cut degree-8 Gram, 4,096 correction steps, final certified error <0.072530. Zero residual/RH remain open; 279,495 exact checks including freshly replayed dependency controls.
+
 ## Critical-line information conservation — CIC-T1–7
 
 [Proof](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION.md) · [Python](prime-gamma-flux/verify_critical_line_information_conservation.py) · [Certificate](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION_CERTIFICATE.json) — Exact Euler/Laplace source kernel, finite critical-line inverse Gram energy with retained repaired tail, and its decreasing limit exp(2B(1/2))−1. Actual degrees 0–5 certified (error 2.27046… to <0.12957), naive normalized Euler inverse provably diverges. Zero limiting energy and RH remain open. 49,246 exact finite controls.
