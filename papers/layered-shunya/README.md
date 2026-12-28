@@ -54,6 +54,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 [Full proofs](prime-gamma-flux/DIAGONAL_TANGENT.md) · [Exact verifier](prime-gamma-flux/verify_diagonal_tangent.py) · [Certificate](prime-gamma-flux/DIAGONAL_TANGENT_CERTIFICATE.json). Constant relative exponential change differs from constant absolute motion. The half-factor of the actual Λ anchor generator is exact, independently of RH. The normalized exponential shear is zero under RH and strictly decreasing at every finite anchor pair under not-RH. Its reciprocal has a piecewise-affine tangent envelope; the fixed-window growth bound improves the prior CWR subsequence detector. No actual-source reversal of that strict-decrease inequality, no all-depth sign, and no RH proof is established.
 
 
+## Śūnya Intrinsic Infinity and native refinement (SII)
+
+[Exact proofs](prime-gamma-flux/INTRINSIC_REFINEMENT.md) · [Python](prime-gamma-flux/verify_intrinsic_refinement.py) · [Certificate](prime-gamma-flux/INTRINSIC_REFINEMENT_CERTIFICATE.json). Original ξ-source covariant half-density and native cut commute across finite anchor refinements; normalized shear is intrinsic. Restricted native word positivity at every finite length, with arbitrary signed quartic base or separately seven arbitrary native exceptions on a scalar base. Finite rational native-word positivity is RH-equivalent; no RH proof. Four fresh actual prime–Gamma anchor jets, exact partial fractions, Gram pivots and independent transport overlaps passed locally.
+
 ## Śūnya Complementary Residue and mixed generation (SCR)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_RESIDUE.md) · [Python](prime-gamma-flux/verify_complementary_residue.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_RESIDUE_CERTIFICATE.json). Original ξ-source mixed words with roots in [10^-21,1] admit arbitrary signed degree≤3 bases and up to three exceptional cuts. Positive four-dimensional Gram at all word lengths; a finite-window blind exterior determinant gives an RH-equivalent shear detector. Fresh prime–Gamma interval controls passed locally. Unrestricted mixed closure remains open.
