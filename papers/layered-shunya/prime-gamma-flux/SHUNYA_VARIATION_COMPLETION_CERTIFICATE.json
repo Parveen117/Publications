@@ -1,0 +1,309 @@
+{
+  "actual": {
+    "aggregate_curvature_excess_upper": "11/100000000000",
+    "anchor": "3249/4",
+    "cumulative_gate_cost_upper": "44/100000000000",
+    "finite_replay": [
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": false,
+        "n": 0,
+        "negative_mass": "0",
+        "source_weights": 1
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 1,
+        "negative_mass": "0",
+        "source_weights": 2
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 2,
+        "negative_mass": "0",
+        "source_weights": 3
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 3,
+        "negative_mass": "0",
+        "source_weights": 4
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 4,
+        "negative_mass": "0",
+        "source_weights": 5
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 5,
+        "negative_mass": "0",
+        "source_weights": 6
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 6,
+        "negative_mass": "0",
+        "source_weights": 7
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 7,
+        "negative_mass": "0",
+        "source_weights": 8
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 8,
+        "negative_mass": "0",
+        "source_weights": 9
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 9,
+        "negative_mass": "0",
+        "source_weights": 10
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 10,
+        "negative_mass": "0",
+        "source_weights": 11
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 11,
+        "negative_mass": "0",
+        "source_weights": 12
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 12,
+        "negative_mass": "0",
+        "source_weights": 13
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 13,
+        "negative_mass": "0",
+        "source_weights": 14
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 14,
+        "negative_mass": "0",
+        "source_weights": 15
+      },
+      {
+        "V": "1",
+        "actual_zero_previous_gate_loss": true,
+        "n": 15,
+        "negative_mass": "0",
+        "source_weights": 16
+      }
+    ],
+    "fixed_anchor_horizon": "10000000000000000000000000000000000000000000000",
+    "horizon_actual_bound_exact": "298426666666666666666666832000000000000000000029842666666666666666668013317/2880000000000000000000519840000000000000000023457780000000000000000000000000000000000",
+    "imported_verified_height": "3000000000000",
+    "negative_mass_upper": "11/100000000000",
+    "q0_lower_bound": "1/100",
+    "source_binomial_weights": 136,
+    "source_positive_layers_through": 15,
+    "uniform_moving_anchor_variation_upper": "3"
+  },
+  "counts": {
+    "actual_complete_source": 1,
+    "actual_curvature_baseline": 1,
+    "actual_curvature_coefficient": 105,
+    "actual_curvature_weight_positive": 105,
+    "actual_exact_normalization_polynomial": 16,
+    "actual_finite_envelope_algebra": 7,
+    "actual_finite_envelope_monotone": 7,
+    "actual_horizon_aggregate_curvature_bound": 1,
+    "actual_horizon_bernoulli": 1,
+    "actual_horizon_cumulative_gate_bound": 1,
+    "actual_horizon_negative_mass_bound": 1,
+    "actual_normalization_enclosure": 16,
+    "actual_projective_polynomial": 120,
+    "actual_q0_lower": 1,
+    "actual_seed": 1,
+    "actual_source_extract_match": 1,
+    "actual_tail_weight_bound": 1,
+    "actual_total_curvature_polynomial": 14,
+    "actual_weight_strict_positive": 136,
+    "actual_zero_entropic_loss": 120,
+    "anchor_transfer_binomial_identity": 2601,
+    "anchor_transfer_binomial_series_inverse": 289,
+    "anchor_transfer_exact_complement": 9,
+    "anchor_transfer_exact_weight_ratio": 9,
+    "anchor_transfer_exact_y": 9,
+    "anchor_transfer_geometric_domain": 3,
+    "control_coarsening": 1056,
+    "control_completion_product": 64,
+    "control_conjugate_pair_exponential": 32,
+    "control_curvature_exact_ratio": 1056,
+    "control_curvature_negative_mass_bound": 64,
+    "control_curvature_sandwich": 64,
+    "control_exact_cancellation": 1056,
+    "control_gate_gram_identity": 1056,
+    "control_gate_minimum_error": 1056,
+    "control_gate_variance_comparison": 1056,
+    "control_normalized_gate": 64,
+    "control_pole_mode_exact": 32,
+    "control_positive_no_loss": 32,
+    "control_same_local_curvature": 32,
+    "control_total_signed_mass": 64,
+    "control_total_variation_flux": 64,
+    "control_variation_monotone": 64,
+    "endpoint_abs_bound": 60,
+    "moving_anchor_diagonal_bound": 5,
+    "pinned_moment_extract": 1,
+    "pinned_original_source": 1,
+    "rational_log_T_bound": 1,
+    "small_curvature_explicit_bound": 22,
+    "small_curvature_modes_inside_both_disks": 22,
+    "small_curvature_noncollinear": 22,
+    "spectral_stretch_exact": 60,
+    "spectral_stretch_moving_bound": 60,
+    "spectral_stretch_zero_iff_center": 60
+  },
+  "interval_extract_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+  "predecessor": "6958e76c2c02250e34a22251239608247a80ea6c",
+  "schema": "SVC_T1_7_VARIATION_COMPLETION_V1",
+  "scope": {
+    "actual_finite_horizon_bound_analytic": true,
+    "actual_moment_intervals_replayed_not_fresh": true,
+    "all_depth_aggregate_curvature_bound_proved": false,
+    "all_depth_fixed_anchor_variation_bound_proved": false,
+    "new_zero_verification": false,
+    "rh_proved": false
+  },
+  "source_sha256": "1affc1af472425ebaeffbbdb2c637871bb8227494785d2b7d99b08c1455d186d",
+  "status": "PASS_EXACT_SOURCE_FINITE_HORIZON_ALL_DEPTH_GATE_OPEN",
+  "synthetic_controls": [
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 2
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 3
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 4
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 7
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 8
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 15
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 16
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 31
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "positive_measure",
+      "n": 32
+    },
+    {
+      "V": "1",
+      "gate_energy": "0",
+      "model": "synthetic_conjugate_pair",
+      "n": 2
+    },
+    {
+      "V": "2",
+      "gate_energy": "1/2",
+      "model": "synthetic_conjugate_pair",
+      "n": 3
+    },
+    {
+      "V": "2",
+      "gate_energy": "0",
+      "model": "synthetic_conjugate_pair",
+      "n": 4
+    },
+    {
+      "V": "8",
+      "gate_energy": "1/2",
+      "model": "synthetic_conjugate_pair",
+      "n": 7
+    },
+    {
+      "V": "8",
+      "gate_energy": "0",
+      "model": "synthetic_conjugate_pair",
+      "n": 8
+    },
+    {
+      "V": "128",
+      "gate_energy": "1/2",
+      "model": "synthetic_conjugate_pair",
+      "n": 15
+    },
+    {
+      "V": "128",
+      "gate_energy": "0",
+      "model": "synthetic_conjugate_pair",
+      "n": 16
+    },
+    {
+      "V": "32768",
+      "gate_energy": "1/2",
+      "model": "synthetic_conjugate_pair",
+      "n": 31
+    },
+    {
+      "V": "32768",
+      "gate_energy": "0",
+      "model": "synthetic_conjugate_pair",
+      "n": 32
+    }
+  ],
+  "total_assertions": 10802
+}
