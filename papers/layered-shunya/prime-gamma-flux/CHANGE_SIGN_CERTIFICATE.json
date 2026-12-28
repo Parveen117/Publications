@@ -1,0 +1,511 @@
+{
+  "status": "PASS_FINITE_CURVATURE_NOT_RH",
+  "source_extract_sha256": "baf11b6ff424c54a35258dd6988e0c4f484874b4177468f5d6292edc70c97d71",
+  "original_source_sha256": "cd5bd7e7a7f47b682a3e9cf4d325a99e55bfca84794817b931b0692b3d9ec7b0",
+  "exact_laurent_checks": 527,
+  "synthetic_change_controls": {
+    "positive": {
+      "polynomial": "128*x**2/5 - 64*x/5 + 2",
+      "M_E_P_N": [
+        "1",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    "negative": {
+      "polynomial": "-64*x**2 + 48*x - 8",
+      "M_E_P_N": [
+        "-2",
+        "2",
+        "0",
+        "2"
+      ]
+    },
+    "neutral_nonzero": {
+      "polynomial": "-64*x**2 + 40*x - 4",
+      "M_E_P_N": [
+        "0",
+        "4",
+        "2",
+        "2"
+      ]
+    }
+  },
+  "synthetic_signed_gram_determinant": "-1/262144",
+  "synthetic_transport_atom_checks": 3,
+  "actual_anchors": [
+    {
+      "s": 29,
+      "replayed_positive_wave_pivots": 64,
+      "largest_curvature_bank": {
+        "dimension": 31,
+        "wave_order": 63,
+        "normalized_det_lower_power10": -630,
+        "coefficient_curvature_lower_power10": -1365,
+        "normalized_signed_change_lower_power10": -1367
+      },
+      "bounds": [
+        {
+          "dimension": 1,
+          "wave_order": 3,
+          "normalized_det_lower_power10": -1,
+          "coefficient_curvature_lower_power10": -3,
+          "normalized_signed_change_lower_power10": -4
+        },
+        {
+          "dimension": 2,
+          "wave_order": 5,
+          "normalized_det_lower_power10": -1,
+          "coefficient_curvature_lower_power10": -7,
+          "normalized_signed_change_lower_power10": -8
+        },
+        {
+          "dimension": 3,
+          "wave_order": 7,
+          "normalized_det_lower_power10": -2,
+          "coefficient_curvature_lower_power10": -14,
+          "normalized_signed_change_lower_power10": -15
+        },
+        {
+          "dimension": 4,
+          "wave_order": 9,
+          "normalized_det_lower_power10": -3,
+          "coefficient_curvature_lower_power10": -23,
+          "normalized_signed_change_lower_power10": -24
+        },
+        {
+          "dimension": 5,
+          "wave_order": 11,
+          "normalized_det_lower_power10": -5,
+          "coefficient_curvature_lower_power10": -34,
+          "normalized_signed_change_lower_power10": -35
+        },
+        {
+          "dimension": 6,
+          "wave_order": 13,
+          "normalized_det_lower_power10": -8,
+          "coefficient_curvature_lower_power10": -47,
+          "normalized_signed_change_lower_power10": -48
+        },
+        {
+          "dimension": 7,
+          "wave_order": 15,
+          "normalized_det_lower_power10": -11,
+          "coefficient_curvature_lower_power10": -62,
+          "normalized_signed_change_lower_power10": -64
+        },
+        {
+          "dimension": 8,
+          "wave_order": 17,
+          "normalized_det_lower_power10": -15,
+          "coefficient_curvature_lower_power10": -80,
+          "normalized_signed_change_lower_power10": -81
+        },
+        {
+          "dimension": 9,
+          "wave_order": 19,
+          "normalized_det_lower_power10": -20,
+          "coefficient_curvature_lower_power10": -100,
+          "normalized_signed_change_lower_power10": -101
+        },
+        {
+          "dimension": 10,
+          "wave_order": 21,
+          "normalized_det_lower_power10": -26,
+          "coefficient_curvature_lower_power10": -123,
+          "normalized_signed_change_lower_power10": -124
+        },
+        {
+          "dimension": 11,
+          "wave_order": 23,
+          "normalized_det_lower_power10": -34,
+          "coefficient_curvature_lower_power10": -148,
+          "normalized_signed_change_lower_power10": -150
+        },
+        {
+          "dimension": 12,
+          "wave_order": 25,
+          "normalized_det_lower_power10": -43,
+          "coefficient_curvature_lower_power10": -176,
+          "normalized_signed_change_lower_power10": -178
+        },
+        {
+          "dimension": 13,
+          "wave_order": 27,
+          "normalized_det_lower_power10": -54,
+          "coefficient_curvature_lower_power10": -207,
+          "normalized_signed_change_lower_power10": -208
+        },
+        {
+          "dimension": 14,
+          "wave_order": 29,
+          "normalized_det_lower_power10": -66,
+          "coefficient_curvature_lower_power10": -240,
+          "normalized_signed_change_lower_power10": -242
+        },
+        {
+          "dimension": 15,
+          "wave_order": 31,
+          "normalized_det_lower_power10": -80,
+          "coefficient_curvature_lower_power10": -278,
+          "normalized_signed_change_lower_power10": -279
+        },
+        {
+          "dimension": 16,
+          "wave_order": 33,
+          "normalized_det_lower_power10": -96,
+          "coefficient_curvature_lower_power10": -318,
+          "normalized_signed_change_lower_power10": -319
+        },
+        {
+          "dimension": 17,
+          "wave_order": 35,
+          "normalized_det_lower_power10": -114,
+          "coefficient_curvature_lower_power10": -361,
+          "normalized_signed_change_lower_power10": -363
+        },
+        {
+          "dimension": 18,
+          "wave_order": 37,
+          "normalized_det_lower_power10": -134,
+          "coefficient_curvature_lower_power10": -408,
+          "normalized_signed_change_lower_power10": -410
+        },
+        {
+          "dimension": 19,
+          "wave_order": 39,
+          "normalized_det_lower_power10": -157,
+          "coefficient_curvature_lower_power10": -458,
+          "normalized_signed_change_lower_power10": -460
+        },
+        {
+          "dimension": 20,
+          "wave_order": 41,
+          "normalized_det_lower_power10": -182,
+          "coefficient_curvature_lower_power10": -512,
+          "normalized_signed_change_lower_power10": -514
+        },
+        {
+          "dimension": 21,
+          "wave_order": 43,
+          "normalized_det_lower_power10": -209,
+          "coefficient_curvature_lower_power10": -570,
+          "normalized_signed_change_lower_power10": -572
+        },
+        {
+          "dimension": 22,
+          "wave_order": 45,
+          "normalized_det_lower_power10": -238,
+          "coefficient_curvature_lower_power10": -631,
+          "normalized_signed_change_lower_power10": -633
+        },
+        {
+          "dimension": 23,
+          "wave_order": 47,
+          "normalized_det_lower_power10": -270,
+          "coefficient_curvature_lower_power10": -696,
+          "normalized_signed_change_lower_power10": -698
+        },
+        {
+          "dimension": 24,
+          "wave_order": 49,
+          "normalized_det_lower_power10": -305,
+          "coefficient_curvature_lower_power10": -765,
+          "normalized_signed_change_lower_power10": -767
+        },
+        {
+          "dimension": 25,
+          "wave_order": 51,
+          "normalized_det_lower_power10": -343,
+          "coefficient_curvature_lower_power10": -838,
+          "normalized_signed_change_lower_power10": -840
+        },
+        {
+          "dimension": 26,
+          "wave_order": 53,
+          "normalized_det_lower_power10": -383,
+          "coefficient_curvature_lower_power10": -916,
+          "normalized_signed_change_lower_power10": -918
+        },
+        {
+          "dimension": 27,
+          "wave_order": 55,
+          "normalized_det_lower_power10": -426,
+          "coefficient_curvature_lower_power10": -997,
+          "normalized_signed_change_lower_power10": -999
+        },
+        {
+          "dimension": 28,
+          "wave_order": 57,
+          "normalized_det_lower_power10": -473,
+          "coefficient_curvature_lower_power10": -1083,
+          "normalized_signed_change_lower_power10": -1085
+        },
+        {
+          "dimension": 29,
+          "wave_order": 59,
+          "normalized_det_lower_power10": -522,
+          "coefficient_curvature_lower_power10": -1172,
+          "normalized_signed_change_lower_power10": -1174
+        },
+        {
+          "dimension": 30,
+          "wave_order": 61,
+          "normalized_det_lower_power10": -574,
+          "coefficient_curvature_lower_power10": -1267,
+          "normalized_signed_change_lower_power10": -1269
+        },
+        {
+          "dimension": 31,
+          "wave_order": 63,
+          "normalized_det_lower_power10": -630,
+          "coefficient_curvature_lower_power10": -1365,
+          "normalized_signed_change_lower_power10": -1367
+        }
+      ]
+    },
+    {
+      "s": 31,
+      "replayed_positive_wave_pivots": 64,
+      "largest_curvature_bank": {
+        "dimension": 31,
+        "wave_order": 63,
+        "normalized_det_lower_power10": -563,
+        "coefficient_curvature_lower_power10": -1299,
+        "normalized_signed_change_lower_power10": -1301
+      },
+      "bounds": [
+        {
+          "dimension": 1,
+          "wave_order": 3,
+          "normalized_det_lower_power10": -1,
+          "coefficient_curvature_lower_power10": -3,
+          "normalized_signed_change_lower_power10": -4
+        },
+        {
+          "dimension": 2,
+          "wave_order": 5,
+          "normalized_det_lower_power10": -1,
+          "coefficient_curvature_lower_power10": -7,
+          "normalized_signed_change_lower_power10": -8
+        },
+        {
+          "dimension": 3,
+          "wave_order": 7,
+          "normalized_det_lower_power10": -2,
+          "coefficient_curvature_lower_power10": -14,
+          "normalized_signed_change_lower_power10": -15
+        },
+        {
+          "dimension": 4,
+          "wave_order": 9,
+          "normalized_det_lower_power10": -3,
+          "coefficient_curvature_lower_power10": -23,
+          "normalized_signed_change_lower_power10": -24
+        },
+        {
+          "dimension": 5,
+          "wave_order": 11,
+          "normalized_det_lower_power10": -5,
+          "coefficient_curvature_lower_power10": -33,
+          "normalized_signed_change_lower_power10": -35
+        },
+        {
+          "dimension": 6,
+          "wave_order": 13,
+          "normalized_det_lower_power10": -7,
+          "coefficient_curvature_lower_power10": -46,
+          "normalized_signed_change_lower_power10": -48
+        },
+        {
+          "dimension": 7,
+          "wave_order": 15,
+          "normalized_det_lower_power10": -9,
+          "coefficient_curvature_lower_power10": -61,
+          "normalized_signed_change_lower_power10": -62
+        },
+        {
+          "dimension": 8,
+          "wave_order": 17,
+          "normalized_det_lower_power10": -13,
+          "coefficient_curvature_lower_power10": -78,
+          "normalized_signed_change_lower_power10": -79
+        },
+        {
+          "dimension": 9,
+          "wave_order": 19,
+          "normalized_det_lower_power10": -17,
+          "coefficient_curvature_lower_power10": -97,
+          "normalized_signed_change_lower_power10": -99
+        },
+        {
+          "dimension": 10,
+          "wave_order": 21,
+          "normalized_det_lower_power10": -23,
+          "coefficient_curvature_lower_power10": -119,
+          "normalized_signed_change_lower_power10": -121
+        },
+        {
+          "dimension": 11,
+          "wave_order": 23,
+          "normalized_det_lower_power10": -29,
+          "coefficient_curvature_lower_power10": -143,
+          "normalized_signed_change_lower_power10": -145
+        },
+        {
+          "dimension": 12,
+          "wave_order": 25,
+          "normalized_det_lower_power10": -37,
+          "coefficient_curvature_lower_power10": -170,
+          "normalized_signed_change_lower_power10": -172
+        },
+        {
+          "dimension": 13,
+          "wave_order": 27,
+          "normalized_det_lower_power10": -46,
+          "coefficient_curvature_lower_power10": -199,
+          "normalized_signed_change_lower_power10": -201
+        },
+        {
+          "dimension": 14,
+          "wave_order": 29,
+          "normalized_det_lower_power10": -57,
+          "coefficient_curvature_lower_power10": -232,
+          "normalized_signed_change_lower_power10": -233
+        },
+        {
+          "dimension": 15,
+          "wave_order": 31,
+          "normalized_det_lower_power10": -70,
+          "coefficient_curvature_lower_power10": -267,
+          "normalized_signed_change_lower_power10": -269
+        },
+        {
+          "dimension": 16,
+          "wave_order": 33,
+          "normalized_det_lower_power10": -84,
+          "coefficient_curvature_lower_power10": -305,
+          "normalized_signed_change_lower_power10": -307
+        },
+        {
+          "dimension": 17,
+          "wave_order": 35,
+          "normalized_det_lower_power10": -100,
+          "coefficient_curvature_lower_power10": -346,
+          "normalized_signed_change_lower_power10": -348
+        },
+        {
+          "dimension": 18,
+          "wave_order": 37,
+          "normalized_det_lower_power10": -117,
+          "coefficient_curvature_lower_power10": -391,
+          "normalized_signed_change_lower_power10": -393
+        },
+        {
+          "dimension": 19,
+          "wave_order": 39,
+          "normalized_det_lower_power10": -137,
+          "coefficient_curvature_lower_power10": -439,
+          "normalized_signed_change_lower_power10": -440
+        },
+        {
+          "dimension": 20,
+          "wave_order": 41,
+          "normalized_det_lower_power10": -159,
+          "coefficient_curvature_lower_power10": -490,
+          "normalized_signed_change_lower_power10": -492
+        },
+        {
+          "dimension": 21,
+          "wave_order": 43,
+          "normalized_det_lower_power10": -183,
+          "coefficient_curvature_lower_power10": -544,
+          "normalized_signed_change_lower_power10": -546
+        },
+        {
+          "dimension": 22,
+          "wave_order": 45,
+          "normalized_det_lower_power10": -210,
+          "coefficient_curvature_lower_power10": -603,
+          "normalized_signed_change_lower_power10": -605
+        },
+        {
+          "dimension": 23,
+          "wave_order": 47,
+          "normalized_det_lower_power10": -238,
+          "coefficient_curvature_lower_power10": -664,
+          "normalized_signed_change_lower_power10": -666
+        },
+        {
+          "dimension": 24,
+          "wave_order": 49,
+          "normalized_det_lower_power10": -269,
+          "coefficient_curvature_lower_power10": -730,
+          "normalized_signed_change_lower_power10": -732
+        },
+        {
+          "dimension": 25,
+          "wave_order": 51,
+          "normalized_det_lower_power10": -303,
+          "coefficient_curvature_lower_power10": -799,
+          "normalized_signed_change_lower_power10": -801
+        },
+        {
+          "dimension": 26,
+          "wave_order": 53,
+          "normalized_det_lower_power10": -340,
+          "coefficient_curvature_lower_power10": -872,
+          "normalized_signed_change_lower_power10": -874
+        },
+        {
+          "dimension": 27,
+          "wave_order": 55,
+          "normalized_det_lower_power10": -379,
+          "coefficient_curvature_lower_power10": -949,
+          "normalized_signed_change_lower_power10": -951
+        },
+        {
+          "dimension": 28,
+          "wave_order": 57,
+          "normalized_det_lower_power10": -421,
+          "coefficient_curvature_lower_power10": -1031,
+          "normalized_signed_change_lower_power10": -1033
+        },
+        {
+          "dimension": 29,
+          "wave_order": 59,
+          "normalized_det_lower_power10": -465,
+          "coefficient_curvature_lower_power10": -1116,
+          "normalized_signed_change_lower_power10": -1118
+        },
+        {
+          "dimension": 30,
+          "wave_order": 61,
+          "normalized_det_lower_power10": -513,
+          "coefficient_curvature_lower_power10": -1205,
+          "normalized_signed_change_lower_power10": -1207
+        },
+        {
+          "dimension": 31,
+          "wave_order": 63,
+          "normalized_det_lower_power10": -563,
+          "coefficient_curvature_lower_power10": -1299,
+          "normalized_signed_change_lower_power10": -1301
+        }
+      ]
+    }
+  ],
+  "unbounded_positive_cone": {
+    "R": "137438953472/476837158203125",
+    "high_over_low_upper": "2199023255552/3814697265625",
+    "signed_change_lower_from_constants": "1615674010073/6013720521177",
+    "strict_uniform_cone_lower": "1/4",
+    "degree_cap": null,
+    "mixed_sign_example_eta": "19/21",
+    "mixed_sign_strict_lower": "241/1564",
+    "assumes_retained_S1_finite_height_theorem": true
+  },
+  "fresh_prime_gamma_evaluation": false,
+  "all_order_RH": false
+}
