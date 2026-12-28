@@ -70,6 +70,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Exact proofs](prime-gamma-flux/JOINT_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_joint_convergence.py) · [Certificate](prime-gamma-flux/JOINT_CONVERGENCE_CERTIFICATE.json). Exact finite-depth regeneration of actual prime–Gamma source from higher EMK residues; unconditional joint depth/seam scaling ph→τ has universal erfc(√τ) remaining-residue profile. Explicit all-depth spectral-blindness bound, prime-power extraction below all algebraic orders and exact complex-seam transverse shear coordinate. 27 rational interval regeneration controls. RH and fixed-ray K_T removal remain open.
 
+## Śūnya orthogonal convergence (SOC)
+
+[Exact proofs](prime-gamma-flux/ORTHOGONAL_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_orthogonal_convergence.py) · [Certificate](prime-gamma-flux/ORTHOGONAL_CONVERGENCE_CERTIFICATE.json). Actual prime-power squared energy has unconditional exact half-rate threshold and higher derivative pole orders; explicit arbitrary-phase finite-window orthogonality and exact weighted cut; actual arithmetic/Gamma/native EMK reconstruction; joint higher-power incomplete-Gamma convergence. Exact local-vs-global and finite-pole blindness. 21 prime–Gamma and three EMK comparisons replayed. RH and sharp fixed-ray K_T remain open.
+
 ## Śūnya conserved essence and complementary split defect (SCS)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
