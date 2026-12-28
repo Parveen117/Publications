@@ -1,0 +1,42 @@
+{
+  "status": "PASS_CONSERVED_SPLIT_AND_RESTRICTED_SIGN_NOT_RH",
+  "analytic_constants": {
+    "reference_anchor": 61,
+    "height_input": 3000000000000,
+    "wedge_l_le_L_times_k": 76839013728570452838,
+    "wedge_k_min": 1,
+    "warmup_k_threshold": 512,
+    "phase_rectangle_k_max": 375000000000,
+    "phase_rectangle_l_max": 461034082371422717027525442251212,
+    "endpoint_k_zero_all_l": true,
+    "other_unbounded_sector": "8*a*l >= max(T,12*(80*(8*k+20))^2)^3",
+    "capacity_squared_excess_upper": "58564/1296000000000000000001054152000000000000000214300317",
+    "peak_any_eta_capacity_squared_excess_upper": "1/36000000000000000000000000"
+  },
+  "actual_prime_gamma": {
+    "anchor": 61,
+    "Q_order": 40,
+    "Q_sha256": "be497a55a6e041f4e9696c352aef9b6466703e19a8bc61073a595d661cf9ec6a",
+    "precision_digits": 320,
+    "prime_cutoff": 65536,
+    "primes": 6542,
+    "prime_powers": 6635,
+    "maximum_checked_split_depth": 36,
+    "positive_branch_intervals": 703,
+    "local_conservation_overlaps": 666,
+    "row_total_overlaps": 37,
+    "ILC_EMK_interior_overlaps": 703
+  },
+  "synthetic": {
+    "synthetic_not_xi": true,
+    "conserved_mass": "367/2000",
+    "first_negative_branch_depth": 13,
+    "local_split_identity_checks": 820,
+    "cancellation_increment_checks": 40,
+    "strict_increment_count": 28,
+    "last_variation": "2947503598812025190282851477763724410563303707733456041/10995116277760000000000000000000000000000000000000000000"
+  },
+  "observable_split_growth_equivalence_symbolic": true,
+  "all_splits_sign_coherent_proved": false,
+  "RH_proved": false
+}
