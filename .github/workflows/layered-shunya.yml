@@ -16,7 +16,7 @@ permissions:
 jobs:
   exact-replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -37,6 +37,9 @@ jobs:
           python -B verify_sparse_gap.py
           python -B verify_noncollapse_rate.py
           python -B verify_diagonal_tangent.py
+          python -B verify_shear_damping.py
+          python -B verify_shear_undamped.py
+          python -B verify_shear_undamped.py --profile wide --dimension 68 --cutoff 65536
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - run: git diff --exit-code -- papers/layered-shunya
