@@ -1,0 +1,326 @@
+{
+  "actual_prime_lists_on_synthetic_metric": [
+    {
+      "absolute_symmetric_interval": [
+        "559160379283/500000000000",
+        "1118320758567/1000000000000"
+      ],
+      "cutoff": 3,
+      "prime_power_events": 2,
+      "relative_forward_interval": [
+        "1086943184409/1000000000000",
+        "108694318441/100000000000"
+      ],
+      "relative_reverse_interval": [
+        "464505593597/500000000000",
+        "185802237439/200000000000"
+      ],
+      "relative_symmetric_interval": [
+        "503988592901/500000000000",
+        "1007977185803/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "76774854539/62500000000",
+        "9827181381/8000000000"
+      ],
+      "cutoff": 5,
+      "prime_power_events": 4,
+      "relative_forward_interval": [
+        "239289304219/200000000000",
+        "149555815137/125000000000"
+      ],
+      "relative_reverse_interval": [
+        "859422975537/1000000000000",
+        "429711487769/500000000000"
+      ],
+      "relative_symmetric_interval": [
+        "256983687079/250000000000",
+        "1027934748317/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "336910431917/250000000000",
+        "1347641727669/1000000000000"
+      ],
+      "cutoff": 8,
+      "prime_power_events": 6,
+      "relative_forward_interval": [
+        "333033266797/250000000000",
+        "1332133067189/1000000000000"
+      ],
+      "relative_reverse_interval": [
+        "157281994169/200000000000",
+        "393204985423/500000000000"
+      ],
+      "relative_symmetric_interval": [
+        "1059271519017/1000000000000",
+        "529635759509/500000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "804264547003/500000000000",
+        "1608529094007/1000000000000"
+      ],
+      "cutoff": 16,
+      "prime_power_events": 10,
+      "relative_forward_interval": [
+        "23841418797/15625000000",
+        "1525850803009/1000000000000"
+      ],
+      "relative_reverse_interval": [
+        "141779774363/200000000000",
+        "88612358977/125000000000"
+      ],
+      "relative_symmetric_interval": [
+        "1117374837411/1000000000000",
+        "279343709353/250000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "2158315523709/1000000000000",
+        "215831552371/100000000000"
+      ],
+      "cutoff": 31,
+      "prime_power_events": 17,
+      "relative_forward_interval": [
+        "389833178861/250000000000",
+        "311866543089/200000000000"
+      ],
+      "relative_reverse_interval": [
+        "90623595959/125000000000",
+        "724988767673/1000000000000"
+      ],
+      "relative_symmetric_interval": [
+        "571080370779/500000000000",
+        "1142160741559/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "2842322888257/1000000000000",
+        "1421161444129/500000000000"
+      ],
+      "cutoff": 64,
+      "prime_power_events": 27,
+      "relative_forward_interval": [
+        "1711398813487/1000000000000",
+        "106962425843/62500000000"
+      ],
+      "relative_reverse_interval": [
+        "683840115603/1000000000000",
+        "170960028901/250000000000"
+      ],
+      "relative_symmetric_interval": [
+        "239523892909/200000000000",
+        "598809732273/500000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "3898595626837/1000000000000",
+        "1949297813419/500000000000"
+      ],
+      "cutoff": 127,
+      "prime_power_events": 43,
+      "relative_forward_interval": [
+        "1780931385843/1000000000000",
+        "445232846461/250000000000"
+      ],
+      "relative_reverse_interval": [
+        "42366609977/62500000000",
+        "677865759633/1000000000000"
+      ],
+      "relative_symmetric_interval": [
+        "614699286369/500000000000",
+        "1229398572739/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "270024835053/50000000000",
+        "5400496701061/1000000000000"
+      ],
+      "cutoff": 256,
+      "prime_power_events": 70,
+      "relative_forward_interval": [
+        "1854091070199/1000000000000",
+        "9270455351/5000000000"
+      ],
+      "relative_reverse_interval": [
+        "667819544389/1000000000000",
+        "66781954439/100000000000"
+      ],
+      "relative_symmetric_interval": [
+        "630477653647/500000000000",
+        "252191061459/200000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "7634897290683/1000000000000",
+        "1908724322671/250000000000"
+      ],
+      "cutoff": 511,
+      "prime_power_events": 116,
+      "relative_forward_interval": [
+        "1879714084311/1000000000000",
+        "234964260539/125000000000"
+      ],
+      "relative_reverse_interval": [
+        "671817441267/1000000000000",
+        "167954360317/250000000000"
+      ],
+      "relative_symmetric_interval": [
+        "1275765762789/1000000000000",
+        "127576576279/100000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "5366524890769/500000000000",
+        "10733049781539/1000000000000"
+      ],
+      "cutoff": 1024,
+      "prime_power_events": 198,
+      "relative_forward_interval": [
+        "1916704506559/1000000000000",
+        "5989701583/3125000000"
+      ],
+      "relative_reverse_interval": [
+        "668943829601/1000000000000",
+        "334471914801/500000000000"
+      ],
+      "relative_symmetric_interval": [
+        "16160302101/12500000000",
+        "1292824168081/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "15097312493177/1000000000000",
+        "7548656246589/500000000000"
+      ],
+      "cutoff": 2047,
+      "prime_power_events": 339,
+      "relative_forward_interval": [
+        "388941825033/200000000000",
+        "972354562583/500000000000"
+      ],
+      "relative_reverse_interval": [
+        "133285235451/200000000000",
+        "83303272157/125000000000"
+      ],
+      "relative_symmetric_interval": [
+        "130556765121/100000000000",
+        "1305567651211/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    },
+    {
+      "absolute_symmetric_interval": [
+        "10695007233723/500000000000",
+        "21390014467447/1000000000000"
+      ],
+      "cutoff": 4096,
+      "prime_power_events": 604,
+      "relative_forward_interval": [
+        "978000521403/500000000000",
+        "1956001042807/1000000000000"
+      ],
+      "relative_reverse_interval": [
+        "66796041279/100000000000",
+        "667960412791/1000000000000"
+      ],
+      "relative_symmetric_interval": [
+        "655990363899/500000000000",
+        "1311980727799/1000000000000"
+      ],
+      "synthetic_exponent_abs": "1/2"
+    }
+  ],
+  "actual_source_bound_arithmetic": {
+    "absolute_metric_exponent_upper": "1/10^23",
+    "anchor": "3249/4",
+    "archive_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+    "imported_height": "3000000000000",
+    "log_generator_norm_upper": "5",
+    "relative_orientation_uniform_upper": "97/10^23",
+    "relative_seed_limit_upper": "113/10^57",
+    "relative_seed_uniform_upper": "11/10^54",
+    "relative_symmetric_limit_upper": "101/10^48",
+    "relative_symmetric_uniform_upper": "97/10^46",
+    "signed_seam_transfer_constant": "12"
+  },
+  "checks_by_group": {
+    "T1_relative_cut_difference": 49,
+    "T1_relative_cut_involution": 7,
+    "T1_relative_reversal": 49,
+    "T1_relative_zero_covariance": 343,
+    "T1_signed_pairing_preservation": 7,
+    "T1_signed_transport_preservation": 7,
+    "T1_three_cut_composition": 343,
+    "T2_Chebyshev_triangular_pivot": 31,
+    "T2_distinct_prime_power": 604,
+    "T2_independent_primality": 4095,
+    "T2_independent_von_mangoldt_support": 4095,
+    "T2_integer_factorization": 4095,
+    "T2_prime_log_divisor_identity": 4095,
+    "T3_Chebyshev_log_base_control": 1,
+    "T3_Chebyshev_lower_constant": 1,
+    "T3_actual_symbolic_Abel": 36,
+    "T3_conservative_orientation_bound": 12,
+    "T3_conservative_symmetric_bound": 12,
+    "T3_finite_actual_Chebyshev_lower": 4095,
+    "T3_finite_actual_Chebyshev_upper": 4095,
+    "T3_small_cutoff_constant": 1,
+    "T3_zero_strain_baseline": 12,
+    "T5_complementary_mass": 192,
+    "T5_formal_prime_readout_preserved": 192,
+    "T7_fixture_uniform_inverse": 100,
+    "T7_fixture_uniform_upper": 100,
+    "T7_signed_forward_Volterra": 100,
+    "T7_signed_inverse_Volterra": 100,
+    "T7_transfer_constant": 1,
+    "T8_actual_prime_nonunitary_absolute_average": 12,
+    "T8_actual_prime_orientation_separation": 12,
+    "T8_actual_prime_positive_relative_reserve": 12,
+    "T8_nonisometric_signed_transport": 1,
+    "actual_anchor": 1,
+    "actual_d_bound": 1,
+    "actual_h_bound": 1,
+    "actual_inherited_Delta_bound": 1,
+    "actual_limit_seed_bound": 1,
+    "actual_limit_symmetric_bound": 1,
+    "actual_log2_rational_enclosure": 1,
+    "actual_log_generator_bound": 1,
+    "actual_relative_orientation_bound": 1,
+    "actual_relative_seed_bound": 1,
+    "actual_relative_symmetric_bound": 1,
+    "actual_source_curvature": 1,
+    "actual_source_pin": 1,
+    "actual_source_status": 1
+  },
+  "exact_checks": 26921,
+  "prime_count": 564,
+  "prime_power_count": 604,
+  "prime_sieve_limit": 4096,
+  "proof_sha256": "63d0ebc59046c5167bb33970d51a9de77dc1d82a3f0f9f51b34b999de6ddbd17",
+  "scope": "Exact finite controls, archived actual source intervals and actual prime weights through specified cutoff. Synthetic metric controls are NOT the actual source spectrum. Written proofs establish all-scale bounds and limits; no RH proof or new zero verification.",
+  "status": "PASS_RPT_T1_T8_EXACT_CONTROLS",
+  "verifier_sha256": "ecc4af2c1e692db0fa167f5eef38ce18fc1c40dc3119b36eb7372f9d10f16123"
+}
