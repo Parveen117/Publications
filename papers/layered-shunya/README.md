@@ -78,6 +78,11 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Exact proof](prime-gamma-flux/PRIME_CHANGE_OBJECT.md) · [Python](prime-gamma-flux/verify_prime_change_object.py) · [Certificate](prime-gamma-flux/PRIME_CHANGE_OBJECT_CERTIFICATE.json). Uses T24, T59, SC-05, MR-01 and F00H to reconstruct the actual von Mangoldt source via finite-prime factorial cuts. Both nonnegative change-current channels decrease under insertion, and the first omitted prime seam has an exact one-sided defect. Signed monotonicity fails for the actual same prime insertion at x=14 and x=35. Sharp fixed-prime-block worst-sign growth is of order √x log x despite exact local divisor cancellation. Global weighted change-current completion has an exact total-variation norm identity and a sharp integration loss at scale s=3/2. No RH closure or arbitrary-sign global bound is claimed.
 
+## Moving prime-block signed seam balance — PSB-T1–5
+
+[Proof](prime-gamma-flux/PRIME_SIGNED_BALANCE.md) · [Python](prime-gamma-flux/verify_prime_signed_balance.py) · [Certificate](prime-gamma-flux/PRIME_SIGNED_BALANCE_CERTIFICATE.json). Actual growing prime block through √(2x) leaves only omitted prime letters, with exact signed seam identity J=A−H. The terminal channel has a strictly positive correction and the two full blocks share every fixed inverse-logarithm coefficient (using the classical quantitative PNT). The exact remaining centered-prime correlation must still be bounded at subpower scale for RH; no new PNT error bound or RH proof. 6,145 exact finite controls.
+
+
 ## Thin-seam RH closure audit (unresolved)
 
 [Proof attempt and exact bounds](prime-gamma-flux/THIN_SEAM_CLOSURE_AUDIT.md) · [Python](prime-gamma-flux/verify_thin_seam.py) · [Certificate](prime-gamma-flux/THIN_SEAM_CERTIFICATE.json). RH closure attempt, not a proof: zero-thickness distributional trace, exact complementary Poisson defect and integrated total Λ real shear (Poisson–Jensen/BSY relation); ordinary thin-defect limit zero unconditionally, but normalized rate only bounded by <1.5e−12 through actual prime–Gamma and published count inputs. Explicit counter-control of the zero-thickness inference. RH and fixed-ray K_T remain unresolved.
