@@ -6,6 +6,7 @@
   "bulk_and_signed_insertion_equalities": 1275,
   "first_missing_prime_seam_equalities": 52,
   "opposite_sign_same_prime_controls": 2,
+  "weighted_typed_path_equalities": 12,
   "terminal_arbitrary_sign_controls": [
     {
       "P": 1,
