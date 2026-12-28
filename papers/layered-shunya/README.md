@@ -78,6 +78,33 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof attempt and exact bounds](prime-gamma-flux/THIN_SEAM_CLOSURE_AUDIT.md) · [Python](prime-gamma-flux/verify_thin_seam.py) · [Certificate](prime-gamma-flux/THIN_SEAM_CERTIFICATE.json). RH closure attempt, not a proof: zero-thickness distributional trace, exact complementary Poisson defect and integrated total Λ real shear (Poisson–Jensen/BSY relation); ordinary thin-defect limit zero unconditionally, but normalized rate only bounded by <1.5e−12 through actual prime–Gamma and published count inputs. Explicit counter-control of the zero-thickness inference. RH and fixed-ray K_T remain unresolved.
 
+
+### Exact remaining arithmetic task
+
+The thin-seam limit is unconditional: B(b) = O(b), with the positive
+rate sum S = lim_(b->0) B(b)/b bounded by 1.5e-12. RH requires B(b) = o(b),
+not merely B(b) -> 0. A finite-profile Python replay cannot certify S=0.
+
+A concrete sufficient source theorem (PSC-T2/T4) is: for every
+epsilon>0, establish an effective C_epsilon independent of u and v,
+such that for all 1<=u<=v<=2u,
+
+    |sum_(k<=v) mu(k)/sqrt(k) [G(v/k)-G(u/k)]| <= C_epsilon u^epsilon,
+
+where G(x)=0 for x<=1, and for x>1 G is the exact factorial seam
+primitive defined in [PSC](prime-gamma-flux/PRIME_SEAM_COHERENCE.md).
+This is a signed cancellation estimate for the actual arithmetic
+source, not an axiom of the cut. PSC proves that this bound is
+RH-equivalent; it has not established the bound itself. Its proof
+would close the shear rate and hence RH. Intrinsic refinement,
+positive individual prime weights, finite certificates and exact
+complementary identities do not establish this cancellation.
+
+The integrated PR collects the 12 dependent RH continuations
+(#357–#368) without discarding their original commits. CI replays the
+committed finite certificates and checks their outputs have not
+changed; CI success is not an RH proof.
+
 ## Śūnya conserved essence and complementary split defect (SCS)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
