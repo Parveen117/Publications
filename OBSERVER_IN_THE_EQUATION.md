@@ -21,16 +21,6 @@ The two complementary-channel terms cannot in general be recovered from the comp
 
 Identical spectra are not automatically identical operators, relations or geometries. The result is a scoped non-identifiability theorem with explicit repair channels, not a rejection of spectral methods.
 
-## 3. Mathematics can specify what to observe next
-
-[MR-02 — Path blindness and minimal memory repair](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/02_path_blindness_minimal_memory_repair.md): for a finite linear carrier, an endpoint observation map `E` and linear target `Π`, the target is determined by the endpoint exactly when
-
-```text
-ker E ⊆ ker Π.
-```
-
-If not, the minimum number of supplementary scalar linear observations is `rank(Π restricted to ker E)`. This specifies a mathematical requirement on the next reading; it does not require guessing a missing state. [MR-04 — Future-complete linear recognition](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/04_future_complete_linear_recognition.md) treats future response memory on its stated linear action carrier. [Memory certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/MEMORY_CERTIFICATE.json).
-
 **[ES-1–42 · An evolving screen with a fixed cut](papers/emk-evolving-screen/README.md)** asks what a receiver can recover from the same incoming signal. [The two-reading theorem](papers/emk-evolving-screen/THEOREM.md) gives a minimum geometric cost under bounded errors. [The curvature comparison](papers/emk-evolving-screen/CURVATURE.md) holds that cost fixed and varies how the receiver follows its first reading. The order response can vanish or have either sign. [Exact Python record](papers/emk-evolving-screen/certificate.json).
 
 [ES-8–12](papers/emk-evolving-screen/PRESENT.md) ask when a present signal suffices without an old sample. [ES-13–15](papers/emk-evolving-screen/AUTONOMY.md) derive the accuracy limit imposed by a missing branch. [ES-16–18](papers/emk-evolving-screen/SELF_RESPONSE.md) compare a flat direction-only receiver with a closed, state-dependent one. A control retains the same curvature while losing the complete projected signal. [Autonomous model replay](papers/emk-evolving-screen/autonomous.json).
@@ -42,6 +32,16 @@ If not, the minimum number of supplementary scalar linear observations is `rank(
 [ES-31–33](papers/emk-evolving-screen/COLLECTIVE_SCREEN.md) recover a signed curvature component from two opposite contacts and predict the next screen from three real coordinates. [ES-34–36](papers/emk-evolving-screen/RETURN_WINDING.md) show why four identical contacts can return every source record while reversing a carried axis. The closed family of relative orientations has a fixed total curvature. [Exact replay](papers/emk-evolving-screen/orientation.json).
 
 [ES-37–39](papers/emk-evolving-screen/RELATION_METRIC.md) derive the invariant metric of centered, normalized relations and test when a contact follows its geodesic. [ES-40–42](papers/emk-evolving-screen/RELATIVE_ACCELERATION.md) separate relative acceleration from the effects of a drive or a reduced display. Keeping the sum of two existing readings distinguishes sectional values $7/4$ and $4$. [Exact verification](papers/emk-evolving-screen/geodesic.json).
+
+## 3. Mathematics can specify what to observe next
+
+[MR-02 — Path blindness and minimal memory repair](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/02_path_blindness_minimal_memory_repair.md): for a finite linear carrier, an endpoint observation map `E` and linear target `Π`, the target is determined by the endpoint exactly when
+
+```text
+ker E ⊆ ker Π.
+```
+
+If not, the minimum number of supplementary scalar linear observations is `rank(Π restricted to ker E)`. This specifies a mathematical requirement on the next reading; it does not require guessing a missing state. [MR-04 — Future-complete linear recognition](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/04_future_complete_linear_recognition.md) treats future response memory on its stated linear action carrier. [Memory certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/893fdfad347d1560db506f841e1a47ae726a3250/theorum/morphic_recognition/MEMORY_CERTIFICATE.json).
 
 ## 4. Geometry, measure and measurement
 
