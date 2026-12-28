@@ -1,0 +1,83 @@
+{
+  "constants": {
+    "checks": {
+      "log_10000_gt_9": true,
+      "log_1000_gt_6": true,
+      "log_8_lt_3": true,
+      "log_4pi_lt_3": true,
+      "log_H_gt_28": true,
+      "log_H_lt_29": true,
+      "log_36H2_gt_60": true,
+      "small_p_exponent_lt_log2": true,
+      "density_after_two_endpoint_errors": true,
+      "endpoint_errors_per_slab_lt_1_over_1000": true,
+      "count_upper_error": true,
+      "gamma_fourth_tail_constant": true,
+      "angle_lower_factor": true,
+      "angle_upper_factor": true,
+      "first_band_angle_reduced_min": true,
+      "first_band_cos_upper": true,
+      "band_2_baseline": true,
+      "band_3_baseline": true,
+      "band_4_baseline": true,
+      "total_baseline_margin": true,
+      "small_p_phase_upper_lt_pi": true,
+      "small_p_baseline_minus_tail": true,
+      "large_u_inverse_power": true,
+      "small_u_log_integral": true,
+      "log_T_plus_one_div_six": true,
+      "log_T_count_error_twice": true,
+      "exp2_lt_8": true,
+      "coarse_relative_penalty": true,
+      "exp36_lt_44e14": true,
+      "exp_16_over25_times36_lt_27e9": true,
+      "exp37_lt_118e14": true,
+      "exp_16_over25_times37_lt_2e10": true,
+      "relative_cost_until36_lt_7": true,
+      "relative_cost_until37_lt_149_over10": true,
+      "lower_baseline_2_to36": true,
+      "lower_baseline_36_to37": true,
+      "lower_baseline_below2": true,
+      "count_slack_for_two_added_zeros": true,
+      "mock_quartet_log_coefficient_positive": true,
+      "exp38_gt_31e15": true,
+      "method_does_not_certify_38": true,
+      "log_38H2_lt_64": true,
+      "ordinary_Li_floor": true,
+      "native_b_57_over_2_floor": true,
+      "uniform_native_57_over_2_to_30_floor": true
+    },
+    "verified_height": "3000000000000",
+    "p_max": "333000000000000000000000000",
+    "baseline_fraction": "113/400",
+    "relative_penalty_upper_36": "7662320006633/1215000000000",
+    "relative_penalty_upper_37": "3661567203669623/246420000000000",
+    "depth_bounds": {
+      "ordinary_Li": {
+        "anchor": "1/2",
+        "positive_li_through": "666000000000000000000000000",
+        "positive_flux_through": "665999999999999999999999999"
+      },
+      "native_b_57_over_2": {
+        "anchor": "57/2",
+        "positive_li_through": "11684210526315789473684210",
+        "positive_flux_through": "11684210526315789473684209"
+      },
+      "uniform_native_57_over_2_to_30": {
+        "anchor": "30",
+        "positive_li_through": "11100000000000000000000000",
+        "positive_flux_through": "11099999999999999999999999"
+      }
+    }
+  },
+  "controls": {
+    "control": "synthetic finite products; not actual zero counts",
+    "mock_verified_height": 2,
+    "first_offline_height": 3,
+    "online_positive_count": 180,
+    "first_negative_li": 20,
+    "first_negative_flux": 19,
+    "exact_generator_flux_rows": 99
+  },
+  "scope": "analytic finite-region implication from cited zero verification and counting theorem, no newly checked zeta zeros or all-depth RH proof"
+}
