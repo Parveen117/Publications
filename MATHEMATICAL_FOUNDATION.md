@@ -4,10 +4,13 @@ Author: Monty Dabas. Updated: 17 October 2026.
 
 The common mathematical foundation is **Morphic operator algebra and its recognition/cut calculus**. In standard subject terms this crosses associative noncommutative algebra, graded algebra, representation/module theory, Lie derivations, cocycle/path memory and noncommutative differential geometry. Completion adds functional analysis under stated norms. UGD adds a structured numeral and conserved-ledger layer. These are connected layers, not competing replacements for one another.
 
+**[Measure theory and integration](MEASURE_THEORY.md)** · 22 December 2026. Read the T01 refinement-count construction, the corrected tail-multiplier estimate and the rational UGD action together. [IO-6](papers/invariants-of-incomplete-observation/THEOREM.md#7-io-6-native-refinement-and-completion) gives a bounded simple-function criterion for how many response levels remain visible under completion.
+
 ## What the existing sources already provide
 
 | Mathematical layer | Source and exact role |
 | --- | --- |
+| **EMK Topology (Cut Topology)** | [Cut-first foundational route](EMK_CUT_TOPOLOGY.md): cut-stable topology, retained cut memory, sheet rotation rather than gluing, seam cohomology and winding/index results in declared sectors. This layer informs the geometry and calculus without supplying a metric or universal derivation by assumption. |
 | Native scalar Euler formula | [F00-E](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/3cc5a33b05c16d59c90994ddda69dedc0d392424/theorems/foundation/F00E_NATIVE_EULER_FROM_IOTA_COMPLEX.md): completed cut-scalar arithmetic and Euler construction. |
 | Generalized Euler / EMK transport | [T55](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/3cc5a33b05c16d59c90994ddda69dedc0d392424/theorum/55_generalized_euler_emk_dock_theorem.md): phase/seam exchange, mixed loop bracket and determinant-channel exchange. The scalar Euler formula and this operator transport result have distinct scopes. |
 | Morphic Algebra | [Current source archive](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/3cc5a33b05c16d59c90994ddda69dedc0d392424/operator_foundation/sources/rkf_reference/theorum/morphic_algebra): typed composition, overlay, collapse, derivations, cocycles and representation layers. Its audit preserves conditional/open obligations. |
