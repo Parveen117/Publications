@@ -1,0 +1,26 @@
+name: Lambda tower necessity exact replay
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'papers/lambda-tower-necessity/**'
+      - '.github/workflows/lambda-tower-necessity.yml'
+  pull_request:
+    paths:
+      - 'papers/lambda-tower-necessity/**'
+      - '.github/workflows/lambda-tower-necessity.yml'
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - run: python -B papers/lambda-tower-necessity/verify.py --check
+      - run: git diff --exit-code -- papers/lambda-tower-necessity

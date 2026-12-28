@@ -1,0 +1,100 @@
+[
+  {
+    "name": "NP-1",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/ugd-kahler-propagation/NATIVE_PROPAGATION_ACTION.md",
+    "blob": "368212d54b3956d0a7e8886cda3dd8050ca3a997"
+  },
+  {
+    "name": "MG-1–8",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/ugd-kahler-propagation/NATIVE_METRIC_DYNAMICS.md",
+    "blob": "603a0e04a118ece4edcf4ea3df36b5142570e678"
+  },
+  {
+    "name": "EMK-1 and T1",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/emk-ugd-algebra/README.md",
+    "blob": "33c86acf1cbff1238df18d34aa62bedc78d74161"
+  },
+  {
+    "name": "EMK-C1",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/emk-ugd-algebra/CONNECTION_CALCULUS.md",
+    "blob": "d07f13191ce6443ca54966b0e751a585108254d2"
+  },
+  {
+    "name": "EMK-G1–3",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/emk-recognition-geometry/README.md",
+    "blob": "5aa32e20b1b8c74cccff7aab2b07cb682b7eb8fd"
+  },
+  {
+    "name": "QG-1–5",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/uncut-cut-measurement/QUANTUM_EMK_LOCAL_GEOMETRY.md",
+    "blob": "22a25503177fe9256c4c06c4ca799d13014fca6d"
+  },
+  {
+    "name": "Helical response",
+    "repo": "Parveen117/Publications",
+    "commit": "decba766cc50be5dad6ca5bc790c6ae215611dc9",
+    "path": "papers/uncut-cut-measurement/NATIVE_IOTA_HELICAL_RESPONSE.md",
+    "blob": "eeab6b70e61d4cb21219afc64e83e87a95930aaf"
+  },
+  {
+    "name": "R10",
+    "repo": "Parveen117/Recognition-Physics-Derivations",
+    "commit": "c1f05240fd314915ab173e2472c4ee55a83f5c8a",
+    "path": "02-relational-response/NATIVE_CURVATURE_DESCENT_R10.md",
+    "blob": "c4c2cd046343ab4382d2400d8039f13f64eafe17"
+  },
+  {
+    "name": "R11",
+    "repo": "Parveen117/Recognition-Physics-Derivations",
+    "commit": "c1f05240fd314915ab173e2472c4ee55a83f5c8a",
+    "path": "02-relational-response/SPECTRAL_CURVATURE_OBSERVER_R11.md",
+    "blob": "d003e6f8513ca36b7a9b17dbf8b8ffd6b1d6545c"
+  },
+  {
+    "name": "R12",
+    "repo": "Parveen117/Recognition-Physics-Derivations",
+    "commit": "c1f05240fd314915ab173e2472c4ee55a83f5c8a",
+    "path": "02-relational-response/OBSERVER_METRIC_FOUNDATION_R12.md",
+    "blob": "246fc0f9fd40e2c4af08eb61a00c0acd9b3c34ab"
+  },
+  {
+    "name": "Gauge and gravity",
+    "repo": "Parveen117/Recognition-Physics-Derivations",
+    "commit": "c1f05240fd314915ab173e2472c4ee55a83f5c8a",
+    "path": "02-relational-response/NATIVE_GAUGE_GRAVITY_BRIDGE.md",
+    "blob": "7b839e7452ee8613d2f80c6f79fec39591192c2f"
+  },
+  {
+    "name": "RSC",
+    "repo": "Parveen117/Recognition-Kernel-Framework",
+    "commit": "9e6d0796297130aa14a4ef7ee2debbdc51c35c8d",
+    "path": "theorum/24_clock_free_recognition_seam_cut_calculus.md",
+    "blob": "f596ca3c9f9540465b3ad55fd8baf2ea33e9ab26"
+  },
+  {
+    "name": "MR-07",
+    "repo": "Parveen117/Recognition-Kernel-Framework",
+    "commit": "9e6d0796297130aa14a4ef7ee2debbdc51c35c8d",
+    "path": "theorum/morphic_recognition/07_holonomy_area_scaling.md",
+    "blob": "ebd435e979c676ae5d88551f706084eae0178b75"
+  },
+  {
+    "name": "Bilateral jet flow",
+    "repo": "Parveen117/Recognition-Kernel-Framework",
+    "commit": "9e6d0796297130aa14a4ef7ee2debbdc51c35c8d",
+    "path": "theorum/43_bilateral_jet_flow_recognition_capstone_theorem.md",
+    "blob": "95a83b98f79005cc00a2d718f717bad575196af3"
+  }
+]

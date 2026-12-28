@@ -56,6 +56,7 @@ jobs:
           python -B verify_shunya_variation_completion.py --check
           python -B verify_aggregate_curvature_tower.py --check
           python -B verify_shunya_curvature_recovery.py --check
+          python -B verify_shunya_source_faithfulness.py --check
           # Replay the independent native-curvature/information-flatness certificate.
           python -B verify_shunya_information_flatness.py --check
           python -B verify_relative_shunya_prime_transport.py --check
