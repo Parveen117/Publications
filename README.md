@@ -191,6 +191,10 @@ Two responses can have the same cost, the same score and the same bit while poin
 
 A separate [isotropic pressure estimate](papers/einstein-wilson-observations/PRESSURE.md) verifies the premise of [Truth Mines #1247](https://github.com/tomato414941/truth-mines/pull/1247) at strong coupling. Generic gravitational collapse and the four-dimensional continuum mass gap remain open here.
 
+## Can the starting state return?
+
+**[EMK cut feedback · SQ-1–6](papers/emk-cut-feedback/README.md)** Two coupled squares give 256 → 128 → 64 possible settings when every comparison uses the same preparation. Recomputing after each flip preserves all 256. On five squares, even the entire answer stream can hide whether the starting state will return. [An exact criterion](papers/emk-cut-feedback/OBSERVERS.md) specifies which extra observations resolve it. [Python replay](papers/emk-cut-feedback/verify.py) · [Certificate](papers/emk-cut-feedback/certificate.json) · [Assumptions and classical comparisons](papers/emk-cut-feedback/SOURCES.md). The update schedule is an explicit input.
+
 ## Which full turn makes a unitary path shortest?
 
 **[Four results on winding and distance in U(n)](papers/unitary-winding/README.md)** · [Mathematical proofs](papers/unitary-winding/THEOREM.md) · [Python verifier](papers/unitary-winding/verify_winding.py) · [Exact certificate](papers/unitary-winding/certificate.json)
