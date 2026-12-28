@@ -86,6 +86,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md) · [Python](prime-gamma-flux/verify_shunya_scale_correlation.py) · [Certificate](prime-gamma-flux/SHUNYA_SCALE_CORRELATION_CERTIFICATE.json). Exact common-mode prime insertion preserves the signed difference and has zero cutoff holonomy; dyadic scale innovation cancels the linear bulk and has a finite actual prime-power kernel. Exact normalized cross-correlation and quadratic flux reconstruct the seam from innovations; the intrinsic innovation exponent equals PSC's zero-displacement exponent. Exponentially weighted innovation/correlation summability is equivalent to RH, not yet proved. Mellin non-erasure and modified-bulk negative control show preservation alone cannot force contraction. 2,303 exact finite controls; no RH proof.
 
+## Prime–Gamma directed strain — PGS-T1–7
+
+[Proof](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN.md) · [Python](prime-gamma-flux/verify_prime_gamma_directed_strain.py) · [Certificate](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN_CERTIFICATE.json) — Exact zero-free Gamma separation and actual Euler-anchor/critical-line gap; native transverse resolvent divided differences positive through order 749,999,999,999, with explicit bound 124/T^(2m+1). Fresh four-anchor rational Euler intervals, theoretical critical-line target enclosures, and rigorous integral tail. Exact strain cancellation remains open; 9,426 finite exact checks.
+
 ## Prime-mass local generator — PML-T1–5
 
 [Proof](prime-gamma-flux/PRIME_MASS_LOCAL_GENERATOR.md) · [Python](prime-gamma-flux/verify_prime_mass_local_generator.py) · [Certificate](prime-gamma-flux/PRIME_MASS_LOCAL_GENERATOR_CERTIFICATE.json) — Actual consecutive prime-power mass insertion selects the same source generator at every fixed logarithmic order; unconditional summability of the quadratic relative metric reserve, normalized local leading coefficient, and exact no-cancellation directed path variation. Summable local errors do not establish RH. 2,682 exact finite controls.
