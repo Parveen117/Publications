@@ -26,4 +26,5 @@ jobs:
           python-version: '3.12'
       - run: python -B papers/layered-shunya/verify.py --require-source
       - run: python -B papers/layered-shunya/verify_cut_action.py
+      - run: python -B papers/layered-shunya/verify_generator_closure.py --require-source
       - run: git diff --exit-code -- papers/layered-shunya

@@ -18,3 +18,14 @@ Run from the repository root:
 The first script checks the source extract against the existing pinned ILC certificate when available, replays interval-LDL and exact rational controls, and verifies the T5 coefficient and trace-bound arithmetic. The second tests the stationary update and its nonunique branch control. No predecessor packet is changed. The written proofs, rather than numerical examples, establish the finite general and conditional infinite statements. Classical mathematical tools are acknowledged in the proof.
 
 **Why it matters:** the amount of minimal supplementary information, the intermediate reflection and the positive refinement cost no longer have to be assigned independently once the admitted positive source response and declared cut-action principle are fixed. Any physical realization still needs a source, observation protocol and physical calibration.
+
+
+## Final stationary generator closure (SGC-1–7)
+
+[Full generator-closure proof](GENERATOR_CLOSURE.md) · [Exact dependency-free replay](verify_generator_closure.py)
+
+The native stationary action is equivalent to D_s G=0 for intrinsic relative change G=(D_s J)J. This selects an exponential motion from the source endpoints without a supplied future generator. One master generator yields every smaller admitted source law by composable recognition of its even return. Finite generators cannot be linearly intertwined across strict consecutive depths. The first visible new cyclic-seed integer return is exactly 2N, with difference 2^(4N−1) h_N. All seven actual bounds are verified, together with variable-speed, noncommuting-loop and decoupled-source counterexamples.
+
+    python3.12 -B papers/layered-shunya/verify_generator_closure.py --require-source
+
+This closes the stationary positive cut branch with its specified source, affine seam convention and cut action; it does not make literal zero sufficient to select motion, remove the holonomy condition, prove RH or identify a physical universal clock.
