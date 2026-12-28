@@ -1,0 +1,105 @@
+{
+  "status": "PASS_RESTRICTED_MIXED_CLOSURE_NOT_RH",
+  "analytic_constants": {
+    "root_threshold": "1/1000000000000000000000",
+    "root_interval": [
+      "1/1000000000000000000000",
+      "1"
+    ],
+    "arbitrary_signed_base_degree": 3,
+    "arbitrary_finite_word_length": true,
+    "arbitrary_exceptional_real_cuts": 3,
+    "four_bands_relative_to_V": [
+      [
+        "1",
+        "21/20"
+      ],
+      [
+        "6/5",
+        "5/4"
+      ],
+      [
+        "33/20",
+        "17/10"
+      ],
+      [
+        "3",
+        "61/20"
+      ]
+    ],
+    "interpolation_constant_upper": 300,
+    "negative_constant": 255467552000,
+    "positive_inverse_constant": "14534810048160",
+    "negative_to_positive_upper": "80580997000617129/195312500000000000",
+    "imported_height_and_zero_count": true
+  },
+  "actual_source_controls": {
+    "anchor": 61,
+    "Q_order": 30,
+    "Q_sha256": "7ce6e4f8f92ade2d935dfc666d6ef7cd4731bf04b29786e280dee14b1a1c90f9",
+    "precision_digits": 320,
+    "prime_cutoff": 65536,
+    "primes": 6542,
+    "prime_powers": 6635,
+    "word_gram_checks": 122,
+    "leading_gram_determinants": 488,
+    "mixed_insertions": 854,
+    "orientation_reversal_checks": 854,
+    "triple_exceptional_insertions": 488,
+    "maximum_test_word_degree": 10,
+    "all_checks_exact_rational_intervals": true
+  },
+  "synthetic_blind_shear": {
+    "synthetic_not_xi": true,
+    "blinded_real_nodes": 2,
+    "dominant_pairs": 2,
+    "determinant_pair_identity_checks": 41,
+    "negative_determinant_depths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_constant_pair_component": "-168774207057787379505709277024373941/641994363726137349699893613512619762500000000"
+  },
+  "universal_mixed_closure_proved": false,
+  "off_diagonal_shear_zero_proved": false,
+  "RH_proved": false
+}
