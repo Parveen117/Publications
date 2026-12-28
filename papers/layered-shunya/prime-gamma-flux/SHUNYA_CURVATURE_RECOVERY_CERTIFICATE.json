@@ -79,7 +79,7 @@
     }
   ],
   "predecessor": "88697696587809703324161cf2c47be3a6b9a423",
-  "schema": "SCR_T1_7_SHUNYA_CURVATURE_RECOVERY_V1",
+  "schema": "SCRE_T1_7_SHUNYA_CURVATURE_RECOVERY_V1",
   "scope": {
     "actual_local_zero_exclusion": true,
     "fixed_insertion_polynomial_recovery_proved": true,
