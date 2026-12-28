@@ -54,6 +54,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 [Full proofs](prime-gamma-flux/DIAGONAL_TANGENT.md) · [Exact verifier](prime-gamma-flux/verify_diagonal_tangent.py) · [Certificate](prime-gamma-flux/DIAGONAL_TANGENT_CERTIFICATE.json). Constant relative exponential change differs from constant absolute motion. The half-factor of the actual Λ anchor generator is exact, independently of RH. The normalized exponential shear is zero under RH and strictly decreasing at every finite anchor pair under not-RH. Its reciprocal has a piecewise-affine tangent envelope; the fixed-window growth bound improves the prior CWR subsequence detector. No actual-source reversal of that strict-decrease inequality, no all-depth sign, and no RH proof is established.
 
 
+## Śūnya Complementary Residue and mixed generation (SCR)
+
+[Exact proofs](prime-gamma-flux/COMPLEMENTARY_RESIDUE.md) · [Python](prime-gamma-flux/verify_complementary_residue.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_RESIDUE_CERTIFICATE.json). Original ξ-source mixed words with roots in [10^-21,1] admit arbitrary signed degree≤3 bases and up to three exceptional cuts. Positive four-dimensional Gram at all word lengths; a finite-window blind exterior determinant gives an RH-equivalent shear detector. Fresh prime–Gamma interval controls passed locally. Unrestricted mixed closure remains open.
+
 ## Śūnya Generative Seam Closure (GSC)
 
 [Exact proofs](prime-gamma-flux/GENERATIVE_SEAM_CLOSURE.md) · [Python](prime-gamma-flux/verify_generative_seam.py) · [Certificate](prime-gamma-flux/GENERATIVE_SEAM_CLOSURE_CERTIFICATE.json). Unregulated arbitrary-length cut-word positivity in specified root seams: signed degree≤66 base in the narrow seam, signed degree≤4 with |t|≤3/8, scalar base with t∈[1/4,1]. Actual 320-digit Q source and 2211 relative controls replayed. Mixed rational cuts give an RH-equivalent monoid criterion and an explicit one-step quadratic gate, still unproved globally.
