@@ -46,6 +46,8 @@ A strict positive response in the existing Lambda/RH source tower forces a minim
 
 **Generator closure (SGC-1–7):** The continuum stationary native cut action is equivalent to covariantly invariant relative change, G=(D_s J)J and D_s G=0, with a source-selected exponential solution. One master generator supplies the nested finite source readings through a composable nonlinear even-return recognition map; the finite generators themselves cannot be identified across strict consecutive source depths. At the cyclic seed the first newly visible integer return is exactly 2N, with positive difference 2^(4N−1) h_N; all seven actual depth-extension bounds replay exactly. [Closure proof and verifier](papers/layered-shunya/GENERATOR_CLOSURE.md).
 
+**Which interaction selects an internal clock?** A reversible loop returns the auxiliary marks and leaves a relative phase. Connected control symmetry on the original ports forces a squared-response law. Two instruments can share the same stationary generator and endpoints yet predict phase ratios of 5:1 and 1:1 for the same pair of distinctions. A signed cross measurement distinguishes the proposed models. [Proof and experimental test](papers/response-clock-selection/THEOREM.md) · [Exact Python certificates](papers/response-clock-selection/README.md). Physical selection and time calibration remain open.
+
 ## Flagship mathematics — Riemann Hypothesis: from the zeta-zero geometry to a two-by-two obstruction
 
 The framework develops the Riemann Hypothesis through native cuts, spectral recognition, prime–Gamma source memory and exact positivity tests. The mathematical chain connects the actual completed zeta function to explicit finite observers and reproducible certificates.
