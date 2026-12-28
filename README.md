@@ -110,6 +110,10 @@ These principles connect mathematics, classical and quantum physics, intelligenc
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Signed seam geometry and the recognition cost of history
+
+**25 December 2026 — [What does a negative square remember? (SH-G / SH-1)](papers/signed-seam-history/README.md).** A reciprocal negative square retains orientation without implying irreversible history. Edge-only spectral-plane curvature vanishes; a declared unique balanced three-response completion has nonflat response-plane curvature and opposite 45-degree octant rotations. The new [multi-loop reduced-history theorem](papers/signed-seam-history/THEOREM.md) proves the exact minimum extra recognition alphabet and a reversible finite-horizon realization without a length readout; two independent loops with one negative generator require 85 labels per sign through generator length four, while integer winding itself remains order-blind. [Geometry proof](papers/signed-seam-history/GEOMETRY.md) · [293,601 exact finite controls](papers/signed-seam-history/certificate.json). Prior R32/RST identities are credited; neither physical curvature nor an intrinsic arrow of time is established.
+
 ## Entropy gates | What does a bit leave out?
 
 [Run three examples and follow the theory](papers/entropy-gates/THEORY_MAP.md) · [Five checks and a full adder](papers/entropy-gates/README.md) · [Sharp margin proof](papers/entropy-gates/THEOREM.md) · [Regression tests](papers/entropy-gates/test_entropy_gates.py)
