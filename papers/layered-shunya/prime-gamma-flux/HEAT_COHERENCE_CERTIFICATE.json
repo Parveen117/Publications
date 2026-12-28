@@ -1,0 +1,52 @@
+{
+  "status": "PASS_RESTRICTED_HEAT_COHERENCE_NOT_RH",
+  "analytic_constants": {
+    "small_heat_time_upper": "1/1000000",
+    "all_derivative_orders_small_time": true,
+    "positive_band_relative_budget": "1/1728",
+    "negative_tail_relative_upper": "13/151115727451828646838272",
+    "large_time_sector": "m <= t*T^2/16",
+    "all_positive_time_derivative_order_max": 562500000000000000,
+    "all_anchor_split_l_max": 562499999999999999,
+    "unconditional_prime_ray_extra_base": "36000000000000000000000001/35999999999999999999999999",
+    "extra_base_minus_one": "2/35999999999999999999999999",
+    "imported_finite_height_and_count": true
+  },
+  "actual_prime_gamma": {
+    "records": [
+      {
+        "s": 29,
+        "Q_order": 34,
+        "Q_sha256": "b08e1f10c05ea0926403928515e2fabe5b16c138fa60db1bde08c0d34daf9154",
+        "primes": 6542,
+        "prime_powers": 6635
+      },
+      {
+        "s": 61,
+        "Q_order": 34,
+        "Q_sha256": "41345285c9b223c44b7c5f54b433291340755f63b1f60c63bdfaf2d100fbd165",
+        "primes": 6542,
+        "prime_powers": 6635
+      }
+    ],
+    "precision_digits": 320,
+    "prime_cutoff": 65536,
+    "varying_native_label_readouts": 170,
+    "varying_native_split_conservation_overlaps": 84,
+    "laplace_split_readout_overlaps": 462,
+    "positive_split_controls": 462,
+    "positive_q_laplace_derivative_controls": 70,
+    "actual_heat_source_samples_from_zero_list": false
+  },
+  "synthetic": {
+    "synthetic_not_xi": true,
+    "local_complete_monotonicity_upper": "1/10",
+    "negative_heat_reading_at": "pi",
+    "analytic_continuation_alone_not_sign_extension": true
+  },
+  "all_order_all_time_heat_coherence_RH_equivalence_symbolic": true,
+  "sharp_prime_only_ray_bound_RH_equivalence_symbolic": true,
+  "sharp_prime_only_ray_bound_proved": false,
+  "all_order_all_time_heat_coherence_proved": false,
+  "RH_proved": false
+}

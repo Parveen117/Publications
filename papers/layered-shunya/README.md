@@ -47,3 +47,80 @@ The raw finite determinant has an exact trace-free anchor transport law and an a
 [Full theorem and explicit rate bounds](prime-gamma-flux/NONCOLLAPSE_RATE.md) · [Exact finite controls](prime-gamma-flux/verify_noncollapse_rate.py) · [Fresh source verifier](prime-gamma-flux/verify_noncollapse_source.py) · [Wide source certificate](prime-gamma-flux/NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json).
 
 At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normalized complementary change gap ε_n. Under RH ε_n=2; under the negation of RH, log(1/ε_n)/(n log n) tends to 4. Classical zero counting and the positive proportion on the critical line give the unconditional lower bound at the same factorial scale. A fixed finite complementary blind ideal preserves the rate via a two-sided comparison; cumulative scalar Schur-innovation loss isolates a sufficient exponential gate. Fresh complete prime-power/Gamma arithmetic at cutoff 131072 certifies degrees 37 and 38 at s=29 and s=31, respectively, with normalized deficits below 2.7×10^-16. Neither the exponential lower bound nor RH is claimed.
+
+
+## Śūnya diagonal tangent transport (SDT-1–6)
+
+[Full proofs](prime-gamma-flux/DIAGONAL_TANGENT.md) · [Exact verifier](prime-gamma-flux/verify_diagonal_tangent.py) · [Certificate](prime-gamma-flux/DIAGONAL_TANGENT_CERTIFICATE.json). Constant relative exponential change differs from constant absolute motion. The half-factor of the actual Λ anchor generator is exact, independently of RH. The normalized exponential shear is zero under RH and strictly decreasing at every finite anchor pair under not-RH. Its reciprocal has a piecewise-affine tangent envelope; the fixed-window growth bound improves the prior CWR subsequence detector. No actual-source reversal of that strict-decrease inequality, no all-depth sign, and no RH proof is established.
+
+
+## Śūnya heat-source sign coherence (SHC)
+
+[Exact proofs](prime-gamma-flux/HEAT_COHERENCE.md) · [Python](prime-gamma-flux/verify_heat_coherence.py) · [Certificate](prime-gamma-flux/HEAT_COHERENCE_CERTIFICATE.json). Actual heat source: all-order local complete monotonicity on 0<t≤10^-6; all-positive-time derivatives through 562500000000000000. Native-label Laplace convolution, arbitrary F count with bounded G count, and an RH-equivalent sharp prime-only heat-ray bound. Fresh exact moment/readout controls; unrestricted heat positivity and RH remain open.
+
+## Prime-power seam coherence (PSC)
+
+[Exact proofs](prime-gamma-flux/PRIME_SEAM_COHERENCE.md) · [Python](prime-gamma-flux/verify_prime_seam_coherence.py) · [Certificate](prime-gamma-flux/PRIME_SEAM_COHERENCE_CERTIFICATE.json). Exact prime-power factorial/dilation conservation; the diagonal-normalized signed seam flux has growth exponent exactly sup(Re rho−1/2). Uniform boundedness on all finite seams is equivalent to RH. Direct prime-only packet bound replaces the excess base by exp(1/(2lambda)) where better, with no exponential excess in the joint regime lambda≥m. A positive-weight prime-packet counter-control separates support/sign from actual arithmetic cancellation. 16 complete finite seams certified, no fixed-ray K_T removal or RH proof.
+
+## Śūnya intrinsic convergence (SIC)
+
+[Exact proofs](prime-gamma-flux/INTRINSIC_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_intrinsic_convergence.py) · [Certificate](prime-gamma-flux/INTRINSIC_CONVERGENCE_CERTIFICATE.json). Exact Cayley/Koebe transform of original Λ integer-return series to complementary power series; actual q-EMK weighted higher-cut series has m finite endpoint derivatives and a nonzero h^(m+1/2) log(1/h) residual. Explicit finite-seam prime–Gamma error bound and 21 exact interval replay controls. Ordinary single-branch convergence is unconditional; slit-domain/wave convergence remains RH-equivalent.
+
+## Śūnya joint convergence (SJC)
+
+[Exact proofs](prime-gamma-flux/JOINT_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_joint_convergence.py) · [Certificate](prime-gamma-flux/JOINT_CONVERGENCE_CERTIFICATE.json). Exact finite-depth regeneration of actual prime–Gamma source from higher EMK residues; unconditional joint depth/seam scaling ph→τ has universal erfc(√τ) remaining-residue profile. Explicit all-depth spectral-blindness bound, prime-power extraction below all algebraic orders and exact complex-seam transverse shear coordinate. 27 rational interval regeneration controls. RH and fixed-ray K_T removal remain open.
+
+## Śūnya orthogonal convergence (SOC)
+
+[Exact proofs](prime-gamma-flux/ORTHOGONAL_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_orthogonal_convergence.py) · [Certificate](prime-gamma-flux/ORTHOGONAL_CONVERGENCE_CERTIFICATE.json). Actual prime-power squared energy has unconditional exact half-rate threshold and higher derivative pole orders; explicit arbitrary-phase finite-window orthogonality and exact weighted cut; actual arithmetic/Gamma/native EMK reconstruction; joint higher-power incomplete-Gamma convergence. Exact local-vs-global and finite-pole blindness. 21 prime–Gamma and three EMK comparisons replayed. RH and sharp fixed-ray K_T remain open.
+
+## Thin-seam RH closure audit (unresolved)
+
+[Proof attempt and exact bounds](prime-gamma-flux/THIN_SEAM_CLOSURE_AUDIT.md) · [Python](prime-gamma-flux/verify_thin_seam.py) · [Certificate](prime-gamma-flux/THIN_SEAM_CERTIFICATE.json). RH closure attempt, not a proof: zero-thickness distributional trace, exact complementary Poisson defect and integrated total Λ real shear (Poisson–Jensen/BSY relation); ordinary thin-defect limit zero unconditionally, but normalized rate only bounded by <1.5e−12 through actual prime–Gamma and published count inputs. Explicit counter-control of the zero-thickness inference. RH and fixed-ray K_T remain unresolved.
+
+
+### Exact remaining arithmetic task
+
+The thin-seam limit is unconditional: B(b) = O(b), with the positive
+rate sum S = lim_(b->0) B(b)/b bounded by 1.5e-12. RH requires B(b) = o(b),
+not merely B(b) -> 0. A finite-profile Python replay cannot certify S=0.
+
+A concrete sufficient source theorem (PSC-T2/T4) is: for every
+epsilon>0, establish an effective C_epsilon independent of u and v,
+such that for all 1<=u<=v<=2u,
+
+    |sum_(k<=v) mu(k)/sqrt(k) [G(v/k)-G(u/k)]| <= C_epsilon u^epsilon,
+
+where G(x)=0 for x<=1, and for x>1 G is the exact factorial seam
+primitive defined in [PSC](prime-gamma-flux/PRIME_SEAM_COHERENCE.md).
+This is a signed cancellation estimate for the actual arithmetic
+source, not an axiom of the cut. PSC proves that this bound is
+RH-equivalent; it has not established the bound itself. Its proof
+would close the shear rate and hence RH. Intrinsic refinement,
+positive individual prime weights, finite certificates and exact
+complementary identities do not establish this cancellation.
+
+The integrated PR collects the 12 dependent RH continuations
+(#357–#368) without discarding their original commits. CI replays the
+committed finite certificates and checks their outputs have not
+changed; CI success is not an RH proof.
+
+## Śūnya conserved essence and complementary split defect (SCS)
+
+[Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
+
+## Śūnya Intrinsic Infinity and native refinement (SII)
+
+[Exact proofs](prime-gamma-flux/INTRINSIC_REFINEMENT.md) · [Python](prime-gamma-flux/verify_intrinsic_refinement.py) · [Certificate](prime-gamma-flux/INTRINSIC_REFINEMENT_CERTIFICATE.json). Original ξ-source covariant half-density and native cut commute across finite anchor refinements; normalized shear is intrinsic. Restricted native word positivity at every finite length, with arbitrary signed quartic base or separately seven arbitrary native exceptions on a scalar base. Finite rational native-word positivity is RH-equivalent; no RH proof. Four fresh actual prime–Gamma anchor jets, exact partial fractions, Gram pivots and independent transport overlaps passed locally.
+
+## Śūnya Complementary Residue and mixed generation (SCR)
+
+[Exact proofs](prime-gamma-flux/COMPLEMENTARY_RESIDUE.md) · [Python](prime-gamma-flux/verify_complementary_residue.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_RESIDUE_CERTIFICATE.json). Original ξ-source mixed words with roots in [10^-21,1] admit arbitrary signed degree≤3 bases and up to three exceptional cuts. Positive four-dimensional Gram at all word lengths; a finite-window blind exterior determinant gives an RH-equivalent shear detector. Fresh prime–Gamma interval controls passed locally. Unrestricted mixed closure remains open.
+
+## Śūnya Generative Seam Closure (GSC)
+
+[Exact proofs](prime-gamma-flux/GENERATIVE_SEAM_CLOSURE.md) · [Python](prime-gamma-flux/verify_generative_seam.py) · [Certificate](prime-gamma-flux/GENERATIVE_SEAM_CLOSURE_CERTIFICATE.json). Unregulated arbitrary-length cut-word positivity in specified root seams: signed degree≤66 base in the narrow seam, signed degree≤4 with |t|≤3/8, scalar base with t∈[1/4,1]. Actual 320-digit Q source and 2211 relative controls replayed. Mixed rational cuts give an RH-equivalent monoid criterion and an explicit one-step quadratic gate, still unproved globally.
+
+## Diagonal generator transport (DGT-1–8)
+
+[Proofs](prime-gamma-flux/DIAGONAL_GENERATOR_TRANSPORT.md) · [Regulated replay](prime-gamma-flux/verify_shear_damping.py) · [Certificate](prime-gamma-flux/DIAGONAL_GENERATOR_TRANSPORT_CERTIFICATE.json) · [Undamped replay](prime-gamma-flux/verify_shear_undamped.py) · [Wide source certificate](prime-gamma-flux/DGT_UNDAMPED_WIDE_CERTIFICATE.json). Actual ξ-source clearance and fresh prime–Gamma normalization prove an all-order Poisson-regulated positive-real curvature bank with an exponential monic Schur floor, including blind ideals, and a bound relative to the original absolute denominator. Synthetic controls show exact positive leakage under smearing and failure of automatic positivity preservation by compensation. The renormalized positive-real radius equals twice the maximal horizontal defect. Fresh high-precision undamped arithmetic at s=61 certifies 67 dimensions (arbitrary signed degrees through 66), not all depths. RH and zero undamped real shear remain open.

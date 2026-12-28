@@ -1,0 +1,141 @@
+{
+  "status": "PASS_RESTRICTED_UNIVERSAL_GENERATION_NOT_RH",
+  "source_anchor_s": 61,
+  "prime_cutoff": 65536,
+  "retained_primes": 6542,
+  "retained_prime_powers": 6635,
+  "grid_decimal_digits": 320,
+  "pinned_Q_hash": "181d59317d936d9d3a71008a71f14aed006db46a5439b2179baae05c96aeb396",
+  "pinned_basis_hash": "0eb1a23cc9571c3f48f9908cd568abfba6c5c240aca3452f838497d47dd6e768",
+  "finite_base_positive_dimensions": 67,
+  "relative_diagonal_controls": 2211,
+  "arbitrary_signed_base_seams": [
+    {
+      "base_dimension": 1,
+      "base_degree": 0,
+      "retained_positive_height_U": 691,
+      "seam_radius_L": "2535811122686598443322220883/1000000000000000000000000000000",
+      "relative_tail_B_U_upper": "249666393851715813615953818631672179273/1000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "33367982890057888411/2500000000000000000000000000000000000000",
+      "theta_squared_upper": "2500000000000000000400951038872240341057/10000000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "177883451396223682913/10000000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 5,
+      "base_degree": 4,
+      "retained_positive_height_U": 4187,
+      "seam_radius_L": "13916271806355225114967909/200000000000000000000000000000",
+      "relative_tail_B_U_upper": "1249816340648825738102232661631453235009/5000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "75704228865150952417/156250000000000000000000000000000000000",
+      "theta_squared_upper": "1250000000000000007306095470436293488743/5000000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "3229888911765934003319/5000000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 10,
+      "base_degree": 9,
+      "retained_positive_height_U": 10326,
+      "seam_radius_L": "2860555338026222722415971/250000000000000000000000000000",
+      "relative_tail_B_U_upper": "2499931756882591049668827300745307776343/10000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "29521486935671169554157/10000000000000000000000000000000000000000",
+      "theta_squared_upper": "1250000000000000044429139990324507223517/5000000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "39361624426233942540189/10000000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 20,
+      "base_degree": 19,
+      "retained_positive_height_U": 27486,
+      "seam_radius_L": "1614969430835317377327881/1000000000000000000000000000000",
+      "relative_tail_B_U_upper": "2499952471158309104517473715237286000499/10000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "209452540270964228634693/10000000000000000000000000000000000000000",
+      "theta_squared_upper": "2500000000000000629569877708306565302589/10000000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "69817070980386216372959/2500000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 40,
+      "base_degree": 39,
+      "retained_positive_height_U": 84522,
+      "seam_radius_L": "85392503546878059683587/500000000000000000000000000000",
+      "relative_tail_B_U_upper": "1249979881968600821378359451825423583259/5000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "1982431103704420258168139/10000000000000000000000000000000000000000",
+      "theta_squared_upper": "1250000000000002976655049156010191189969/5000000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "2643227291197989814354051/10000000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 55,
+      "base_degree": 54,
+      "retained_positive_height_U": 152555,
+      "seam_radius_L": "52424770001348622571119/1000000000000000000000000000000",
+      "relative_tail_B_U_upper": "2499988413952529427646720952660245613839/10000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "807520565009379963625543/1250000000000000000000000000000000000000",
+      "theta_squared_upper": "39062500000000303034266068971139935459/156250000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "2153384846795805584684411/2500000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    },
+    {
+      "base_dimension": 67,
+      "base_degree": 66,
+      "retained_positive_height_U": 234444,
+      "seam_radius_L": "5549466438219567805503/250000000000000000000000000000",
+      "relative_tail_B_U_upper": "2499996166797544398069288613627471907697/10000000000000000000000000000000000000000",
+      "relative_tail_B_T_upper": "15259510117160324610435989/10000000000000000000000000000000000000000",
+      "theta_squared_upper": "62500000000001145083182152653909369419/250000000000000000000000000000000000000",
+      "initial_relative_loss_alpha_upper": "5086500772708474554512971/2500000000000000000000000000000000000000",
+      "unbounded_rational_cut_word": true
+    }
+  ],
+  "coarse_five_node_seam": {
+    "five_actual_zero_disk_coarse_height_intervals": [
+      [
+        14,
+        15
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33
+      ]
+    ],
+    "arbitrary_signed_base_degree": 4,
+    "seam_radius_L": "3/8",
+    "Lagrange_energy_constant_upper": "740102158342240252557/100000000",
+    "theta_squared_upper": "8981089757863073815143625590376598963331/10000000000000000000000000000000000000000",
+    "initial_relative_loss_alpha_upper": "836302180917955466613/125000000000000000000000000000000000000",
+    "unbounded_cut_words": true
+  },
+  "high_root_seam": {
+    "root_interval": [
+      "1/4",
+      "1"
+    ],
+    "all_finite_word_lengths": true,
+    "negative_tail_exponential_comparator": "9216*320^20*20! < T^12",
+    "imported_explicit_zero_count": true,
+    "new_zero_verification": false
+  },
+  "synthetic_mixed_controls": {
+    "low_cut_M": "5483/200000",
+    "high_cut_M": "111/5000",
+    "mixed_word_M": "-111/500000",
+    "Chebyshev_square_identity_checks": 10,
+    "first_negative_Chebyshev_square": 5,
+    "all_controls_synthetic_not_xi": true
+  },
+  "universal_mixed_seam_closure_proved": false,
+  "RH_proved": false
+}

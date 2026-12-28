@@ -1,0 +1,83 @@
+{
+  "status": "PASS_ALL_ORDER_DAMPED_NOT_RH",
+  "source_extract_sha256": "baf11b6ff424c54a35258dd6988e0c4f484874b4177468f5d6292edc70c97d71",
+  "records": [
+    {
+      "s": 29,
+      "prime_cutoff": 32768,
+      "retained_primes": 3512,
+      "retained_prime_powers": 3590,
+      "fresh_Q_jet_count": 9,
+      "Q_jet_sha256": "0a8d7d0bff6de51406a20c1909503eb5209352ca073961d8d8f7f4032162ffb1",
+      "Q0_lower": "408733481396832549922098583801/500000000000000000000000000000",
+      "Q0_upper": "817466962793665099844197167603/1000000000000000000000000000000",
+      "verified_height_input": "3000000000000",
+      "prior_wave_overlaps": 9,
+      "exact_r": "18000000000000000000001567/18000000000000000000001624",
+      "one_minus_r": "57/18000000000000000000001624",
+      "high_source_abs_mass_upper": "743760944078010208391/1000000000000000000000000000000",
+      "all_order_Toeplitz_eta_lower": "316666666431/200000000000000000000000000000000000",
+      "arc_curvature_monic_schur_floor": "eta/(8*16^n)",
+      "blind_ideal_monic_floor": "eta/(8*16^(n+d))"
+    },
+    {
+      "s": 31,
+      "prime_cutoff": 32768,
+      "retained_primes": 3512,
+      "retained_prime_powers": 3590,
+      "fresh_Q_jet_count": 9,
+      "Q_jet_sha256": "99a771c47e0169d063ba793ea8c137cd904ce9607e1f83d72f2f4e1e95b37626",
+      "Q0_lower": "847344075897171407630666489181/1000000000000000000000000000000",
+      "Q0_upper": "423672037948585703815333244591/500000000000000000000000000000",
+      "verified_height_input": "3000000000000",
+      "prior_wave_overlaps": 9,
+      "exact_r": "18000000000000000000001799/18000000000000000000001860",
+      "one_minus_r": "61/18000000000000000000001860",
+      "high_source_abs_mass_upper": "38394477826362219641/50000000000000000000000000000",
+      "all_order_Toeplitz_eta_lower": "1694444443143/1000000000000000000000000000000000000",
+      "arc_curvature_monic_schur_floor": "eta/(8*16^n)",
+      "blind_ideal_monic_floor": "eta/(8*16^(n+d))"
+    },
+    {
+      "s": 61,
+      "prime_cutoff": 32768,
+      "retained_primes": 3512,
+      "retained_prime_powers": 3590,
+      "fresh_Q_jet_count": 9,
+      "Q_jet_sha256": "cfbf1c9507609bb4c9a418c9f07354bda08f90c90640b71346dfc3a483fd06d4",
+      "Q0_lower": "1161317000845747941183951280279/1000000000000000000000000000000",
+      "Q0_upper": "29032925021143698529598782007/25000000000000000000000000000",
+      "verified_height_input": "3000000000000",
+      "prior_wave_overlaps": 0,
+      "exact_r": "18000000000000000000007199/18000000000000000000007320",
+      "one_minus_r": "121/18000000000000000000007320",
+      "high_source_abs_mass_upper": "138922734460823114343/125000000000000000000000000000",
+      "all_order_Toeplitz_eta_lower": "26888888859/8000000000000000000000000000000000",
+      "arc_curvature_monic_schur_floor": "eta/(8*16^n)",
+      "blind_ideal_monic_floor": "eta/(8*16^(n+d))"
+    }
+  ],
+  "synthetic_controls": {
+    "synthetic_safe_r": "4847/4963",
+    "positive_damped_pivots": 12,
+    "blind_polynomial_original_M_negative": true,
+    "blind_polynomial_damped_M_positive": true,
+    "regulated_relative_original_E_control": true,
+    "Laurent_U_complex_controls": 39,
+    "first_negative_compensated_order_synthetic": 3,
+    "negative_real_Q_before_first_pole": true,
+    "negative_point_epsilon": "1/8192",
+    "negative_point_radius_squared": "4610186962601449/4734703003305449",
+    "first_pole_radius_squared": "1481/1521",
+    "blinded_line_leakage_first_coefficient": "1/32",
+    "clearance_squared_difference_identity": true
+  },
+  "arcsine_controls": {
+    "monic_norms": 13,
+    "orthogonality_checks": 78
+  },
+  "fresh_complete_prime_gamma_jets": true,
+  "fresh_zero_verification": false,
+  "undamped_real_shear_zero_proved": false,
+  "RH_proved": false
+}
