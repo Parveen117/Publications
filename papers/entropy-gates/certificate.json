@@ -1,0 +1,1109 @@
+{
+  "certificate": {
+    "E_AND": {
+      "00": 0,
+      "01": 0,
+      "10": 0,
+      "11": 1
+    },
+    "E_NAND": {
+      "00": 1,
+      "01": 1,
+      "10": 1,
+      "11": 0
+    },
+    "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+    "available_margin": "1/8",
+    "best_margin": "1/8",
+    "best_threshold": "997/800",
+    "beta": "1",
+    "branch": {
+      "depth": 1,
+      "flux": "3/2",
+      "lifted": "5/4",
+      "phase": "1/4",
+      "seam": "reference",
+      "winding": 1
+    },
+    "coefficients": [
+      "4/5",
+      "4/5",
+      "9/25"
+    ],
+    "hardware_validated": false,
+    "model_sha256": "f57bacc46d0db04ef198f05af3156f42afa0693de8eaf1be058f6f2f8a3e94ac",
+    "raw_gap": "5/16",
+    "rows": {
+      "00": {
+        "corners": [
+          {
+            "barrier_bounds": [
+              "0",
+              "0"
+            ],
+            "cut_squares": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "0",
+              "0"
+            ],
+            "orientation": [
+              "0",
+              "0",
+              "0"
+            ],
+            "q": "0",
+            "reserve": "0",
+            "response": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "score": "0"
+          },
+          {
+            "barrier_bounds": [
+              "1/9",
+              "1/8"
+            ],
+            "cut_squares": [
+              "1/25",
+              "9/400",
+              "0",
+              "9/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "0",
+              "1/4"
+            ],
+            "orientation": [
+              "1/4",
+              "0",
+              "0"
+            ],
+            "q": "1/8",
+            "reserve": "0",
+            "response": [
+              "1/4",
+              "-1/4",
+              "0",
+              "0"
+            ],
+            "score": "1/5"
+          },
+          {
+            "barrier_bounds": [
+              "1/9",
+              "1/8"
+            ],
+            "cut_squares": [
+              "1/25",
+              "9/400",
+              "0",
+              "9/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1/4",
+              "0"
+            ],
+            "orientation": [
+              "0",
+              "-1/4",
+              "0"
+            ],
+            "q": "1/8",
+            "reserve": "0",
+            "response": [
+              "1/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "score": "1/5"
+          },
+          {
+            "barrier_bounds": [
+              "1609/8009",
+              "1609/6400"
+            ],
+            "cut_squares": [
+              "0",
+              "729/10000",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1/4",
+              "1/4"
+            ],
+            "orientation": [
+              "1/4",
+              "-1/4",
+              "0"
+            ],
+            "q": "1609/6400",
+            "reserve": "0",
+            "response": [
+              "1/2",
+              "0",
+              "3/80",
+              "0"
+            ],
+            "score": "169/400"
+          }
+        ],
+        "lower": "0",
+        "q_max": "1609/6400",
+        "upper": "169/400"
+      },
+      "01": {
+        "corners": [
+          {
+            "barrier_bounds": [
+              "9/17",
+              1
+            ],
+            "cut_squares": [
+              "9/25",
+              "81/400",
+              "0",
+              "81/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "0",
+              "3/4"
+            ],
+            "orientation": [
+              "3/4",
+              "0",
+              "0"
+            ],
+            "q": "9/8",
+            "reserve": "0",
+            "response": [
+              "3/4",
+              "-3/4",
+              "0",
+              "0"
+            ],
+            "score": "3/5"
+          },
+          {
+            "barrier_bounds": [
+              "2/3",
+              1
+            ],
+            "cut_squares": [
+              "16/25",
+              "9/25",
+              "0",
+              "9/25",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "0",
+              "1"
+            ],
+            "orientation": [
+              "1",
+              "0",
+              "0"
+            ],
+            "q": "2",
+            "reserve": "0",
+            "response": [
+              "1",
+              "-1",
+              "0",
+              "0"
+            ],
+            "score": "4/5"
+          },
+          {
+            "barrier_bounds": [
+              "8081/14481",
+              1
+            ],
+            "cut_squares": [
+              "4/25",
+              "2601/10000",
+              "0",
+              "9/100",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1/4",
+              "3/4"
+            ],
+            "orientation": [
+              "3/4",
+              "-1/4",
+              "0"
+            ],
+            "q": "8081/6400",
+            "reserve": "0",
+            "response": [
+              "1",
+              "-1/2",
+              "9/80",
+              "0"
+            ],
+            "score": "347/400"
+          },
+          {
+            "barrier_bounds": [
+              "859/1259",
+              1
+            ],
+            "cut_squares": [
+              "9/25",
+              "3969/10000",
+              "0",
+              "81/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1/4",
+              "1"
+            ],
+            "orientation": [
+              "1",
+              "-1/4",
+              "0"
+            ],
+            "q": "859/400",
+            "reserve": "0",
+            "response": [
+              "5/4",
+              "-3/4",
+              "3/20",
+              "0"
+            ],
+            "score": "109/100"
+          }
+        ],
+        "lower": "3/5",
+        "q_max": "859/400",
+        "upper": "109/100"
+      },
+      "10": {
+        "corners": [
+          {
+            "barrier_bounds": [
+              "9/17",
+              1
+            ],
+            "cut_squares": [
+              "9/25",
+              "81/400",
+              "0",
+              "81/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "3/4",
+              "0"
+            ],
+            "orientation": [
+              "0",
+              "-3/4",
+              "0"
+            ],
+            "q": "9/8",
+            "reserve": "0",
+            "response": [
+              "3/4",
+              "3/4",
+              "0",
+              "0"
+            ],
+            "score": "3/5"
+          },
+          {
+            "barrier_bounds": [
+              "8081/14481",
+              1
+            ],
+            "cut_squares": [
+              "4/25",
+              "2601/10000",
+              "0",
+              "9/100",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "3/4",
+              "1/4"
+            ],
+            "orientation": [
+              "1/4",
+              "-3/4",
+              "0"
+            ],
+            "q": "8081/6400",
+            "reserve": "0",
+            "response": [
+              "1",
+              "1/2",
+              "9/80",
+              "0"
+            ],
+            "score": "347/400"
+          },
+          {
+            "barrier_bounds": [
+              "2/3",
+              1
+            ],
+            "cut_squares": [
+              "16/25",
+              "9/25",
+              "0",
+              "9/25",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1",
+              "0"
+            ],
+            "orientation": [
+              "0",
+              "-1",
+              "0"
+            ],
+            "q": "2",
+            "reserve": "0",
+            "response": [
+              "1",
+              "1",
+              "0",
+              "0"
+            ],
+            "score": "4/5"
+          },
+          {
+            "barrier_bounds": [
+              "859/1259",
+              1
+            ],
+            "cut_squares": [
+              "9/25",
+              "3969/10000",
+              "0",
+              "81/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1",
+              "1/4"
+            ],
+            "orientation": [
+              "1/4",
+              "-1",
+              "0"
+            ],
+            "q": "859/400",
+            "reserve": "0",
+            "response": [
+              "5/4",
+              "3/4",
+              "3/20",
+              "0"
+            ],
+            "score": "109/100"
+          }
+        ],
+        "lower": "3/5",
+        "q_max": "859/400",
+        "upper": "109/100"
+      },
+      "11": {
+        "corners": [
+          {
+            "barrier_bounds": [
+              "15129/21529",
+              1
+            ],
+            "cut_squares": [
+              "0",
+              "3969/10000",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "3/4",
+              "3/4"
+            ],
+            "orientation": [
+              "3/4",
+              "-3/4",
+              "0"
+            ],
+            "q": "15129/6400",
+            "reserve": "0",
+            "response": [
+              "3/2",
+              "0",
+              "27/80",
+              "0"
+            ],
+            "score": "561/400"
+          },
+          {
+            "barrier_bounds": [
+              "1331/1731",
+              1
+            ],
+            "cut_squares": [
+              "1/25",
+              "4761/10000",
+              "0",
+              "9/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "3/4",
+              "1"
+            ],
+            "orientation": [
+              "1",
+              "-3/4",
+              "0"
+            ],
+            "q": "1331/400",
+            "reserve": "0",
+            "response": [
+              "7/4",
+              "-1/4",
+              "9/20",
+              "0"
+            ],
+            "score": "167/100"
+          },
+          {
+            "barrier_bounds": [
+              "1331/1731",
+              1
+            ],
+            "cut_squares": [
+              "1/25",
+              "4761/10000",
+              "0",
+              "9/400",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1",
+              "3/4"
+            ],
+            "orientation": [
+              "3/4",
+              "-1",
+              "0"
+            ],
+            "q": "1331/400",
+            "reserve": "0",
+            "response": [
+              "7/4",
+              "1/4",
+              "9/20",
+              "0"
+            ],
+            "score": "167/100"
+          },
+          {
+            "barrier_bounds": [
+              "109/134",
+              1
+            ],
+            "cut_squares": [
+              "0",
+              "324/625",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "drives": [
+              "1",
+              "1"
+            ],
+            "orientation": [
+              "1",
+              "-1",
+              "0"
+            ],
+            "q": "109/25",
+            "reserve": "0",
+            "response": [
+              "2",
+              "0",
+              "3/5",
+              "0"
+            ],
+            "score": "49/25"
+          }
+        ],
+        "lower": "561/400",
+        "q_max": "109/25",
+        "upper": "49/25"
+      }
+    },
+    "status": "PASS_MODEL"
+  },
+  "changed_orientation_corners": 15,
+  "equal_feature_checks": 2312,
+  "full_adder": {
+    "000": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 0,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 0,
+      "trace": [
+        [
+          "00",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "00",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "11",
+          0
+        ]
+      ],
+      "xor": 0
+    },
+    "001": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 0,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 1,
+      "trace": [
+        [
+          "00",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ]
+      ],
+      "xor": 0
+    },
+    "010": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 0,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 1,
+      "trace": [
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ]
+      ],
+      "xor": 1
+    },
+    "011": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 1,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 0,
+      "trace": [
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ]
+      ],
+      "xor": 1
+    },
+    "100": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 0,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 1,
+      "trace": [
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ]
+      ],
+      "xor": 1
+    },
+    "101": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 1,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 0,
+      "trace": [
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ]
+      ],
+      "xor": 1
+    },
+    "110": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 1,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 0,
+      "trace": [
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "00",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ]
+      ],
+      "xor": 0
+    },
+    "111": {
+      "action": "ABSTAIN_UNCERTIFIED_CHANNEL",
+      "carry": 1,
+      "hardware_validated": false,
+      "status": "PASS_MODEL",
+      "sum": 1,
+      "trace": [
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "01",
+          1
+        ],
+        [
+          "11",
+          0
+        ],
+        [
+          "10",
+          1
+        ],
+        [
+          "01",
+          1
+        ]
+      ],
+      "xor": 0
+    }
+  },
+  "high_mix": [
+    [
+      "11",
+      0,
+      1
+    ]
+  ],
+  "low_mix": [
+    [
+      "01",
+      3,
+      "1/2"
+    ],
+    [
+      "10",
+      3,
+      "1/2"
+    ]
+  ],
+  "model": {
+    "B": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        "3/5"
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "L": [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        -1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        "9/25"
+      ]
+    ],
+    "after": {
+      "depth": 1,
+      "flux": "3/2",
+      "phase": "1/4",
+      "seam": "reference",
+      "winding": 1
+    },
+    "before": {
+      "depth": 1,
+      "flux": "3/2",
+      "phase": "1/4",
+      "seam": "reference",
+      "winding": 1
+    },
+    "decoder": [
+      "4/5",
+      0,
+      "3/5",
+      0
+    ],
+    "defects": [
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "error": "1/32",
+    "margin": "1/8",
+    "rails": [
+      [
+        0,
+        "1/4"
+      ],
+      [
+        "3/4",
+        1
+      ]
+    ],
+    "threshold": "997/800"
+  },
+  "negative_controls": {
+    "bad_order": "invalid rail boxes",
+    "boolean_winding": "invalid depth or winding",
+    "defect_leak": "EG4: zero defect or leakage",
+    "depth": "EG5: sector changed",
+    "empty_defects": "EG4: missing defects",
+    "endpoint_collision": "insufficient worst-case separation",
+    "excess_error": "insufficient worst-case separation",
+    "excess_margin": "insufficient worst-case separation",
+    "extra_field": "incomplete or extra fields",
+    "flux": "EG5: sector changed",
+    "indefinite_symmetric_part": "EG1: symmetric part differs from B^T B",
+    "invalid_phase": "phase must be in [0,1) turns",
+    "missing_B": "incomplete or extra fields",
+    "missing_L": "incomplete or extra fields",
+    "missing_after": "incomplete or extra fields",
+    "missing_before": "incomplete or extra fields",
+    "missing_decoder": "incomplete or extra fields",
+    "missing_defects": "incomplete or extra fields",
+    "missing_error": "incomplete or extra fields",
+    "missing_margin": "incomplete or extra fields",
+    "missing_rails": "incomplete or extra fields",
+    "missing_row": "wrong matrix shape",
+    "missing_threshold": "incomplete or extra fields",
+    "negative_error": "invalid margin or error",
+    "no_float": "use integers or rational strings",
+    "nominal_only": "insufficient worst-case separation",
+    "overburden": "EG2: zero or noncontractive decoder",
+    "overlap": "invalid rail boxes",
+    "positive_but_unrelated": "EG1: symmetric part differs from B^T B",
+    "seam": "EG5: sector changed",
+    "unknown_threshold": "use integers or rational strings",
+    "winding": "EG5: sector changed",
+    "wrong_polarity": "insufficient worst-case separation",
+    "zero_defect": "EG4: zero defect or leakage",
+    "zero_margin": "invalid margin or error"
+  },
+  "one_channel_margin": "3/32",
+  "optimum": {
+    "high_point": [
+      "3/2",
+      "0",
+      "27/80",
+      "0"
+    ],
+    "low_point": [
+      "5/4",
+      "0",
+      "3/20",
+      "0"
+    ],
+    "radius": "5/32",
+    "threshold": "997/800"
+  },
+  "schema": "recognition-entropy-gates/5",
+  "scope": "synthetic normalized model"
+}
