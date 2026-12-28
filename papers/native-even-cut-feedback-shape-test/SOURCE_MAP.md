@@ -1,0 +1,5 @@
+# Sources and controls
+
+- [H228](../native-ordered-pulse-area-feedback/THEOREM.md) gives an ordered pulse readout and a fixed finite mixer. [H207](../native-area-return-shape-obstruction/THEOREM.md) defines the area return and tests a different differential minimization.
+- [H206](../native-relational-matter-strength-inverse/THEOREM.md) supplies the normalized Gram equations and their directional derivatives. [H199](../native-mixed-cut-electrovac-feedback-lift/THEOREM.md) specifies the imported characteristic Einstein–Maxwell dynamics. [H211](../native-transverse-current-trace-extension/THEOREM.md) gives the finite-wave realization of a prescribed finite slice jet. H229 does not identify an internal signed-block feedback update.
+- [Exact checks](verify_exact.py) differentiate general scalar and rotation responses, compare the compressed Gram jets with the classical source and construct a three-jet equality in the enlarged channel class. The detector contrast is stated in marked relational coordinates.

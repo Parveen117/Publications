@@ -1,0 +1,45 @@
+{
+  "chapter": "H267",
+  "evidence": {
+    "Q11": [
+      1,
+      4,
+      16
+    ],
+    "congruences_checked": 63,
+    "m4_over_m1_fourth_power": "1/64",
+    "r": [
+      1,
+      2,
+      4
+    ],
+    "vacuum_response": "0",
+    "vacuum_turn": "0"
+  },
+  "exact_groups": [
+    "lift",
+    "field_balance",
+    "separation",
+    "green",
+    "cone_and_chords",
+    "continuation"
+  ],
+  "rejections": [
+    "squaring loses sign",
+    "turn exceeds response",
+    "gap omitted",
+    "return equals continuation",
+    "wrong sharp turn coefficient",
+    "absolute scale fixed by ratios"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H266.md": "33394362b2b66ae20b518a0bcd3e75073d1c9d745e7a014bcde164dc159b5c3b",
+    "H267.md": "25b63cb115fb650e10489c5a02e7ee762148a547eafc0f05478fd472e98554b9",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "verify_relation.py": "13642bdd4f6e0e882f44ebdc3f35094315dd35782fdcdb11798caa859bd42106",
+    "winding.tex": "82844c5f0b1ed010248c2d13fa9e431b2ef3b054194a1bf1cda68fbd5260468e"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,44 @@
+{
+  "chapter": "H264",
+  "evidence": {
+    "conditional_separable_ceiling": "1/3",
+    "false_packet_rejection_below": "50/1000000",
+    "false_separable_rejection_below": "61/1000000",
+    "marked_double_minus_strict": [
+      "664/100000",
+      "768/100000"
+    ],
+    "max_mismatches": 2,
+    "max_relabels": 2,
+    "pair_count": 6144,
+    "required_double_minus": 17,
+    "scope": "Trusted local swap signs, independent pairs and the H264 error model"
+  },
+  "exact_groups": [
+    "diagonal",
+    "exchange",
+    "relative_phase",
+    "marked_bounds",
+    "count_bounds"
+  ],
+  "rejections": [
+    "missing outcomes",
+    "negative counts",
+    "unsupported error budget",
+    "noninteger input",
+    "ignoring mismatches"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H263.json": "a033a792fb09e57f7616eec1fd72bf21d76a06300f361286c947c570c17c0e0a",
+    "H263.md": "c5ef013c15a9c5c13a7cf59f614e2c6a8df5b8cb003a7ea51225fddbc149d029",
+    "H264.md": "9fa0e6e6a07cfa8f3fe31bdead26d11cfdb370b5bc607ba884e23c103043b664",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "radial.py": "40b62ec89c5815be246637057e196ad14f15301e5ae204a6061313d84324b96e",
+    "swap_readout.py": "3afd73d73ef58006095e4e20503fc6c65f667e03c71af179125bf044156be4a8",
+    "verify_evolution.py": "f7c02692f3ba2ed7f565a30ecc5e367b7b7fc0c07a279d046e386cb1a37b97f3",
+    "verify_swap.py": "914176186a8c98f8e560a59b2ea853a8d8554b214b7918ab3c4720c926125d3d"
+  },
+  "status": "PASS"
+}

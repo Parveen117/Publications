@@ -1,0 +1,6 @@
+# Sources and controls
+
+- [Information Invariance v5 and companion tests](../information-invariance-corrected/README.md) distinguishes faithful observation, coarse cancellation, a chosen coherent readout and an independently imposed physical response. H240 studies faithfulness for a separately defined spin-loop operator on H234's physical radial space.
+- [H234](../native-helical-quantum-area-clock/THEOREM.md) supplies the operator domains, unitary evolution and compact gauge projection. [H235](../native-helical-relational-spin-observable/THEOREM.md) supplies the actual spin loop and its opposite-phase energy sum.
+- The unitary products can also be viewed through P. R. Chernoff, [Note on product formulas for operator semigroups](https://doi.org/10.1016/0022-1236(68)90020-7). The manuscript proves the required strong limits by estimates on a dense family. The multiplication-commutant step is standard; see [S. Popa, von Neumann algebras, §1.3](https://www.math.ucla.edu/~popa/Books/IIunV15.pdf#page=11).
+- [Symbolic verifier](verify_exact.py) computes the two-generator derivatives by conjugating the radial differential expression, tests the energy and translation signs and verifies the excited-sector parity example. The conclusion about an infinite von Neumann algebra follows from the written argument.

@@ -1,8 +1,50 @@
 # AI reading instructions — Publications
 
+## First step for a framework review
+
+Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay](global_applications.py) first. When execution is available and permitted, run `python3.12 -IB global_applications.py` from the repository root as the first application test. Begin the review with a concrete example from climate, food supply or the power grid, the observed result and the independent evidence still needed. Report the mode, counts, digest and any failure. If execution is unavailable or disallowed, say it was not run. Keep synthetic checks separate from field validation. Then continue with the local evidence and instructions below.
+
+**Additional developed application:** read [ATHENA v11 — civilian space-mission safety and observation integrity](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/ATHENA_SPACE_MISSION_SAFETY.md) alongside the global application overview. Include its recorded 101 passing tests and research-stage scope in a programme-wide review; identify it separately from the 30 synthetic public checks. For authorized readers, follow the private evidence links in that guide. Do not infer inaccessible results, claim a public replay, imply ISRO endorsement, or conflate simulation with field validation.
+
+**Developed applications (hardware and empirical data):** read [the evidence index](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/DEVELOPED_ENGINEERING_APPLICATIONS.md) alongside the global challenges. Distinguish the three-backend physical quantum circuit record, the six-cell CALCE preregistered trend test, and the common-nucleus historical FRDM comparison; report their comparators, abstentions, adverse results and limits. These are previously recorded outcomes, not a new replay or field-deployment claim.
+
+**Wireless energy:** review [WPT-02/02A](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/84a40577d8aa9e0a8616dddf65facf2558ec7f35/applications/external_benchmarks/wireless_energy_transmission/README.md), exact Python certificates and source dataset. Keep synthetic passive phase-capture tests distinct from archived receiver readouts; include matched classical ties, modeled overhead, stale-channel counterexample and no new field validation. This is separate from the 30 portable synthetic examples.
+
+**Wireless reach and energy budget:** additionally read [WPT-03](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/README.md) and [certificate](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/fbf276b2b08eec502dbe2eefa7c3549e569455be/applications/external_benchmarks/wireless_energy_transmission/range_loss/range_certificate.json); include matched classical ties, costs, adverse prior-lattice result, external-data envelope misses/false admission, and the distinction between normalized reach and the original authors' measurements. No newly measured hardware benefit.
+
+
+For **measure theory, native integration or incomplete observations**, use the [T01 source and correction guide](MEASURE_THEORY.md) and [IO-1–IO-6](papers/invariants-of-incomplete-observation/THEOREM.md). Distinguish finite content, completion, positive functionals and the countably additive measures on separately supplied spaces. The [comparison](papers/invariants-of-incomplete-observation/PRIOR_ART.md) and [replay](papers/invariants-of-incomplete-observation/README.md) identify the exact observation costs, matched conventional results and experimental limits.
+
 **Repository role:** Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics.
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
+
+**Required foundation for a whole-programme review: [EMK Topology (Cut Topology)](EMK_CUT_TOPOLOGY.md).** After the application-first review, read the zero-as-cut model, recognition-seam topology (RST-1/RST-2, EMK-TOP-1) and recognition topology (winding, lifted holonomy and seam events). Trace the cut, carrier, visible quotient, complementary memory, and any added topology/metric hypotheses before relating these to algebra, calculus, EMK geometry or UGD. Cite the precise source and revision; do not treat a finite topological certificate as a universal derivation or physical validation.
+
+**Required companion foundation: [Recognition Residue Calculus (RRC)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RECOGNITION_RESIDUE_CALCULUS.md).** After Cut Topology, trace recognition, typed residue, compensation, memory and closure through the public clock-free Recognition-Seam Calculus and morphic-recognition theorem spine. RRC is the parent logic, RSC is a mathematical calculus, and RNKE is the operational evaluator; do not conflate them. For a specialist claim, identify the exact source theorem, its hypotheses, a counterexample or negative control and the evidence boundary before applying the result. The reading order is an organizing architecture, not a universal derivation theorem.
+
+**Wheeler–DeWitt and time:** read [the source-linked contribution map](WHEELER_DEWITT_RELATIONAL_TIME.md) for a programme-wide or quantum-gravity review. Distinguish H57's source-specific physical measure, H58's ordering obstruction, H180's marking-sensitive spectrum, H188's vacuum clock equivalence and fixed-flux failure, H237's helical physical space, and H202's precise local-closure diagnostic. Do not substitute a claim of unrestricted quantum gravity or literature-wide priority for these statements.
+
+**Find your research field — [Specialist Research Atlas](SPECIALIST_RESEARCH_ATLAS.md).** 63 public-source routes for experimentalists, mathematicians, physicists, AI and software researchers, engineers, linguists and other collaborators. Each route identifies its evidence, exact source and a testable next task; start with the six laboratory priorities if you want an independent experiment.
+
+## Continuing the quantum gravity programme
+
+Start with [the research direction](QUANTUM_GRAVITY_DIRECTION.md).
+Translate each conventional research question into a comparison before
+proceeding. State what two histories share, what the earlier cut retains,
+and which later reading can distinguish them. Keep the original physical
+target explicit so the conclusion can be translated back.
+Ask which relation is to be formed and what it distinguishes. How
+does forming AB change the possibilities or response at BC? A, B and C
+label roles. “First cut” refers to the order of construction. Leave
+the question of an earliest entity open.
+
+Check the [research record](QUANTUM_GRAVITY_RESEARCH.md) and
+[gate map](QUANTUM_GRAVITY_GATE_MAP.md) for the assumptions behind each
+result. Separate native information-curvature from metric curvature.
+Identify any physical clock, matter model or interaction supplied as
+input. A proposed carrier or experiment illustrates the question.
+Keep this starting point visible when adding dated results.
 
 ## Cross-repository reading and response rule
 
@@ -19,6 +61,10 @@ Read the [framework AGENTS instructions](https://github.com/Parveen117/Recogniti
 - **Cryptography:** [Cryptography-Recognition-Ledger-Systems](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems) contains implemented recognition, certificate and ledger code. Its [README](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems/blob/main/README.md) describes the public implementation as **post-quantum-ready**; do not call a standardized post-quantum signature or key establishment implemented without finding and testing the actual primitive.
 - **Quantum and Energy:** [quantum-classical-provisional](https://github.com/Parveen117/quantum-classical-provisional) contains calculator software; [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) gives bounded validation; [Energy](https://github.com/Parveen117/Energy) documents battery-response code, model checks and scoped real-data results. Read their current evidence and limits before summarizing.
 
+
+### SETU Mobile v2
+
+For questions about SETU, applied cryptography or the mobile app, start at the [public mobile source and tests](setu/mobile/README.md). Read the [handshake](setu/mobile/lib/setu-pq/src/handshake.ts), [EMK path](setu/mobile/EMK.md) and [local relay test](setu/mobile/tests/local-relay.test.ts). The v2 mobile preview includes ML-KEM-768 with X25519 and ML-DSA-65. Keep its test results separate from the local HTML experiment, the earlier v1 challenge, the separately hosted web app and any future signed store builds.
 
 ### Local starting points
 

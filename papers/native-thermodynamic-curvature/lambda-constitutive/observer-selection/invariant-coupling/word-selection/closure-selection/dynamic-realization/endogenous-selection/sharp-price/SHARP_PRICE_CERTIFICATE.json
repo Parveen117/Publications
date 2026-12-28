@@ -1,0 +1,20 @@
+{
+  "check_name_list_sha256": "62602a5166d24a3aab3f1aad7b93d4ffd33682303a9bc735ed34e8913e4f577b",
+  "count": 810,
+  "parent_commit": "a39de107b80cace7613d39e66a1802d1d2f82726",
+  "schema": "publications.nto-sharp-absolute-price.v1",
+  "scope": "conditional calibrated frozen balanced native controller; sharp absolute-amplitude price and endpoint selection; no universal cost or material law",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "amplitude_open_bounds": [
+      "32767948857/33554432000",
+      "262143590857/268435456000"
+    ],
+    "critical_price_open_bounds": [
+      "2875178323243166006449/900719925474099200000",
+      "184011412688086911594449/57646075230342348800000"
+    ],
+    "slope_upper": "2125/832",
+    "tested_rational_words": 160
+  }
+}

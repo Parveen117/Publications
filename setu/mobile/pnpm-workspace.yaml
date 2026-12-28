@@ -1,0 +1,8 @@
+packages:
+  - client
+  - lib/*
+  - demo
+minimumReleaseAge: 1440
+nodeLinker: hoisted
+onlyBuiltDependencies:
+  - esbuild

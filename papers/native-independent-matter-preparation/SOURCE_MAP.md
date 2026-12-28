@@ -1,0 +1,6 @@
+# Sources and verification
+
+- [H194](https://github.com/Parveen117/Publications/blob/0bc45d319ef5de589cadf5cd226a942b3577d74b/papers/native-sourced-shape-current-balance/THEOREM.md) identifies the classical transverse stress with the complex polarization product. [H199](https://github.com/Parveen117/Publications/blob/0bc45d319ef5de589cadf5cd226a942b3577d74b/papers/native-mixed-cut-electrovac-feedback-lift/THEOREM.md) supplies the characteristic equations and local existence method.
+- [H200](https://github.com/Parveen117/Publications/blob/0bc45d319ef5de589cadf5cd226a942b3577d74b/papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md) concerns affine preparations in a fixed linear native transport. H217 instead allows nonlinear incident functions and tests their product structure under separate preparation of a classical matter field.
+- [H216](../native-reciprocal-cut-matter-selection/THEOREM.md) treats matched reciprocal shears, including all polarization pairs. H217 enlarges the setting space to independently variable shears. Its two-species comparison has additional matter content.
+- Run [the symbolic control](verify_exact.py) with Python 3.12 and SymPy. It computes the mixed Gram acceleration for arbitrary real polarizations, the four-setting minor, sharp error witness, two-field factorization and the incident null constraints.

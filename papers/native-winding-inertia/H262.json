@@ -1,0 +1,39 @@
+{
+  "chapter": "H262",
+  "evidence": {
+    "area_increment": "1/10",
+    "condition": "Specified marked Hamiltonian and regular unitary area evolution",
+    "h_over_pi": "1/5",
+    "nu_magnitude": 1,
+    "radial_norms_squared": [
+      "7/2",
+      "44/5",
+      "78337/1600",
+      "3/4"
+    ],
+    "strict_pair_probability_bounds": [
+      "1/500",
+      "1/64"
+    ]
+  },
+  "exact_groups": [
+    "lift_variation",
+    "oscillator",
+    "residual",
+    "probability"
+  ],
+  "rejections": [
+    "unresolved long step",
+    "overstated lower bound",
+    "overstated precision"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H262.md": "d0c60b64bda1a79992a37cdf12cad0673800e059c367680c50ae67421eee2358",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "verify_shape.py": "ea3f3fb166bc0d0b14e73de55d74bd8e1f1bce96367f74327cc539f18586b8d0",
+    "winding.tex": "82844c5f0b1ed010248c2d13fa9e431b2ef3b054194a1bf1cda68fbd5260468e"
+  },
+  "status": "PASS"
+}

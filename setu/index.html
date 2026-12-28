@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f3e8">
-  <meta name="description" content="Open SETU, the browser-based private messaging app. Connect without phone numbers.">
-  <title>SETU · Web messaging</title>
+  <meta name="description" content="Explore SETU Mobile for Android and iOS, try a local delivery experiment or open the existing web app.">
+  <title>SETU · Mobile and web</title>
   <style>
     :root { color-scheme: light; --paper: #f8f3e8; --ink: #1a1208; --muted: #5f574c; --orange: #e8940a; --line: #d9cdb7; }
     * { box-sizing: border-box; }
@@ -43,23 +43,24 @@
         <svg class="mark" viewBox="0 0 40 29" aria-hidden="true"><path d="M4 25C5 4 35 4 36 25"/><path d="M4 25h1M35 25h1"/></svg>
         SETU
       </a>
-      <small>Publications · web application</small>
+      <small>Publications · mobile and web</small>
     </header>
     <main>
-      <p class="eyebrow">The full browser app</p>
-      <h1>Connect without numbers.<br>Talk without noise.</h1>
-      <p class="intro">Create an identity with a display name, exchange SETU codes and start a one-to-one conversation in your browser.</p>
+      <p class="eyebrow">Android and iOS · Public source preview</p>
+      <h1>One QR invitation.<br>No phone number.</h1>
+      <p class="intro">Try SETU Mobile v2. See how two devices pair, then test what happens when one delivery counter changes and the encrypted message stays exactly the same.</p>
       <div class="actions">
-        <a class="primary" href="https://connect-code-montydabas.replit.app/">Open SETU web app <span aria-hidden="true">↗</span></a>
-        <a class="secondary" href="https://github.com/Parveen117/Publications/blob/main/setu/README.md">About this publication</a>
+        <a class="primary" href="mobile/index.html">Try the local demo</a>
+        <a class="secondary" href="https://github.com/Parveen117/Publications/tree/main/setu/mobile">Android and iOS source · 49 tests</a>
+        <a class="secondary" href="https://connect-code-montydabas.replit.app/">Open SETU web app</a>
       </div>
       <section class="details" aria-label="SETU at a glance">
-        <div><h2>Identity</h2><p>Get started with a display name. The app shows a code you can share with someone you know.</p></div>
-        <div><h2>Connection</h2><p>Use the other person's code to make a mutual connection.</p></div>
-        <div><h2>Conversation</h2><p>Open the live app to send and receive messages. The messaging service runs on the linked SETU host.</p></div>
+        <div><h2>Pair by QR</h2><p>Each installation generates a random identity. Scan the invitation and compare all five safety-number groups before chatting.</p></div>
+        <div><h2>Check the path</h2><p>The native client checks pairing, direction, key, position and text. Inspect the local RNKE receipt on a received message.</p></div>
+        <div><h2>Choose a version</h2><p>The demo stays on one device. The native source includes a local test relay. The existing web app runs separately.</p></div>
       </section>
     </main>
-    <footer>SETU web access · <a href="https://github.com/Parveen117/Publications">Parveen117/Publications</a> · <a href="https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1">Public protocol challenge</a></footer>
+    <footer>SETU Mobile v2 · <a href="https://github.com/Parveen117/Publications">Parveen117/Publications</a> · <a href="https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1">Earlier v1 challenge</a></footer>
   </div>
 </body>
 </html>

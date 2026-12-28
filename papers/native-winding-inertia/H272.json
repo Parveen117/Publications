@@ -1,0 +1,39 @@
+{
+  "chapter": "H272",
+  "evidence": {
+    "amount_error_upper": "0.00078608",
+    "linked_pairs": 50,
+    "signs_at_midpoints": {
+      "1/2": -1,
+      "3/2": 1
+    },
+    "trace_error": "5/1000000000"
+  },
+  "exact_groups": [
+    "links",
+    "side",
+    "coherent",
+    "margins",
+    "turning"
+  ],
+  "rejections": [
+    "ignore moving basis",
+    "reverse the link",
+    "apply diagonal magnitude to a turn",
+    "zero separation",
+    "negative error",
+    "force a sign between witnesses"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H270.json": "aef8f905fb3a0e0424a69b09e865e07fdd055bb14fab3ed93ca301d1d4ecbed5",
+    "H270.md": "9e1313ee79aa7dfce6c4dcefcf10849528aa9ca8298dd6ed6e2fc39010ac275e",
+    "H271.json": "0b7881b3d21400b9c51b973e31c167752fdaeb63b59aa86b12e89e803d6076ea",
+    "H271.md": "7acd074ac609fe829b74d44f50149500fda67c2ca8c233723d7ec88e39a92db3",
+    "H272.md": "2ba6b1336c8ce539daec27eb864469e06653aa0241558d2370d1470041f1137f",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "verify_observer.py": "379278a51800c352549a1e3a504a20cae225144b1f1c3f7badcb8a96cddc4087"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "noEmit": true, "lib": ["es2022", "dom"], "allowImportingTsExtensions": true },
+  "include": ["src"]
+}

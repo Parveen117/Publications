@@ -1,0 +1,136 @@
+{
+  "checks": {
+    "bifiltered_path_control": {
+      "bad_memory_defect": "1",
+      "bad_visible_agreement": true,
+      "common_full_record": [
+        "5",
+        "1"
+      ],
+      "commuting_paths": 10
+    },
+    "bounded_error_composition": {
+      "composite": "3/8",
+      "first": "1/8",
+      "second": "1/4"
+    },
+    "cocycle_and_memory_controls": {
+      "bad_triple": [
+        -2,
+        -2,
+        -2
+      ],
+      "chosen_direct_label": 0,
+      "good_triples": 125,
+      "required_composite_label": 2
+    },
+    "finite_analytic_jet_control": {
+      "first_nonzero_jet": "5040",
+      "polynomial": "x^7",
+      "zero_jet_orders": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "finite_moment_prefix_control": {
+      "negative_square": "-1/20",
+      "scope": "toy signed finite source; not the actual zeta source",
+      "shared_degrees": [
+        0,
+        1,
+        2
+      ]
+    },
+    "finite_target_control": {
+      "blind_pair_target_difference": "1",
+      "stacked_sample_pairs": 81,
+      "stacked_target_collisions": 0
+    },
+    "joint_equality_and_transfer": {
+      "cross_modulus": "209/5184",
+      "moving_frame_residual": "1",
+      "polynomial_derivative_at_one": "1",
+      "quadrant": [
+        6,
+        4
+      ],
+      "sampled_stages": 49
+    },
+    "joint_tail_control": {
+      "nonuniform_diagonal_trap": true,
+      "quadrant": [
+        6,
+        4
+      ],
+      "rational_modulus": "145/5184",
+      "sampled_pair_count": 625
+    },
+    "nested_limit_negative_control": {
+      "diagonal": 1,
+      "m_then_n": 1,
+      "n_then_m": 0,
+      "second_cofinal_schedule": 0
+    },
+    "nonreciprocal_entropy_control": {
+      "entropy_quadratic": "13",
+      "response": [
+        "-1/7",
+        "-31/7"
+      ],
+      "skew_parameter": "5/7"
+    },
+    "observer_quotient_equality": {
+      "full_record_distance": "1",
+      "observer_distance": "0"
+    },
+    "order_not_identity": {
+      "admitted_tolerance_orders": [
+        1,
+        2,
+        3
+      ],
+      "first_rejected_order": 4,
+      "gap": "1/8",
+      "one_sided_counterexample": [
+        "0",
+        "1"
+      ]
+    },
+    "ordered_interval_hull": {
+      "hull_modulus": "113/2592",
+      "offset_disjoint_at_n": 4,
+      "quadrant": [
+        5,
+        4
+      ],
+      "represented_rational": "7/5"
+    },
+    "pairing_and_asymmetry": {
+      "asymmetric_defect": "1",
+      "symmetric_defect": "0"
+    },
+    "path_negative_controls": {
+      "disjoint_refinement_intervals": true,
+      "equal_shadows_distinct_memory": true
+    },
+    "reference_metric_transport": {
+      "fixed_metric_overlap": "1",
+      "transported_overlap": "0"
+    },
+    "sqrt2_rational_refinement": {
+      "depth": 25,
+      "left": "94906265/67108864",
+      "right": "47453133/33554432",
+      "square_residual_upper": "3/67108864",
+      "width": "1/67108864"
+    }
+  },
+  "claim_boundary": "finite rational fixtures and rejection controls only; universal premises and RH/YM/NS claims not machine-certified",
+  "schema": "rrp.exact-finite-contract.v3",
+  "status": "COMPUTATIONALLY_CALIBRATED"
+}

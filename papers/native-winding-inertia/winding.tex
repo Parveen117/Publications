@@ -1,0 +1,553 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt,headsep=7mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage{xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{122941}
+\definecolor{accent}{HTML}{00685E}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\textcolor{accent}{\textsf{QG-H259 / H260 \quad WINDING AND INERTIA}}}
+\rhead{\small\textsf{15 DECEMBER 2026}}
+\lfoot{\footnotesize\textsf{Publications \quad|\quad Classical geometry and a quantized source}}
+\rfoot{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\head}[1]{\par{\Large\bfseries\color{ink}#1}\par}
+\newcommand{\sub}[1]{\par{\bfseries\color{accent}#1}\quad}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\e}{\mathrm e}
+\newcommand{\R}{\mathbb R}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\argd}{\dd\operatorname{arg}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\bE}{\mathcal E}
+\newcommand{\calC}{\mathcal{C}}
+\newcommand{\calU}{\mathcal{U}}
+\newcommand{\Tr}{\operatorname{tr}}
+\hypersetup{pdftitle={Winding, gravity and effective inertia on a moving circle}}
+\begin{document}
+\raggedbottom
+\linespread{1.055}\selectfont
+{\LARGE\bfseries\color{ink}Winding, gravity and effective inertia}\par
+{\large Can a hidden turn be weighed on a moving circle?}
+
+\textbf{Result.} In the H258 family three circumference readings separate
+zero from nonzero source winding. A whole circumference trace determines
+its absolute integer. A separate massless probe has a variable inertia
+after the circle is suppressed. The source winding affects this inertia
+through the metric, while the probe carries an independent momentum.
+For the source itself, a one-mode quantization forces a change in
+the classical shear at fixed energy under a specified feedback rule.
+We construct the resulting coupled evolution.
+
+\sub{H259-T1. When must the phase be a winding?}
+Use the H254 mixed equations with the H199 classical interpretation.
+Take $r=1+u+v$ and $\tau=u-v$ modulo $2\pi$ on a cylinder,
+with positive $r$ and homogeneous marked transverse Gram
+$G(r)=C^{\mathsf T}C$ of determinant $r^2$. Let
+\begin{equation}
+ g=-2\e^{-M}\dd u\,\dd v+G_{ab}\dd X^a\dd X^b,\qquad
+ a=\e^{-M/2}/\sqrt2 .
+ \label{metric}
+\end{equation}
+Initially require only that $M$ be single valued and periodic.
+Choose an oriented parallel lift depending on $r$ alone by cancelling
+the skew part of $C'C^{-1}$ with a left rotation. With primes denoting
+$\partial_r$, set
+\[
+ C'C^{-1}=\frac{I+H(p)}{2r},\qquad
+ H(b+\ii c)=\begin{pmatrix}b&c\\c&-b\end{pmatrix}.
+\]
+H257 (1),(2),(7) give the following equations for the smooth, periodic
+complex fields $x=\sqrt r\,w$ and $y=\sqrt r\,W$:
+\begin{align}
+ E=-2p'&=xy,\quad x_v=p\bar y/(2r),\quad y_u=p\bar x/(2r), \label{pair}\\
+ M_u&=(1-|p|^2)/(2r)-|x|^2/2,\quad
+ M_v=(1-|p|^2)/(2r)-|y|^2/2 .                                \label{focus}
+\end{align}
+We require $E\ne0$. Write $F=|E|$, $|x|^2=F\e^\lambda$,
+$|y|^2=F\e^{-\lambda}$, $D=\re(p\bar E)/r$. Then
+$(|x|^2)_v=(|y|^2)_u=D$, or
+\[
+ \lambda_r-\lambda_\tau=(D\e^{-\lambda}-F')/F,\qquad
+ -\lambda_r-\lambda_\tau=(D\e^{\lambda}-F')/F .
+\]
+At fixed $r$ this gives $\lambda_\tau=(F'-D\cosh\lambda)/F$.
+At an extremum a periodic solution meets an equilibrium of this smooth
+autonomous scalar equation. Uniqueness makes it constant in $\tau$.
+Since $M_\tau=(|y|^2-|x|^2)/4$, periodicity forces $\lambda=0$.
+
+Take a smooth square root $f^2=E$ on the area interval. On the cover
+write $x=f\e^{\ii\theta}$, $y=f\e^{-\ii\theta}$. Equation
+(\ref{pair}) gives $f'+\ii f(\theta_r-\theta_\tau)
+=f'-\ii f(\theta_r+\theta_\tau)=p\bar f/(2r)$.
+Hence $\theta_r=0$ and $\theta_\tau$ depends on $r$ alone. It must
+be constant, and periodicity gives $\theta=\nu\tau+\theta_0$ with
+$\nu\in\mathbb Z$. This derives the form of H258's input in the
+stated sector. It leaves the integer free.
+
+\newpage
+\head{H259. A finite geometric test for source winding}
+
+Fix the H258 preparation $p(1)=0$, $f(1)=1$, $C(1)=I$, with a
+common $a(1)>0$ and $\theta_0=0$. The two fields can wind in opposite
+directions and have equal strengths. Write $A=|f|^2$, $B=|p|^2$.
+All rates are dimensionless in the marked area labels.
+\begin{equation}
+ p'=-f^2/2,\qquad f'=\ii\nu f+p\bar f/(2r),\qquad
+ L=(\log a)'=\tfrac14\left(A+(B-1)/r\right).                 \label{eq}
+\end{equation}
+Set $Z=p\bar f^2$. Differentiation gives
+\begin{equation}
+ rA'=\re Z=-B',\qquad
+ Z'=-A^2/2-2\ii\nu Z+BA/r,\qquad \im Z=2\nu B .            \label{z}
+\end{equation}
+The last equality uses the initial values. Thus $(A+B/r)'=-B/r^2$.
+It follows that $0<A\le1$, $0\le B\le r$, giving continuation to all
+finite $r\ge1$. A zero of $f$ would violate backward uniqueness.
+For $\nu\ne0$, $2|\nu|\sqrt B\le A$ and $B\le 1/(4\nu^2)$.
+
+\sub{H259-T2. Longitudinal relative acceleration}
+The circumference is $\calC=2\pi a$. In proper time $\dd T=a\dd r$
+the metric reads $-\dd T^2+a^2\dd\tau^2+G_{ab}\dd X^a\dd X^b$.
+The fixed spatial worldlines are geodesics. Two such neighbours
+separated along the circle have length $d=a|\Delta\tau|$ along the
+short arc. Dots denote $\dd/\dd T$. Consequently
+\begin{equation}
+ \boxed{\quad (\log\calC)''=L'=\frac{1-B}{4r^2},\qquad
+ \frac{\ddot d}{d}=\frac{\ddot a}{a}=\frac{L'}{a^2} .\quad}   \label{tidal}
+\end{equation}
+The first equality uses $B'=-rA'$ and the second uses $\dot a=L$.
+For nonzero integer winding $L'\ge3/(16r^2)>0$.
+For zero winding $f,p$ stay real. Direct differentiation gives
+$rA+(1+p)^2=2$. Separation of $p'=-A/2$ yields
+\[
+ 1+p=\sqrt2\,\tanh\!\left(\log(1+\sqrt2)-\frac{\log r}{\sqrt2}\right).
+\]
+Thus $B>1$ when $r>(1+\sqrt2)^{\sqrt2}$. This occurs before $4$
+since $(1+\sqrt2)^3=7+5\sqrt2<16$. Negative acceleration here
+means slowing expansion. Indeed $L=-p/(2r)>0$ for $r>1$.
+
+\sub{Three readings, no differentiation}
+Let $D_c=\log(\calC(4)\calC(6)/\calC(5)^2)$. Integrating
+(\ref{tidal}) against $1-|r-5|$ on $[4,6]$ gives
+\begin{equation}
+ \nu=0:\ D_c<0,\qquad |\nu|\ge1:\ D_c\ge
+ \frac3{16}\log(25/24)=:d_*>0.                               \label{three}
+\end{equation}
+The triangular integral of $1/r^2$ is $\log(25/24)$.
+Any common multiplicative calibration cancels. If each log reading
+has absolute error below $d_*/8$, threshold $d_*/2$ separates both
+classes since the total error is below $d_*/2$. This assumes exact
+area labels and the specified initial normalization of the matter.
+
+\newpage
+\head{H259. Which circumference records are possible?}
+
+\sub{H259-T3. An inverse criterion}
+Let $\calC>0$ be smooth on $[1,R]$, $R>1$. Form the quantities
+\begin{equation}
+ L=(\log\calC)',\qquad B=1-4r^2L',\qquad A=4(L+rL').         \label{inverse}
+\end{equation}
+For the normalized family on page 2, the trace occurs for some
+initial $a(1)>0$ if and only if $A(1)=1$, $B(1)=B'(1)=0$, and
+a single integer square $k\ge0$ satisfies
+\begin{equation}
+ B''=A^2/2-AB/r-4kB \qquad\text{throughout }[1,R].            \label{odeB}
+\end{equation}
+If $a(1)$ is prescribed, also match $\calC(1)=2\pi a(1)$.
+
+\textit{Proof.} On a solution, (\ref{inverse}) follows from
+(\ref{eq}) and (\ref{tidal}). Taking the negative real part of
+$Z'$ in (\ref{z}) gives (\ref{odeB}) with $k=\nu^2$.
+Conversely $rA'=-B'$ is automatic in (\ref{inverse}).
+Together with (\ref{odeB}) this is a smooth first-order system
+for $(A,B,B')$. Construct (\ref{eq}) with $\nu=\sqrt k$
+and the stated initial data. Uniqueness gives precisely the inferred
+$A,B$. Equation (\ref{eq}) recovers the original $L$, and normalization
+recovers $\calC$. The lift $C$ exists by the linear equation on page 1.
+H258 supplies periodic potentials in this preparation. \hfill$\square$
+
+Where $B>0$, $|Z|^2=A^2B$ gives the independent local formula
+\[
+ \nu^2=\frac{A^2 B-(B')^2}{4B^2}.
+\]
+Zeros of $B$ are isolated because $p'=-f^2/2\ne0$. Thus the integer
+magnitude is unique. Complex conjugation preserves the trace and
+reverses the sign. H258's oriented shape response can distinguish
+those signs. The scalar Euler return alone is $+1$ for every integer.
+
+\sub{An averaged test without division by a pointwise zero}
+For any nonnegative, nonzero $\chi\in C_c^2((1,R))$, integrate twice
+by parts. Every realizable trace has
+\begin{equation}
+ \nu^2=\frac{N}{D}
+ =\frac{\int[\chi(A^2/2-AB/r)-\chi'' B]\,\dd r}
+        {4\int\chi B\,\dd r},\qquad D>0 .                      \label{weak}
+\end{equation}
+One window can reject a candidate. Agreement for all such windows
+with the same square implies (\ref{odeB}) by localization.
+
+Suppose the inferred $A,B$ have uniform errors at most $s,t$
+respectively. From $A\le1$, $B/r\le1$ and $r\ge1$ we obtain
+\[
+ |\Delta N|\le \|\chi\|_1[(2+s)s/2+s+(1+s)t]+\|\chi''\|_1t,\quad
+ |\Delta D|\le4\|\chi\|_1 t .
+\]
+When the denominator interval is strictly positive, retain the integer
+squares in the resulting quotient interval. Several surviving squares
+leave an ambiguity. These bounds require derivative control on the
+log circumference. Raw amplitude errors alone support the three-reading
+test on page 2 but do not bound those derivatives.
+
+\newpage
+\head{H260. What energy does a comoving observer see?}
+
+\sub{H260-T1. Local stress and integrated energy}
+Now use the H199 Einstein--Maxwell identification in the H254
+normalization. In this convention the Maxwell stress of the normalized
+potential equals the Ricci tensor. With complex fields interpreted as
+real two-columns, the transverse potential $\beta$ obeys
+\[
+ \beta_u=C^{\mathsf T} x/\sqrt{2r},\qquad
+ \beta_v=C^{\mathsf T} y/\sqrt{2r}.
+\]
+Only mixed base--transverse field components occur. The Maxwell stress
+$T_{\mu\nu}=F_{\mu\lambda}F_\nu{}^\lambda-g_{\mu\nu}F^2/4$
+with $F=\dd(\beta_a\dd X^a)$ has
+\[
+ T_{uu}=T_{vv}=A/(2r),\qquad T_{uv}=0,\qquad T_{ra}=0
+ \quad(a\text{ a transverse index}).
+\]
+Indeed the trace term cancels the mixed null contraction, while
+$C G^{-1} C^{\mathsf T}=I$ fixes each null square. Hence
+$T_{rr}=T_{\tau\tau}=A/(4r)$, $T_{r\tau}=0$. In the unit frame of
+the comoving observer $U=\partial_T$, energy density $\epsilon$,
+circle pressure $P_\tau$ and circle flux are
+\begin{equation}
+ \epsilon=R_{\mu\nu}U^\mu U^\nu=P_\tau=\frac{A}{4ra^2},
+ \qquad T_{\hat T\hat\tau}=0.                                  \label{stress}
+\end{equation}
+Per unit marked transverse coordinate area the volume element is
+$ar\,\dd\tau$. The energy over one circle and its calibration with
+the circumference are therefore
+\begin{equation}
+ \boxed{\calU=\int_0^{2\pi} ar\epsilon\,\dd\tau
+ =\frac{\pi A}{2a},\qquad \calU\calC=\pi^2 A .}               \label{energy}
+\end{equation}
+This measures matter energy on specified slices. The pressure equals
+the energy density along the circle. A pressureless particle mass or
+an isolated gravitational mass would require another argument.
+Every winding has the same initial energy at common $a(1)$.
+
+\sub{A proper-time distinction}
+Set $T(1)=0$. For nonzero integer winding, $J_*=A+B/r$
+decreases and $(1/J_*)'\le1/(4\nu^2r^2)$ by page 2.
+Since $B/r\to0$ and $p'(1)\ne0$, we have
+\[
+ 1>A_\infty=\lim A=\lim J_*\ge\frac{4\nu^2}{1+4\nu^2}>0,\qquad
+ L\longrightarrow A_\infty/4 .
+\]
+Thus both $a$ and $T$ diverge. Taking the ratio of derivatives
+gives $T/a\to4/A_\infty$. At zero winding the exact solution on
+page 2 gives $1+p\to-\sqrt2$ and $rA\to0$.
+Since $a$ is increasing, $T/a\le r-1$. It follows that
+\begin{equation}
+ \lim_{T\to\infty}T\calU=
+ \begin{cases}0&\nu=0,\\2\pi&|\nu|\ge1.\end{cases}            \label{tail}
+\end{equation}
+Both energies tend to zero. The common coefficient for nonzero
+winding uses the chosen period, unit transverse cell and stress units.
+It is independent of the surviving value $A_\infty$.
+
+\newpage
+\head{H260. The winding source as a single oscillator}
+
+\sub{H260-T2. Reduction of the actual source}
+Keep $\nu\ne0$, $\theta_0=0$. Let $J$ denote a positive quarter-turn
+on real two-columns and $S=rG^{-1}$, so $\det S=1$ and
+$SJS=J$. In a gauge with no constant potential offset, page 4 gives
+\begin{equation}
+ \beta=b(r)\cos(\nu\tau),\quad
+ b=-\frac{C^{\mathsf T}J f}{\nu\sqrt{2r}},\quad
+ b'=\frac{C^{\mathsf T} f}{\sqrt{2r}},\quad
+ S b'=\nu J b .                                               \label{graph}
+\end{equation}
+Indeed $\beta_\tau=C^{\mathsf T}J f\sin(\nu\tau)/\sqrt{2r}$ and
+$\beta_r=C^{\mathsf T} f\cos(\nu\tau)/\sqrt{2r}$.
+The last identity follows from $JC^{\mathsf T}J=-rC^{-1}$.
+In particular the winding is a spatial harmonic of the source
+itself in this sector.
+
+Insert this cosine into the normalized Maxwell action
+$-\int F^2\sqrt{-g}\,\dd^4 x/4$ per unit marked transverse cell.
+In area time the factor $a^2$ cancels. Each squared harmonic integrates
+to $\pi$, giving
+\begin{equation}
+ \mathcal L_r=\frac{\pi}{2}(b'^{\mathsf T} S b'-\nu^2 b^{\mathsf T} S b),
+ \qquad P=\pi S b',\quad P'=-\pi\nu^2 S b .                 \label{lag}
+\end{equation}
+The graph $P=\pi\nu J b$ is invariant even for varying $S$.
+On it $b'=\nu S^{-1}J b=\nu J S b$, hence $\pi\nu Jb'=P'$.
+Its canonical one-form pulls back to
+$\pi\nu(b_1\,\dd b_2-b_2\,\dd b_1)$ with nonzero exterior derivative.
+It is a single canonical pair. Restrict the Hamiltonian and change time
+using $\dd T=a\,\dd r$ to obtain
+\begin{equation}
+ \{b_1,b_2\}=-\frac{1}{2\pi\nu},\qquad
+ H_T=\frac{\pi\nu^2}{a} b^{\mathsf T} S b
+     =\frac{\pi A}{2a}=\calU .                               \label{ham}
+\end{equation}
+Here $b^{\mathsf T} S b=A/(2\nu^2)$. The bracket gives precisely
+$\dot b=\nu J S b/a$. This is a reduction of the matter equations
+on a prescribed metric, including a metric supplied by H258.
+
+\sub{Instantaneous scale}
+Choose a positive effective action unit $h$ for this normalized cell.
+Quantize the reduced pair by $[b_1,b_2]=-\ii h/(2\pi\nu)$ with
+symmetric ordering. At a fixed $T$ the column
+$z=\sqrt{2\pi|\nu|}\,S^{1/2} b$ has
+$[z_1,z_2]=-\ii h\,\operatorname{sgn}\nu$ since $\det S^{1/2}=1$.
+Thus $H_T=|\nu|(z_1^2+z_2^2)/(2a)$ has levels
+\begin{equation}
+ E_j(T)=h\,\frac{|\nu|}{a(T)}(j+1/2),\qquad j=0,1,\ldots .   \label{gap}
+\end{equation}
+The spacing times $\calC$ is exactly $2\pi h|\nu|$.
+The basis can change with $S$. No fixed occupation or stationary
+spectrum over a history is assumed. At $\nu=0$ the graph degenerates
+and the constant spatial mode needs its own dynamics.
+
+\newpage
+\head{H260. Can a quantum source keep the same geometry?}
+
+\sub{H260-T3. A sharp obstruction to matching both equations}
+Consider a particular feedback rule. Keep the metric classical. In
+(\ref{eq}) replace each matter quadratic by its unrenormalized,
+symmetrically ordered expectation in the reduced state of page 5.
+The new rule is an assumption. We can test it at a single area
+without choosing an initial quantum state or evolving the metric.
+
+Invert (\ref{graph}) to get the Hermitian components of
+$f=\nu\sqrt{2r}\,J C^{-\mathsf T} b$.
+The real linear map has determinant $2\nu^2$. Thus
+\begin{equation}
+ [f_1,f_2]=-\ii h\nu/\pi,\quad
+ K_{ij}=\tfrac12\langle f_i f_j+f_j f_i\rangle,\quad
+ A_q=\Tr K,\quad E_q=K_{11}-K_{22}+2\ii K_{12}.                \label{moment}
+\end{equation}
+Classically $A$ drives focusing and $E=f^2$ drives shear. Under
+the proposed rule $A_q=4L+(1-B)/r$ and $E_q=-2p'$.
+For any normalized state of finite second moments the complex matrix
+$(\langle f_i f_j\rangle)_{ij}$ is positive semidefinite by positivity
+of $\langle V^\dagger V\rangle$ for $V=c_1 f_1+c_2 f_2$.
+Its off-diagonal element is $K_{12}-\ii h\nu/(2\pi)$. Consequently
+\begin{equation}
+ \boxed{\quad A_q^2-|E_q|^2=4\det K\ \ge\ (h\nu/\pi)^2.\quad}  \label{obstruction}
+\end{equation}
+This argument uses the full second moment, including any displacement.
+The bound is sharp at a fixed area. A centered oscillator ground
+state in the $f$ quadratures has
+$K=h|\nu| I/(2\pi)$ and $E_q=0$.
+
+\sub{Geometric consequence}
+If both metric equations are to be sourced in this way, the observable
+combination must satisfy
+\begin{equation}
+ \left[4L+(1-|p|^2)/r\right]^2-4|p'|^2\ \ge\ (h\nu/\pi)^2.   \label{geogap}
+\end{equation}
+Every classical H258 solution has left side exactly zero. Thus
+for $h>0$ and $\nu\ne0$ no state in this reduction reproduces
+\emph{both} of its metric sources, even instantaneously. Holding
+the shear fixed instead requires at least
+\[
+ A_q-|E_q|\ \ge\
+ \frac{(h\nu/\pi)^2}{\sqrt{|E_q|^2+(h\nu/\pi)^2}+|E_q|}.
+\]
+Matching a scalar energy alone would miss the obstruction.
+
+\sub{Scope}
+This result uses reduction before quantization, one fixed cosine
+sector, a classical geometry and the stated feedback prescription.
+A change of subtraction scheme or the inclusion of further modes
+requires a new stress analysis. Failure of this prescription to
+preserve the old geometry leaves room for a coupled, changed geometry.
+No quantization of the full gravitational constraints is assumed.
+
+\newpage
+\head{H260. A geometry that does respond to the state}
+
+\sub{H260-T4. Closed evolution for the two moments}
+In the same prescription write $A=A_q$, $E=E_q$.
+Equation (\ref{ham}) gives $b'=\nu J S b$ also in Heisenberg form.
+Differentiate $f=\nu\sqrt{2r}\,J C^{-\mathsf T} b$ using page 1.
+The trace part of $C'C^{-1}$ cancels the derivative of $\sqrt r$,
+$JH(p)J=H(p)$, and $C^{-\mathsf T}J=JC/r$.
+In complex notation this yields $f'=\ii\nu f+p f^\dagger/(2r)$
+for $f=f_1+\ii f_2$. Therefore the full set of moment equations is
+\begin{align}
+ p'&=-E/2,\quad E'=2\ii\nu E+pA/r,\quad A'=\re(p\bar E)/r,
+                                                              \label{coupled}\\
+ B&=|p|^2,\qquad L=\tfrac14(A+(B-1)/r),\qquad
+ C'=(I+H(p))C/(2r).                                          \notag
+\end{align}
+Indeed $E=\langle f^2\rangle$, $A=\langle\{f,f^\dagger\}_+\rangle/2$
+with $\{\ ,\ \}_+$ the anticommutator. At each $\tau$ the two
+opposite phase rotations cancel in the mixed product and preserve
+the individual strengths. Weyl ordering thus gives homogeneous metric
+sources. Since $B'=-rA'$, the mixed equation
+$M_{uv}=(B-1)/(2r^2)$ follows as well.
+
+\sub{Existence with a changed shear}
+Take $p(1)=0$, $C(1)=I$, $A(1)=1$, $a(1)>0$ and
+$\delta=h|\nu|/\pi\in(0,1]$. Choose $E(1)=\sqrt{1-\delta^2}$.
+The centered Gaussian with diagonal variances
+$(1\pm\sqrt{1-\delta^2})/2$ in $f_1,f_2$ exists by a reciprocal
+squeeze of the equal-variance ground state. Its determinant is
+$\delta^2/4$. If $\delta>1$, unit initial strength is impossible.
+
+In general $(A^2-|E|^2)'=0$ by (\ref{coupled}). Write this invariant
+as $\Delta^2\ge\delta^2$; here $\Delta=\delta$. Now
+$A\ge\Delta$ and $(A+B/r)'=-B/r^2$ give global bounds for $r\ge1$.
+The metric lift remains invertible on each finite interval.
+Conversely, evolving the initial quadratures on this resulting
+metric by the linear Hamiltonian flow of the pair gives the same
+moments by uniqueness. This flow preserves their commutator
+and has the usual one-pair unitary realization by a quadratic
+Hamiltonian. No additional higher moments enter (\ref{coupled}).
+
+\sub{A falsifiable difference within the model}
+With $Z=p\bar E$, (\ref{z}) holds with $A^2$ in $Z'$ replaced by
+$|E|^2$. Thus $\im Z=2\nu B$, $4\nu^2 B\le A^2-\Delta^2$ and
+\[
+ B''=(A^2-\Delta^2)/2-AB/r-4\nu^2B,\qquad
+ \boxed{\ \Delta^2=1-2B''(1),\quad B=1-4r^2(\log\calC)''.\ }
+\]
+At fixed initial energy the shear slope shrinks. At $\Delta=1$,
+$p=E=0$, $A=1$ and $a/a(1)=\exp((r-1)/4)\,r^{-1/4}$.
+The geometry alone cannot identify the quantum origin of the gap.
+A classical ensemble of quadratures with the same second moments
+on a common mean metric obeys the same equations.
+
+
+\newpage
+\head{H260. Two preparations, one finite comparison}
+
+\sub{H260-T5. Which circle grows faster?}
+Compare the classical H258 solution (subscript $c$) with
+(\ref{coupled}) (subscript $q$). Match $a(1)$, $C(1)=I$,
+$p(1)=0$, $A(1)=1$ and the same $\nu\ne0$.
+The second preparation has $0<\Delta\le1$. There is no assumption
+that the metric histories agree after preparation.
+For $0<x\le1/(2|\nu|)$ let
+\[
+ D(x)=\log\frac{\calC_q(1+x)/\calC_q(1)}
+                    {\calC_c(1+x)/\calC_c(1)} .
+\]
+Then the larger second-moment determinant gives a larger circle,
+with explicit bounds
+\begin{equation}
+ \boxed{\qquad \frac{\Delta^2 x^4}{576(1+x)^2}
+ \ \le\ D(x)\ \le\ \frac{\Delta^2 x^4}{144} .\qquad}          \label{finite}
+\end{equation}
+This test needs only the initial and final readings in each
+preparation. A separate constant calibration factor cancels in each.
+
+\sub{Proof}
+Use $d=B_c-B_q$ and $j=A_c-A_q$ as functions of $r$.
+At $r=1$, $d=d'=j=0$. By $rj'=-d'$ and page 7,
+\begin{align*}
+ j(r)&=-d(r)/r-\int_1^r d(s)/s^2\,\dd s,\\
+ d''+4\nu^2d&=\Delta^2/2+
+ \left[(A_c+A_q)/2-B_q/r\right]j-(A_c/r)d=:F(r).
+\end{align*}
+Let $M_x=\sup_{1\le r\le1+x}|d(r)|$. Then $|j|\le M_x$.
+The two coefficients of $j,d$ have absolute value at most one.
+The zero-data solution integrates $F(s)$ against
+$\sin(2|\nu|(r-s))/(2|\nu|)$ from $1$ to $r$.
+Throughout this window $0\le2|\nu|(r-s)\le1$, so the kernel lies
+between $(r-s)/2$ and $r-s$. Consequently
+\[
+ M_x\le x^2(\Delta^2/2+2M_x)/2,\qquad
+ M_x\le\frac{\Delta^2 x^2}{4(1-x^2)}\le\Delta^2/12.
+\]
+It follows that $\Delta^2/3\le F\le 2\Delta^2/3$.
+Integrating against the same kernel gives
+$\Delta^2 x^2/12\le d(1+x)\le\Delta^2 x^2/3$.
+Now $D(0)=D'(0)=0$ and $D''(x)=d(1+x)/(4(1+x)^2)$.
+Integrating twice proves (\ref{finite}). \hfill$\square$
+
+\sub{Resolution}
+In fact $D(x)=\Delta^2 x^4/192+O(x^5)$ at fixed $\nu$ since
+$d''(1)=\Delta^2/2$. None of the first three derivatives separates
+the circles at preparation. If each of the four log readings has
+absolute error at most $\epsilon$, the sign is guaranteed when
+$4\epsilon$ is smaller than the lower bound in (\ref{finite}).
+This assumes exact area matching. The signal may be very small.
+
+\newpage
+\head{H260. A separate measurement of effective inertia}
+
+\sub{H260-T6. Massless probes on either geometry}
+Supply a freely falling test ray with no backreaction.
+In the reduced coordinates $Q=(T,X^1,X^2)$ set
+$\bar g=-\dd T^2+G_{ab}\dd X^a\dd X^b$. Retain the conserved
+circle momentum $\ell$ while eliminating the cyclic coordinate.
+For parameter $\lambda$, write $V=\dd Q/\dd\lambda$ and
+$\omega=\dd\tau/\dd\lambda$. The null action with auxiliary
+positive lapse $e$ gives
+\[
+ \mathcal L=\frac{\bar g(V,V)+a^2\omega^2}{2e},\qquad
+ \ell=a^2\omega/e,\qquad
+ \mathcal L-\ell\omega=\frac{\bar g(V,V)}{2e}
+                       -\frac{e\ell^2}{2a^2}.
+\]
+For $\ell\ne0$ eliminating $e$ yields $-\int m_\ell\,\dd s$
+with $\dd s^2=-\bar g(\dd Q,\dd Q)$ and
+\begin{equation}
+ \boxed{\quad m_\ell=\frac{|\ell|}{a},\qquad
+ m_\ell\calC=2\pi|\ell|,\qquad
+ \frac{\dd\log m_\ell}{\dd T}=-\frac{L}{a}.\quad}             \label{mass}
+\end{equation}
+The reduced mass shell gives local energy
+$\mathcal E(q)=\sqrt{|q|^2+m_\ell^2}$ for orthonormal transverse
+momentum $q$. Its Hessian at zero is $I/m_\ell$.
+Thus a dispersion measurement defines the same inertia as the
+action. Variation with $U=\dd Q/\dd s$ gives the force equation
+\[
+ m_\ell \bar\nabla_U U^\mu
+ =-(\bar g^{\mu\alpha}+U^\mu U^\alpha)\partial_\alpha m_\ell .
+\]
+A comoving probe feels no spatial force. The gradient is purely
+temporal in that frame. With $m_\ell>0$ the three-reading statistic
+of page 2 formed from $m_\ell$ is exactly $-D_c$.
+For the comparison on page 8 with equal nonzero $|\ell|$,
+$\log(m_{\ell,q}/m_{\ell,c})=-D(x)<0$.
+
+\sub{An independent wave check}
+For a minimally coupled massless scalar on this prescribed metric,
+$\sqrt{-g}=a\sqrt{-\bar g}$ in $(Q,\tau)$. A periodic harmonic
+$\Phi=\exp(\ii n\tau)\varphi(Q)$ obeys
+\[
+ (\bar\Box+\bar\nabla\log a\cdot\bar\nabla-n^2/a^2)\varphi=0 .
+\]
+Rescaling to $\sqrt a\,\varphi$ adds
+$\bar\Box\sqrt a/\sqrt a$ to the squared mass term for every mode.
+The difference from mode zero stays $n^2/a^2$. For zero transverse
+momentum in area labels the equation becomes
+$\varphi''+\varphi'/r+n^2\varphi=0$, blind to $\nu$.
+A proper-time calibration matters.
+
+\sub{What does the winding determine?}
+The source has a gap $h|\nu|/a$. A ray has arbitrary real $\ell$.
+A periodic scalar has integer $n$. Equal magnitudes require an
+extra preparation. A ray with $\ell=0$ stays reduced-null even for
+$\nu\ne0$. A ray with $\ell\ne0$ has effective inertia even on the
+classical $\nu=0$ background. These controls rule out identifying
+source winding alone with universal rest mass. The equations use
+a supplied metric law and compact direction. Deriving either from
+the native relations remains open.
+\end{document}

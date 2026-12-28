@@ -1,0 +1,683 @@
+{
+  "arithmetic": "Python Fraction, truncated two-variable rational jets",
+  "check_count": 265,
+  "checks": {
+    "flat versus curved prediction separated by layer": true,
+    "independent quartic source Hessian through order 3": true,
+    "independent quartic source fixed-port skew differs from co-moving": true,
+    "independent quartic source nonzero curvature": true,
+    "independent quartic source protocol at nonunit gain": true,
+    "m=-1,q=-1:co-moving detector no-go": true,
+    "m=-1,q=-1:dual frame covariance": true,
+    "m=-1,q=-1:finite energy preservation": true,
+    "m=-1,q=-1:flat iff q*m=0": true,
+    "m=-1,q=-1:geometry alone does not select kinetic orientation": true,
+    "m=-1,q=-1:independent basis protocol": true,
+    "m=-1,q=-1:independent scalar skew law": true,
+    "m=-1,q=-1:joint stationary source is symmetric": true,
+    "m=-1,q=-1:production lower bound": true,
+    "m=-1,q=-1:reversal and transpose": true,
+    "m=-1,q=-1:tower truncation commutes": true,
+    "m=-1,q=-1:zero projection commutes": true,
+    "m=-1,q=0:co-moving detector no-go": true,
+    "m=-1,q=0:dual frame covariance": true,
+    "m=-1,q=0:finite energy preservation": true,
+    "m=-1,q=0:flat iff q*m=0": true,
+    "m=-1,q=0:independent basis protocol": true,
+    "m=-1,q=0:independent scalar skew law": true,
+    "m=-1,q=0:joint stationary source is symmetric": true,
+    "m=-1,q=0:production lower bound": true,
+    "m=-1,q=0:reversal and transpose": true,
+    "m=-1,q=0:tower truncation commutes": true,
+    "m=-1,q=0:zero projection commutes": true,
+    "m=-1,q=1:co-moving detector no-go": true,
+    "m=-1,q=1:dual frame covariance": true,
+    "m=-1,q=1:finite energy preservation": true,
+    "m=-1,q=1:flat iff q*m=0": true,
+    "m=-1,q=1:geometry alone does not select kinetic orientation": true,
+    "m=-1,q=1:independent basis protocol": true,
+    "m=-1,q=1:independent scalar skew law": true,
+    "m=-1,q=1:joint stationary source is symmetric": true,
+    "m=-1,q=1:production lower bound": true,
+    "m=-1,q=1:reversal and transpose": true,
+    "m=-1,q=1:tower truncation commutes": true,
+    "m=-1,q=1:zero projection commutes": true,
+    "m=-1,q=2/3:co-moving detector no-go": true,
+    "m=-1,q=2/3:dual frame covariance": true,
+    "m=-1,q=2/3:finite energy preservation": true,
+    "m=-1,q=2/3:flat iff q*m=0": true,
+    "m=-1,q=2/3:geometry alone does not select kinetic orientation": true,
+    "m=-1,q=2/3:independent basis protocol": true,
+    "m=-1,q=2/3:independent scalar skew law": true,
+    "m=-1,q=2/3:joint stationary source is symmetric": true,
+    "m=-1,q=2/3:production lower bound": true,
+    "m=-1,q=2/3:reversal and transpose": true,
+    "m=-1,q=2/3:tower truncation commutes": true,
+    "m=-1,q=2/3:zero projection commutes": true,
+    "m=-1:covariant L3 triangular recovery": true,
+    "m=-1:curvature compatible at all retained jet layers": true,
+    "m=-1:independent NT coefficient": true,
+    "m=-1:point Hessian and source probe": true,
+    "m=-1:same-source Hessian through order 3": true,
+    "m=0,q=-1:co-moving detector no-go": true,
+    "m=0,q=-1:dual frame covariance": true,
+    "m=0,q=-1:finite energy preservation": true,
+    "m=0,q=-1:flat iff q*m=0": true,
+    "m=0,q=-1:independent basis protocol": true,
+    "m=0,q=-1:independent scalar skew law": true,
+    "m=0,q=-1:joint stationary source is symmetric": true,
+    "m=0,q=-1:production lower bound": true,
+    "m=0,q=-1:reversal and transpose": true,
+    "m=0,q=-1:tower truncation commutes": true,
+    "m=0,q=-1:zero projection commutes": true,
+    "m=0,q=0:co-moving detector no-go": true,
+    "m=0,q=0:dual frame covariance": true,
+    "m=0,q=0:finite energy preservation": true,
+    "m=0,q=0:flat iff q*m=0": true,
+    "m=0,q=0:independent basis protocol": true,
+    "m=0,q=0:independent scalar skew law": true,
+    "m=0,q=0:joint stationary source is symmetric": true,
+    "m=0,q=0:production lower bound": true,
+    "m=0,q=0:reversal and transpose": true,
+    "m=0,q=0:tower truncation commutes": true,
+    "m=0,q=0:zero projection commutes": true,
+    "m=0,q=1:co-moving detector no-go": true,
+    "m=0,q=1:dual frame covariance": true,
+    "m=0,q=1:finite energy preservation": true,
+    "m=0,q=1:flat iff q*m=0": true,
+    "m=0,q=1:independent basis protocol": true,
+    "m=0,q=1:independent scalar skew law": true,
+    "m=0,q=1:joint stationary source is symmetric": true,
+    "m=0,q=1:production lower bound": true,
+    "m=0,q=1:reversal and transpose": true,
+    "m=0,q=1:tower truncation commutes": true,
+    "m=0,q=1:zero projection commutes": true,
+    "m=0,q=2/3:co-moving detector no-go": true,
+    "m=0,q=2/3:dual frame covariance": true,
+    "m=0,q=2/3:finite energy preservation": true,
+    "m=0,q=2/3:flat iff q*m=0": true,
+    "m=0,q=2/3:independent basis protocol": true,
+    "m=0,q=2/3:independent scalar skew law": true,
+    "m=0,q=2/3:joint stationary source is symmetric": true,
+    "m=0,q=2/3:production lower bound": true,
+    "m=0,q=2/3:reversal and transpose": true,
+    "m=0,q=2/3:tower truncation commutes": true,
+    "m=0,q=2/3:zero projection commutes": true,
+    "m=0:covariant L3 triangular recovery": true,
+    "m=0:curvature compatible at all retained jet layers": true,
+    "m=0:independent NT coefficient": true,
+    "m=0:point Hessian and source probe": true,
+    "m=0:same-source Hessian through order 3": true,
+    "m=1,q=-1:co-moving detector no-go": true,
+    "m=1,q=-1:dual frame covariance": true,
+    "m=1,q=-1:finite energy preservation": true,
+    "m=1,q=-1:flat iff q*m=0": true,
+    "m=1,q=-1:geometry alone does not select kinetic orientation": true,
+    "m=1,q=-1:independent basis protocol": true,
+    "m=1,q=-1:independent scalar skew law": true,
+    "m=1,q=-1:joint stationary source is symmetric": true,
+    "m=1,q=-1:production lower bound": true,
+    "m=1,q=-1:reversal and transpose": true,
+    "m=1,q=-1:tower truncation commutes": true,
+    "m=1,q=-1:zero projection commutes": true,
+    "m=1,q=0:co-moving detector no-go": true,
+    "m=1,q=0:dual frame covariance": true,
+    "m=1,q=0:finite energy preservation": true,
+    "m=1,q=0:flat iff q*m=0": true,
+    "m=1,q=0:independent basis protocol": true,
+    "m=1,q=0:independent scalar skew law": true,
+    "m=1,q=0:joint stationary source is symmetric": true,
+    "m=1,q=0:production lower bound": true,
+    "m=1,q=0:reversal and transpose": true,
+    "m=1,q=0:tower truncation commutes": true,
+    "m=1,q=0:zero projection commutes": true,
+    "m=1,q=1:co-moving detector no-go": true,
+    "m=1,q=1:dual frame covariance": true,
+    "m=1,q=1:finite energy preservation": true,
+    "m=1,q=1:flat iff q*m=0": true,
+    "m=1,q=1:geometry alone does not select kinetic orientation": true,
+    "m=1,q=1:independent basis protocol": true,
+    "m=1,q=1:independent scalar skew law": true,
+    "m=1,q=1:joint stationary source is symmetric": true,
+    "m=1,q=1:production lower bound": true,
+    "m=1,q=1:reversal and transpose": true,
+    "m=1,q=1:tower truncation commutes": true,
+    "m=1,q=1:zero projection commutes": true,
+    "m=1,q=2/3:co-moving detector no-go": true,
+    "m=1,q=2/3:dual frame covariance": true,
+    "m=1,q=2/3:finite energy preservation": true,
+    "m=1,q=2/3:flat iff q*m=0": true,
+    "m=1,q=2/3:geometry alone does not select kinetic orientation": true,
+    "m=1,q=2/3:independent basis protocol": true,
+    "m=1,q=2/3:independent scalar skew law": true,
+    "m=1,q=2/3:joint stationary source is symmetric": true,
+    "m=1,q=2/3:production lower bound": true,
+    "m=1,q=2/3:reversal and transpose": true,
+    "m=1,q=2/3:tower truncation commutes": true,
+    "m=1,q=2/3:zero projection commutes": true,
+    "m=1:covariant L3 triangular recovery": true,
+    "m=1:curvature compatible at all retained jet layers": true,
+    "m=1:independent NT coefficient": true,
+    "m=1:point Hessian and source probe": true,
+    "m=1:same-source Hessian through order 3": true,
+    "m=2,q=-1:co-moving detector no-go": true,
+    "m=2,q=-1:dual frame covariance": true,
+    "m=2,q=-1:finite energy preservation": true,
+    "m=2,q=-1:flat iff q*m=0": true,
+    "m=2,q=-1:geometry alone does not select kinetic orientation": true,
+    "m=2,q=-1:independent basis protocol": true,
+    "m=2,q=-1:independent scalar skew law": true,
+    "m=2,q=-1:joint stationary source is symmetric": true,
+    "m=2,q=-1:production lower bound": true,
+    "m=2,q=-1:reversal and transpose": true,
+    "m=2,q=-1:tower truncation commutes": true,
+    "m=2,q=-1:zero projection commutes": true,
+    "m=2,q=0:co-moving detector no-go": true,
+    "m=2,q=0:dual frame covariance": true,
+    "m=2,q=0:finite energy preservation": true,
+    "m=2,q=0:flat iff q*m=0": true,
+    "m=2,q=0:independent basis protocol": true,
+    "m=2,q=0:independent scalar skew law": true,
+    "m=2,q=0:joint stationary source is symmetric": true,
+    "m=2,q=0:production lower bound": true,
+    "m=2,q=0:reversal and transpose": true,
+    "m=2,q=0:tower truncation commutes": true,
+    "m=2,q=0:zero projection commutes": true,
+    "m=2,q=1:co-moving detector no-go": true,
+    "m=2,q=1:dual frame covariance": true,
+    "m=2,q=1:finite energy preservation": true,
+    "m=2,q=1:flat iff q*m=0": true,
+    "m=2,q=1:geometry alone does not select kinetic orientation": true,
+    "m=2,q=1:independent basis protocol": true,
+    "m=2,q=1:independent scalar skew law": true,
+    "m=2,q=1:joint stationary source is symmetric": true,
+    "m=2,q=1:production lower bound": true,
+    "m=2,q=1:reversal and transpose": true,
+    "m=2,q=1:tower truncation commutes": true,
+    "m=2,q=1:zero projection commutes": true,
+    "m=2,q=2/3:co-moving detector no-go": true,
+    "m=2,q=2/3:dual frame covariance": true,
+    "m=2,q=2/3:finite energy preservation": true,
+    "m=2,q=2/3:flat iff q*m=0": true,
+    "m=2,q=2/3:geometry alone does not select kinetic orientation": true,
+    "m=2,q=2/3:independent basis protocol": true,
+    "m=2,q=2/3:independent scalar skew law": true,
+    "m=2,q=2/3:joint stationary source is symmetric": true,
+    "m=2,q=2/3:production lower bound": true,
+    "m=2,q=2/3:reversal and transpose": true,
+    "m=2,q=2/3:tower truncation commutes": true,
+    "m=2,q=2/3:zero projection commutes": true,
+    "m=2:covariant L3 triangular recovery": true,
+    "m=2:curvature compatible at all retained jet layers": true,
+    "m=2:independent NT coefficient": true,
+    "m=2:point Hessian and source probe": true,
+    "m=2:same-source Hessian through order 3": true,
+    "m=5,q=-1:co-moving detector no-go": true,
+    "m=5,q=-1:dual frame covariance": true,
+    "m=5,q=-1:finite energy preservation": true,
+    "m=5,q=-1:flat iff q*m=0": true,
+    "m=5,q=-1:geometry alone does not select kinetic orientation": true,
+    "m=5,q=-1:independent basis protocol": true,
+    "m=5,q=-1:independent scalar skew law": true,
+    "m=5,q=-1:joint stationary source is symmetric": true,
+    "m=5,q=-1:production lower bound": true,
+    "m=5,q=-1:reversal and transpose": true,
+    "m=5,q=-1:tower truncation commutes": true,
+    "m=5,q=-1:zero projection commutes": true,
+    "m=5,q=0:co-moving detector no-go": true,
+    "m=5,q=0:dual frame covariance": true,
+    "m=5,q=0:finite energy preservation": true,
+    "m=5,q=0:flat iff q*m=0": true,
+    "m=5,q=0:independent basis protocol": true,
+    "m=5,q=0:independent scalar skew law": true,
+    "m=5,q=0:joint stationary source is symmetric": true,
+    "m=5,q=0:production lower bound": true,
+    "m=5,q=0:reversal and transpose": true,
+    "m=5,q=0:tower truncation commutes": true,
+    "m=5,q=0:zero projection commutes": true,
+    "m=5,q=1:co-moving detector no-go": true,
+    "m=5,q=1:dual frame covariance": true,
+    "m=5,q=1:finite energy preservation": true,
+    "m=5,q=1:flat iff q*m=0": true,
+    "m=5,q=1:geometry alone does not select kinetic orientation": true,
+    "m=5,q=1:independent basis protocol": true,
+    "m=5,q=1:independent scalar skew law": true,
+    "m=5,q=1:joint stationary source is symmetric": true,
+    "m=5,q=1:production lower bound": true,
+    "m=5,q=1:reversal and transpose": true,
+    "m=5,q=1:tower truncation commutes": true,
+    "m=5,q=1:zero projection commutes": true,
+    "m=5,q=2/3:co-moving detector no-go": true,
+    "m=5,q=2/3:dual frame covariance": true,
+    "m=5,q=2/3:finite energy preservation": true,
+    "m=5,q=2/3:flat iff q*m=0": true,
+    "m=5,q=2/3:geometry alone does not select kinetic orientation": true,
+    "m=5,q=2/3:independent basis protocol": true,
+    "m=5,q=2/3:independent scalar skew law": true,
+    "m=5,q=2/3:joint stationary source is symmetric": true,
+    "m=5,q=2/3:production lower bound": true,
+    "m=5,q=2/3:reversal and transpose": true,
+    "m=5,q=2/3:tower truncation commutes": true,
+    "m=5,q=2/3:zero projection commutes": true,
+    "m=5:covariant L3 triangular recovery": true,
+    "m=5:curvature compatible at all retained jet layers": true,
+    "m=5:independent NT coefficient": true,
+    "m=5:point Hessian and source probe": true,
+    "m=5:same-source Hessian through order 3": true,
+    "reject inconsistent unused response channel": true,
+    "reject insufficient source layer": true,
+    "same first scalar responses for all fixtures": true
+  },
+  "nto_parent": "01da3348f3594b378a04535d83be0dd3127c0e79",
+  "schema": "publications.nto-lambda-constitutive.v1",
+  "scope": "selected source, declared stationary quadratic preparation, Cayley midpoint and matched fixed dual ports; no independent material data, no universal kinetics",
+  "source_pin": "6f8c92b33da4589bde995cf7dfa1ba651c68a1bf",
+  "status": "EXACT_FINITE_CONTROLS_PASS",
+  "witnesses": {
+    "-1": {
+      "C": [
+        [
+          "2",
+          "-1"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "F_H": [
+        [
+          "5/324",
+          "25/324"
+        ],
+        [
+          "-5/162",
+          "-5/324"
+        ]
+      ],
+      "H": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "L_forward": [
+        [
+          "910442/105201",
+          "-667940/105201"
+        ],
+        [
+          "-732740/105201",
+          "1750850/105201"
+        ]
+      ],
+      "L_reverse": [
+        [
+          "910442/105201",
+          "-732740/105201"
+        ],
+        [
+          "-667940/105201",
+          "1750850/105201"
+        ]
+      ],
+      "U": [
+        [
+          "11999/11689",
+          "1800/11689"
+        ],
+        [
+          "-720/11689",
+          "11279/11689"
+        ]
+      ],
+      "co_moving": [
+        [
+          "26/3",
+          "-20/3"
+        ],
+        [
+          "-20/3",
+          "50/3"
+        ]
+      ],
+      "lambda0": [
+        "-9/5",
+        "-2",
+        "-5",
+        "-9/2",
+        "2",
+        "20/9"
+      ],
+      "skew_12": "3600/11689"
+    },
+    "0": {
+      "C": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "F_H": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "H": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "L_forward": [
+        [
+          "20/3",
+          "-10/3"
+        ],
+        [
+          "-10/3",
+          "50/3"
+        ]
+      ],
+      "L_reverse": [
+        [
+          "20/3",
+          "-10/3"
+        ],
+        [
+          "-10/3",
+          "50/3"
+        ]
+      ],
+      "U": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "co_moving": [
+        [
+          "20/3",
+          "-10/3"
+        ],
+        [
+          "-10/3",
+          "50/3"
+        ]
+      ],
+      "lambda0": [
+        "-9/5",
+        "-2",
+        "-5",
+        "-9/2",
+        "2",
+        "20/9"
+      ],
+      "skew_12": "0"
+    },
+    "1": {
+      "C": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "F_H": [
+        [
+          "5/324",
+          "25/324"
+        ],
+        [
+          "-5/162",
+          "-5/324"
+        ]
+      ],
+      "H": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "L_forward": [
+        [
+          "70034/11689",
+          "3600/11689"
+        ],
+        [
+          "-3600/11689",
+          "1750850/105201"
+        ]
+      ],
+      "L_reverse": [
+        [
+          "70034/11689",
+          "-3600/11689"
+        ],
+        [
+          "3600/11689",
+          "1750850/105201"
+        ]
+      ],
+      "U": [
+        [
+          "11999/11689",
+          "1800/11689"
+        ],
+        [
+          "-720/11689",
+          "11279/11689"
+        ]
+      ],
+      "co_moving": [
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "50/3"
+        ]
+      ],
+      "lambda0": [
+        "-9/5",
+        "-2",
+        "-5",
+        "-9/2",
+        "2",
+        "20/9"
+      ],
+      "skew_12": "3600/11689"
+    },
+    "2": {
+      "C": [
+        [
+          "2",
+          "2"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "F_H": [
+        [
+          "5/81",
+          "25/81"
+        ],
+        [
+          "-10/81",
+          "-5/81"
+        ]
+      ],
+      "H": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "L_forward": [
+        [
+          "22120/3393",
+          "15110/3393"
+        ],
+        [
+          "7010/3393",
+          "55300/3393"
+        ]
+      ],
+      "L_reverse": [
+        [
+          "22120/3393",
+          "7010/3393"
+        ],
+        [
+          "15110/3393",
+          "55300/3393"
+        ]
+      ],
+      "U": [
+        [
+          "397/377",
+          "225/377"
+        ],
+        [
+          "-90/377",
+          "307/377"
+        ]
+      ],
+      "co_moving": [
+        [
+          "20/3",
+          "10/3"
+        ],
+        [
+          "10/3",
+          "50/3"
+        ]
+      ],
+      "lambda0": [
+        "-9/5",
+        "-2",
+        "-5",
+        "-9/2",
+        "2",
+        "20/9"
+      ],
+      "skew_12": "450/377"
+    },
+    "5": {
+      "C": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "F_H": [
+        [
+          "125/324",
+          "625/324"
+        ],
+        [
+          "-125/162",
+          "-125/324"
+        ]
+      ],
+      "H": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "L_forward": [
+        [
+          "2530850/245601",
+          "2834680/245601"
+        ],
+        [
+          "1214680/245601",
+          "2530850/245601"
+        ]
+      ],
+      "L_reverse": [
+        [
+          "2530850/245601",
+          "1214680/245601"
+        ],
+        [
+          "2834680/245601",
+          "2530850/245601"
+        ]
+      ],
+      "U": [
+        [
+          "5039/27289",
+          "45000/27289"
+        ],
+        [
+          "-18000/27289",
+          "-12961/27289"
+        ]
+      ],
+      "co_moving": [
+        [
+          "50/3",
+          "40/3"
+        ],
+        [
+          "40/3",
+          "50/3"
+        ]
+      ],
+      "lambda0": [
+        "-9/5",
+        "-2",
+        "-5",
+        "-9/2",
+        "2",
+        "20/9"
+      ],
+      "skew_12": "90000/27289"
+    }
+  }
+}

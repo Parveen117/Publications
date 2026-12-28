@@ -1,0 +1,23 @@
+{
+  "name": "@workspace/setu-pq",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "exports": {
+    ".": "./src/index.ts",
+    "./handshake": "./src/handshake.ts",
+    "./ratchet": "./src/ratchet.ts",
+    "./conversations": "./src/conversations.ts",
+    "./proofs": "./src/proofs.ts",
+    "./mobile-vault": "./src/mobile-vault.ts",
+    "./history": "./src/history.ts",
+    "./curvature": "./src/curvature.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.5.0",
+    "@noble/post-quantum": "0.8.0",
+    "tweetnacl": "1.0.3",
+    "tweetnacl-util": "0.15.1",
+    "@workspace/rnke": "workspace:*"
+  }
+}

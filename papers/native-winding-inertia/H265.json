@@ -1,0 +1,49 @@
+{
+  "chapter": "H265",
+  "evidence": {
+    "area": "11/10",
+    "charge": 0,
+    "double_minus_strict": [
+      "1253/100000",
+      "1592/100000"
+    ],
+    "initial_state": "two-mode vacuum, H262 shape packet",
+    "norm_error_below": "501/100000",
+    "one_pair_strict": [
+      "127/10000",
+      "1507/100000"
+    ],
+    "residual_integral": "464704606231032498637665894966942434213967881547013577562043/18578524426076160000000000000000000000000000000000000000000000000",
+    "scope": "Quantize two Maxwell amplitudes before imposing global circle translations.",
+    "tail_below": "85/100000",
+    "trial_pair": "300386155337898635743854298506135345807822646819/21676032000000000000000000000000000000000000000000",
+    "trial_tail": "190686343198845967328138209765699459259792867/329204736000000000000000000000000000000000000000"
+  },
+  "exact_groups": [
+    "homogeneous_sources",
+    "circular_modes",
+    "radial_action",
+    "bounds"
+  ],
+  "rejections": [
+    "one unbalanced excitation",
+    "even total with nonzero charge",
+    "negative occupations",
+    "marked limits reused",
+    "underrated residual"
+  ],
+  "schema": 1,
+  "scope": "Conditional mathematical checks only. No observations.",
+  "sha256": {
+    "H262.md": "d0c60b64bda1a79992a37cdf12cad0673800e059c367680c50ae67421eee2358",
+    "H263.md": "c5ef013c15a9c5c13a7cf59f614e2c6a8df5b8cb003a7ea51225fddbc149d029",
+    "H264.md": "9fa0e6e6a07cfa8f3fe31bdead26d11cfdb370b5bc607ba884e23c103043b664",
+    "H265.md": "558e066269667138653c519a063bcb0c82cde30c47c8b1d629b1b9cd0d5db7dd",
+    "certificate.py": "7e4c16fe0e9846fa756dc841eba2c0a7286e33722e0c960a7880d0d7a0079aa4",
+    "neutral.py": "af6b0efd11ff49552b7d18943288e76f392ab6e09e157a6ffdb9924975bea5c6",
+    "radial.py": "40b62ec89c5815be246637057e196ad14f15301e5ae204a6061313d84324b96e",
+    "verify_evolution.py": "f7c02692f3ba2ed7f565a30ecc5e367b7b7fc0c07a279d046e386cb1a37b97f3",
+    "verify_neutral.py": "f95a0c1529cf81eae6d590081b4d3905ac284248b3c4619659070b4a10c7fe29"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,98 @@
+{
+  "checks": {
+    "conditional_response_and_split": {
+      "L_t_controls": {
+        "-1": {
+          "entropy": "1",
+          "variation_sq": "0"
+        },
+        "0": {
+          "entropy": "1",
+          "variation_sq": "2"
+        },
+        "1": {
+          "entropy": "1",
+          "variation_sq": "4"
+        }
+      },
+      "four_edge_energies": [
+        "0",
+        "4",
+        "0",
+        "4"
+      ],
+      "internal_sum": "0",
+      "two_seam_edges_sum": "8"
+    },
+    "frames_and_transport": {
+      "naive_local_rephase_sq": "4",
+      "nonunitary_metric_transport_sq": "4",
+      "transported_local_rephase_sq": "0",
+      "trivial_holonomy_nonzero_energy_sq": "4"
+    },
+    "phase_and_reconstruction": {
+      "connected_packet_recovers_samples": true,
+      "disconnected_packet_phase_ambiguous": true,
+      "homometric_all_lags": [
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "homometric_not_shift_phase_equivalent": true,
+      "phase_orientations_signed_lag": [
+        "1",
+        "-1"
+      ],
+      "star_edge_distinguishes": true
+    },
+    "sampling": {
+      "n4_m4_alias_constant_sq": "0",
+      "n4_n8_m8_still_alias_constant": true,
+      "n8_m4_resolves_sq": "4",
+      "nonperiodic_ramp_cyclic_n4_n8_sq": [
+        "6/7",
+        "2/5"
+      ],
+      "periodic_polynomial_limit_by_written_proof": "12",
+      "periodic_polynomial_n_squared_scaled_sq": [
+        "2080/209",
+        "202112/17755",
+        "9495040/802049"
+      ]
+    },
+    "shift_vs_root_diagonal": {
+      "constant_alternating_impulse_new_sq": [
+        "0",
+        "4",
+        "2"
+      ],
+      "four_point_spectral_energy": "12",
+      "relative_phase_new_sq": [
+        "1",
+        "3"
+      ],
+      "same_old_sq": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    "zero_signal_score": "undefined"
+  },
+  "claim_boundary": "selected exact sample/matrix controls; no continuum-limit execution, noise stability, alias detection, Onsager reciprocity or physical curvature certified",
+  "schema": "nyquist-onsager.signal-variation.exact-finite.v1",
+  "status": "COMPUTATIONALLY_CALIBRATED"
+}

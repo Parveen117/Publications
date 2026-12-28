@@ -1,5 +1,340 @@
 # Quantum gravity: canonical research record
 
+**[Start with the relation](QUANTUM_GRAVITY_DIRECTION.md).** Which
+distinction does forming a relation make possible, and what changes
+for the next relation? The [gate map](QUANTUM_GRAVITY_GATE_MAP.md)
+separates the open physical questions from the dated results below.
+
+## 17 December 2026 — Tidal signs from uncertain comparisons
+
+[H273](papers/native-winding-inertia/H273.md) uses the denominator sqrt(2(Z_AB-1)) to propagate endpoint half-trace, adjacent-reading, area-spacing and optional midpoint-location errors simultaneously. Within the H271 positive mixed-source box, a weighted-average comparison gives p_B between (L-4a)/h-(51/128)h^2 and (L-4a)/h. Strict interval margins therefore certify a tidal sign without reconstructing the entire initial triple. The original reference comparison also extends to variable h, v and d.
+
+Both inherited H271 witness signs survive joint budgets eta_A=eta_B=5e-9, epsilon_z=1e-8 and tau=1e-7. With adjacent errors increased to 1e-6, the direct rule still certifies both signs while the reference reconstruction rule abstains. Eight small-spacing analytic family controls reach h=1e-12; a separate common uncertainty box contains opposite-sign histories and must abstain. The [new certificate](papers/native-winding-inertia/H273.json) has eight groups and fifteen rejection controls, including 108 joint-error cases. H271/H272 sources are hash-checked and reused without replaying their suites or regenerating their witnesses. This is conditional observer mathematics under the supplied moment law, with no native-dynamics or physical-validation claim.
+
+## 16 December 2026 — Observation as a map of relations
+
+[H272](papers/native-winding-inertia/H272.md) models observation as a map from a history to retained readings. Calibrated comparisons recover the H270 branch and the H271 midpoint amount in changing local frames. For a turning path the sum and difference of two comparisons separate axial displacement from unsigned bending. The side of a physical turn needs an oriented reference. [Python record](papers/native-winding-inertia/H272.json).
+
+## 15 December 2026 — What must the mirror retain between cuts?
+
+[H267](papers/native-winding-inertia/H267.md) bounds a change of shape direction by a change of mass ratios. [H268](papers/native-winding-inertia/H268.md) encloses a dimensionless source gap from finite readings. [H269](papers/native-winding-inertia/H269.md) uses a handed comparison to distinguish opposite rotations. [H270](papers/native-winding-inertia/H270.md) shows that identical endpoint records can conceal opposite tidal signs. The side of an interior comparison selects the coherent diagonal history. [H271](papers/native-winding-inertia/H271.md) gives a mixed family where the side alone fails and the amount restores uniqueness in a specified box. [Replays](papers/native-winding-inertia/VERIFICATION.md) check conditional equations. Absolute mass and the selection of a gravity law remain open.
+
+## 15 December 2026 — Śūnya as mirror and the sign of tidal acceleration
+
+[H266](papers/native-winding-inertia/H266.md) shows that mirror equality permits either sign of longitudinal tidal acceleration and zero. Under the H259 equations this acceleration equals the product of transverse expansion rates. Three H260 probe mass readings recover a weighted mean of squared shape speed. A full proper-time reflection faces a separate nonnegative-energy constraint. [Exact checks](papers/native-winding-inertia/H266.json).
+
+## 15 December 2026 — Comparison without an absolute readout angle
+
+[H264](papers/native-winding-inertia/H264.md) derives a two-copy exchange test for the H263 packet, with a sharp conditional ceiling of one third for independent pairs with a separable member. The common angle cancels. Relative phase drift and correlations across copies are explicit failure controls. [H265](papers/native-winding-inertia/H265.md) restores both spatial phases before quantization and imposes the global translation constraint. At area 11/10 the probability of one neutral pair is between 1.270% and 1.507%. Its two-copy double-minus rate is between 1.253% and 1.592%. These bounds concern a different vacuum from H263. [H264 certificate](papers/native-winding-inertia/H264.json) · [H265 certificate](papers/native-winding-inertia/H265.json).
+
+## 15 December 2026 — Evolution and a joint shape–matter measurement
+
+[H263](papers/native-winding-inertia/H263.md) establishes the evolution required by H262 for the chosen Friedrichs realization at positive area. A finite polynomial trial with an integrated residual bound narrows the occupation-two probability to 0.669%–0.739% for the H262 packet at area 11/10. A joint fidelity lies between 0.577 and 0.584 against a separable ceiling of 0.5. The [Python record](papers/native-winding-inertia/H263.json) checks two exact integrations and projection bounds. The propagation proof is analytic. A physical subsystem split and reference for the measurements remain open.
+
+## 15 December 2026 — Prediction checks and a quantum transverse shape
+
+[H259–H262 verification](papers/native-winding-inertia/VERIFICATION.md) adds four Python certificates, including exact fourth-order response algebra, 40 interval comparisons and six separate numerical cross-checks. [H261](papers/native-winding-inertia/H261.md) gives four source measurements that distinguish a specific excited state from a common positive projection model, even when a Gaussian ensemble reproduces the mean geometry. [H262](papers/native-winding-inertia/H262.md) quantizes the transverse shape in a marked sector with an external area clock. Under its stated dynamics and packet, the occupation-two probability at area $11/10$ lies strictly between $1/500$ and $1/64$. These are conditional calculations without observational data.
+
+## 15 December 2026 — Winding, gravity and effective inertia
+
+[H259](papers/native-winding-inertia/README.md) derives opposite integer phases on a regular cylinder with a homogeneous marked transverse Gram. In the classical H258 preparation, three circumference readings distinguish zero from nonzero winding. A full trace criterion recovers the absolute integer.
+
+[H260](papers/native-winding-inertia/winding.pdf) reduces the nonzero Maxwell harmonic to a canonical pair. Under a stated semiclassical prescription its intensity and shear source obey a strict uncertainty bound. The coupled moments admit a changed classical geometry. At equal initial energy and winding, the two circumferences first differ at fourth order in the area increment. Page 8 gives a finite comparison. For a test ray at fixed circle momentum, the effective mass times circumference stays constant. The same mean geometry can arise from a classical ensemble. [LaTeX](papers/native-winding-inertia/winding.tex) · [Assumptions and sources](papers/native-winding-inertia/SOURCE_MAP.md).
+
+## 15 December 2026 — Generalized Euler return and a finite probe
+
+[H258](papers/native-generalized-euler-return/README.md) derives the parity condition for a global lift of the H257 phase pair. Under the H254 equations, a prescribed periodic phase gives an area-dependent strength with an exact balance including accumulated shear. Two ordinary periodic inputs return to the same scalar sign. With matched initial shape derivatives and strengths, zero and one turn give opposite sides of the finite H255 threshold $1/320$ at area four and step $1/64$. [Derivation](papers/native-generalized-euler-return/return.pdf) · [LaTeX](papers/native-generalized-euler-return/return.tex).
+
+## 15 December 2026 — What the Euler half-turn retains
+
+[H257](papers/native-euler-cut-inverse/THEOREM.md) inverts H254 on regular transverse Gram patches using the modulus and phase of the mixed residual. Two independent real equations give the only candidate strengths, with a further consistency test. One corner strength suffices even when this linear system degenerates. The [worked examples](papers/native-euler-cut-inverse/EXAMPLES.md) give zero, one, two and continuously many strength assignments, and exhibit a nonsingular H199 corner. The two-answer case gives a fourfold difference in the leading squared response to a marked H255 probe.
+
+This is a written classical inverse result with evolved data. The half-turn alone leaves the motion arbitrary. Selection of the incoming field and the physical calibration from bare cuts remain open.
+
+## 12 December 2026 — How one relation changes a crossing response
+
+[H254](papers/native-common-calibration-mixed-law/THEOREM.md) asks for the same step calibration around either side of a rectangle. Within a smooth two-direction class, a focusing rule, a closed extra pair of readings, exchange symmetry and the splitting of one affine stretch fix the mixed coefficients. The result agrees with the marked classical Einstein–Maxwell reduction. A three-cut formula tests the focusing assumption. Removing the split test leaves different possible area laws.
+
+[H255](papers/native-transported-relation-spin/THEOREM.md) gives the crossing response as a unitary two-component map plus a shift. Two incoming histories with the same geometry, calibration and final potential give opposite marked spin curvature at a common arrival, of magnitude at least 1/8 in the specified example. With a reference crossing input the squared spin contrast determines the QG-R1 return defect of those orders. An isolated two-level receiver misses the overall sign at that setting. A different setting gives orthogonal outputs in an added coherent encoding.
+
+[H256](papers/native-three-history-shape-test/THEOREM.md) compares three histories with the same next input. Any fixed linear filter on Gram entries followed by scalar normalization preserves collinearity. The coupled response has a strictly negative leading determinant, including a vacuum term. The proof also bounds the number of fixed input features needed to cover multiple field strengths.
+
+The calibration already contains the directional null constraints under the physical interpretation. Its native origin, the initial extra pair, a physical receiver and the coupled quantum constraints remain open.
+
+## 12 December 2026 — An internal direction that can retain a record
+
+[H253](papers/native-dynamic-cut-retention/THEOREM.md) assigns an internal two-channel state to the responding system. A normalized positive update turns a pure cut by a double commutator and gives a reciprocal alignment law when both sources move. A raw reversal of two inputs can leave a signal even after complete erasure of the first. With a common final input, five settings instead predict three more at fixed delay.
+
+The proposed [liquid-water test](papers/native-dynamic-cut-retention/WATER_TEST.md) distinguishes the spectroscopy of a transient response from this conditional experiment. Ordinary optical transmission can reproduce the entire model. The physical carrier, exposure law and any link to gravity remain open.
+
+## 12 December 2026 — Matter as a record of moving cuts
+
+[H250](papers/native-matter-cut-order/THEOREM.md) transfers the two H248 orders to an allowed pair of matter quanta. Separate matter and shape states agree at handover. Every scalar spin-loop word also agrees. The subsequent coupled evolution gives opposite slopes for one terminal helicity probability and opposite angular recoil. At 45 degrees a zero-helicity check destroys the distinction even when its outcome is discarded. With no writing operations the same detector reads a signed radial current at cubic order in the clock interval.
+
+[H251](papers/native-helicity-observable-algebra/THEOREM.md) proves that arbitrary ordered products of the transported yes projector separate normal states at fixed nonzero momentum, winding and positive even occupation. [H252](papers/native-forward-matter-tomography/THEOREM.md) gives forward protocols on specified packet spaces. A known common radial envelope permits two matter phases and one terminal bit per run. The [schedule generator](papers/native-forward-matter-tomography/schedule.py) lists 43 settings for occupation two. A second protocol uses one coherent memory qubit for an unknown state in a finite radial space.
+
+The relative writing operations, controllable phases, calibrated clock and repeated preparations are explicit assumptions. The helical Einstein–Maxwell model supplies the propagation. Deriving that interaction from the native cut law, finite-resolution performance and the extension beyond the reduced sector remain open.
+
+## 12 December 2026 — A moving zero, a travelling record and its backreaction
+
+[H248](papers/native-moving-zero-passenger/THEOREM.md) constructs a moving rank-two balance plane. Two three-step excursions, taken in either order, use the same directed links. Every prefix stays balanced. One fixed binary receiver separates the two orders perfectly at 45 degrees. Two longer words with identical full transport show why this passenger cannot authenticate an arbitrary history. The [streaming example](papers/native-moving-zero-passenger/passenger.py) passes only projectors to the passenger.
+
+[H249](papers/native-cut-passenger-backreaction/THEOREM.md) lets H246's quantum angles control those excursions coherently. A single arrival measurement has yes probabilities 3/4 and 1/4 on preparations with identical individual states. It reads the proposed force quadrature, preserves total momentum and raises the mean two-cut energy by twice the squared action scale. We give a sharp energy bound for a calibrated binary response. For weaker signal, visiting each source only once imposes a strictly higher lower bound than joint access.
+
+The transport rule, coherent controls and receiver calibration are explicit inputs. The force inference depends on H246's Hamiltonian. A physical source, independent detector and gravitational coupling are open.
+
+## 12 December 2026 — Two moving cuts and tests of their interaction
+
+[H246](papers/native-two-moving-cuts/THEOREM.md) uses the ordered R36 product on a shared response block. When the second cut supplies the moving reference for the CID-D2 potential, independent inertias give reciprocal accelerations proportional to the product of overlap and signed curvature. Equal signed curvature at 30 and 150 degrees gives opposite acceleration. A periodic quantum pair has identical one-cut states and energy distributions with opposite initial transfer and a finite interval of sign control.
+
+[H247](papers/native-cut-potential-and-inertia/THEOREM.md) separates the closed-work condition of Information Invariance v5 from the pooling rule that selects the potential. Matching two pulse sizes on each independent linear phase channel fixes the inertia in the stated normalization. Reusing H199's normalized tangent directions for the increments conflicts with that calibration by a finite lower bound of 1/8 at the specified pulse. Within a divergence-form quantization, separate energy tests identify potential shape and mixed inertia. The [offline comparison](papers/native-cut-potential-and-inertia/cut_explorer.html) shows the alternatives.
+
+The cut angles and operation parameter have no established physical calibration. The comparison with H205 uses its marked corner hypotheses. Neither paper derives the Einstein–Maxwell area condition, a universal gravitational coupling or the full quantum constraints.
+
+## 10 December 2026 — Native information, additional Maxwell winding and a matter readout of geometry
+
+[H241](papers/native-duality-helical-einstein-maxwell-sector/THEOREM.md) constructs a second consistent helical Einstein–Maxwell sector with additional electric–magnetic duality winding. Stress preservation in this smooth marked setup forces affine winding. A pair with identical initial stress has distinct cubic metric derivatives, −4 and −12, at the same event. A rotation-invariant area-clock momentum reading also distinguishes them (−3/2 and −9/2).
+
+[H242](papers/native-helical-stokes-information-bridge/THEOREM.md) shows how one marked complex R36 pair supplies the full Maxwell stress and shape force in H233 after a declared symplectic identification. The signed quadrature needed for momentum is recovered by a complementary probe or suitable current derivatives. A fixed free native Fourier generator fails an exact second-jet test against backreaction.
+
+[H243](papers/native-helical-small-area-scattering/THEOREM.md) constructs asymptotic wave packets in the coupled helical sector, proves a sharp bound on radial escape speed and obtains the uniform wrapped spin-phase law on its subcritical incoming channels. At large area a virial estimate gives concentration at unit spin phase for every packet.
+
+[H244](papers/native-helical-matter-readout-of-spin-cost/THEOREM.md) relates a matter helicity transition probability to the sum of opposite spin-phase energy shifts in the same quantum state. Alternating successful helicity filters in the allowed two-quantum sector determine the moments of the initial compact radial probability law.
+
+[H245](papers/native-duality-winding-quantum-area-clock/THEOREM.md) quantizes both nondegenerate duality-winding bands with an explicit lift of the residual shift. At geometric winding two, matter winding one preserves the chosen vacuum and permits total occupations divisible by four; matter winding three can create opposite-oscillator pairs from the allowed vacuum.
+
+The helical results quantify a specified symmetry reduction. The symplectic native-to-Maxwell identification, positive coupling, action, ordering and clock calibration are explicit assumptions.
+
+## 10 December 2026 — Dirac clock equivalence and information in the helical spin loop
+
+[H237](papers/native-helical-dirac-clock-equivalence/THEOREM.md) constructs a self-adjoint realization of the rescaled helical constraint. Group averaging on both momentum branches is equivalent to the area-clock state space, and the intrinsic spatial loop strongly commutes with the dressed constraint.
+
+[H238](papers/native-helical-full-field-pair-gate/THEOREM.md) computes charge-preserving pairs created outside a flat-spectator helical embedding, its cubic cutoff variance, the exact sudden-change time map, and the threshold below which full modes retain a common positive oscillator structure.
+
+[H239](papers/native-helical-large-area-spectrum/THEOREM.md) determines the large-area spectrum of the coupled helical Hamiltonian and an area-scaled signed exponential spin distribution in the instantaneous ground of each fixed even occupation. Selected exact expanding clock packets share this limiting law for bounded readouts.
+
+[H240](papers/native-helical-clock-loop-observability/THEOREM.md) proves that coherent products of the one spatial spin loop on any open clock interval determine the full radial quantum state at fixed longitudinal momentum and zero matter occupation. A single clock reading hides infinitely many normalized radial packets; even excited occupation leaves a residual parity ambiguity.
+
+The results concern either the coupled helical quantum theory with specified ordering or a separately identified full-field reference representation. The tests distinguish a reduced state space from its proposed embedding.
+
+## 10 December 2026 — A coupled quantum metric and a spatial spin observable in a helical sector
+
+[H232](papers/native-autonomous-shape-rotor-doublet/THEOREM.md) quantizes the externally driven orientation as a rotor with specified inertia and fixed shape radius. An exact rotating transformation and wavepacket estimates include recoil, pointer reset and the polarization error after a complete half-turn.
+
+[H233](papers/native-helical-einstein-maxwell-reduction/THEOREM.md) retains a rotating transverse metric and a nonzero Maxwell spatial harmonic under the symmetry-preserving full field equations. Pointwise constraints reduce to two generators; two constrained sourced preparations have opposite marked spin at the same metric. Sourced histories admit a global log-area clock.
+
+[H234](papers/native-helical-quantum-area-clock/THEOREM.md) quantizes both shape and Maxwell polarizations in the same helical reduction. The area-clock evolution is unitary, the residual gauge is imposed exactly and the first allowed excited block has a coupled matrix Hamiltonian.
+
+[H235](papers/native-helical-relational-spin-observable/THEOREM.md) turns the helical metric's actual spatial-circle spin into a bounded observable at a chosen area clock. The sum of opposite phase-induced energy shifts equals the squared shape-gradient reading times a known constant. Two even-sector relative polarization analyzers give distinct outcomes.
+
+[H236](papers/native-helical-cut-family-separation/THEOREM.md) shows that a fixed marked helical Gram must obey a weighted-trace condition. H199's two incident profiles force an impossible rank-one strength Gram at order three; even independent Maxwell species then fail an exact fourth-derivative test.
+
+The rotating spatial profile selects a symmetry sector of the admitted Einstein–Maxwell action. Reduced quantum closure and an intrinsic loop reading coexist here. Quantization and native selection of unrestricted fields remain open.
+
+## 10 December 2026 — Ordered native feedback and driven quantum polarization
+
+[H227](papers/native-driven-doublet-spin-readout/THEOREM.md) solves a driven two-polarization oscillator exactly for a rotating ellipse, bounds the deviation from the signed half-area rotation and gives two exact finite-rate echoes with different polarization outcomes.
+
+[H228](papers/native-ordered-pulse-area-feedback/THEOREM.md) uses an ordered native response to set one fixed eight-wave mixer that achieves the required marked spin and current exchange without an electrovac target. Reversing the order fails, and a nonzero interior harmonic excludes the full area law for every nonzero incident wedge.
+
+[H229](papers/native-even-cut-feedback-shape-test/THEOREM.md) closes the area exactly with scalar feedback, then excludes all additive identity/quarter-turn feedback by a measured Gram contrast of −2 versus −3. One additional marked shear direction selects a normalized strength ratio and realizes the full three-jet in the specified calibration.
+
+[H230](papers/native-moving-shape-fock-transport/THEOREM.md) constructs unitary Maxwell evolution between the adapted fibers of a prescribed smooth homogeneous shape history, with particle-count and adiabatic polarization estimates uniform in the cutoff. Sharp examples distinguish finite particle production from finite expected excitation energy.
+
+[H231](papers/native-finite-doublet-triangle-return/THEOREM.md) computes the projection between two first-excited polarization planes and identifies its polar part with hyperbolic geodesic transport. Three calibrated projections therefore reproduce the signed half-area rotation with a known success probability and a finite orientation test.
+
+The native comparisons test marked source preparations. The quantum transport results in this group use prescribed time-dependent shapes and explicitly distinguish pulse ordering, energy and geometric polarization.
+
+## 10 December 2026 — Shape-dependent Maxwell variables and quantum spin transport
+
+[H222](papers/native-densitized-shape-bracket/THEOREM.md) removes the classical longitudinal structure coefficient from the reduced H–H bracket and gives the sharp residual at common scalar lapse under every shift-preserving local change of Maxwell currents.
+
+[H223](papers/native-frozen-shape-quantum-form/THEOREM.md) obtains the H–H commutator as a sesquilinear form on a frozen spatially inhomogeneous diagonal Maxwell background. Its candidate shift has a vector representative on the stated cylinder tests exactly for deformations preserving that shape.
+
+[H224](papers/native-coupled-shape-cotangent-lift/THEOREM.md) derives both required gravitational momentum shifts, their exact cancellation in the total classical spatial generator and the cutoff growth of quantum vacuum squeezing. For smooth shapes the mean density of created reference particles is fixed by their hyperbolic separation.
+
+[H225](papers/native-whitening-frame-spin-twist/THEOREM.md) determines the twisted spatial boundary condition for arbitrary marked shapes, retains two exact constant-potential modes, diagonalizes a rotating family and gives a sharp variation cost at each nonzero principal return angle.
+
+[H226](papers/native-quantum-doublet-shape-holonomy/THEOREM.md) derives the geometric connection of the isolated first-excited doublet of one positive harmonic. It equals the earlier marked transverse spin connection, while the Gaussian vacuum line has zero curvature for every prescribed shape.
+
+These results use the admitted reduced geometry and identify which comparisons are mathematically meaningful on the selected Hilbert spaces. The shape path or spacetime metric is supplied.
+
+## 10 December 2026 — Actual signed native blocks, currents and packet propagation
+
+[H218](papers/native-finite-block-cut-trace-approximation/THEOREM.md) combines H211's finite-wave slice approximation with R35's signed-block estimate. A finite-support sixteen-role preparation and controlled rounding approximate a target analytic H199 trace and its density/current on a fixed local patch. The resource and accuracy estimates depend on the target.
+
+[H219](papers/native-exact-block-information-current/THEOREM.md) constructs an exact signed, local one-block transfer. A two-site relative sign hidden from all incoming local Grams changes a subsequent density from 63/256 to 119/256. A separate finite-phase carrier has an instantaneous interband current beyond the old leading-current cone and reverses it the next block.
+
+[H220](papers/native-weak-transverse-flux-recovery/THEOREM.md) uses exact lattice continuity to recover the outward transverse flux across a single-row slice in the weak limit. Under stronger preparation and rounding controls the time difference at one cell converges to +2ab at H199's corner.
+
+[H221](papers/native-block-packet-velocity-law/THEOREM.md) derives the weak velocity distribution directly from the signed block in an explicit square-summable Fourier realization. Every nonzero finite-support packet has the full closed count-speed disk as limiting support with zero limiting mass at its boundary; an exact radial second moment is given for a one-site source.
+
+Finite preparations are constructed using the target trace. Microscopic transport, norm current, geometric adapter and physical field equations continue to have distinct scopes.
+
+## 10 December 2026 — One-event matter identification and the mixed-action selection problem
+
+[H214](papers/native-two-event-gram-identification/THEOREM.md) identifies the normalized H199 strengths up to the common field sign from two raw native readings at one marked interior event, for bounded strengths and 0<h≤0.001 in the area chart. A finite coefficient ledger plus an analytic remainder controls the inverse, including vacuum, and exposes the h⁻³ noise penalty.
+
+[H215](papers/native-area-weighted-cut-action/THEOREM.md) classifies congruence-covariant, area-weighted, symmetric bilinear first-jet actions on a positive Gram and an added matter covector. Polarizing the native current cone gives the candidate metric strain. Transferring the determinant rule to a specified base line and varying a covariant host recovers the known reduced Einstein–Maxwell mixed and null equations, with a separate field normalization.
+
+[H216](papers/native-reciprocal-cut-matter-selection/THEOREM.md) gives a unique local metric germ and one electromagnetic duality orbit for a new reciprocal family under inherited metric exchange and an isotropic mixed Gram correction. Its two normalized null focusings equal the magnitude of the marked, area-normalized spin, |α|. The asymmetric H199 input does not have this exchange symmetry.
+
+[H217](papers/native-independent-matter-preparation/THEOREM.md) proves that one separately prepared Maxwell field cannot cancel the directional mixed-correction spread across four independently chosen shear settings. The worst-case lower bound is sharp. Two additive species suffice in an enlarged classical model, and Cauchy–Schwarz gives an optimal focusing cost valid for any number of independent species.
+
+The native current supplies observable Gram data. The action transfer, physical null base, matter content and preparation principles are stated inputs. The coupled quantum field constraints remain open.
+
+## 10 December 2026 — Reading and realizing a two-cut interaction
+
+[H210](papers/native-displaced-matter-response/THEOREM.md) recovers the bounded H199 calibration pair up to simultaneous field sign from three transverse first derivatives at two displaced events. On the first axis a nonzero first beam produces a strictly positive excess for every real strength in a common patch.
+
+[H211](papers/native-transverse-current-trace-extension/THEOREM.md) extends any analytic cut trace locally into the two-spatial-direction R36 leading equation. Transverse native flux balances H203 exactly on the slice. Actual finite waves fit any finite mixed jet with H199's full incoming axes held fixed, and real-wave-number packets approximate the trace on a fixed small patch.
+
+[H212](papers/native-finite-wave-trace-bandwidth/THEOREM.md) proves no finite plane-wave preparation under the fixed slice and Gram readout exactly realizes the H199 germ. The displaced off-diagonal response has a complex square-root singularity and a sharp periodic Fourier approximation rate, including exceptional calibrations.
+
+[H213](papers/native-positive-fourier-quantum-refinement/THEOREM.md) constructs translation-equivariant isometric refinements of the full positive Fourier metric/Maxwell chart with explicit admissible widths. A rank-one kinetic correction appears on compression. A strictly positive error in the old Maxwell principal coefficient obstructs exact unit-lapse Hamiltonian intertwining under the specified additive embedding.
+
+The trace results assume the H199 interaction and allow its data to be prescribed. Source selection, physical readout and full coupled quantum constraints remain open.
+
+## 10 December 2026 — Matter-strength readout, cut-area return and the Maxwell bracket
+
+[H206](papers/native-relational-matter-strength-inverse/THEOREM.md) reconstructs both normalized incident Maxwell strengths up to common field sign from the R36 density and one directional current after H199 evolution. Relational coordinates come from the incident areas. All those strengths give the same scalar area deficit. [H207](papers/native-area-return-shape-obstruction/THEOREM.md) applies a four-event return test to that area and constructs the mixed evolution with least relative acceleration enforcing zero area return. A fixed third-order marked shape contrast separates it from every H199 calibration that agrees through second order.
+
+[H208](papers/native-completed-cut-current/THEOREM.md) completes the projected one-dimensional R36 current with one interacting orthogonal role for any given visible cut. Constant incident background creates a sharp tradeoff between extra total deficit and mixed hidden acceleration. It preserves the projected area while changing the total deficit reading. [H209](papers/native-spectral-maxwell-bracket-tail/THEOREM.md) computes the exact hard-band Maxwell H–H defect and its sharp Sobolev threshold. Smooth full-chart classical data recover their brackets under projection; radial spectator embeddings give the frozen flat Maxwell H–H identity on a dense quantum test space. Native interaction selection and the coupled quantum constraint algebra remain open.
+
+## 10 December 2026: complementary incident cuts couple spin and current exchange
+
+[H205](papers/native-complementary-cut-spin-current-area/THEOREM.md) extends H203's special incoming pair to arbitrary one-way real cut velocities r,s at a normalized marked corner. H148's selected transverse spin is varsigma=(r·s)/2. If the imported electrovac area condition holds at that corner, the time derivative of the unmodified R36 leading-current divergence is ∂tK=-2det(r,s). Hence (2varsigma)^2+(∂tK/2)^2=||r||²||s||², and the marked current-gradient cost is at least 2|det(r,s)|. H199's r=(a,0),s=(b,b) balances dot and wedge at an unsigned 45° angle. After H195's extra directional calibration and explicit recentering to zero-carrier tangent probes, the symmetric native response coefficient matches 2varsigma and the role-commutator coefficient matches -∂tK; their operators remain distinct. The general result is a necessary corner identity, not a full electrovac existence theorem or universal root-two physical correction.
+
+## 10 December 2026: explicit finite-tail analytic interaction patch
+
+[H204](papers/native-interacting-cut-analytic-enclosure/THEOREM.md) applies an explicit holomorphic contraction to H199's already imported Einstein–Maxwell characteristic cut and Maxwell system. On a declared complex first-jet ball, its vector right-hand side has norm at most 100 and Fréchet Lipschitz bound 12000. For |a|,|b|<=1/4 and |p|,|q|<=1, a bidisk of radius d=1/100000 has contraction factor 3/25 and a rational Picard tail. At a=b=1/4,p=1,q=-1/2, the selected real square has a direct marked-spin matrix lower bound 159/6250>1/40; a separate four-step enclosure retains a lower bound 1086969/42968750>1/40. The theorem explicitly handles complex-domain/denominator control and finite mixed-jet errors. It certifies a local analytic patch, not a native source law, global scattering or quantum gravity.
+
+## 10 December 2026: area repair forces a native information-current exchange
+
+[H203](papers/native-information-current-exchange-gate/THEOREM.md) holds fixed the real two-plane R36 density/current, characteristic labels and source-dependent Gram, then asks whether H199's incoming cuts can satisfy both the unmodified leading-current conservation and the admitted Einstein–Maxwell area equation. For any smooth area repair with nonzero amplitudes ab, the old current divergence K=∂t n+∂x jx has K(0)=0 but ∂tK(0)=-2ab. Its marked (u,v)-gradient norm is at least 2|ab|; H199 saturates independently of p,q. R36's algebraic mismatch D=n²/2−jx²−jy²=2 det G, so area and information-current statements are now typed within this selected adapter. The result demands a specified exchange/coupled reservoir or revised readout. It does not claim physical energy nonconservation, finite-lattice continuity, or that native dynamics derived Einstein–Maxwell. Hidden roles silent on both incident axes cannot cancel the first current-defect jet under the same quadratic readout.
+
+## 10 December 2026: native interaction degree, sector selection and spectral edge
+
+[H200](papers/native-fixed-transport-mixed-area-obstruction/THEOREM.md) compares four independently varied, nonzero incoming cut amplitudes. For a fully affine native preparation and fixed linear sampling, the mixed-area residual has contrast (a1-a0)(b1-b0), so the Einstein–Maxwell area equation cannot hold at all four settings. A compatible nonlinear cut response needs tr(C_uv)=-ab at the corner. This is a conditional source-degree obstruction, not a no-go for nonlinear native laws or source-dependent readout. R36's finite mixed phase response is a different, source-independent-at-fixed-probe reading.
+
+[H201](papers/native-interaction-sector-selector-gap/THEOREM.md) uses the H199 imported analytic Einstein–Maxwell lift. Identical entire incoming native cut traces admit a Ricci-flat p=q=0 local interaction and a family of sourced electrovac interactions, all with marked corner spin ab/2. The extra sharp-norm rule fixes pq=-1/2, but p=t,q=-1/(2t) still share the entire incoming cut traces and cut second jet. Their marked null focusing ratios and the third Gram jet distinguish |t|. This gives a precise native selector target, without deriving the physical interaction or Maxwell rule.
+
+[H202](papers/native-spectral-edge-constraint-threshold/THEOREM.md) extends H196's full transverse Fourier–Galerkin test to every cutoff L and retained harmonic r. The Maxwell normal-bracket defect is +(1-1_{L>=2r})πr² and the gravitational cubic defect is -(1-1_{L>=2r})5πκ²λ³/4. Each fixed mode passes these particular tests once L>=2r, but the moving edge r=L fails for every finite hard cutoff, including an order-three quantum principal-symbol obstruction in H196's ordering. Other regulators and full local quantum constraint closure remain open.
+
+## 10 December 2026: conditional mixed cut feedback and nonzero electrovac spin
+
+[H199](papers/native-mixed-cut-electrovac-feedback-lift/THEOREM.md) keeps H195/H198's two-real-component Gram G=CᵀC, physical-null assignment and both incoming traces of its chosen exact finite-mode R36 cut seed. It adds a specific mixed characteristic acceleration obtained by lifting the admitted transverse Einstein–Maxwell equation to the cut matrix, together with separately calibrated Maxwell polarizations and a relative-frame convention. Analytic characteristic evolution and propagated null constraints give a local electrovac solution with det C=1+a sin u+b sin v. The unmodified free area has an extra a b sin u sin v product. At the corner the electrovac area equation requires ||C_uv||_F≥|ab|/√2; the chosen normalized polarization product pq=−1/2 attains equality at C_uv=−ab I/2. The signed spin coefficient is ab/2 and stays nonzero nearby. This is a constructive conditional interface past H198's free-flow obstruction. The interaction is equivalent to reduced classical GR for the same incoming data and does not follow from R36 or supply an independent native action, quantum constraint or detector.
+
+## 10 December 2026: exact electrovac obstruction for one native paired-cut adapter
+
+[H198](papers/native-paired-cut-electrovac-obstruction/THEOREM.md) extends H195's two counterexamples to a bounded local theorem. Its chosen two-real-component paired-cut Gram G=CᵀC has one native leading-flow column depending on each characteristic; those lines are identified with the physical null coordinates. The transverse Einstein trace first forces the two varying column derivatives into a common fixed native line. Vanishing offsets then violate nonnegative null Maxwell energy. In the remaining normal form, the independent Einstein equations and Maxwell stress identity imply two incompatible Frobenius polynomials: their elimination resultant specializes to −47 and is therefore not identically zero. At every point of a smooth electrovac patch, at least one column derivative vanishes, so the selected spin vanishes wherever this adapter solves the stated field equations. The proof admits arbitrary base conformal factor and both real transverse Maxwell polarizations, and does not assume analytic solutions. It neither rules out other native directional maps or null assignments nor supplies a complete quantum-gravity theory.
+
+## 10 December 2026: source-dependent cut probe, complementary electric-axis jets and full-transverse spectral gate
+
+[H195](papers/native-source-dependent-cut-gram-electrovac-test/THEOREM.md) constructs a declared source-dependent phase-probe direction from R36's paired signed readings before selecting any transverse Gram. An exact finite-mode leading-flow packet gives a variable positive Gram and signed kinematic spin 3ε²/4 where fixed probes remain spin-flat. Einstein–Maxwell consistency is a separate filter: that packet violates ρ_UV=0, while an area-compatible two-way packet violates positive null energy independently of the base conformal factor. A one-way packet with a separately supplied Maxwell field solves the local electrovac equations but has zero spin. The directional calibration, base identification and Maxwell law are added data; there is no nonzero-spin native electrovac solution or cut-to-action derivation here.
+
+[H197](papers/native-homogeneous-electric-axis-inverse/THEOREM.md) resolves H193's rank-zero shear circle within its chosen homogeneous sourced family. A transverse reflection maps θ to −θ while preserving the entire reflection-even Maxwell scalar history. The scalar normal rate q=4+cosθ and the marked oriented electric-axis normal rate b=sinθ/2 together give an exact first-jet inverse (q−4,2b)=(cosθ,sinθ), with unit-circle compatibility and uniform chord stability. This is a conditional two-reading inverse, not a universal minimal measurement protocol or detector.
+
+[H196](papers/native-full-transverse-spectral-spin-constraint-gate/THEOREM.md) restricts the entire H170 ADM–Maxwell canonical chart to a positive degree-one Fourier cone. Spatial translation remains a complete unitary action; the full coupled constant-lapse Hamiltonian commutes with its generator on a common test core, and a nonzero projected-flow transverse spin operator transforms covariantly there. Local normal–normal brackets fail exactly: one Maxwell witness gives 0 versus −π, while a gravitational witness yields a residual −5πκ²λ³/4 after the required linear shift term cancels. The latter is the nonzero third-order principal symbol of the ordered quantum commutator, which lower-order factor ordering cannot cancel. This is a regulator-specific obstruction; self-adjointness of full local Hamiltonians, physical kernels and a different regulator remain open.
+
+## 10 December 2026: conditional inverse and sourced shape current
+
+[H193](papers/native-constrained-cut-momentum-inverse/THEOREM.md) audits a concrete native measurement boundary: R36's fixed phase-probe response is independent of every nonzero prepared coefficient, so varying that coefficient cannot make a fixed Gram protocol produce variable transverse shape. Given separately calibrated spatial A,G and Maxwell data, two scalar normal rates and signed proper-area spin, the admitted H170 constraints then invert the transverse gravitational momentum uniquely wherever spatial shape shear is nonzero. Compatibility is the exact scalar equation m²+4f²=σ_s² B_H. At vanishing spatial shear an exactly constrained homogeneous electrovac family has a full circle of canonical momenta with identical input readings and all contractible selected spin-loop phases trivial; its Maxwell invariant rate distinguishes at least two members. This is a conditional inverse, not a native cut-to-metric/action law or complete measurement theory.
+
+[H194](papers/native-sourced-shape-current-balance/THEOREM.md) rewrites the H170 transverse Einstein equation as a sourced determinant-one shape-current balance. In null coordinates the tracefree source is a bilinear product of the two Maxwell polarization covectors, and two exact null shape-energy exchange identities follow. The oriented spin reads the antisymmetric wedge of the same currents; H170's constrained pair has equal instantaneous symmetric shape energies but opposite signed spin. These are standard reduced Einstein–Maxwell dynamics in the admitted sector, with exact convention and source checks, not new field equations or quantum closure.
+
+## 10 December 2026: global-versus-local finite constraints and a clock-dressed loop
+
+[H191](papers/native-skew-derivative-local-constraint-gate/THEOREM.md) replaces H190's naive two-site forward difference by any nonzero real skew finite derivative with K1=0. Its constant shift generates an exact continuous orthogonal symmetry of the constant-lapse free-Maxwell Hamiltonian. Yet at an explicit phase-space point every chosen diagonal local shift density vanishes while a pair of local Hamiltonian densities has nonzero Poisson bracket. This defeats even finite field-dependent coefficients for that declared diagonal shift and persists under exact quadratic Weyl commutators. An enlarged homogeneous quadratic algebra closes, but it is not a local hypersurface-deformation algebra or coupled gravity regulator.
+
+[H192](papers/native-shape-spin-loop-clock-dressing/THEOREM.md) fixes nonzero electric flux and the parabolic shape-cylinder quotient. H189's cusp-loop phase is a bounded unitary multiplier there, but its commutator with the H186 counterpart shape Hamiltonian is nonzero; the raw multiplier can even fail to preserve the common form domain. At a selected null-clock slice, propagator conjugation yields a unitary family that maps solutions to solutions and preserves the negative-momentum null-flux norm. This is a relational solution-space construction in a separate homogeneous quotient Hilbert space. It is not a physical sourced spacetime loop or a spatially varying quantum constraint observable.
+
+## 10 December 2026: clock-choice comparison, modular framing and two-site gate
+
+[H188](papers/native-volume-null-clock-solution-comparison/THEOREM.md) explicitly maps vacuum positive-volume-frequency solutions to negative-null-momentum solutions. The mass-shell Jacobian makes their Klein–Gordon completions isometric; the unweighted null packet norm gives a different completion. At nonzero electric flux, the fixed reference-slice volume graph is not invariant under null translations, whereas the negative-momentum sector is. This proves the two selected subspaces differ as spaces of the same interacting solutions; it does not rule out other choices or abstract Hilbert isomorphisms.
+
+[H189](papers/native-modular-spin-frame-transition/THEOREM.md) shows H187's local half-area curvature descends under optional \(SL(2,\mathbb Z)\) re-marking, while transverse vector holonomy needs the corresponding frame transition. The central \(-I\) acts trivially on shape but turns a vector by \(\pi\). A family of cusp loops has phase \(e^{-i/(2v)}\) varying continuously with height, so H180's \(\pi/3\) fundamental-domain area does not quantize the vector phase.
+
+[H190](papers/native-two-site-constraint-spin-gate/THEOREM.md) tests a declared periodic two-site forward-difference Maxwell regulator and a leading transverse spin operator on one Schwartz core. Its normal–normal bracket matches a naive shift, but the constant-shift/constant-lapse bracket is nonzero already classically and remains so under exact Weyl quantization. This rules out that particular naive regulator as a continuum-type constraint representation; a full spatially varying coupled regulator and physical spin operator remain open.
+
+## 10 December 2026: nonstationary electric clock and shape-area spin
+
+[H185](papers/native-electric-volume-clock-cauchy-gate/THEOREM.md) continues H184's fixed-flux homogeneous quantum equation with global finite-energy Cauchy propagation. Its energy has a controlled nonnegative derivative while its Klein–Gordon form is conserved. A chosen reference-slice positive graph completes to a Hilbert space of distributional solutions, some with infinite energy; no preferred graph or vacuum follows. [H186](papers/native-electric-null-clock-shape-evolution/THEOREM.md) identifies a cyclic null coordinate and nonzero conserved momentum on the classical constraint surface. The transverse orbit-area null clock is monotonic, and each nonzero quantum null-momentum sector evolves unitarily in shape space. The null packet flux is positive on the negative-momentum sector. H188 above compares the clock choices in vacuum and at fixed electric flux; inhomogeneous constraints and full quantum gravity remain open.
+
+[H187](papers/native-transverse-spin-hyperbolic-area/THEOREM.md) identifies H148's selected transverse spin curvature exactly as half the pullback of the oriented hyperbolic area form of the determinant-one SPD₂ shape manifold. Thus the H147 parallel-vector angle around a contractible supplied-metric loop is minus half its signed hyperbolic shape area. This is a classical geometry identity with known symmetric-space ingredients, not a quantized topological charge or a native source law. H170's constrained opposite-spin pair has opposite shape-area rates at the same metric and Maxwell data.
+
+## 10 December 2026: relational spin, complementary clocks and finite-cell quantum shape
+
+[H174](papers/native-canonical-spin-dirac-gate/THEOREM.md) derives the selected spin-curvature density from H170's full transverse canonical data. A fixed-coordinate point or loop changes under the spatial constraint even on exactly constrained data. [H176](papers/native-oriented-shear-gram-bound/THEOREM.md) expresses the spin magnitude as half the oriented area of two tracefree metric-rate vectors, gives a sharp Gram bound, and shows H170's opposite-spin pair saturates it at 45-degree principal-axis separation. This is an exact property of an admitted metric, not a universal projection law.
+
+[H179](papers/native-relational-maxwell-area-spin-loop/THEOREM.md) uses orbit area and Maxwell field strength as locally invertible physical labels. Two intrinsic sign conditions select one branch among four periodic candidates; the two constrained solutions then have opposite spin and opposite leading field-selected loop angles at the same labels. [H183](papers/native-relational-clock-atlas-spin-loop/THEOREM.md) uses the electric direction and a shear response to form complementary scalar clocks; a circle-valued label covers all four old turning points on a short classical solution collar. [H182](papers/native-transverse-spin-normal-constraint/THEOREM.md) proves that lapse-gradient terms act as a boost of the two metric rates and cancel from selected spin and a proper-rate scalar on H170's entire reduced phase space. Its local clock compensation identity holds where the label Jacobian is invertible, while the fixed-coordinate spin has nonzero Hamiltonian drift. These are classical symmetry-reduced solution-germ results; no global four-dimensional Dirac operator or detector has been constructed.
+
+[H178](papers/native-spd2-quantum-kinematics/THEOREM.md) gives a centerless, self-adjoint finite-cell congruence representation of the full transverse SPD₂ metric. [H180](papers/native-homogeneous-shape-constraint-gate/THEOREM.md) explicitly quantizes a densitized homogeneous vacuum restriction and builds a nonzero positive-frequency relational solution space. Its hyperbolic-shape frequency-squared floor is 1/3 with marked transverse configurations and has infimum zero after an optional SL(2,Z) re-marking quotient. This is a global configuration choice in a Bianchi-I minisuperspace, not a graviton mass gap or the coupled spatially varying Einstein–Maxwell quantum constraint. [H184](papers/native-homogeneous-electric-shape-clock-gate/THEOREM.md) retains a conserved homogeneous electric flux and derives its positive time-dependent transverse-shape potential. H180's stationary positive-frequency group then fails in every nonzero fixed-flux sector; alternative relational evolution is not excluded. The metric and flux must transform together under modular re-marking.
+
+The updated [same-sector gate map](QUANTUM_GRAVITY_GATE_MAP.md) records the remaining native source-to-metric/action law, coupled off-shell constraint, quantum field state space, global relational observable and physical detector gates.
+
+## 10 December 2026: same-sector quantum gravity gate map
+
+The [current gate map](QUANTUM_GRAVITY_GATE_MAP.md) separates source-to-metric, classical holonomy, full canonical dynamics, and coupled quantum states. [H168](papers/native-cut-metric-lift-gate/THEOREM.md) proves H86's diagonal transverse chart is selected-spin-flat even on its intrinsically curved constrained datum; two on-shell Ricci-flat controls show that cut projectors and selected spin alone cannot reconstruct the full metric. Three calibrated Gram probes would reconstruct a marked transverse SPD₂ metric **if** the native source provides their values. [H170](papers/native-full-transverse-adm-spin-bridge/THEOREM.md) restores the full transverse ADM–Maxwell cotangent chart and gives exactly constrained, same-metric/same-Maxwell/same-scalar-rate data with opposite spin curvature ±J/8. The source law and joint quantum dynamics remain open.
+
+[H166](papers/native-duality-invariant-stress-shape-response/THEOREM.md) improves H161's calibrated source comparison: the interaction-side commutator of transverse Maxwell stress shape and its covariant incident derivative equals the selected mixed spin-curvature corner derivative in H155's family, and survives constant electromagnetic duality. The identity depends on fixed incoming gravitational data; it is not a universal Einstein–Maxwell law. [H167](papers/native-finite-electrovac-loop-certificate/THEOREM.md) provides an explicit complex analytic radius and strict rational finite-loop interval at s=10^-12. Its tiny size is a mathematical sign certificate, not detector evidence.
+
+## 10 December 2026: normal-bracket completion and exact residuals
+
+[H165](papers/native-covariant-rate-two-branch-completion/THEOREM.md) adds a spatially covariant rate scalar and proper-mean term to cancel the order-a normal bracket on two exactly constrained diagonal families. [H171](papers/native-mixed-rate-mean-obstruction/THEOREM.md) finds the remaining mixed q/B mean wedge, with exact coefficient -π/5. [H173](papers/native-length-compensated-mixed-normal-rate/THEOREM.md) combines the proper rate mean with proper circumference and cancels the order-a bracket for all smooth lapses on the declared mixed constrained A=1 family. [H177](papers/native-second-order-length-rate-obstruction/THEOREM.md) then proves that appending H156/H157's unchanged order-a² repair leaves -163π a²/300 on an exactly constrained flat witness. These are action-selection and full-phase-space gates; branch repairs do not establish general refoliation closure.
+
+## 10 December 2026: auxiliary quantum state domains
+
+[H164](papers/native-auxiliary-heat-defect-gate/THEOREM.md) proves that the normalized heat-damped diagonal gluing path has a divergent squared two-mode defect as q→1, despite coefficientwise convergence. [H172](papers/native-auxiliary-sharp-mode-gap/THEOREM.md) strengthens this to a **sharp uniform** 3/2 lower bound on the sum of squared S_2 and S_-2 defects for every normalizable state in the joint closed domain; the full H/D four-mode sum has sharp bound 6. [H175](papers/native-auxiliary-mode-gap-classification/THEOREM.md) classifies individual ±m mode-pair infima and the m=3-to-4 attainment threshold in this auxiliary representation, acknowledging discrete-series tensor-product prior art. [H169](papers/native-auxiliary-weak-gluing-forms/THEOREM.md) constructs positive weak algebraic forms on a specified test topology but proves nonuniqueness and failure of covariance under an explicit full-commutant observable. No gravitational/ghost sector, coupled operator algebra or selected physical inner product follows.
+
+## 10 December 2026: calibrated source response, off-family obstruction, and state-domain gate
+
+[QG-H161](papers/native-calibrated-maxwell-spin-response/THEOREM.md) compares independent corner jets in H155's analytic Einstein–Maxwell characteristic family. With the incoming polarization and ordered optical phase calibration fixed, the Maxwell pseudoscalar I and selected transverse spin curvature K satisfy K=−(pr/2)uv I+O(d⁴). A weighted finite loop follows. Exact electromagnetic duality preserves the metric and stress while changing I, so this relation is specific to the declared incident field and is not a universal source equation. [Audit](papers/native-calibrated-maxwell-spin-response/SOURCE_MAP.md).
+
+[QG-H162](papers/native-off-family-normal-bracket-obstruction/THEOREM.md) tests H157's fixed repaired classical Hamiltonian on exactly constrained nearby data. A constant transverse scale already gives a nonzero order-a² bracket under fixed marking. A spatially varying, intrinsically curved transverse metric produces a nonzero order-a bracket, with exact positive-energy witness. The flat-family cancellation therefore does not extend to this off-family datum; a new full-phase-space completion remains open. [Audit](papers/native-off-family-normal-bracket-obstruction/SOURCE_MAP.md).
+
+[QG-H163](papers/native-auxiliary-hilbert-state-gate/THEOREM.md) strengthens H160's auxiliary algebraic center cancellation test: on the common closed-operator domain, the joint strong kernel of three chiral modes 0,±2 contains no nonzero normalizable Hilbert vector. A formal diagonal gluing solution has infinite norm. This applies to the independent auxiliary Fock double, not a derived geometry/ghost or physical quantum-gravity sector. [Audit](papers/native-auxiliary-hilbert-state-gate/SOURCE_MAP.md).
+
+## 10 December 2026: sourced cut readout and an auxiliary quantum-algebra control
+
+[QG-H160](papers/native-auxiliary-centerless-quantum-return/THEOREM.md) constructs an **algebraic auxiliary control** for H139's flat two-flavor Fock regulator. An independent copy with reversed Virasoro mode orientation supplies the opposite \(c=-2\) per chirality and cancels the mixed cubic term on a common dense invariant finite-particle domain. The auxiliary normal zero mode is unbounded below, and a norm estimate excludes every nonzero finite-particle state annihilated by all normal and spatial modes. A separate positive-energy vacuum sector cannot supply \(c=-2\) under the stated adjoint/vacuum assumptions. This does not quantize H86's geometry or derive a gauge ghost; a physical state and coupled regulator remain open. [Source map](papers/native-auxiliary-centerless-quantum-return/SOURCE_MAP.md).
+
+[QG-H159](papers/native-sourced-cut-holonomy-readout/THEOREM.md) maps H155's same-source Maxwell endpoint vectors and classical transverse loop into H151's declared real cut algebra. The oriented odd trace responds linearly and with sign to the incident polarization rate, \(Y=(7/2)p^2r^2\lambda s^5+O(s^6)\); the even coordinate has only a quadratic leading departure. A positive two-arc compression return is derived, but an exact flat pure-gauge control produces the same kind of return. Thus the signed relational loop carries the source response, while compression alone is not a curvature measurement. No physical cut apparatus or quantum Einstein–Maxwell operator follows. [Source map](papers/native-sourced-cut-holonomy-readout/SOURCE_MAP.md).
+
+
+
+## 10 December 2026: derivative, global and next-order normal-bracket gates
+
+[QG-H158](papers/native-cubic-normal-bracket-rank-gate/THEOREM.md) probes the H157 trial at the next order on the same adjusted electric branch. For every nonconstant smooth rate profile, its cubic normal-bracket residual has an infinite-rank local third-derivative part with coefficient \(\kappa_g^2[1-2(\gamma-g)/(3g)]\gamma'/(9g^2)\); purely finite-rank mean corrections cannot remove it. An exact rational datum already gives a nonzero cubic bracket in H157. H158 also proves a formal branch-extension lemma: terms built from the transverse displacement \(B-1\) can be engineered to cancel a residual on that branch without selecting off-branch dynamics. This is a limit of family-only fitting, not a physical gravity equation. [Source map](papers/native-cubic-normal-bracket-rank-gate/SOURCE_MAP.md).
+
+[QG-H157](papers/native-global-normal-bracket-repair/THEOREM.md) computes the complete H156 order-\(a^2\) residual for **every smooth periodic lapse pair** and every admitted flat electric profile of fixed mean \(g\). It is a finite-rank combination of four circle readings. A spatially covariant term using proper-length and transverse-metric means vanishes on the constraint datum but cancels that whole residual, giving the classical normal bracket \(D_0+O(a^3)\) on this selected family. An exact profile has a nonzero \(a^3\) coefficient \(-6967\pi/80000\) for a stated lapse pair, so this particular trial does not close at higher order. Off-family and quantum constraints remain open. [Source map](papers/native-global-normal-bracket-repair/SOURCE_MAP.md).
+
+[QG-H156](papers/native-derivative-normal-bracket-repair/THEOREM.md) constructs a finite proper-length derivative correction that cancels H154's two exact \(a^2\) Fourier witnesses on the adjusted constraint family. An unrestricted-jet calculation shows its local differential residual cancels for arbitrary smooth flat rate profiles, leaving an explicit finite-rank mean kernel. Disjoint-support lapses prove no additional smooth local finite-jet correction alone can remove the remaining term on a nonconstant profile. The nonlocal H157 term supplies a separate branch-level response. [Source map](papers/native-derivative-normal-bracket-repair/SOURCE_MAP.md).
+
+
+
+## 10 December 2026: fixed incoming geometry and sourced transverse response
+
+[QG-H155](papers/native-maxwell-polarization-holonomy-response/THEOREM.md) closes a local **classical source-response gate** in the two-Killing Einstein–Maxwell sector. Two incoming null waves have identical conformally flat gravitational characteristic metrics and identical energy profiles for every polarization rotation rate \(\lambda\); one Maxwell field rotates in its parallel incident frame. The analytic Goursat development obeys the full Einstein–Maxwell equations and yields a selected transverse curvature \(d\omega_{uv}=-p^2r^2\lambda u^2v+O((|u|+|v|)^4)\). The marked interior square has H147 phase \(1+(7i/2)p^2r^2\lambda s^5+O(s^6)\), while the aligned control is exactly unit. A Maxwell-derived transverse vector supplies each endpoint reading. The selected component is Weyl and the response is classical; no apparatus or joint quantum state follows. An independent four-dimensional corner replay and a generic nonlinear reduction check passed. [Source map](papers/native-maxwell-polarization-holonomy-response/SOURCE_MAP.md).
+
+[QG-H154](papers/native-second-order-normal-bracket-gate/THEOREM.md) computes H113's structured normal-rate correction on its **electric-adjusted pointwise constraint surface**. Despite first-order cancellation, a Fourier-lapse bracket equals \(12629\pi a^2/72000>0\) at one exact positive-energy datum. A second pair has a leading residual eight times the first, while any single fixed \(C^2\) undifferentiated rate-only fourth correction has a response ratio of two. This excludes that narrowly declared repair class on the family. Derivative, mixed-field, nonlocal and joint quantum repairs remain open. [Source map](papers/native-second-order-normal-bracket-gate/SOURCE_MAP.md).
+
+[QG-H153](papers/native-electrovac-transverse-holonomy/THEOREM.md) computes an explicit Maxwell potential and the full Ricci equation in the known cross-polarized Bell–Szekeres Einstein–Maxwell family. At its \(q=3/4\) member the selected interior curvature has exact coefficient \(-224/(841\sqrt5)\) at \((\tau,\sigma)=(1/2,1/4)\), and a finite wholly interior loop has a strictly nonunit H147 phase. An aligned \(q=0\) electrovac control remains sourced but selected-spin flat. Varying \(q\) also varies incoming gravitational data, which motivates H155's fixed-data comparison. The selected loop reads a mixed Weyl component, not local stress. [Source map](papers/native-electrovac-transverse-holonomy/SOURCE_MAP.md).
+
+[QG-H152](papers/native-relational-area-shear-loop/THEOREM.md) reconstructs H149's known Ricci-flat metric in the two local labels \(a=\sqrt{\det G}\) and \(q=G_{yz}/G_{yy}\) for a **marked calibrated Killing pair**. Its \(a,q\) rectangle has the same \(e^{3i/10}\) loop in every base chart; \(a\) is timelike and the two null directions supply a curvature wedge. The marked shear is not an intrinsic scalar of unmarked homogeneous geometry; neither the \(45^\circ\) chart nor a cut imposes a universal \(\sqrt2\) correction. [Source map](papers/native-relational-area-shear-loop/SOURCE_MAP.md).
+
+
+
+## 9 December 2026: on-shell holonomy, complementary cuts and the quantum gate
+
+[QG-H151](papers/native-vacuum-cut-holonomy/THEOREM.md) gives a declared public RKF N01/N06 operator representation of H149's **on-shell classical** vacuum SO(2) transport. The half-angle rotor acts on transverse vectors by conjugation; even and oriented odd trace channels recover the signed SO(2) phase, while one compression between the exact vacuum rectangle legs leaves a positive selected composition return `sin(1/10)sin(1/4)P`. A flat inverse-frame control gives a cut return with zero geometric curvature, and adjoint-only readings cannot distinguish the two spin lifts. The metric supplies the connection; no native dynamical selection, physical cut instrument or quantum constraint closure is inferred. [Source map](papers/native-vacuum-cut-holonomy/SOURCE_MAP.md).
+
+[QG-H150](papers/native-holonomy-quantum-constraint-gate/THEOREM.md) tests H139's separate flat periodic two-flavor matter Fock regulator. Its mixed central coefficient `(m³−m)/3` cannot be removed by scalar zero shifts: modes 2 and 3 demand the incompatible values `h₀=1/2` and `4/3`. A common unitary dressing preserves the central identity. H113's multi-term cubic normal-rate trial at H140's declared doubled coefficient cancels the **classical first-order** H–H cross residual for all smooth lapse pairs on its constrained periodic electric family; higher orders, common quantum operators and physical states remain open. H149's local vacuum metric and H139's regulator are distinct backgrounds. [Source map](papers/native-holonomy-quantum-constraint-gate/SOURCE_MAP.md).
+
+[QG-H149](papers/native-vacuum-holonomy-witness/THEOREM.md) supplies an explicit **Ricci-flat** local Bianchi II/Taub metric with transverse frame spin `ω=dx/(1+t²)`. Its selected rectangle has curvature flux `−3/10` and H147 phase `exp(3i/10)≠1`, with a rational sine lower bound and a reproducible direct 4D Ricci calculation. It is a known classical vacuum family, now a fully on-shell H147 metric adapter. Flat vacuum and H137's exact sourced Einstein–Maxwell wave both have unit selected SO(2) loop, so loop-only data cannot recognize all spacetime curvature or Ricci content. [Source map](papers/native-vacuum-holonomy-witness/SOURCE_MAP.md).
+
+[QG-H148](papers/native-metric-transverse-holonomy/THEOREM.md) derives H147's previously supplied SO(2) connection from a stated two-Killing block metric. The genuine transverse/base Riemann component is `F_tx=−¼[G⁻¹G_t,G⁻¹G_x]`. An exact disk metric proves that two independent shape gradients can give nonzero curvature; its loop is `exp[−iπ((1−r²)⁻¹/²−1)]`, yet returns to unity at `r²=8/9` despite nonzero local curvature. A finite Taylor-tail bound certifies its phase response. Isotropic/single-parameter metrics have zero selected spin curvature, which does not imply flat spacetime. The disk witness is kinematic; H149 supplies the separate Einstein-vacuum witness. The general SO(2)/commutator mechanism has classical prior art. [Source map](papers/native-metric-transverse-holonomy/SOURCE_MAP.md).
+
 ## 9 December 2026: signed phase cycles equal specified transverse holonomy
 
 [QG-H147](papers/native-relational-holonomy-phase/THEOREM.md) extends H145/H146's event comparison to a **specified oriented rank-two metric-compatible connection and selected paths**. Each pair phase compares one nonzero vector with the parallel-transported other and is invariant under independent local SO(2) frame rotations. The exact triangle product `χ_ijχ_jkχ_ki=Hol_ijk` cancels all source directions; on a contractible two-dimensional patch with a spanning surface it equals `exp(i∫_Σ da)` for the chosen abelian connection. A rotating-frame control shows why a naive untransported phase can mimic a physical signal. H146's warped Einstein–Maxwell base has zero induced transverse SO(2) connection, so H145's unit cycle is recovered. This is a conditional classical holonomy identity, not a derived universal information-curvature law or a quantum-gravity solution. [Review map](papers/native-relational-holonomy-phase/SOURCE_MAP.md).

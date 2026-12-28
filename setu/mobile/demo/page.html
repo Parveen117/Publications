@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SCRIPT_HASH'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#113c35">
+<title>SETU Mobile · Try the path check</title>
+<style>
+:root{--ink:#102e2b;--pine:#113c35;--sub:#49605a;--line:#d1dbd4;--gold:#f8bd62;--warm:#f7f5ee;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--warm);font:16px/1.55 system-ui,-apple-system,sans-serif}
+main,footer,header{width:min(940px,100% - 40px);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:790;letter-spacing:.13em}
+svg{width:38px}
+.badge,.caption,label{font-size:12px;letter-spacing:.095em;text-transform:uppercase;font-weight:730}
+.badge{padding:6px 10px;border:1px solid #b7cbc0;border-radius:6px;color:#25554b}
+h1,h2,p,ul,ol,details{margin:0}
+h1,h2{font:normal clamp(38px,6.5vw,68px)/1.06 Georgia,serif;letter-spacing:-.045em}
+h2{font-size:clamp(29px,4vw,40px);letter-spacing:-.03em}
+.hero{padding:46px 0 28px}
+.hero p{font-size:17px;max-width:665px;margin-top:14px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:1fr 1.05fr;gap:16px;align-items:stretch}
+.panel{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);background:var(--paper);min-width:0}
+.identity{display:flex;align-items:center;gap:17px;margin-bottom:26px}
+#qr{display:block;flex-shrink:0;width:112px;max-width:41%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:10px}
+.caption,label{display:block;color:var(--sub)}
+#alias{display:block;font-size:15px;line-height:1.55;margin-top:8px;letter-spacing:.025em}
+button,input{font:inherit;min-height:46px;border-radius:9px;padding:11px 15px}
+input{width:100%;background:white;border:1px solid #b2c1b8;color:inherit;margin:8px 0 11px}
+button{cursor:pointer;width:100%;font-weight:680;border:0;background:var(--pine);color:#fff}
+button:active{transform:translateY(1px)}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cf7805;outline-offset:3px}
+button.minor{color:var(--pine);background:transparent;font-size:14px;width:auto;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+.small,details,footer{font-size:14px;color:var(--sub)}
+.small{margin-top:14px}
+#intro,#result{background:var(--pine);color:white;border-color:transparent}
+#intro .caption,#result .caption{color:#fed397}
+#intro h2,#result h2{margin:9px 0 14px}
+#intro p{color:#dcebe2;max-width:35ch}
+#intro ol{padding:13px 0 0 1.35em;font-size:15px}
+#intro li{padding:6px 0}
+#intro li::marker{color:var(--gold)}
+#result[data-state="hold"]{background:#562c23}
+#path{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;list-style:none;padding:0;margin:15px 0 18px}
+#path li{font-size:12px;border-top:3px solid #8dd5b6;padding-top:5px}
+#path span{display:block;color:#c5efe0;font-size:11px}
+#path li[data-state="bad"]{border-color:#ffb252}
+#path li[data-state="bad"] span{color:#ffdd93;font-weight:750}
+#result button{background:var(--gold);color:#242716;margin-top:15px}
+#output{white-space:pre-wrap;overflow-wrap:anywhere;background:#ffffff12;border-radius:9px;padding:12px 14px;min-height:50px}
+#result details,#position{color:#f0f5e9;font-size:13px}
+#position{margin-bottom:10px}
+#hash{font-size:13px}
+#result details{margin-top:10px}
+summary{cursor:pointer;font-weight:680}
+code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+#fatal{color:#742916;padding:20px}
+.notes{padding:22px 0;display:grid;gap:14px}
+.notes p{margin:9px 0 0;max-width:84ch}
+a{color:inherit;text-underline-offset:3px}
+footer{padding:22px 0 35px;border-top:1px solid var(--line)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:30vh;overflow:auto}
+@media(max-width:720px){
+ .grid{grid-template-columns:1fr}
+ main,footer,header{width:calc(100% - 28px)}
+ header{padding:16px 0}
+ .hero{padding:25px 2px 20px}
+ .hero p{font-size:15px;margin-top:10px}
+ .identity{margin-bottom:15px}
+ .panel{padding:17px}
+ #alias{font-size:13px}
+ #qr{width:99px}
+ .badge{font-size:10px}
+}
+@media(max-width:370px){
+ #path li{font-size:10px} #path span{font-size:10px}
+ .identity{gap:10px} #alias{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M4 24 C6 4 34 4 36 24 M7 24 H33" stroke="#bc6903" stroke-width="4" stroke-linecap="round" fill="none"/></svg>SETU</div><span class="badge">Mobile demo · Local only</span></header>
+<main>
+<section class="hero">
+<h1>Same message.<br>Different path.</h1>
+<p>Send a sample between two local identities. Change one delivery counter and watch the receiver decide whether to show the message.</p>
+</section>
+<noscript>Open the downloaded HTML in a browser with JavaScript enabled.</noscript>
+<div class="grid">
+<section class="panel" aria-label="Sender">
+<div class="identity">
+<canvas id="qr" aria-label="This session's demo QR code"></canvas>
+<div><span class="caption">Sender fingerprint</span><code id="alias"></code><button type="button" id="reset" class="minor">New identity</button></div>
+</div>
+<form id="compose" hidden>
+<label for="sample">Sample message</label>
+<input type="text" id="sample" maxlength="180" value="Hello from SETU 🌉" required autocomplete="off" autocorrect="off" spellcheck="false">
+<button type="submit">Send locally</button>
+<p class="small">No phone number or sign-up. Both sides run on this device. This QR works only as a demo identifier. Use sample text.</p>
+</form>
+</section>
+<section class="panel" id="intro">
+<span class="caption">Receiver</span>
+<h2>Try it in three steps</h2>
+<ol><li>Send your sample and check the five stages.</li><li>Change the counter. Compare the ciphertext fingerprint.</li><li>Restore the original counter and retry.</li></ol>
+</section>
+<section class="panel" id="result" hidden>
+<span class="caption">Receiver</span>
+<h2 id="heading" tabindex="-1" aria-live="polite"></h2>
+<p id="position"></p>
+<p id="output" aria-live="polite"></p>
+<ul id="path" aria-label="Five checks"><li>Pair<span></span></li><li>Direction<span></span></li><li>Key<span></span></li><li>Position<span></span></li><li>Text<span></span></li></ul>
+<span class="caption">Ciphertext fingerprint</span><code id="hash"></code>
+<details id="record"><summary>Local demo receipt</summary><code id="receipt"></code></details>
+<button id="change" type="button">Change the counter</button>
+<button id="retry" type="button" hidden>Retry original</button>
+</section>
+<p id="fatal" role="alert" hidden>Could not start a secure local session. Reopen the demo in a current browser with secure randomness enabled.</p>
+</div>
+<section class="notes">
+<details><summary>What ran on this device?</summary>
+<p>Each session generates disposable keys, performs a hybrid ML-KEM-768 and X25519 exchange and verifies an ML-DSA-65 submission signature. A local relay hands the receiver an XSalsa20-Poly1305 encrypted sample. The receiver checks the five expected values inside it.</p>
+<p>Changing the counter here happens after the local signature check. You can replay the same example to inspect it. This teaching demo omits the mobile app’s live relay, ratchet, full EMK calculation, RNKE chain and document signing. The displayed receipt is a local hash. Keep personal information out of the demo.</p></details>
+<details><summary>Third-party notices</summary><pre>CREDITS_HERE</pre></details>
+</section>
+</main>
+<footer><span>SETU Mobile · 14 December 2026</span><a href="https://github.com/Parveen117/Publications/tree/main/setu/mobile">Read the mobile publication</a></footer>
+<script>/* INLINE_DEMO */</script>
+</body>
+</html>

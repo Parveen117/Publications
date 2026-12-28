@@ -1,0 +1,26 @@
+{
+  "Z_AB": {
+    "center": "125229570963797617/125000000000000000",
+    "error": "1/100000000"
+  },
+  "Z_Astar": {
+    "center": "1000462927945319831/1000000000000000000",
+    "error": "1/200000000"
+  },
+  "Z_starB": {
+    "center": "250113790405904139/250000000000000000",
+    "error": "1/200000000"
+  },
+  "h": {
+    "center": "14926481574840577/250000000000000000",
+    "error": "1/10000000"
+  },
+  "mass_ratio": {
+    "center": "33/34",
+    "error": "0"
+  },
+  "midpoint_log_offset": "0",
+  "schema": 1,
+  "sector": "H271 real diagonal mixed-source box",
+  "use_model_endpoint_floor": true
+}
