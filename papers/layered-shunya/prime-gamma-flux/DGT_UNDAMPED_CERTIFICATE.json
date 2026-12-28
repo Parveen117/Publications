@@ -1,0 +1,27 @@
+{
+  "status": "FINITE_UNDAMPED_CURVATURE_ONLY",
+  "prior_DGT_Q_sha256": "cfbf1c9507609bb4c9a418c9f07354bda08f90c90640b71346dfc3a483fd06d4",
+  "grid_decimal_digits": 260,
+  "log_atanh_terms": 335,
+  "Machin_terms": 225,
+  "gamma_shift": 1024,
+  "gamma_terms": 64,
+  "record": {
+    "s": 61,
+    "requested_dimension": 56,
+    "certified_dimension": 55,
+    "prime_cutoff": 65536,
+    "retained_primes": 6542,
+    "retained_prime_powers": 6635,
+    "prior_wave_overlaps": 9,
+    "relative_diagonal_controls": 1485,
+    "tail_M_upper_T": "8075347730469/12500000000000000000000000000",
+    "tail_M_upper_U": "8075347730469/3125000000000000000000000000",
+    "deficit_upper": "1292055636875039/1000000000000000000000000000000",
+    "shifted_deficit_upper_r0": "1292055636875043/1000000000000000000000000000000",
+    "shifted_decay_base_upper": "62500000000000000000152513889/1000000000000000000000000000000",
+    "Q_intervals_sha256": "c06b8f93c4dd9b4aa60887767045bde08957fd4389ae93797584876e21721bad",
+    "basis_sha256": "ba38c535930b50beffc6c4be6baed264579b1d82f3d910751170a345a33577cc"
+  },
+  "RH_proved": false
+}
