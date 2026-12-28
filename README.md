@@ -116,6 +116,29 @@ These principles connect mathematics, classical and quantum physics, intelligenc
 
 Two responses can have the same cost, the same score and the same bit while pointing in opposite directions. A full turn can also leave the visible phase unchanged. **Recognition Entropy Gates v5** checks the response and the retained history before it accepts a bit. In the exact model, changing just the winding blocks the decision. The replay covers all eight full-adder inputs and 35 rejection cases. Measuring energy per bit requires a calibrated physical device.
 
+## EMK and Einstein’s equations | Which observations separate two models?
+
+[The EMK field-equation series](papers/emk-einstein/README.md) gives two models with identical seam curvature and opposite second derivatives, +1/16 and −1/16. [Seven calibrated triads](papers/emk-einstein/COMPASS.md) recover all 20 local curvature components. With unknown individual offsets even ten triads leave one scalar undetermined. The [inverse-square example](papers/emk-einstein/COLLECTIVE.md) depends on how independent records are counted and weighted. Physical calibration remains open.
+
+<details>
+<summary>EFE and interaction results with proofs and exact checks</summary>
+
+**[Einstein field equations in EMK geometry, algebra and calculus](papers/emk-einstein/README.md)** · EFE-1–7. A local reverse map recovers spacetime curvature from EMK transport. The [two-strand comparison](papers/emk-einstein/STRANDS.md) tests the R12 response profile against two matter laws. They can agree at the seam and disagree at a second distance. [Kerr and Kerr–Newman](papers/emk-einstein/KERR.md) · [1,071 exact checks](papers/emk-einstein/certificate.json). Physical identification of the seam remains open.
+
+**[What can spatial cuts tell us about gravity?](papers/emk-einstein/CONTINUATION.md)** · EFE-8–12. [The observer derivation](papers/emk-einstein/SELECTION.md) identifies assumptions that select Einstein’s equation. [Seven calibrated triads](papers/emk-einstein/COMPASS.md) recover all 20 local curvature components. Ten triads with unknown individual zeros leave one scalar undetermined. [Two winding tests](papers/emk-einstein/INVERSE.md) show why a background fit can miss different propagation speeds. [754 additional exact checks](papers/emk-einstein/extension.json).
+
+**[Is the EMK seam a path of free fall?](papers/emk-einstein/PATHS.md)** · EFE-13–17. A [clock comparison](papers/emk-einstein/CLOCKS.md) separates acceleration from tidal gravity. A [moving equality path](papers/emk-einstein/SEAM.md) can reconstruct a local polarized vacuum under explicit assumptions. With a second polarization the same on-path data admit three different accelerations. [Long-time classification](papers/emk-einstein/PERSISTENCE.md) · [386 additional exact checks](papers/emk-einstein/paths.json).
+
+**[Can EMK relations generate a restoring response before a detector is chosen?](papers/emk-einstein/ORIGIN.md)** · RC-1–5. The squared difference between two orders fixes the sign of the repeated return. The mismatch can persist unchanged. [Reversible memory](papers/emk-einstein/MEMORY.md), [recovering order](papers/emk-einstein/INVERSION.md) and [the least change to make all paths agree](papers/emk-einstein/REPAIR.md) give tests without spacetime or field equations. [701 exact checks](papers/emk-einstein/origin.json).
+
+**[How can one relation change the next?](papers/emk-einstein/FEEDBACK.md)** · IF-1–6. Alternating the participating pairs can encode [signed winding](papers/emk-einstein/WINDING.md) in a returned compass. [Memory and entropy](papers/emk-einstein/ENTROPY.md) separate when hidden channels intervene. A conditional [signed tidal law](papers/emk-einstein/TIDES.md) predicts a caustic after three turns and imposes an inverse test on vacuum plane-wave data. [2,275 exact checks](papers/emk-einstein/feedback.json).
+
+**[What sets the interaction schedule and its sign?](papers/emk-einstein/MUTUAL.md)** · IF-7–11. Earliest two-way detection selects alternating pairs. A single equal-weight receiver gives [gain +1/2](papers/emk-einstein/GAIN.md) in a marked convention. [Reciprocity](papers/emk-einstein/RECIPROCAL.md) makes the response depend on the other source’s squared contrast. An [exact switching test](papers/emk-einstein/ROUTING.md) changes the next pair in a closed model. [477 checks](papers/emk-einstein/mutual.json).
+
+**[Can collective feedback produce an inverse-square response?](papers/emk-einstein/COLLECTIVE.md)** · IF-12–16. First arrivals measure [distance](papers/emk-einstein/HISTORY_GRAPH.md) independently of strength. Hidden records change [inertia](papers/emk-einstein/INERTIA.md). Two independently retained counts give an [inverse-square interaction](papers/emk-einstein/ATTRACTION.md) from the initial record under the stated pooling rule. Moving the source breaks the general distance law. [827 exact checks](papers/emk-einstein/collective.json).
+
+</details>
+
 ## Einstein vacuum and Yang–Mills | What can an observer certify?
 
 **[Proofs and assumptions](papers/einstein-wilson-observations/README.md)** · [Truth Mines and prior work](papers/einstein-wilson-observations/SOURCES.md) · [Python replay](papers/einstein-wilson-observations/verify.py) · [Exact certificate](papers/einstein-wilson-observations/certificate.json)
