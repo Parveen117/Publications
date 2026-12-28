@@ -82,6 +82,11 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/PRIME_SIGNED_BALANCE.md) · [Python](prime-gamma-flux/verify_prime_signed_balance.py) · [Certificate](prime-gamma-flux/PRIME_SIGNED_BALANCE_CERTIFICATE.json). Actual growing prime block through √(2x) leaves only omitted prime letters, with exact signed seam identity J=A−H. The terminal channel has a strictly positive correction and the two full blocks share every fixed inverse-logarithm coefficient (using the classical quantitative PNT). The exact remaining centered-prime correlation must still be bounded at subpower scale for RH; no new PNT error bound or RH proof. 6,145 exact finite controls.
 
+## Śūnya-preserving scale correlation — SSC-T1–6
+
+[Proof](prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md) · [Python](prime-gamma-flux/verify_shunya_scale_correlation.py) · [Certificate](prime-gamma-flux/SHUNYA_SCALE_CORRELATION_CERTIFICATE.json). Exact common-mode prime insertion preserves the signed difference and has zero cutoff holonomy; dyadic scale innovation cancels the linear bulk and has a finite actual prime-power kernel. Exact normalized cross-correlation and quadratic flux reconstruct the seam from innovations; the intrinsic innovation exponent equals PSC's zero-displacement exponent. Exponentially weighted innovation/correlation summability is equivalent to RH, not yet proved. Mellin non-erasure and modified-bulk negative control show preservation alone cannot force contraction. 2,303 exact finite controls; no RH proof.
+
+
 
 ## Thin-seam RH closure audit (unresolved)
 
