@@ -1,0 +1,113 @@
+{
+  "A": {
+    "block_pinching": {
+      "after": 47,
+      "before": 73,
+      "compressed_spectrum": [
+        3,
+        1,
+        -1
+      ]
+    },
+    "grid_A2_C2": {
+      "angle_grid_pi": [
+        "-1",
+        "-1/2",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "dimensions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "directed_sector_comparisons": 3610,
+      "integer_shift_evaluations": 48525,
+      "quadratic_and_subset_cases": 875,
+      "quadratic_candidates": 6755,
+      "turn_range": [
+        -2,
+        2
+      ]
+    }
+  },
+  "B": {
+    "U2": {
+      "box_abs_turn_limit": 1,
+      "box_size": 9,
+      "c": 4,
+      "minimum": "73/20",
+      "omega_first_turn": "73/20",
+      "outside_lower_bound": 9,
+      "principal": "153/20",
+      "principal_angles_pi": [
+        "4/5",
+        "1/2"
+      ],
+      "saving_vs_omega": "0",
+      "winner_turns": [
+        1,
+        0
+      ],
+      "winning_angles_pi": [
+        "-6/5",
+        "1/2"
+      ]
+    },
+    "U3": {
+      "box_abs_turn_limit": 1,
+      "box_size": 27,
+      "c": 4,
+      "minimum": "1049/200",
+      "omega_first_turn": "1089/200",
+      "outside_lower_bound": 9,
+      "principal": "1249/200",
+      "principal_angles_pi": [
+        "2/5",
+        "9/20",
+        "7/20"
+      ],
+      "saving_vs_omega": "1/5",
+      "winner_turns": [
+        0,
+        1,
+        0
+      ],
+      "winning_angles_pi": [
+        "2/5",
+        "-31/20",
+        "7/20"
+      ]
+    }
+  },
+  "C": {
+    "c4_radius_over_pi": {
+      "10": "5/41",
+      "2": "5/9",
+      "3": "5/13",
+      "4": "5/17"
+    },
+    "exact_ties": 63,
+    "safe_vertices": 756,
+    "scalar_directed_radius_over_pi": "1/3",
+    "strict_improvements": 48
+  },
+  "D": {
+    "directed_lift_comparisons": 7225,
+    "equal_face_pairs": 17,
+    "forward_reverse": [
+      "9/8",
+      "1"
+    ],
+    "nonzero_quadratic_gaps": 32,
+    "scalar_principal_shifted": [
+      "5/2",
+      "3/2"
+    ]
+  },
+  "schema": "unitary-winding/v1",
+  "scope": "Exact finite checks. Continuous path arguments are in THEOREM.md.",
+  "units": "Angles / pi, quadratic costs / pi^2, directed lengths / pi"
+}

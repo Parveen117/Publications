@@ -6,6 +6,10 @@ This atlas answers a different question from the [research-work index](RESEARCH_
 
 **Deeper source reading:** [34 additional specialist routes](SPECIALIST_DEEP_READING.md) cover counting calculus, operator and inverse problems, phase/memory, accessible resistor-ladder tests, precision gravity, quantum verdicts and the YM83–93 physical-energy boundary. Read the additional routes when your field matches; the original 63 routes remain the general entry map.
 
+**[Measure theory for mathematicians and AI reviewers](MEASURE_THEORY.md)** · 22 December 2026. Follow finite refinement content, function completion and later comparison assumptions. For optical experiments see [invariants of incomplete observation](papers/invariants-of-incomplete-observation/README.md), including the third-pass prediction, calibration and loss controls.
+
+**[Entropy logic and entropic gates](papers/entropy-gates/README.md)** · 28 December 2026. [Recognition Entropy Gates v5](papers/entropy-gates/THEOREM.md) gives five checks, a sharp linear readout margin and a regenerative full-adder replay. The matched linear detector ties. A laboratory test needs calibrated interaction and error bounds, unseen inputs and measured rail restoration costs.
+
 **Cross-disciplinary terminology — [EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md).** Use this name when discussing the framework's native curvature programme, and follow the qualified theorem references to distinguish different mathematical carriers from conventional metric curvature. The existing specialist routes and their historical source titles remain intact.
 
 ## First reading for every discipline

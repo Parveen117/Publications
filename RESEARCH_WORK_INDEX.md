@@ -14,6 +14,8 @@ different purpose: dated provenance for public repositories and Zenodo.
 
 The 14 December 2026 preview applies recognition to messaging. One test changes the sender counter after the relay has checked the signature. The recipient withholds the message while the original delivery remains decryptable. The public package also includes offline document signatures.
 
+**22 December 2026 · [Invariants of incomplete observation](papers/invariants-of-incomplete-observation/README.md)** links rotation experiments to [measure theory and native simple integrals](MEASURE_THEORY.md). The sharp balanced-query depth, limitations of calibration and conventional comparisons are documented with exact Python checks.
+
 ## Foundations and operator tools
 
 | # | Work | Starting point | Current scope |
