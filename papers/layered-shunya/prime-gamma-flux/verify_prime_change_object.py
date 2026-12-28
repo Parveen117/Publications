@@ -148,12 +148,36 @@ for P in [1,6,30,210]:
         lower=Q(count,32*isqrt(x))
         stress.append({"P":P,"x":x,"terminal_squarefree_rough_count":count,
                        "certified_worst_sign_lower_bound":str(lower)})
+# Exact s=2 weighted change-current path costs on finite [1,X].
+# Atomic entries are rational coefficients of the prime-log basis.
+def weighted_ledger(P,X):
+    a={}
+    for n in range(2,X+1):
+        a=add(a,atom(P,n),Q(1,n*n))
+    b=sum((Q(1,n*n)-Q(1,n*X) for n in range(1,X+1)
+           if not set(fac[n]) & P),Q(0))
+    return a,b
+
+path_controls=0
+for X in [16,32,64,128]:
+    for order in [(2,3,5,7),(7,5,3,2),(3,7,2,5)]:
+        P=set(); initial=weighted_ledger(P,X)
+        prev=initial; summed=({},Q(0))
+        for q in order:
+            P.add(q); nxt=weighted_ledger(P,X)
+            change=sub(prev,nxt)
+            assert all(e>=0 for e in change[0].values()) and change[1]>=0
+            summed=(add(summed[0],change[0]),summed[1]+change[1])
+            prev=nxt
+        assert summed==sub(initial,prev)
+        path_controls+=1
+
 out={"status":"PASS_EXACT_PRIME_CHANGE_OBJECT_CONTROLS",
      "cut_ledger_equalities":replay,"full_prime_source_equalities":full,
      "positive_atom_insertion_equalities":monotone_atoms,
      "bulk_and_signed_insertion_equalities":insertion,
      "first_missing_prime_seam_equalities":first,
-     "opposite_sign_same_prime_controls":2,"terminal_arbitrary_sign_controls":stress,
+     "opposite_sign_same_prime_controls":2,"weighted_typed_path_equalities":path_controls,"terminal_arbitrary_sign_controls":stress,
      "scope":"Finite exact formal prime-log/rational controls; written all-order proofs separate; no RH proof."}
 path=Path(__file__).with_name('PRIME_CHANGE_OBJECT_CERTIFICATE.json')
 path.write_text(json.dumps(out,indent=2)+'\n')
