@@ -62,6 +62,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Exact proofs](prime-gamma-flux/PRIME_SEAM_COHERENCE.md) · [Python](prime-gamma-flux/verify_prime_seam_coherence.py) · [Certificate](prime-gamma-flux/PRIME_SEAM_COHERENCE_CERTIFICATE.json). Exact prime-power factorial/dilation conservation; the diagonal-normalized signed seam flux has growth exponent exactly sup(Re rho−1/2). Uniform boundedness on all finite seams is equivalent to RH. Direct prime-only packet bound replaces the excess base by exp(1/(2lambda)) where better, with no exponential excess in the joint regime lambda≥m. A positive-weight prime-packet counter-control separates support/sign from actual arithmetic cancellation. 16 complete finite seams certified, no fixed-ray K_T removal or RH proof.
 
+## Śūnya intrinsic convergence (SIC)
+
+[Exact proofs](prime-gamma-flux/INTRINSIC_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_intrinsic_convergence.py) · [Certificate](prime-gamma-flux/INTRINSIC_CONVERGENCE_CERTIFICATE.json). Exact Cayley/Koebe transform of original Λ integer-return series to complementary power series; actual q-EMK weighted higher-cut series has m finite endpoint derivatives and a nonzero h^(m+1/2) log(1/h) residual. Explicit finite-seam prime–Gamma error bound and 21 exact interval replay controls. Ordinary single-branch convergence is unconditional; slit-domain/wave convergence remains RH-equivalent.
+
 ## Śūnya conserved essence and complementary split defect (SCS)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
