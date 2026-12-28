@@ -1,4 +1,4 @@
-# SCR-T1–7 — Śūnya curvature recovery, strict actual attenuation and normalized recognition completion
+# SCRE-T1–7 — Śūnya curvature recovery, strict actual attenuation and normalized recognition completion
 
 29 December 2026 (IST). Follow-on to ACT-T1–8, Publications PR #374,
 exact head `88697696587809703324161cf2c47be3a6b9a423`. The original
@@ -57,7 +57,7 @@ original attributions. The new local zero exclusion below is a
 direct analytic certificate, not an extension of the verification
 height T.
 
-## SCR-T1. Exact recovery from a fixed insertion order
+## SCRE-T1. Exact recovery from a fixed insertion order
 
 For integers n>=2m and m<=k<=n-m, direct polynomial matching gives
 
@@ -101,7 +101,7 @@ bound: the multiplier and boundary budget are no longer polynomial
 with a fixed degree. In fact T3 gives a stronger raw impossibility
 result for the ACT diagonal of the actual source itself.
 
-## SCR-T2. Strict actual local spectral gap: gamma is not 28.5
+## SCRE-T2. Strict actual local spectral gap: gamma is not 28.5
 
 There is a strict curvature attenuation gap even on the verified
 low-zero spectrum. We certify directly, using rational arithmetic,
@@ -167,7 +167,7 @@ low modes, and also all high modes by |K|<=d,
 This strict bound is stronger than the non-strict low K<=1 of ACT.
 It holds on the entire actual discrete source, independently of RH.
 
-## SCR-T3. Actual raw diagonal: polynomial relative recovery is impossible
+## SCRE-T3. Actual raw diagonal: polynomial relative recovery is impossible
 
 For n>=0 and m=m(n), verified low modes are positive and their
 binomial absolute mass is one. Use (5) on that part and ACT's
@@ -199,7 +199,7 @@ In particular it corrects the interpretation of ACT-T7/T8:
 relative polynomial recovery from the *raw* diagonal cannot be
 the route; a normalization or independent reference is essential.
 
-## SCR-T4. Actual normalized diagonal: all-depth preservation and summable loss
+## SCRE-T4. Actual normalized diagonal: all-depth preservation and summable loss
 
 Let s_m^low=sum_low wv K^m and s_m^high=s_m-s_m^low.
 The archive of 16 source moments supplies s_0,s_1,s_2 by exact
@@ -251,7 +251,7 @@ are NOT a projective completion of the original source, or even
 exact consistency of the normalized diagonal. T5 addresses that
 separate requirement.
 
-## SCR-T5. Recognition completion on the tilted diagonal, with a specified limiting carrier
+## SCRE-T5. Recognition completion on the tilted diagonal, with a specified limiting carrier
 
 There are finitely many verified low modes. Let K_* be their
 maximum K, which satisfies b<K_*<=kappa by (5),(9). Let J be the
@@ -330,7 +330,7 @@ this is a scalar tilted-law completion only. No numerical estimate
 of r or H is claimed, but finiteness and strict separation follow
 from finite verified height, giving a rigorous geometric tail.
 
-## SCR-T6. Exact actual source-faithfulness failure even after normalization
+## SCRE-T6. Exact actual source-faithfulness failure even after normalization
 
 A positive normalized limiting row is not sufficient to recover
 its original source. To see this directly without conditional
@@ -371,7 +371,7 @@ normalized diagonal loses the third mode, and there is no signed
 cancellation at any depth. This separates curvature attenuation
 from sign loss without treating the control as actual zeta data.
 
-## SCR-T7. Corrected recovery requirement and scope
+## SCRE-T7. Corrected recovery requirement and scope
 
 The requested "polynomial recovery cost" must specify its
 observation and norm. For fixed m, T1 proves it in the precise
