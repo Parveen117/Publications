@@ -29,3 +29,7 @@ The native stationary action is equivalent to D_s G=0 for intrinsic relative cha
     python3.12 -B papers/layered-shunya/verify_generator_closure.py --require-source
 
 This closes the stationary positive cut branch with its specified source, affine seam convention and cut action; it does not make literal zero sufficient to select motion, remove the holonomy condition, prove RH or identify a physical universal clock.
+
+## Riemann Hypothesis continuation (LSG-1–5): Li seam geometry and finite-bank flux
+
+[Written proofs and negative controls](LI_SEAM_GEOMETRY.md). At the fixed actual anchor, the generalized Li squared-distance Gram is exactly congruent to the balanced integer-return bank, and its 2N-edge form decomposes into the two complementary source forms. The inherited 16 derivative enclosures therefore imply an actual 16-dimensional Li simplex. The first new normalized Li reading across a strict N→N+1 source extension occurs at 2N+1 with difference 2^(4N) h_N. The anchor differential equation for the entire finite wave bank splits into a congruence plus an explicit rank-at-most-two boundary flux; on a null direction only that flux can contribute to the first derivative. The exact sign of the next unretained actual-source return remains the arithmetic gate. This is an analytical continuation, with no new source evaluation or claim to have proved RH.
