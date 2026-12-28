@@ -74,6 +74,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Exact proofs](prime-gamma-flux/ORTHOGONAL_CONVERGENCE.md) · [Python](prime-gamma-flux/verify_orthogonal_convergence.py) · [Certificate](prime-gamma-flux/ORTHOGONAL_CONVERGENCE_CERTIFICATE.json). Actual prime-power squared energy has unconditional exact half-rate threshold and higher derivative pole orders; explicit arbitrary-phase finite-window orthogonality and exact weighted cut; actual arithmetic/Gamma/native EMK reconstruction; joint higher-power incomplete-Gamma convergence. Exact local-vs-global and finite-pole blindness. 21 prime–Gamma and three EMK comparisons replayed. RH and sharp fixed-ray K_T remain open.
 
+## Thin-seam RH closure audit (unresolved)
+
+[Proof attempt and exact bounds](prime-gamma-flux/THIN_SEAM_CLOSURE_AUDIT.md) · [Python](prime-gamma-flux/verify_thin_seam.py) · [Certificate](prime-gamma-flux/THIN_SEAM_CERTIFICATE.json). RH closure attempt, not a proof: zero-thickness distributional trace, exact complementary Poisson defect and integrated total Λ real shear (Poisson–Jensen/BSY relation); ordinary thin-defect limit zero unconditionally, but normalized rate only bounded by <1.5e−12 through actual prime–Gamma and published count inputs. Explicit counter-control of the zero-thickness inference. RH and fixed-ray K_T remain unresolved.
+
 ## Śūnya conserved essence and complementary split defect (SCS)
 
 [Exact proofs](prime-gamma-flux/COMPLEMENTARY_SPLIT.md) · [Python](prime-gamma-flux/verify_complementary_split.py) · [Certificate](prime-gamma-flux/COMPLEMENTARY_SPLIT_CERTIFICATE.json). Exact conserved source split mass and nonnegative local cancellation increment; quantitative finite-window detection of any off-line shear through observable split growth. Large unbounded actual positive branch sectors and fresh ILC–EMK overlaps. Universal sign coherence remains RH-equivalent, not established.
