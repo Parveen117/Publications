@@ -4,6 +4,8 @@
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
+**Riemann Hypothesis research — current route (RH remains open).** [Proof and certificate index](papers/layered-shunya/prime-gamma-flux/RH_RESEARCH_ROUTE.json) · [Directional two-path curvature](papers/layered-shunya/prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md) · [Prime-sieve signed memory](papers/layered-shunya/prime-gamma-flux/PRIME_SIEVE_MEMORY.md). Exact recognition-gate equivalences, complete-period prime correlations and signed repair constraints; no claimed proof of RH.
+
 **One framework; conventional theories as special cases.** The Recognition Kernel Framework organizes mathematics, classical and quantum physics, computation and other theories as special-case representations of a shared relational architecture, using cuts, recognition, and retained relations. Its mathematical correspondences are established through explicit derivations, observation maps, restrictions and limits. Completeness is constructive and open-ended: new representations and discoveries extend the same architecture.
 
 ## The future we are building — trust you can check

@@ -1,0 +1,62 @@
+{
+  "schema": "recognition-rh-route-index-v1",
+  "updated_ist": "2026-12-29",
+  "problem": "Riemann hypothesis",
+  "status": "OPEN; no RH proof, no actual inner-residue zero or unconditional square-root cancellation established",
+  "terminal_gate": "Actual retained directional strain / common inner residue vanishes, equivalently fixed-state critical recognition gap zero",
+  "entries": [
+    {
+      "key": "ATC",
+      "proof": "papers/layered-shunya/prime-gamma-flux/ARITHMETIC_TOPOLOGY_SIGNED_CORRELATION.md",
+      "replay": "papers/layered-shunya/prime-gamma-flux/verify_arithmetic_topology_correlation.py",
+      "certificate": "papers/layered-shunya/prime-gamma-flux/ATC_EXACT_REPLAY.json",
+      "proved": "Exact signed prime-topology convolution and global centered moment; cumulative tail criterion is RH-equivalent",
+      "open": "Critical cumulative signed correlation bound"
+    },
+    {
+      "key": "SAC",
+      "proof": "papers/layered-shunya/prime-gamma-flux/PRIME_SCALE_ATOMIC_CURVATURE.md",
+      "replay": "papers/layered-shunya/prime-gamma-flux/verify_prime_scale_atomic_curvature.py",
+      "certificate": "papers/layered-shunya/prime-gamma-flux/SAC_EXACT_REPLAY.json",
+      "proved": "Exact signed atomic scale Gram and exponential atomic carrier tail",
+      "open": "Unbounded cumulative observer"
+    },
+    {
+      "key": "TPR",
+      "proof": "papers/layered-shunya/prime-gamma-flux/TWO_PATH_ANALYTIC_RECOGNITION.md",
+      "replay": "papers/layered-shunya/prime-gamma-flux/verify_two_path_recognition.py",
+      "certificate": "papers/layered-shunya/prime-gamma-flux/TPR_CERTIFICATE.json",
+      "proved": "Actual independent base-2/3 arithmetic path completion; single critical gap equals 1-exp(-2B)",
+      "open": "Gap zero"
+    },
+    {
+      "key": "RCD/RCS",
+      "reference": "https://github.com/Parveen117/Publications/blob/8646d35333355e97799fbd9bf920b2ae146a4faa/papers/relational-cut-dynamics/SOURCE_STIFFNESS.md",
+      "proved": "Noncommuting directional response and complementary memory minimization on declared carrier",
+      "open": "No universal physical coupling law"
+    },
+    {
+      "key": "DIF",
+      "reference": "https://github.com/Parveen117/Publications/blob/a081b678d2ced9534e31c829b3fa6a0611def342/papers/directional-information-flatness/THEOREM.md",
+      "proved": "Unconditional faithful comparison-tail flatness; finite directional rebound; conditional positive-tower innovation norm",
+      "open": "Full actual retained strain zero"
+    },
+    {
+      "key": "TDC",
+      "proof": "papers/layered-shunya/prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md",
+      "replay": "papers/layered-shunya/prime-gamma-flux/verify_two_path_directional_curvature.py",
+      "certificate": "papers/layered-shunya/prime-gamma-flux/TDC_REPLAY.json",
+      "proved": "Directional parallel-sum, EMK endpoint curvature and multiplicity-faithful DIF-to-inner-residue bridge",
+      "open": "Common actual spectral atom zero"
+    },
+    {
+      "key": "PSM",
+      "proof": "papers/layered-shunya/prime-gamma-flux/PRIME_SIEVE_MEMORY.md",
+      "replay": "papers/layered-shunya/prime-gamma-flux/verify_prime_sieve_memory.py",
+      "certificate": "papers/layered-shunya/prime-gamma-flux/PSM_REPLAY.json",
+      "proved": "Exact CRT prime-sieve covariance <=2^(-added primes) for squared correlation; minimal signed shell correction; positive-only repair critical-norm obstruction",
+      "open": "Cofinal signed repair with zero critical norm"
+    }
+  ],
+  "certificate_scope": "Finite exact rational replays check declared finite data and identities; asymptotic statements depend on written mathematical proofs and cited classical inputs. Numerical test counts are not RH evidence. Branch availability and merge history are recorded by GitHub, not by this route index."
+}
