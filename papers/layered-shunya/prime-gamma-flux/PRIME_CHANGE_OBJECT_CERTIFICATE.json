@@ -1,0 +1,108 @@
+{
+  "status": "PASS_EXACT_PRIME_CHANGE_OBJECT_CONTROLS",
+  "cut_ledger_equalities": 1785,
+  "full_prime_source_equalities": 255,
+  "positive_atom_insertion_equalities": 635,
+  "bulk_and_signed_insertion_equalities": 1275,
+  "first_missing_prime_seam_equalities": 52,
+  "opposite_sign_same_prime_controls": 2,
+  "terminal_arbitrary_sign_controls": [
+    {
+      "P": 1,
+      "x": 256,
+      "terminal_squarefree_rough_count": 52,
+      "certified_worst_sign_lower_bound": "13/128"
+    },
+    {
+      "P": 1,
+      "x": 1024,
+      "terminal_squarefree_rough_count": 209,
+      "certified_worst_sign_lower_bound": "209/1024"
+    },
+    {
+      "P": 1,
+      "x": 4096,
+      "terminal_squarefree_rough_count": 828,
+      "certified_worst_sign_lower_bound": "207/512"
+    },
+    {
+      "P": 1,
+      "x": 16384,
+      "terminal_squarefree_rough_count": 3324,
+      "certified_worst_sign_lower_bound": "831/1024"
+    },
+    {
+      "P": 6,
+      "x": 256,
+      "terminal_squarefree_rough_count": 26,
+      "certified_worst_sign_lower_bound": "13/256"
+    },
+    {
+      "P": 6,
+      "x": 1024,
+      "terminal_squarefree_rough_count": 106,
+      "certified_worst_sign_lower_bound": "53/512"
+    },
+    {
+      "P": 6,
+      "x": 4096,
+      "terminal_squarefree_rough_count": 416,
+      "certified_worst_sign_lower_bound": "13/64"
+    },
+    {
+      "P": 6,
+      "x": 16384,
+      "terminal_squarefree_rough_count": 1664,
+      "certified_worst_sign_lower_bound": "13/32"
+    },
+    {
+      "P": 30,
+      "x": 256,
+      "terminal_squarefree_rough_count": 22,
+      "certified_worst_sign_lower_bound": "11/256"
+    },
+    {
+      "P": 30,
+      "x": 1024,
+      "terminal_squarefree_rough_count": 88,
+      "certified_worst_sign_lower_bound": "11/128"
+    },
+    {
+      "P": 30,
+      "x": 4096,
+      "terminal_squarefree_rough_count": 348,
+      "certified_worst_sign_lower_bound": "87/512"
+    },
+    {
+      "P": 30,
+      "x": 16384,
+      "terminal_squarefree_rough_count": 1386,
+      "certified_worst_sign_lower_bound": "693/2048"
+    },
+    {
+      "P": 210,
+      "x": 256,
+      "terminal_squarefree_rough_count": 18,
+      "certified_worst_sign_lower_bound": "9/256"
+    },
+    {
+      "P": 210,
+      "x": 1024,
+      "terminal_squarefree_rough_count": 77,
+      "certified_worst_sign_lower_bound": "77/1024"
+    },
+    {
+      "P": 210,
+      "x": 4096,
+      "terminal_squarefree_rough_count": 303,
+      "certified_worst_sign_lower_bound": "303/2048"
+    },
+    {
+      "P": 210,
+      "x": 16384,
+      "terminal_squarefree_rough_count": 1211,
+      "certified_worst_sign_lower_bound": "1211/4096"
+    }
+  ],
+  "scope": "Finite exact formal prime-log/rational controls; written all-order proofs separate; no RH proof."
+}
