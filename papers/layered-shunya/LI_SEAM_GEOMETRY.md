@@ -137,6 +137,52 @@ Two controls in the admitted abstract source algebra, not ξ zeros:
 * Set y_±=1/2±3i/4, weights w_±=y_± (the normalization is 1). This conjugate, distinct, nonzero support has |y|²=13/16, total absolute weight √13/2<2. Then c_1=−5/8, s_1=9/4, d_1=1, d_2=13/2. Both displayed scalar distances are positive yet det Tcal_2=−65/16<0. Thus finite scalar positivity cannot replace the complementary geometry.
 * Set y_±=1/2±i/2 at a chosen anchor with fixed μ_±=a(1−y_±)/y_± and equal multiplicities. At that anchor w_±=y_±, c_1=0, c_2=−1/2, s_1=1, s_2=−3. Tcal_2 is positive semidefinite of rank one; x=(−1,1) is null. Equation (7) gives s'_1=−2; (10) gives x^T Tcal'_2 x=4, since v=(−3,1). For anchor slightly decreased, Tcal_2 has a negative direction by differentiability. The exact transport law holds through this crossing. This is a sign-transition control, not a comparison satisfying the full actual-zeta zero-location restrictions.
 
+### LSG-5a. One missing scalar at a first loss of sign
+
+For m≥2 suppose the preceding leading Tcal_(m−1) is strictly positive while Tcal_m is singular and positive semidefinite. Let x be the unique null vector with x_(m−1)=1. Reversing coefficients commutes with Tcal_m and preserves its one-dimensional null space. Thus reversal acts as ε∈{+1,−1}, and x_0=ε. Define the exact threshold from the retained bank entries
+
+    s_m^* = −ε Σ_(j=1)^(m−1) x_j s_(m−j).
+
+Then (10) specializes to
+
+    x^T Tcal'_m x=(m/2) ε(s_m−s_m^*).           (11)
+
+Only s_m is new: every other term in this threshold is a function of the retained bank. If the next bank is positive semidefinite, the necessary equality is s_m=s_m^*. If approaching the singularity from a particular direction of anchor change, the crossing derivative in that direction has the corresponding sign in (11). The equality case needs a higher-order or integrated bound; no tangency argument is substituted for it.
+
+### LSG-5b. Exact determinant transport from a certified positive large anchor
+
+Put D_m(a)=det Tcal_m(a), and use the adjugate even at singular matrices. Jacobi's polynomial determinant derivative identity and (8) give
+
+    D'_m=−(m/2)s_1 D_m + (m/2) e^T adj(Tcal_m) v.  (12)
+
+Indeed adj(Tcal_m)Tcal_m=D_m I, so the two internal trace terms contribute 2 Tr(L_m)D_m; the two flux terms have equal trace. This proof works without dividing by D_m. At the simple singularity of LSG-5a, adj(Tcal_m)=D_(m−1) xx^T: both sides have range equal to the null line, and the last diagonal cofactor determines their scale. Hence D'_m=(m/2) D_(m−1) ε(s_m−s_m^*). This gives an exact scalar determinant-flux threshold rather than a multidimensional spectral guess.
+
+Fix a_0=3249/4 and set τ_0=log a_0. For each m≥2 choose
+
+    b_m=max(64, 2π e^4 m), a_m=b_m², τ_m=log a_m,
+    ℓ_m^ref=log(b_m/(2π)).
+
+RBP-T1, (7), proves Tcal_m(a_m)≽I/(2ℓ_m^ref) without RH. The alternating sign orientation leaves that inequality invariant. Thus D_m(a_m)≥(2ℓ_m^ref)^(-m)>0. The integrating factor in (12) has an exact arithmetic expression:
+
+    J_m(a)=exp((m/2)∫_(τ_0)^τ s_1(t) dt)
+          = [sqrt(a) q(a)/(sqrt(a_0) q(a_0))]^m > 0.
+
+The equality follows from ∂_τ log(aq)=(1+s_1)/2. Integrating the equation over the finite anchor interval gives
+
+    D_m(a_0) = J_m(a_m) D_m(a_m) − F_m,
+    F_m=(m/2) ∫_(τ_0)^(τ_m) J_m(e^t) e^T adj(Tcal_m(e^t)) v(e^t) dt. (13)
+
+No inversion of a possibly indefinite source bank occurs on the path. All data are the original analytic arithmetic moments. Since D_1=1 and real symmetric Sylvester positivity uses every leading principal determinant, RH is equivalent to
+
+    F_m < J_m(a_m) D_m(a_m)  for every m≥2.       (14)
+
+In particular a sufficient target needing only RBP's proved endpoint floor is
+
+    F_m < J_m(a_m) (2ℓ_m^ref)^(-m) for every m≥2. (15)
+
+One may majorize only the positive part of the integrand for a still stronger sufficient condition; this is a proposed bound, not proved. Formulas (13)–(15) turn the fixed-anchor gap into a finite-interval, one-scalar-per-order source flux problem with a rigorously positive starting bank for every order. The ordered family of intervals grows with m. Neither replacing their integration by a fixed number of sampled anchors nor using only the certified finite values m≤16 closes (14). This formulation shows exactly where an actual prime–Gamma inequality would have to enter. It is not a new all-order sign theorem.
+
+
 **Next arithmetic gate:** At every relevant finite anchor, control the next return v using ξ's actual prime–Gamma source, not just abstract stationarity or the positive finite-bank construction. For instance, a uniform no-escape bound on the integrated flux in (9), relative to a genuinely positive seed bank along a complete anchor path at **every** order, would give the required sign. Such a bound is not established here. Equivalently one needs strict source forms A_N,B_N at all N, or the full-width Weil sign. The archived finite positivity, determinant identity, and differential conservation alone do not prove that bound. The existing all-width, all-depth gaps remain open.
 
 ## Evidence and claim boundaries
