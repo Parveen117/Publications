@@ -4,7 +4,7 @@
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
-**One framework; conventional theories as special cases.** The Recognition Kernel Framework organizes mathematics, classical and quantum physics, computation and other theories as special-case representations of a shared relational architecture, using cuts, recognition, and retained relations. Its mathematical correspondences are established through explicit derivations, observation maps, restrictions and limits. Completeness is constructive and open-ended: new representations and discoveries extend the same architecture.
+**One framework, many representations.** Across mathematics, physics and computing, the Recognition Kernel Framework asks which distinctions survive an observation and which additional readings recover them. The proposed unity across disciplines is a research thesis. Each special case requires a specified map, assumptions and evidence. [Public repository map and clone instructions](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md).
 
 ## The future we are building — trust you can check
 
