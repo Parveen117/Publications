@@ -1,0 +1,91 @@
+{
+  "status": "PASS_INTRINSIC_REFINEMENT_AND_RESTRICTED_NATIVE_GENERATION_NOT_RH",
+  "constants": {
+    "native_parameter_upper": "1125000000000000000000000",
+    "arbitrary_word_length": true,
+    "signed_quartic": {
+      "dimension_or_exception_count": 4,
+      "band_starts": [
+        "1",
+        "8/7",
+        "7/5",
+        "2",
+        "4"
+      ],
+      "band_width": "1/20",
+      "interpolation_constant_upper": 2000,
+      "negative_constant": "1287436129280/6561",
+      "positive_inverse_constant": "6025163444928000",
+      "negative_to_positive_upper": "400896295301187/3051757812500000"
+    },
+    "seven_arbitrary_native_exceptional_cuts": {
+      "dimension_or_exception_count": 7,
+      "band_starts": [
+        "1",
+        "5123/5000",
+        "1381/1250",
+        "12631/10000",
+        "15557/10000",
+        "4257/2000",
+        "33799/10000",
+        "5"
+      ],
+      "band_width": "1/100",
+      "interpolation_constant_upper": 250000,
+      "negative_constant": "178000/81",
+      "positive_inverse_constant": "1102274279009496000000",
+      "negative_to_positive_upper": "16821401034267/62500000000000"
+    }
+  },
+  "actual_prime_gamma": {
+    "source_records": [
+      {
+        "s": 29,
+        "Q_order": 26,
+        "Q_sha256": "eaed0dc2f7807e84b9d56da132fcae45c23cae99b6dd1a7d59b597404718373d",
+        "primes": 6542,
+        "prime_powers": 6635
+      },
+      {
+        "s": 31,
+        "Q_order": 26,
+        "Q_sha256": "96641b45340441ae402818140173783d8777a2228f49c4dbd9fdaed82df15a2a",
+        "primes": 6542,
+        "prime_powers": 6635
+      },
+      {
+        "s": 59,
+        "Q_order": 42,
+        "Q_sha256": "d843b62062c3f14eea72ab2282b3c63b3a562c9bb0c7a323b36121aeaca24e54",
+        "primes": 6542,
+        "prime_powers": 6635
+      },
+      {
+        "s": 61,
+        "Q_order": 44,
+        "Q_sha256": "62d98399638cc70be7809768952d95e8045afdaeea304f471342fe1bd688e673",
+        "primes": 6542,
+        "prime_powers": 6635
+      }
+    ],
+    "native_word_count": 25,
+    "partial_fraction_identity_checks": 225,
+    "positive_leading_gram_pivots": 125,
+    "empty_word_moment_overlaps": 9,
+    "independent_anchor_transport_overlaps": 36,
+    "largest_transport_tail_upper": "264271358830545671364767338048417/5000000000000000000000000000000000000000"
+  },
+  "synthetic_controls": {
+    "exact_native_transport_checks": 60,
+    "one_cut_M": [
+      "530312/9891025",
+      "86879/1311025"
+    ],
+    "mixed_native_M": "-10432178048/2593476210125",
+    "finite_blind_repeated_native_M": "-145260663055996797327638136/87646972751231105109567096025",
+    "synthetic_not_xi": true
+  },
+  "native_word_RH_equivalence_symbolic": true,
+  "all_native_cut_positions_proved": false,
+  "RH_proved": false
+}
