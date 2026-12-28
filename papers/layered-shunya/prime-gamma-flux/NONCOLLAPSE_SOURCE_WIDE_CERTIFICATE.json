@@ -1,0 +1,41 @@
+{
+  "status": "FINITE_SIGNED_CURVATURE_ONLY",
+  "source_extract_sha256": "baf11b6ff424c54a35258dd6988e0c4f484874b4177468f5d6292edc70c97d71",
+  "records": [
+    {
+      "s": 29,
+      "requested_dimension": 40,
+      "certified_dimension": 38,
+      "prime_cutoff": 131072,
+      "retained_primes": 12251,
+      "retained_prime_powers": 12370,
+      "prior_wave_overlaps": 64,
+      "relative_diagonal_controls": 703,
+      "tail_M_upper_T": "7406230641781/62500000000000000000000000000",
+      "tail_M_upper_U": "473998761073981/1000000000000000000000000000000",
+      "deficit_upper": "236999380536991/1000000000000000000000000000000",
+      "shifted_deficit_upper_r0": "236999380536991/1000000000000000000000000000000",
+      "shifted_decay_base_upper": "62500000000000000000033847223/1000000000000000000000000000000",
+      "Q_intervals_sha256": "9357d61db358aeea2fb5c799b09a1e45152b6acf0e9afac23ad920a4ce524106",
+      "basis_sha256": "6a810e1c2cbe05a0074aab50c4ef560a4dfdfdb659d953ea68f0310d695a52be"
+    },
+    {
+      "s": 31,
+      "requested_dimension": 40,
+      "certified_dimension": 39,
+      "prime_cutoff": 131072,
+      "retained_primes": 12251,
+      "retained_prime_powers": 12370,
+      "prior_wave_overlaps": 64,
+      "relative_diagonal_controls": 741,
+      "tail_M_upper_T": "5222679942997/40000000000000000000000000000",
+      "tail_M_upper_U": "261133997149849/500000000000000000000000000000",
+      "deficit_upper": "261133997149849/1000000000000000000000000000000",
+      "shifted_deficit_upper_r0": "261133997149849/1000000000000000000000000000000",
+      "shifted_decay_base_upper": "62500000000000000000038763889/1000000000000000000000000000000",
+      "Q_intervals_sha256": "540ba2af487457d41aca4b2933b2c873acaf078cb10479bc6bd3352ec25fa952",
+      "basis_sha256": "158d10c3636ffaa26a74cdb554d8fbc6808f37835b9ab6cc102275338495d2fd"
+    }
+  ],
+  "all_order_RH": false
+}

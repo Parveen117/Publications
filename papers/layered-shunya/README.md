@@ -29,3 +29,21 @@ The native stationary action is equivalent to D_s G=0 for intrinsic relative cha
     python3.12 -B papers/layered-shunya/verify_generator_closure.py --require-source
 
 This closes the stationary positive cut branch with its specified source, affine seam convention and cut action; it does not make literal zero sufficient to select motion, remove the holonomy condition, prove RH or identify a physical universal clock.
+
+## Riemann Hypothesis continuation (LSG-1–5): Li seam geometry and finite-bank flux
+
+[Written proofs and negative controls](LI_SEAM_GEOMETRY.md). At the fixed actual anchor, the generalized Li squared-distance Gram is exactly congruent to the balanced integer-return bank, and its 2N-edge form decomposes into the two complementary source forms. The inherited 16 derivative enclosures therefore imply an actual 16-dimensional Li simplex. The first new normalized Li reading across a strict N→N+1 source extension occurs at 2N+1 with difference 2^(4N) h_N. The anchor differential equation for the entire finite wave bank splits into a congruence plus an explicit rank-at-most-two boundary flux; on a null direction only that flux can contribute to the first derivative. The exact sign of the next unretained actual-source return remains the arithmetic gate. This is an analytical continuation, with no new source evaluation or claim to have proved RH.
+
+
+## Prime–Gamma integrated seam flux (PGF-1–6)
+
+[Complete proof and source evaluation](prime-gamma-flux/THEOREM.md) · [exact finite certificate](prime-gamma-flux/PGF_SUMMARY.json) · [quick source-extract replay](prime-gamma-flux/verify_compact_extract.py).
+
+The raw finite determinant has an exact trace-free anchor transport law and an all-order exterior-sector decomposition into invariant signed Vandermonde orientations and transported scale factors. This proves an unconditional absolute flux bound, but its signed relative barrier is still equivalent to RH. A new complete prime–Gamma computation (6542 primes, all their powers and rigorously enclosed omitted tails, Gamma remainders, 185-place rational grid) certifies 64/64 return-bank pivots at each of original s=29 and s=31 after exact triangular congruence. The stronger signed integrated flux barrier is verified at every order 2 through 64, including the full finite anchor paths from the RBP positive large-anchor endpoints. 40 archival moment overlaps and 126 exact identity/control checks accompany the result. Direct interval LDL alone was incomplete at orders 46/49; no negative actual source direction is inferred. The all-order signed prime-discrepancy/wedge bound and RH remain open.
+
+
+## Quantitative zero–infinity non-collapse (NCR-1–6)
+
+[Full theorem and explicit rate bounds](prime-gamma-flux/NONCOLLAPSE_RATE.md) · [Exact finite controls](prime-gamma-flux/verify_noncollapse_rate.py) · [Fresh source verifier](prime-gamma-flux/verify_noncollapse_source.py) · [Wide source certificate](prime-gamma-flux/NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json).
+
+At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normalized complementary change gap ε_n. Under RH ε_n=2; under the negation of RH, log(1/ε_n)/(n log n) tends to 4. Classical zero counting and the positive proportion on the critical line give the unconditional lower bound at the same factorial scale. A fixed finite complementary blind ideal preserves the rate via a two-sided comparison; cumulative scalar Schur-innovation loss isolates a sufficient exponential gate. Fresh complete prime-power/Gamma arithmetic at cutoff 131072 certifies degrees 37 and 38 at s=29 and s=31, respectively, with normalized deficits below 2.7×10^-16. Neither the exponential lower bound nor RH is claimed.
