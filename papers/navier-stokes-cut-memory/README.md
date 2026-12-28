@@ -1,12 +1,15 @@
 # NS-1 — A cut-complete observer for Navier–Stokes
 
 **Status (9 December 2026):** [NS-1](THEOREM.md) through
-[NS-33](NS33_CORNER_KERNEL_AND_TRANSPORT.md) are written
-stages for smooth solutions on the periodic three-torus.
+[NS-48](NS48_ONE_CHANNEL_OFFPLANE_GATE.md) are written
+research stages on the periodic three-torus; NS-43 alone
+uses an L² initial trace that is smooth only at positive time.
 They prove exact cut identities, a distinguishing example, fixed-cut
 control and a zero-visible-velocity return. They do not establish
 global regularity, an admissible blowup, or a solution of a Clay
 alternative. The proposed all-scale bound remains open.
+
+[Read the finite-observer endpoint theorem and proof chain](MAIN_ENDPOINT_THEOREM.md).
 
 [Read the session research ledger](SESSION_PROGRESS_2026-12-09.md)
 for grouped results, verification status and the precise
@@ -217,7 +220,91 @@ derived spacetime is asserted.
     positive Dirichlet-heat-kernel weighted vorticity integral.
     Its nonlinear transport memory has no unconditional sign;
     a paired scalar-gradient and strain magnitude estimate on
-    viscous windows is the explicit remaining planar endpoint gate.
+    viscous windows is the explicit gate for the original
+    `1/j` packet-only family.
+36. **NS-34:** slower divergent weights `1/[j log(j+1)]` make
+    the finer-scale squared energy tail `o(a_j)`. A uniform
+    positive-time small-data perturbation lemma on enlarged
+    tori transfers each heat packet's strain lower bound to
+    the **actual nonlinear** planar Navier–Stokes flow.
+    Its fixed-energy endpoint time integral diverges although
+    every member is globally smooth. This rules out only an
+    energy-only endpoint allowance, not the 3D all-data gate.
+37. **NS-35:** add an orthogonal smooth vertical passive
+    reservoir to hold any specified energy while keeping the
+    `1/j` active packets at a fixed small amplitude. The
+    reservoir has zero Stokes strain at the origin; the NS-34
+    microscopic remainder is a small multiple of each packet's
+    signal. The **actual nonlinear** endpoint integral grows
+    at least as `c log n` across globally smooth data.
+    No individual blowup or 3D all-data theorem follows.
+38. **NS-36:** the NS-35 family's initial gradient norm grows
+    as `rho*2^m/m`, with `m` its last scale index. Any proposed
+    profile-dependent endpoint allowance must grow at least
+    `c log log K` along this family when `K=1+||grad u_0||_2`.
+    The `1/j` weights are the divergent threshold within this
+    quadratic-tail perturbation method, not a universal limit.
+39. **NS-37:** for any one finite Fourier observer, remove
+    its modes from the active packets and use two orthogonal
+    vertical spectators. The pair matches exact initial energy
+    and has zero visible initial velocity. One globally smooth
+    flow has identically zero middle strain; the other has an
+    endpoint integral at least `c log n`. Their future low
+    histories and complete initial data differ.
+40. **NS-38:** periodic covering covariance upgrades the
+    equal-energy zero-visible pair to identical **entire**
+    low-mode time histories. Choose the covering frequency
+    above the finite cut. The reference's middle strain
+    stays zero; the active globally smooth family's endpoint
+    integral grows as `c log n`. The unresolved high fields
+    and complete initial data remain distinct. Even the full
+    low velocity/source time record cannot bound this endpoint
+    cost from energy alone.
+41. **NS-39:** add a nonzero third-direction wave to each
+    NS-35 datum and adjust the passive reservoir to preserve
+    exact energy. An isolated projected Fourier coefficient
+    proves cross-plane coupling. Finite-horizon smooth
+    stability preserves the divergent endpoint lower bound;
+    global smoothness of the perturbed 3D flows is not proved.
+    Covering also keeps this rank-three variant invisible
+    to a fixed low observer throughout its certified horizon.
+
+42. **NS-40:** the planar vorticity balance pays the positive complete
+    high-pass net source at every cut from the initial scalar gradient.
+43. **NS-41:** a late-time small-data handoff makes every member of the
+    genuinely coupled rank-three endpoint counterfamily globally smooth.
+44. **NS-42:** vertical averaging pays the mixed off-plane defect as a
+    Gronwall coefficient; the pure off-plane compensated source remains
+    unbounded at fixed energy across short smooth solution families.
+45. **NS-43:** one rough finite-energy initial trace has an infinite
+    initial-layer endpoint integral while smoothing for positive time.
+46. **NS-44:** a compact fixed-energy 3D family makes the projected
+    planar return force unbounded in `L²_tL²_h` across shrinking
+    smooth intervals, though energy controls it in `L²_tH^-1_h`.
+
+47. **NS-45:** whole-plane kinetic-energy exchange has an
+    absolute time budget `C E^(3/2)/nu`; the signed plane
+    enstrophy exchange cancels against its off-plane counterpart.
+    Finite positive plane transfer controls planar H1, leaving
+    the all-data off-plane channel open.
+
+48. **NS-46:** an explicit compact two-profile 3D datum has
+    positive plane enstrophy transfer. A period-uniform smooth
+    interval carries its sign, and exact concentration makes
+    its positive integral grow as `c ell` at fixed energy.
+    A single-datum cascade remains unproved.
+
+49. **NS-47:** each fixed horizontal cut pays its absolute
+    plane enstrophy transfer by `C K² E^(3/2)/nu`.
+    NS-46's positive burst escapes every such fixed cut;
+    capturing half requires `K>=c sqrt(ell)` along the family.
+
+50. **NS-48:** NS-40's instantaneous planar source inequality
+    and NS-42's mixed estimate make their coefficients
+    energy-integrable in Gronwall. One fixed-cut *pure
+    off-plane* half-viscosity compensated integral suffices
+    for full H1 continuation; its all-data finiteness
+    remains unproved.
 
 This is a **resolution-operator scaffold**: all cut levels, source
 channels and ordered evolution histories are retained before any
@@ -330,6 +417,62 @@ calibration, is an explicit future obligation.
 - [NS33_CORNER_KERNEL_AND_TRANSPORT.md](NS33_CORNER_KERNEL_AND_TRANSPORT.md):
   positive corner Green kernel, exact advective memory and
   a conditional two-channel scale-persistence target.
+- [NS34_NONLINEAR_ENDPOINT_LACUNARY.md](NS34_NONLINEAR_ENDPOINT_LACUNARY.md):
+  period-uniform quadratic perturbation estimate and actual
+  nonlinear fixed-energy endpoint obstruction in a planar class.
+- [NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md](NS35_NONLINEAR_LOG_ENDPOINT_RESERVOIR.md):
+  exact passive-energy bookkeeping and logarithmic nonlinear
+  endpoint growth at any prescribed fixed energy.
+- [NS36_ENDPOINT_PROFILE_COST.md](NS36_ENDPOINT_PROFILE_COST.md):
+  explicit initial gradient cost, necessary profile growth and
+  the weight threshold of this perturbation estimate.
+- [NS37_INVISIBLE_ENDPOINT_PAIR.md](NS37_INVISIBLE_ENDPOINT_PAIR.md):
+  equal-energy, zero-initial-cut smooth pair with zero versus
+  logarithmically accumulating endpoint strain.
+- [NS38_ALL_TIME_BLIND_SUBLATTICE.md](NS38_ALL_TIME_BLIND_SUBLATTICE.md):
+  exact covering covariance and full-time identical zero
+  low histories with zero versus logarithmic endpoint cost;
+  the fixed-high-pass `q=infinity, p=1` energy-only test fails.
+- [NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md](NS39_RANK_THREE_ENDPOINT_ROBUSTNESS.md):
+  exact cross-plane Fourier coefficient and fixed-horizon
+  stability of the energy-only endpoint negative test.
+- [NS40_PLANAR_COMPENSATED_SOURCE.md](NS40_PLANAR_COMPENSATED_SOURCE.md):
+  pointwise planar stretching identity and a complete-datum,
+  cut-uniform time budget for the viscously compensated source.
+- [NS41_GLOBAL_RANK_THREE_HANDOFF.md](NS41_GLOBAL_RANK_THREE_HANDOFF.md):
+  late-time small-data handoff upgrades the coupled rank-three
+  endpoint family to global smoothness and all-time observer blindness;
+  each member has a finite all-cut compensated-source budget.
+- [NS42_VERTICAL_PLANE_DEFECT.md](NS42_VERTICAL_PLANE_DEFECT.md):
+  exact vertical-average return, an energy-paid quadratic
+  mixed-source coefficient, L²_t L² plane stress, and a
+  split conditional 3D continuation gate; NS-15 concentration
+  makes its pure off-plane positive net source grow as `c ell²`
+  across fixed-energy smooth data on shrinking intervals,
+  even after any preassigned finite Fourier cut. Exact
+  covering also hides this short source burst from the
+  complete low observer history on its smooth interval.
+- [NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md](NS43_SINGLE_ROUGH_ENDPOINT_TRACE.md):
+  one nonsmooth L² initial trace produces a positive-time
+  smooth planar flow with an infinite *initial-layer*
+  endpoint integral; smooth initial Clay data are not asserted.
+- [NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md](NS44_DYNAMIC_PLANE_RETURN_DERIVATIVE_LOSS.md):
+  a dynamic fixed-energy witness for the one-derivative loss in
+  the off-plane-to-plane force; its authentic smooth-time
+  `L²_tL²_h` return has no energy-only allowance.
+- [NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md](NS45_PLANE_OFFPLANE_EXCHANGE_LEDGER.md):
+  exact opposed kinetic/enstrophy transfers, an energy-paid
+  absolute kinetic budget and a signed conditional plane H1 dock.
+- [NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md](NS46_DYNAMIC_SIGNED_PLANE_TRANSFER.md):
+  a two-profile compact seed, uniform nonlinear sign
+  persistence and fixed-energy short-time positive
+  plane-transfer growth across smooth data.
+- [NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md](NS47_FINITE_PLANE_TRANSFER_RESOLUTION.md):
+  an energy-paid finite-plane transfer budget and a
+  quantitative lower resolution for the NS-46 burst.
+- [NS48_ONE_CHANNEL_OFFPLANE_GATE.md](NS48_ONE_CHANNEL_OFFPLANE_GATE.md):
+  a sharpened one-channel conditional continuation proof
+  and the exact remaining pure off-plane source.
 - [SOURCES_AND_GATES.md](SOURCES_AND_GATES.md): the MP/RH/YM lessons,
   current 2026 Navier–Stokes claims, provenance and next proof gates.
 - [check_triad.py](check_triad.py): an independent numerical quadrature

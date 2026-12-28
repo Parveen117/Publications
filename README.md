@@ -111,6 +111,10 @@ A separate [isotropic pressure estimate](papers/einstein-wilson-observations/PRE
 
 The paper proves a finite winding search, both example minima, a sharp safe radius for the trace-coupled family and an exact test for when every principal lift minimizes. The Python checks replay finite cases. The general proofs are available for independent review.
 
+## Navier–Stokes | What can a finite observer miss?
+
+[NS-34–48 and the finite-observer theorem](papers/navier-stokes-cut-memory/MAIN_ENDPOINT_THEOREM.md) construct families of smooth periodic flows with equal initial energy and identical low-mode histories at any fixed finite Fourier cutoff. Their integrated positive middle strain can be zero in one family and grow without bound across the other. The initial data change across the family. [The continuation criterion](NAVIER_STOKES_RESEARCH.md) leaves the general 3D regularity problem open.
+
 ## Invariants of incomplete observation and measure theory
 
 **[When do partial rotations reveal a hidden response?](papers/invariants-of-incomplete-observation/README.md)** Two ensembles agree on the first two loop readings at every angular setting, then separate at the third. [IO-4](papers/invariants-of-incomplete-observation/THEOREM.md#5-io-4-sharp-depth-and-the-calibration-boundary) proves the minimum worst-case depth under balanced two-axis scalar observations. [Python certificate](papers/invariants-of-incomplete-observation/certificate.json) · [Conventional comparisons](papers/invariants-of-incomplete-observation/PRIOR_ART.md). Matched cosine moments give the same decision. Physical replication remains open.
