@@ -50,6 +50,9 @@ jobs:
           python -B verify_joint_convergence.py
           python -B verify_orthogonal_convergence.py
           python -B verify_thin_seam.py
+          python -B verify_prime_change_object.py
+          python -B verify_prime_signed_balance.py --check
+          python -B verify_shunya_scale_correlation.py --check
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - run: git diff --exit-code -- papers/layered-shunya

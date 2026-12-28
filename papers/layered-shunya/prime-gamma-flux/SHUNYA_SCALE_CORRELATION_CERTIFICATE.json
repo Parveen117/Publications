@@ -1,0 +1,78 @@
+{
+  "actual_scale_windows": 36,
+  "counts": {
+    "actual_bulk_free_prime_power_contrast": 36,
+    "actual_rough_primitive": 140,
+    "complementary_A_insert": 140,
+    "complementary_H_insert": 140,
+    "finite_geometric_transfer": 96,
+    "finite_linear_telescoping": 126,
+    "finite_quadratic_telescoping": 126,
+    "flux_not_sign_definite": 1,
+    "linear_flux": 36,
+    "mixed_A_zero_cutoff_holonomy": 140,
+    "mixed_H_scale_rectangle": 140,
+    "mixed_H_zero_cutoff_holonomy": 140,
+    "mixed_insertion_scale_rectangle": 140,
+    "moving_prime_only_complement": 36,
+    "normalized_field_Z": 36,
+    "normalized_scale_innovation": 36,
+    "preserved_actual_difference": 140,
+    "quadratic_flux": 36,
+    "quadratic_innovation_correlation": 36,
+    "synthetic_bulk_decrement_exact": 64,
+    "synthetic_completed_cut": 64,
+    "synthetic_nonzero_power_coefficient": 9,
+    "synthetic_positive_bulk_decrement_support": 64,
+    "synthetic_power_lower_witness_rational": 8,
+    "synthetic_power_mode_exact": 9,
+    "synthetic_rough_primitive": 64,
+    "synthetic_same_insertion": 64,
+    "two_insertion_orders": 140,
+    "weighted_cauchy_schwarz": 96
+  },
+  "predecessor": "e69ad435c2b6767d254ff7f654de925131160c95",
+  "profiles": [
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "1"
+    },
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "9/8"
+    },
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "5/4"
+    },
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "3/2"
+    },
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "7/4"
+    },
+    {
+      "all_finite_flux_controls": true,
+      "dyadic_innovations": 6,
+      "r": "2"
+    }
+  ],
+  "schema": "SSC_T1_6_EXACT_SCALE_CORRELATION_V1",
+  "scope": {
+    "actual_prime_cut_and_scale_arithmetic": true,
+    "formal_radical_and_prime_log_products": true,
+    "infinite_correlation_weighted_sum_proved": false,
+    "new_pnt_bound": false,
+    "rh_proved": false,
+    "synthetic_bulk_controls_are_not_actual_source": true
+  },
+  "status": "PASS_EXACT_FINITE_CONTROLS_POWER_GATE_OPEN",
+  "total_assertions": 2303
+}

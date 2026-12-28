@@ -1,0 +1,143 @@
+{
+  "counts": {
+    "completed_inner_arguments": 1364,
+    "completed_inner_primitive": 2728,
+    "exact_moving_block_identity": 70,
+    "exact_rough_prime_support": 70,
+    "factorial_vs_typed_primitive": 120,
+    "finite_geometric_identity": 340,
+    "finite_geometric_remainder": 340,
+    "formal_laurent_cancellation": 2,
+    "formal_log_derivative_series": 128,
+    "formal_source_coefficients": 2,
+    "terminal_actual_negative_primitive": 918,
+    "terminal_lower_witness": 63
+  },
+  "moving_block_windows_r2": [
+    {
+      "exact_balance": true,
+      "outer_primes": 2,
+      "selected_primes": 1,
+      "terminal_lower_witness_count": 1,
+      "terminal_primes": 2,
+      "x": "5/2"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 3,
+      "selected_primes": 1,
+      "terminal_lower_witness_count": 1,
+      "terminal_primes": 2,
+      "x": "4"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 5,
+      "selected_primes": 2,
+      "terminal_lower_witness_count": 1,
+      "terminal_primes": 3,
+      "x": "9"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 5,
+      "selected_primes": 2,
+      "terminal_lower_witness_count": 1,
+      "terminal_primes": 3,
+      "x": "17/2"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 8,
+      "selected_primes": 3,
+      "terminal_lower_witness_count": 2,
+      "terminal_primes": 5,
+      "x": "16"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 11,
+      "selected_primes": 4,
+      "terminal_lower_witness_count": 2,
+      "terminal_primes": 6,
+      "x": "25"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 14,
+      "selected_primes": 4,
+      "terminal_lower_witness_count": 2,
+      "terminal_primes": 7,
+      "x": "32"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 11,
+      "selected_primes": 4,
+      "terminal_lower_witness_count": 2,
+      "terminal_primes": 6,
+      "x": "49/2"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 26,
+      "selected_primes": 5,
+      "terminal_lower_witness_count": 5,
+      "terminal_primes": 13,
+      "x": "64"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 32,
+      "selected_primes": 5,
+      "terminal_lower_witness_count": 6,
+      "terminal_primes": 15,
+      "x": "81"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 40,
+      "selected_primes": 6,
+      "terminal_lower_witness_count": 7,
+      "terminal_primes": 21,
+      "x": "100"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 48,
+      "selected_primes": 6,
+      "terminal_lower_witness_count": 8,
+      "terminal_primes": 23,
+      "x": "128"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 69,
+      "selected_primes": 8,
+      "terminal_lower_witness_count": 11,
+      "terminal_primes": 33,
+      "x": "196"
+    },
+    {
+      "exact_balance": true,
+      "outer_primes": 89,
+      "selected_primes": 8,
+      "terminal_lower_witness_count": 14,
+      "terminal_primes": 43,
+      "x": "256"
+    }
+  ],
+  "predecessor": "9a85c22f902f5f4d8b5cca2d071b69bfed3425a3",
+  "schema": "PSB_1_5_ACTUAL_PRIME_SIGNED_BALANCE_V1",
+  "scope": {
+    "actual_finite_prime_arithmetic": true,
+    "finite_checks_prove_infinite_asymptotic": false,
+    "formal_radical_prime_log_identities": true,
+    "log_asymptotics_from_written_proof_and_imported_pnt": true,
+    "new_pnt_bound": false,
+    "new_zero_verification": false,
+    "rh_proved": false
+  },
+  "status": "PASS_EXACT_FINITE_PRIME_SIGNED_CONTROLS_NOT_RH",
+  "total_assertions": 6145
+}
