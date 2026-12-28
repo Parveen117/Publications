@@ -4,10 +4,12 @@ on:
     branches: [main]
     paths:
       - 'papers/relational-cut-dynamics/**'
+      - 'papers/layered-shunya/source_intervals.json'
       - '.github/workflows/relational-cut-dynamics.yml'
   pull_request:
     paths:
       - 'papers/relational-cut-dynamics/**'
+      - 'papers/layered-shunya/source_intervals.json'
       - '.github/workflows/relational-cut-dynamics.yml'
 permissions:
   contents: read
@@ -24,3 +26,5 @@ jobs:
           python-version: '3.12'
       - run: python -B papers/relational-cut-dynamics/verify_relational_cut_dynamics.py --check
       - run: python -OB papers/relational-cut-dynamics/verify_relational_cut_dynamics.py --check
+      - run: python -B papers/relational-cut-dynamics/verify_source_stiffness.py --check
+      - run: python -OB papers/relational-cut-dynamics/verify_source_stiffness.py --check
