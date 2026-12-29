@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "integer_gap_controls": 52,
+  "actual_arithmetic_contour_certificates": [
+    {
+      "name": "first_zero_symmetric_head",
+      "box": [
+        "2/5",
+        "3/5",
+        "14",
+        "57/4"
+      ],
+      "sample_count": 90,
+      "winding": 1,
+      "polyline_margin_squared": "50852159411430034663140969323851275040409540850221209/1754626506918391266625301250245440784420937465588336295936",
+      "uniform_error": "145001/100000000",
+      "max_width_units": 351840
+    },
+    {
+      "name": "right_of_first_zero",
+      "box": [
+        "3/4",
+        "4/5",
+        "141/10",
+        "283/20"
+      ],
+      "sample_count": 20,
+      "winding": 0,
+      "polyline_margin_squared": "2196665879839763542839386156687045968308053365839025/13690251093874588555444954264131886411491904316520792064",
+      "uniform_error": "145001/100000000",
+      "max_width_units": 88621
+    }
+  ],
+  "fixed_point_scale": 4503599627370496,
+  "source_cutoff": 256,
+  "scope": "Actual Euler-Maclaurin contour counts near height 14; synthetic moving-origin gap controls. No new high zero verification or proof of RH.",
+  "RH_proved": false
+}
