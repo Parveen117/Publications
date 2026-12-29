@@ -1,0 +1,236 @@
+{
+  "checks": 386,
+  "records": {
+    "clocks": {
+      "checks": 80,
+      "coordinate_radii": [
+        "1",
+        "25/12",
+        "178314835412921/62829373704482",
+        "3090818064815781/502634989635856",
+        "413312745126097/107707497779112",
+        "30655866281834222069/3454473201497337600",
+        "1",
+        "3002912453235647/1005269979271712",
+        "56750549813204558081/7599841043294142720",
+        "2172423064599376369/740244257463715200",
+        "86410482291486417/20105399585434240",
+        "1",
+        "780549867041813107/211106695647059520",
+        "6467466202919367593/1206323975126054400",
+        "15493767608641201115/1013312139105885696",
+        "5690329407943325039/506656069552942848",
+        "134333607016491831587/5066560695529428480",
+        "720118950918914471/84442678258823808",
+        "59752157183578511837/10133121391058856960",
+        "2119721561017919391/160843196683473920"
+      ],
+      "det": "50794447250287206853435350246214781108224/241551110328374878585338592529296875",
+      "frames_one_based": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "groups": {
+        "Fermi": 3,
+        "alias": 12,
+        "cubic": 3,
+        "five": 13,
+        "jet": 4,
+        "lower_bound": 2,
+        "noise": 21,
+        "reflection": 3,
+        "sampling": 2,
+        "wave": 17
+      },
+      "max_coordinate_radius": "134333607016491831587/5066560695529428480"
+    },
+    "coupling": {
+      "checks": 39,
+      "groups": {
+        "all_curvatures": 2,
+        "bias": 6,
+        "blind": 5,
+        "box": 1,
+        "flux": 2,
+        "inverse": 5,
+        "offset": 1,
+        "product": 1,
+        "sample": 8,
+        "scaling": 5,
+        "stress": 3
+      },
+      "impulses": [
+        "149/256",
+        "107/512"
+      ],
+      "lambda_radius": "1/24",
+      "raw_corners": 512,
+      "synthetic_kappa": [
+        "3136/3225",
+        "3264/3175"
+      ]
+    },
+    "evolution": {
+      "checks": 64,
+      "groups": {
+        "Jacobi": 4,
+        "characteristics": 1,
+        "closure": 2,
+        "coframe": 1,
+        "contracted_bianchi": 4,
+        "cost": 3,
+        "diamond": 3,
+        "energy": 2,
+        "homogeneous": 3,
+        "homogeneous_failure": 1,
+        "majorant": 2,
+        "metric_compatibility": 4,
+        "mixed": 10,
+        "null": 4,
+        "orbit": 3,
+        "second_polarization": 2,
+        "sharp": 6,
+        "small_defects": 3,
+        "spin_return": 6
+      },
+      "homogeneous_counterexample": "P=t, lambda=t^2/2, D=1/t",
+      "scope": "Exact local identities. Global uniqueness and error bounds use written proofs.",
+      "transfer_determinant": "1",
+      "unpolarized_counterexample_at_zero": "15/16"
+    },
+    "persistence": {
+      "checks": 35,
+      "finite_scaled_deviation_strict_lower_bound": "87/256",
+      "groups": {
+        "energy": 2,
+        "finite": 6,
+        "free": 4,
+        "geodesic": 3,
+        "homogeneous": 3,
+        "mean": 1,
+        "momentum": 2,
+        "odd_solution": 7,
+        "reflection": 4,
+        "rescale": 1,
+        "tail": 2
+      },
+      "max_phase_lag": "1/64",
+      "scope": "Identities and controls. The energy and persistence proofs are analytic."
+    },
+    "seam": {
+      "checks": 71,
+      "drifting_normal_acceleration": "-85/96",
+      "endpoint_ratio_upper": "638401/323352324",
+      "groups": {
+        "Cauchy": 1,
+        "Gram": 2,
+        "Riemann": 2,
+        "acceleration": 3,
+        "ambiguity": 15,
+        "balance": 1,
+        "constraints": 2,
+        "drifting": 4,
+        "endpoint": 2,
+        "inverse": 3,
+        "moving": 3,
+        "paired": 3,
+        "polar": 3,
+        "quadrature": 2,
+        "sharp_interval": 2,
+        "target": 4,
+        "tidal": 3,
+        "vacuum": 16
+      },
+      "moving_squared_slope": "52/9",
+      "moving_tidal_rates": [
+        "-1/2",
+        "-1/2",
+        "1"
+      ],
+      "same_tangent_data_normal_accelerations": [
+        "0",
+        "3/10",
+        "-3/10"
+      ]
+    },
+    "signature": {
+      "boundary_matrix_determinant": "-110592/15625",
+      "checks": 60,
+      "groups": {
+        "NP1": 2,
+        "boundary": 9,
+        "coframe": 1,
+        "complement": 4,
+        "curved": 6,
+        "finite": 3,
+        "inverse": 3,
+        "lost_phase": 4,
+        "meter": 3,
+        "omission": 9,
+        "quarter_turn": 2,
+        "sharp": 5,
+        "sharp_box": 9
+      },
+      "three_label_barrier": "3/5",
+      "unit_radii": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "5/2",
+        "5/2",
+        "5/2"
+      ]
+    },
+    "spectrum": {
+      "checks": 37,
+      "groups": {
+        "angular": 5,
+        "fixed_trace": 6,
+        "midpoint": 1,
+        "off_diagonal": 1,
+        "orthonormal": 11,
+        "pair_segment": 6,
+        "rejection": 3,
+        "stability": 4
+      },
+      "ray_minimax_error": 1,
+      "sufficient_constants": {
+        "angular": 14,
+        "bounded_axis": 20
+      },
+      "trace_square_ray": [
+        2,
+        0,
+        2
+      ]
+    }
+  },
+  "schema": 1,
+  "scope": "Local identities and conditional models. No empirical data.",
+  "sha256_lf": {
+    "CLOCKS.md": "dd0ec49a2e1c982ff1971ab8c34a11cad32b8d44fc0295f73f841cfbbfdedf43",
+    "COUPLING.md": "fddde8ff025581fe698d29cb6fe2bd76b1c68d852394faa8139e88cf7bfd5681",
+    "EVOLUTION.md": "b0dbdfd41fd15d653a29dab6454a1559629773bfe4da19978c95f3c047a95ad6",
+    "PATHS.md": "4aad5558b13ab1aab86aff4ef94cb4ade1b3078e8d92616366cae2f1b8547f17",
+    "PERSISTENCE.md": "81348bdb385a90e581eabc6351b5390af6faafc923410e49875cb7233c33d2d6",
+    "SEAM.md": "fc839de3ec27ee3f0a4eb818ee6403cbc22e27b93fdace09cb05ccbba12c037c",
+    "SIGNATURE.md": "213434c459c9138e1ec635695c998321a355ee62b089973f395572c4a1405b1c",
+    "SPECTRUM.md": "5294de8bab6b34c2e7cb4086c1524fc954d45d27a3d5db23ea05aadad1ac487d",
+    "certificate.json": "302ee2ac03a88bca046e8f1b033655bf778a4b7195d3d73ebdb82379669c6ec5",
+    "clocks.py": "92aab87f41e58aab63c18fb298ffeeb45574058dda6b1a367292d44bae9cbb35",
+    "coupling.py": "f00b46f41d7d43afb253d08312fbe7036291bdff77396b3d812e28d5d466b9c1",
+    "evolution.py": "92f65444f3eecf30650a333404eebc0128114a07a2cc670617785bc6696f377f",
+    "extension.json": "50a77455ad392ee768ad848cd93e40a84f94a4490412b0e97c4df758cee503e0",
+    "persistence.py": "3a1e5a5b80ef2abeef253abb2127b7c8bcdec1f02a1b4a193a6c16b77cf4d923",
+    "seam.py": "9e01e8d7898aa7f5c7b1e578610b585d53c851c41e515f5db7b6619b89f35072",
+    "signature.py": "44423d2021e756dc8ed15ff54d22e831bc9fa6f2c2a3e7cc9b1d9e74799f50e0",
+    "spectrum.py": "9f6842033ccf08708932c1689847527519f3a634bcbc51ff76d6b123c72db7c4",
+    "verify_paths.py": "b57cbdd55fef068f2929f13abfdc52ae0a660dcddae47f5d17b7e904d3e75889"
+  }
+}

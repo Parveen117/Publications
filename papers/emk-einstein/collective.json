@@ -1,0 +1,180 @@
+{
+  "checks": 827,
+  "records": {
+    "attraction": {
+      "checks": 284,
+      "groups": {
+        "agreement": 8,
+        "all_rows": 21,
+        "changed": 1,
+        "cross": 16,
+        "drop": 168,
+        "equal_distance": 1,
+        "green": 4,
+        "label_swap": 8,
+        "mutual_center": 1,
+        "mutual_corner": 1,
+        "off_root": 1,
+        "pointwise": 4,
+        "probe": 4,
+        "reflection": 4,
+        "root_harmonic": 2,
+        "scale": 1,
+        "seed": 1,
+        "self": 1,
+        "sign_control": 1,
+        "signed_work": 16,
+        "weight_bound": 20
+      },
+      "off_root_green": [
+        "8008672/20636289",
+        "32/243"
+      ],
+      "root_step_gains_unit_drives": {
+        "(2, 0, 0)": [
+          "195968/764307",
+          "-128/1563",
+          "-128/1563",
+          "-70784/764307"
+        ],
+        "(2, 1, 1)": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "seed_two_green": [
+        "12136/106239",
+        "161024/956151"
+      ],
+      "unit_pair_outward_force": [
+        "-1/1536",
+        "-1/6144",
+        "-1/13824",
+        "-1/24576"
+      ]
+    },
+    "contacts": {
+      "checks": 72,
+      "cubic": [
+        "9/32",
+        "9/128"
+      ],
+      "groups": {
+        "area": 4,
+        "coframe": 4,
+        "gradient": 4,
+        "linear": 4,
+        "native_size": 2,
+        "odd": 4,
+        "one_copy": 4,
+        "opposite_signs": 2,
+        "signed_source": 4,
+        "terminals": 4,
+        "unprojected": 36
+      },
+      "native_size_changes": [
+        "-3/8",
+        "45/512"
+      ],
+      "source": "3/128",
+      "stiffness": "27/32"
+    },
+    "front": {
+      "checks": 223,
+      "critical_inverse_drift": "27/32",
+      "groups": {
+        "background": 2,
+        "bound": 15,
+        "coefficients": 1,
+        "degree": 4,
+        "first": 54,
+        "no_early_signal": 54,
+        "nonuniform": 3,
+        "persistent_gap": 12,
+        "rayleigh": 4,
+        "same_total": 3,
+        "split": 1,
+        "total": 54,
+        "unstable_trial": 1,
+        "zero_ahead": 15
+      },
+      "nonlinear_first_at_half": {
+        "minus": "47/384",
+        "plus": "11/96"
+      },
+      "trial_25_over_kappa": "809/221"
+    },
+    "history_graph": {
+      "checks": 114,
+      "groups": {
+        "all_pairs_bfs": 22,
+        "budget": 19,
+        "chronological": 6,
+        "edges": 3,
+        "incoming": 19,
+        "outgoing": 19,
+        "profiles": 19,
+        "reject": 3,
+        "seed": 1,
+        "vertices": 3
+      },
+      "seed_two_incoming": [
+        "9/25",
+        "16/25"
+      ],
+      "two_counter_widths": [
+        1,
+        4,
+        9,
+        16,
+        25,
+        36,
+        49,
+        64
+      ]
+    },
+    "inertia": {
+      "arrival_pairs": 900,
+      "checks": 134,
+      "groups": {
+        "causal": 30,
+        "fixed": 1,
+        "hidden_free": 45,
+        "mass": 1,
+        "modes": 1,
+        "observed_force": 45,
+        "off_root": 1,
+        "passenger": 3,
+        "stiffness": 1,
+        "total_inertia": 3,
+        "total_stiffness": 3
+      },
+      "hidden_midpoint": {
+        "inertia": "Matrix([[2, 1], [1, 2]])",
+        "static": "Matrix([[1/2, -1/2], [-1/2, 1/2]])"
+      }
+    }
+  },
+  "schema": 1,
+  "scope": "IF-12 to IF-16, conditional finite networks of calibrated contacts. No gravitational input or measured data.",
+  "sha256_lf": {
+    "ATTRACTION.md": "df04d9dcd442c7f51f861565f5221e6644cc840fe7350f978611f889fca07380",
+    "COLLECTIVE.md": "06d03feb0f76dc37b14412068e543115fbf9a2246731cdcc6c101b07818324e1",
+    "CONTACTS.md": "37494d9e8cbe1594aa1514e3b72edadcc3e0c796521235aa3fe1c6f33d25ece2",
+    "FRONT.md": "fb9494a024b8f62963104aeddb0fedf21d841912a0a4250c5e0350cc4532b578",
+    "HISTORY_GRAPH.md": "8b19b57b0b1b022a00955604c656bc4fcc49fd8c30181a647722eb49af6feb4b",
+    "INERTIA.md": "8ab345d49f7f6bfc7db0d9e2fb74145754f25657599f8040e979378d12da3570",
+    "attraction.py": "c5737d9e615cf324880a66590d7affe3daaad6c2d3b09e4775454fcb51d551cc",
+    "contacts.py": "b81f62591d607588594fbf0a85590155f0f7009b64c300f14c3d39f995e4895d",
+    "front.py": "5f3150ea5dda6828e9a13aa6c0beeda01fa20d1e1feea7d5ac9444a5713efc4b",
+    "gain.py": "e370afde9cb066a500b5a3014f73e4219fed9d397f1f159899ddefed1d86430d",
+    "history_graph.py": "279fccd251f085a01a01eb6c47b94364c7fefe6869917d3111a7c471c2681af9",
+    "inertia.py": "b06cc8257c9488f2cd73da73c27f382cacc63210cc758e77d019eb2242464429",
+    "reciprocal.py": "c1207114311cfc713d489b66d7559a593d9cd39fed34f66ef6c0f5ae3b40feb6",
+    "routing.py": "8b73b26c6d0d8f07172b1774b815a761f1ff7b73e27de3d435e6acaaa6fac99b",
+    "schedule.py": "d35e2fce0a7bfd444e95e77c3a760e1d986a638a4ebaacead7fc8efe5d0368b5",
+    "verify_collective.py": "df50d0358a3bf5533d2a942732937a75d648e0b1a782ad56f8b61ebc78c69930"
+  }
+}

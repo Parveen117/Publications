@@ -1,5 +1,14 @@
 # Public research evidence index
 
+## RH source-access supplement - 18 December 2026
+
+[RH private-source reviewer supplement](papers/rh-private-source-review/README.md)
+records all 34 source branches and selected materials transferred from private
+RH-Framework. It distinguishes new public artifacts from already-public theorems,
+preserves original hashes, and places historical status labels beside the current
+correction record. This is a source-availability update, not a new archive DOI,
+a new certificate run, or an RH proof.
+
 ## Published collection snapshot — 26 October 2026
 
 [Version 2026.10.26, DOI 10.5281/zenodo.23671480](https://zenodo.org/records/23671480) archives **17 public research repositories and 3,252 tracked files** at pinned commits. All seven published attachments were downloaded and matched byte for byte; every source file, Git commit object and reconstructed root tree passed verification. See [COLLECTION_ARCHIVE.md](COLLECTION_ARCHIVE.md) for exact scope, commits, checksums and the verification receipt.

@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "covariance": 20,
+    "cut_geometry": 120,
+    "dynamic_memory_energy": 1,
+    "dynamic_memory_generator": 2,
+    "dynamic_memory_obstruction": 1,
+    "energy_derivative": 20,
+    "first_variation": 120,
+    "grounded_inverse": 4,
+    "inertial_normalization": 60,
+    "laplacian": 10,
+    "linear_mode": 18,
+    "max_principle": 5,
+    "network_ledger": 30,
+    "pair_forces": 18,
+    "pair_ledger": 9,
+    "planar_sign": 9,
+    "star_tetrad": 1,
+    "stationarity": 21,
+    "tangent_force": 120,
+    "total_generator": 20,
+    "ungrounded_rejection": 1,
+    "weight_scaling": 9
+  },
+  "scope": "finite exact rational controls; not empirical validation",
+  "sha256": {
+    "THEOREM.md": "e880effa88e1f9ffe926c7ebb76b424bfa2e3f02175cf1556fffc54178991039",
+    "verify_relational_cut_dynamics.py": "f35da3f8b0c2bb7e59119cf3e4246e53625aea55750350e570baa6926cec8346"
+  },
+  "total": 619
+}
