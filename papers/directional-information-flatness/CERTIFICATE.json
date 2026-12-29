@@ -1,0 +1,210 @@
+{
+  "counts": {
+    "actual_directional_rebound": 1,
+    "actual_height_strain_bound": 1,
+    "actual_mean_contrast": 1,
+    "actual_nonzero_curvature": 2,
+    "central_binomial_bound": 64,
+    "constant_boundary_nonflat": 7,
+    "constant_boundary_rank_one": 140,
+    "curvature_strain_identity": 77,
+    "directional_beta_lower": 7,
+    "directional_interval": 7,
+    "flat_curved_mode": 1,
+    "jacobi_beta": 7,
+    "jacobi_diagonal": 8,
+    "mode_strain": 77,
+    "nonnegative_walk_compatible": 286720,
+    "off_line_head_obstruction": 1,
+    "positive_source_A": 8,
+    "positive_source_B": 8,
+    "positive_source_H": 8,
+    "positive_source_hi": 8,
+    "positive_source_lo": 8,
+    "positive_synthetic_jacobi": 7,
+    "positive_tail_bounds": 4,
+    "rank_one_square": 140,
+    "series_tail": 1,
+    "source_pin": 3,
+    "sqrt_input": 7,
+    "sqrt_outward": 7,
+    "tail_norm_mode": 60,
+    "tail_vs_global": 5,
+    "trace_summability_control": 2,
+    "universal_norm_bound": 7,
+    "upper_constant": 1
+  },
+  "directional_innovation": [
+    {
+      "beta": [
+        "0.062512666",
+        "0.062512667"
+      ],
+      "last_direction_lower": "0.713872707",
+      "mean_trace_diagnostic_only": [
+        "0.713872707",
+        "0.713872708"
+      ],
+      "operator_norm": [
+        "0.713872707",
+        "0.713872708"
+      ],
+      "transition": [
+        1,
+        2
+      ]
+    },
+    {
+      "beta": [
+        "0.048029347",
+        "0.048029348"
+      ],
+      "last_direction_lower": "0.403516447",
+      "mean_trace_diagnostic_only": [
+        "0.285621349",
+        "0.285621350"
+      ],
+      "operator_norm": [
+        "0.546064321",
+        "0.546064322"
+      ],
+      "transition": [
+        2,
+        3
+      ]
+    },
+    {
+      "beta": [
+        "0.043461564",
+        "0.043461565"
+      ],
+      "last_direction_lower": "0.357712307",
+      "mean_trace_diagnostic_only": [
+        "0.172570815",
+        "0.172570816"
+      ],
+      "operator_norm": [
+        "0.475503307",
+        "0.475503308"
+      ],
+      "transition": [
+        3,
+        4
+      ]
+    },
+    {
+      "beta": [
+        "0.036248813",
+        "0.036248814"
+      ],
+      "last_direction_lower": "0.334715178",
+      "mean_trace_diagnostic_only": [
+        "0.119889574",
+        "0.119889575"
+      ],
+      "operator_norm": [
+        "0.432928189",
+        "0.432928190"
+      ],
+      "transition": [
+        4,
+        5
+      ]
+    },
+    {
+      "beta": [
+        "0.029198474",
+        "0.029198475"
+      ],
+      "last_direction_lower": "0.313024189",
+      "mean_trace_diagnostic_only": [
+        "0.088355276",
+        "0.088355277"
+      ],
+      "operator_norm": [
+        "0.396460145",
+        "0.396460148"
+      ],
+      "transition": [
+        5,
+        6
+      ]
+    },
+    {
+      "beta": [
+        "0.026405026",
+        "0.026405027"
+      ],
+      "last_direction_lower": "0.305238957",
+      "mean_trace_diagnostic_only": [
+        "0.070077117",
+        "0.070077147"
+      ],
+      "operator_norm": [
+        "0.377336026",
+        "0.377336249"
+      ],
+      "transition": [
+        6,
+        7
+      ]
+    },
+    {
+      "beta": [
+        "0.027436623",
+        "0.027436624"
+      ],
+      "last_direction_lower": "0.321132693",
+      "mean_trace_diagnostic_only": [
+        "0.062687993",
+        "0.062688765"
+      ],
+      "operator_norm": [
+        "0.393605092",
+        "0.393612132"
+      ],
+      "transition": [
+        7,
+        8
+      ]
+    }
+  ],
+  "order": 2048,
+  "scope": "actual archived finite source; unconditional comparison tail; conditional actual positive infinite tower",
+  "sha256": {
+    "THEOREM.md": "7b3ee04be92275893a1bc34648751f8248f0343379db782675814dffa352726c",
+    "verify.py": "f0b7fb582c15f1130d6a4f75540e894f41dcb113da326d61217f6a8fdd8a5a6d"
+  },
+  "source_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+  "tail_bounds": [
+    {
+      "R": "3000000000000",
+      "curvature_HS_squared_upper": "46569/62500000000",
+      "curvature_norm_upper": "19/500000000000",
+      "strain_norm_upper": "456000000000000000000000000/35999999999999999999999999999999999999999999999639",
+      "strain_trace_norm_upper": "235296000000000000000000000000000000000000/35999999999999999999999999999999999999999999999639"
+    },
+    {
+      "R": "30000000000000",
+      "curvature_HS_squared_upper": "24909/312500000000",
+      "curvature_norm_upper": "19/5000000000000",
+      "strain_norm_upper": "45600000000000000000000000000/359999999999999999999999999999999999999999999999999639",
+      "strain_trace_norm_upper": "251712000000000000000000000000000000000000000/359999999999999999999999999999999999999999999999999639"
+    },
+    {
+      "R": "300000000000000",
+      "curvature_HS_squared_upper": "1083/125000000000",
+      "curvature_norm_upper": "19/50000000000000",
+      "strain_norm_upper": "4560000000000000000000000000000/3599999999999999999999999999999999999999999999999999999639",
+      "strain_trace_norm_upper": "273600000000000000000000000000000000000000000000/3599999999999999999999999999999999999999999999999999999639"
+    },
+    {
+      "R": "3000000000000000",
+      "curvature_HS_squared_upper": "57399/62500000000000",
+      "curvature_norm_upper": "19/500000000000000",
+      "strain_norm_upper": "456000000000000000000000000000000/35999999999999999999999999999999999999999999999999999999999639",
+      "strain_trace_norm_upper": "290016000000000000000000000000000000000000000000000/35999999999999999999999999999999999999999999999999999999999639"
+    }
+  ],
+  "total": 287405
+}
