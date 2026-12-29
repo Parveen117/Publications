@@ -1,0 +1,318 @@
+{
+  "checks": 2275,
+  "records": {
+    "deflection": {
+      "checks": 81,
+      "excluded_target_box_distance": "2/15",
+      "groups": {
+        "boundary": 5,
+        "cone": 1,
+        "construction": 18,
+        "direction": 8,
+        "free": 4,
+        "kernel": 4,
+        "noise": 2,
+        "obstruction": 2,
+        "reference": 3,
+        "reversal": 2,
+        "separation": 12,
+        "sign": 2,
+        "strict": 1,
+        "triangle": 8,
+        "turn": 1,
+        "words": 8
+      },
+      "primitive_budget": "7/5",
+      "signed_eigendirection_factors": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          8
+        ]
+      ]
+    },
+    "entropy": {
+      "biased_forward_to_reverse": "16",
+      "biased_mean_log2_ratio": "60/41",
+      "checks": 732,
+      "fair_counts": {
+        "-1": 1,
+        "0": 19,
+        "1": 1
+      },
+      "groups": {
+        "biased": 1,
+        "bits": 1,
+        "count_sufficiency": 4,
+        "counts": 1,
+        "domain": 4,
+        "equilibrium": 5,
+        "exponential": 4,
+        "hidden": 3,
+        "involution": 340,
+        "path_ratio": 340,
+        "physical_record": 21,
+        "sign": 4,
+        "total": 4
+      },
+      "hidden_zero_turn_ratio": "9"
+    },
+    "interaction": {
+      "checks": 577,
+      "groups": {
+        "blocked": 1,
+        "composition": 64,
+        "contrast": 8,
+        "covariance": 1,
+        "domain": 3,
+        "faithful": 8,
+        "future": 1,
+        "joint_kernel": 64,
+        "line_frame": 8,
+        "next": 64,
+        "next_operator": 4,
+        "opposite": 1,
+        "order": 64,
+        "parity_change": 1,
+        "passive": 8,
+        "reflection": 2,
+        "representations": 256,
+        "reversal": 8,
+        "rotation_chart": 1,
+        "sign": 1,
+        "strength": 8,
+        "two_turns": 1
+      },
+      "quarter_turn_transmitted_squared": "1/2",
+      "two_turns_to_C": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "-1/2",
+          "0"
+        ]
+      ],
+      "two_turns_transmitted_squared": "1/4"
+    },
+    "observations": {
+      "checks": 280,
+      "groups": {
+        "boundary": 5,
+        "counts": 56,
+        "empty": 1,
+        "entropy": 2,
+        "invalid": 5,
+        "inverse": 60,
+        "order": 2,
+        "predictive": 9,
+        "prime_gap": 2,
+        "shared": 2,
+        "survey": 49,
+        "transcript": 84,
+        "worst": 3
+      },
+      "noise": {
+        "boundary": "1/2",
+        "joint": "5/12",
+        "pair": "7/12"
+      },
+      "seven_eleven_thirteen": [
+        4,
+        6,
+        42
+      ],
+      "seven_to_eleven": {
+        "counts": [
+          1,
+          19,
+          1
+        ],
+        "turns": [
+          -1,
+          0,
+          1
+        ]
+      }
+    },
+    "tides": {
+      "caustic_after_third_kick": [
+        "1/2",
+        "3/4"
+      ],
+      "checks": 199,
+      "det_error_bound": "1151996544008639982000015552001727995103994060005400001943997084000729/15624812500937497500003749997000001000000000000000000000000000000000000",
+      "determinants": [
+        "0",
+        "1",
+        "2",
+        "21/13",
+        "-221642/134693"
+      ],
+      "drift_determinants": [
+        "-t**2 + 2*t + 1",
+        "2 - 5*t**2/13",
+        "-335613*t**2/134693 - 10*t/13 + 21/13"
+      ],
+      "groups": {
+        "affine": 1,
+        "calibration": 1,
+        "charge": 12,
+        "cumulative": 12,
+        "drift": 2,
+        "exchange": 25,
+        "inverse": 5,
+        "inverse_reference": 12,
+        "longitudinal": 1,
+        "metric": 1,
+        "no_split": 1,
+        "orientation": 1,
+        "orientation_flip": 1,
+        "passive": 12,
+        "passive_control": 12,
+        "path": 1,
+        "path_transfer": 12,
+        "positions": 2,
+        "reject": 3,
+        "ricci": 16,
+        "root": 3,
+        "signed_law": 1,
+        "signed_order": 1,
+        "smooth_width": 3,
+        "splitting": 25,
+        "surviving_line": 12,
+        "symplectic": 12,
+        "weaker_covariance": 9
+      },
+      "kicks": [
+        [
+          [
+            "1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1"
+          ]
+        ],
+        [
+          [
+            "-12/13",
+            "8/13"
+          ],
+          [
+            "8/13",
+            "12/13"
+          ]
+        ],
+        [
+          [
+            "2128/10361",
+            "11200/10361"
+          ],
+          [
+            "11200/10361",
+            "-2128/10361"
+          ]
+        ]
+      ],
+      "relative_pulse_width": "1/1000000"
+    },
+    "winding": {
+      "census": {
+        "-1/2": 36,
+        "-1/8": 6,
+        "-7/8": 12,
+        "1": 3,
+        "1/4": 24
+      },
+      "checks": 406,
+      "groups": {
+        "all_schedules": 81,
+        "calibrated": 65,
+        "complex": 3,
+        "denominator": 65,
+        "histogram": 1,
+        "input": 1,
+        "midpoint": 8,
+        "next_parity": 3,
+        "noise": 2,
+        "period_three": 36,
+        "pool": 2,
+        "reject": 4,
+        "response": 65,
+        "separation": 65,
+        "structure": 5
+      },
+      "one_turn": [
+        "1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "3/4",
+        "-1/2"
+      ],
+      "spans": {
+        "1": {
+          "gap": 1,
+          "squared_radius": "9/16"
+        },
+        "10": {
+          "gap": 4,
+          "squared_radius": "63/1024"
+        },
+        "11": {
+          "gap": 11,
+          "squared_radius": "154449/16777216"
+        },
+        "2": {
+          "gap": 1,
+          "squared_radius": "9/16"
+        },
+        "20": {
+          "gap": 11,
+          "squared_radius": "154449/16777216"
+        },
+        "26": {
+          "gap": 26,
+          "squared_radius": "61506906945183/18014398509481984"
+        },
+        "37": {
+          "gap": 37,
+          "squared_radius": "106938525774014280369/75557863725914323419136"
+        },
+        "4": {
+          "gap": 4,
+          "squared_radius": "63/1024"
+        }
+      },
+      "two_turn_cosine": "-31/32"
+    }
+  },
+  "schema": 1,
+  "scope": "EMK pair updates, windings, path likelihoods and conditional tidal comparisons. No empirical observations.",
+  "sha256_lf": {
+    "DEFLECTION.md": "d9ab86fb593c6ca56824ec560c003431fc4c3848c58f6462c2d63284e74ce432",
+    "ENTROPY.md": "f74de8794afeabefc3427686c3802872b0dc7fcf044716f700df2a543e66ca1a",
+    "FEEDBACK.md": "0c8e76d9faa29b98924b251b5ee07550d5f5523f8cbd4678a98a33dec3bcd235",
+    "INTERACTION.md": "38b2bd887dadea4eb91841fd471a64ff57c6d4bce872d47ae8e8ffc28d2a1bb8",
+    "OBSERVATIONS.md": "ec1701989c777dc023b24d1478c36fccefbbaa1f3932f2141bafcc9a4c6b62b3",
+    "TIDES.md": "36a4d649ec4ee691c0ac821aebeab56aca12e37e2ff3003f68673ff01aeb8cdc",
+    "WINDING.md": "79a9cf23ea92a395ee5fec57bbb3d4bc798920531dd74f550f242d7b50a5def8",
+    "deflection.py": "b11addac7d8ae179194a4f928c3cbcfc14c2b2957833a38a43e02b3ef013655d",
+    "entropy.py": "8f11a329be0819a436223c889c55b6c72456baaaa0a365d9127e7f802d7f7ddb",
+    "interaction.py": "f15deaf964dbfbbef6788d6061f640ae4638a30e9a4027b794cc730e2c3ab67f",
+    "observations.py": "614b73428e2061c9f1be389b2e2da954a57ca76e62a6b26912c4d596f7af207f",
+    "tides.py": "2f1146658e9092622085740a77e140411714a98f81e1664ef0b1ecc6375d5a81",
+    "verify_feedback.py": "22c64109791c0513dc5652a1a8724f49b1d74e9cc78e037193f44db93cb6c83d",
+    "winding.py": "bc119c4d7eb1037564bc1358de27292d35f1b6d09605166a6cf4679fa2bfeb4f"
+  }
+}

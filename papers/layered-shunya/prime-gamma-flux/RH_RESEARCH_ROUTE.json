@@ -50,6 +50,14 @@
       "open": "Common actual spectral atom zero"
     },
     {
+      "key": "RHS",
+      "proof": "papers/retained-head-strain/THEOREM.md",
+      "replay": "papers/retained-head-strain/verify.py",
+      "certificate": "papers/retained-head-strain/CERTIFICATE.json",
+      "proved": "Exact noncancelling two-path strain identity and finite contour multiplicity/Hermite inertia criterion; finite source-model indistinguishability controls",
+      "open": "Actual retained strain zero; no new actual contour evaluation"
+    },
+    {
       "key": "PSM",
       "proof": "papers/layered-shunya/prime-gamma-flux/PRIME_SIEVE_MEMORY.md",
       "replay": "papers/layered-shunya/prime-gamma-flux/verify_prime_sieve_memory.py",

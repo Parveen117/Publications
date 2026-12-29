@@ -11,6 +11,8 @@ The actual archived source at original s=29 supplies 16 derivative-layer interva
 - [Frozen actual source interval extract](source_intervals.json)
 - [Additional symbolic verifier (optional SymPy)](verify_symbolic.py)
 - [Stationary cut-action verifier](verify_cut_action.py)
+- [Directional information flatness (DIF-T1–7)](../directional-information-flatness/THEOREM.md): unconditional faithful comparison-tail operator-norm flatness, conditional square-summable positive-source directional curvature innovation, and an actual finite directional rebound despite decreasing normalized trace. Global order-flatness remains RH-equivalent.
+- [Moving Śūnya recognition gap and actual arithmetic contour certificates](prime-gamma-flux/SHUNYA_RECOGNITION_GAP.md) — quantized radial growth and local winding charge, adapted inverse-energy gap, independently certified low-height counts; global cancellation remains open.
 
 Run from the repository root:
 
@@ -31,6 +33,14 @@ The native stationary action is equivalent to D_s G=0 for intrinsic relative cha
     python3.12 -B papers/layered-shunya/verify_generator_closure.py --require-source
 
 This closes the stationary positive cut branch with its specified source, affine seam convention and cut action; it does not make literal zero sufficient to select motion, remove the holonomy condition, prove RH or identify a physical universal clock.
+
+## Complementary-memory-selected relational cut dynamics (RCD-T1–7)
+
+[Proofs and assumptions](../relational-cut-dynamics/THEOREM.md) · [Exact Python verifier](../relational-cut-dynamics/verify_relational_cut_dynamics.py) · [Certificate](../relational-cut-dynamics/CERTIFICATE.json). Positive quadratic response selects the pair coupling ab/(a+b); general grounded hidden-memory networks select a graph Schur complement. The resulting stationary cut action yields a commutator interaction, conserved weighted generator and energy, and collective seam modes. Dynamic complementary memory instead contributes its own generator channel. 619 exact rational controls; no universal source stiffness, physical clock, empirical interaction law or RH proof is claimed.
+
+## Source-selected native curvature stiffness (RCS-T1–6)
+
+[Proofs](../relational-cut-dynamics/SOURCE_STIFFNESS.md) · [Exact verifier](../relational-cut-dynamics/verify_source_stiffness.py) · [Actual-source certificate](../relational-cut-dynamics/SOURCE_STIFFNESS_CERTIFICATE.json). Declaring higher-cut squared-turn innovation as the native quadratic response selects a positive directional operator, its noncommuting parallel sum, and its unique isotropic mean a_N=Tr(Delta_N)/N. Interlacing proves a_N<pi²/N and kappa_(N,M)<pi²/(N+M). At s=29 all seven stiffness enclosures and six adjacent couplings are strictly positive and separately decreasing; 2048-term outward interval series and exact tail bound. No physical stiffness unit, infinite actual-source positivity or RH proof is claimed.
 
 ## Riemann Hypothesis continuation (LSG-1–5): Li seam geometry and finite-bank flux
 
@@ -88,6 +98,26 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md) · [Python](prime-gamma-flux/verify_shunya_scale_correlation.py) · [Certificate](prime-gamma-flux/SHUNYA_SCALE_CORRELATION_CERTIFICATE.json). Exact common-mode prime insertion preserves the signed difference and has zero cutoff holonomy; dyadic scale innovation cancels the linear bulk and has a finite actual prime-power kernel. Exact normalized cross-correlation and quadratic flux reconstruct the seam from innovations; the intrinsic innovation exponent equals PSC's zero-displacement exponent. Exponentially weighted innovation/correlation summability is equivalent to RH, not yet proved. Mellin non-erasure and modified-bulk negative control show preservation alone cannot force contraction. 2,303 exact finite controls; no RH proof.
 
+## Śūnya source-faithfulness — SSFT-T1–7
+
+**Śūnya source-faithfulness (SSFT-T1–7).** [Proof](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md) · [Python](prime-gamma-flux/verify_shunya_source_faithfulness.py) · [Certificate](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS_CERTIFICATE.json). Exact complementary EMK memory preserves the actual source and original curvature spread; spectral entropic reserve sum <9e−56 per orientation, with zero iff RH. Actual common-carrier recognition completion, exact infinite recovery and polynomial absolute-error decoder from fixed order-one curvature rows: l1 decoder norm 1, residual ≤1/(J−n+1), full source affine inverse norm 2n with conserved mass and c1. 22,803 exact assertions. Input aggregate magnitude remains RH-equivalent; retained memory has the original spectral growth rate, not a new global positivity or RH proof.
+
+## Arithmetic topology × signed prime correlation — ATC-T1–6
+
+[Proof](prime-gamma-flux/ARITHMETIC_TOPOLOGY_SIGNED_CORRELATION.md) · [Python](prime-gamma-flux/verify_arithmetic_topology_correlation.py) · [Certificate](prime-gamma-flux/ATC_EXACT_REPLAY.json) — Exact signed arithmetic-index/prime-power convolution, zero weighted global moment and reciprocal-source reconstruction; exponential signed-correlation tail criterion is RH-equivalent, not proved. 8,331 exact finite controls at cutoff 2,048, with mutation and synthetic slow-tail controls.
+
+## Signed prime scale overlap × atomic EMK curvature — SAC-T1–7
+
+[Proof](prime-gamma-flux/PRIME_SCALE_ATOMIC_CURVATURE.md) · [Python](prime-gamma-flux/verify_prime_scale_atomic_curvature.py) · [Certificate](prime-gamma-flux/SAC_EXACT_REPLAY.json) — Signed prime-scale overlap and source-weighted EMK curvature give an unconditional exponential tail on the specified atomic carrier; the cumulative ATC observer is unbounded there and the RH-equivalent scale estimate remains open. 97,776 exact finite controls at cutoff 4,096.
+
+## Two-path analytic change and critical recognition gap — TPR-T1–10
+
+[Proof](prime-gamma-flux/TWO_PATH_ANALYTIC_RECOGNITION.md) · [Python](prime-gamma-flux/verify_two_path_recognition.py) · [Certificate](prime-gamma-flux/TPR_CERTIFICATE.json) · [Two-seed Python](prime-gamma-flux/verify_two_seed_change_module.py) · [Two-seed certificate](prime-gamma-flux/TPR_TWO_SEED_REPLAY.json) — Exact base-2/base-3 chart gluing, boundary memory and critical recognition metric; 61,667 finite exact replay checks and certified multiscale improvements. The two-seed rational dilation fit beats both theoretical single-seed cutoff floors. Critical norm zero and RH-equivalent path-residue zero remain unproved.
+
+## Directional two-path coupling and native curvature endpoint — TDC-T1–7
+
+[Proof](prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md) · [Python](prime-gamma-flux/verify_two_path_directional_curvature.py) · [Certificate](prime-gamma-flux/TDC_REPLAY.json) — Exact semidefinite directional parallel sum, common memory projection, noncommuting resolvent and native EMK endpoint cusp; multiplicity-faithful strain-to-residue bridge and actual two-seed arithmetic trial bound with omitted scales enclosed. 488 exact finite controls. All-depth signed-source positivity, prime signed cancellation and complementary residue zero remain unproved.
+
 ## Śūnya complementary residue — SRE-T1–8 (elimination audit)
 
 [Proof](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION.md) · [Python](prime-gamma-flux/verify_shunya_residue_elimination.py) · [Certificate](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION_CERTIFICATE.json) — Actual signed Euler logarithm and exact tilted two-channel quotient, divergent complementary normalizations, zero-tilt centered prime-mass transport with all polynomial displacement moments. Positive-only independent-cut factorization ruled out even with positive reservoir; actual 300th complementary finite difference strictly negative. Critical-strip exponential cancellation and RH remain open. 10,051 exact finite controls.
@@ -115,6 +145,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 ## Relative Śūnya prime transport — RPT-T1–8
 
 **Relative Śūnya prime transport (RPT-T1–8).** [Proof](prime-gamma-flux/RELATIVE_SHUNYA_PRIME_TRANSPORT.md) · [Python](prime-gamma-flux/verify_relative_shunya_prime_transport.py) · [Certificate](prime-gamma-flux/RELATIVE_SHUNYA_PRIME_TRANSPORT_CERTIFICATE.json). Exact relative-zero log-scale cuts on the unchanged actual Λ source, prime-power Euler binding and original return reconstruction. For every actual prime-power cutoff X≥2, centered two-orientation averaged metric reserve <9.7×10⁻⁴⁵ (actual seed <1.1×10⁻⁵³); PNT gives the exact relative limit H²/(I−H²), not its vanishing. Absolute metric growth exponent d=||H||<10⁻²³; uniform signed seam transport/inverse with factor 12 preserves the original arithmetic exponent. Complementary-memory tail is cutoff-uniform in relative frame. 26,921 exact controls, actual prime powers through 4,096, source-bound arithmetic; no RH proof, new zero verification or physical relativity claim.
+
+## Retained head strain — RHS-T1–7
+
+[Proofs](../retained-head-strain/THEOREM.md) · [Python](../retained-head-strain/verify.py) · [Certificate](../retained-head-strain/CERTIFICATE.json). Exact noncancelling two-path budget 2S=||D e||², finite polynomial head zero already RH-equivalent; inherited verified low spectral head is flat and actual budget <1e−55. Finite spectral head extracted by contour multiplicity power sums; Hermite negative inertia counts distinct off-line conjugate pairs. Robust actual 16-moment indistinguishability, and finite local canonical-product deformation preserving integer residues and any verified low head, demonstrate why signed conservation alone cannot certify actual zero. 431 exact controls; no new contours, zero-height verification or RH proof.
 
 ## Śūnya native curvature and information flatness — SIF-T1–7
 
@@ -185,3 +219,7 @@ changed; CI success is not an RH proof.
 ## Diagonal generator transport (DGT-1–8)
 
 [Proofs](prime-gamma-flux/DIAGONAL_GENERATOR_TRANSPORT.md) · [Regulated replay](prime-gamma-flux/verify_shear_damping.py) · [Certificate](prime-gamma-flux/DIAGONAL_GENERATOR_TRANSPORT_CERTIFICATE.json) · [Undamped replay](prime-gamma-flux/verify_shear_undamped.py) · [Wide source certificate](prime-gamma-flux/DGT_UNDAMPED_WIDE_CERTIFICATE.json). Actual ξ-source clearance and fresh prime–Gamma normalization prove an all-order Poisson-regulated positive-real curvature bank with an exponential monic Schur floor, including blind ideals, and a bound relative to the original absolute denominator. Synthetic controls show exact positive leakage under smearing and failure of automatic positivity preservation by compensation. The renormalized positive-real radius equals twice the maximal horizontal defect. Fresh high-precision undamped arithmetic at s=61 certifies 67 dimensions (arbitrary signed degrees through 66), not all depths. RH and zero undamped real shear remain open.
+
+## Λ tower existence and necessity (LTN-1–7, separate continuation)
+
+[Full theorem and proof](../lambda-tower-necessity/THEOREM.md) · [Exact replay](../lambda-tower-necessity/verify.py) · [Certificate](../lambda-tower-necessity/CERTIFICATE.json). Two reciprocal cuts, one retained seed and one analytic response germ generate the universal cyclic algebra. For the actual completed-zeta source, the balanced word radius n necessarily has dimension 2n+1, without RH. The least growth factor over positive norms with continuous actual source readout equals the maximum reciprocal spectral shear. At s=29 the inherited source/height bounds give a growth-factor excess <6.34e-24 and a first-return absolute energy excess <4.29e-56. Neither is certified zero. Signed conservation and Maxwell-type reciprocity alone permit a saddle. Exact replay passes 4,118 assertions, including the independently computed 15 actual-source word pivots from inherited ILC intervals. RH, all-order positive stability and source selection from literal zero remain open.

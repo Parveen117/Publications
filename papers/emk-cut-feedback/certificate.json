@@ -1,0 +1,176 @@
+{
+  "checks": {
+    "affine simulation formula": 1099,
+    "all bridge images": 16,
+    "all serial orders": 40320,
+    "all simulated prefixes": 54488,
+    "change identity from scalar cut": 33296,
+    "context independence": 6,
+    "decode from raw paired probes": 1548,
+    "depth counts": 16,
+    "edge signs": 1,
+    "first change detector": 2048,
+    "four valid records": 4,
+    "full map loss": 6504,
+    "individual involution": 768,
+    "infinite stream test": 6504,
+    "invalid rejected": 16,
+    "isolated four-cycle": 16,
+    "last mismatch depth": 192476,
+    "nested sites": 5405,
+    "one recurrent one transient": 1,
+    "opposite old answers": 1,
+    "opposite order": 64,
+    "optimal sensor plan": 6504,
+    "ordinary cut polynomial": 16,
+    "path loss profile": 32,
+    "path observation ranks": 2843,
+    "path recurrence": 32,
+    "path simulator count": 2843,
+    "periodic tail": 4096,
+    "permutation": 2029,
+    "port image counts": 1099,
+    "port recurrence": 528,
+    "port reduction from scalar cut": 33296,
+    "prefix census": 1,
+    "serial recomputation": 16,
+    "signed return": 64,
+    "silent pair": 1,
+    "silent witness": 300,
+    "single transition classification": 617,
+    "source counting bound": 2029,
+    "two explicit decodings": 1,
+    "two-square reversible cost": 1,
+    "visible merger": 1
+  },
+  "five_square_collision": {
+    "initial_answers": [
+      0,
+      0
+    ],
+    "same_next_state": "10000011001100111000",
+    "starts": [
+      "00100000000000000010",
+      "11001110000011101100"
+    ],
+    "w": [
+      "10001",
+      "01010"
+    ]
+  },
+  "graphs_1_to_5": {
+    "all_recurrent": 482,
+    "longer_stream": 433,
+    "one_change": 44,
+    "scalar_blind": 140
+  },
+  "groups": 42,
+  "path_examples": [
+    {
+      "bits_still_ambiguous": 0,
+      "cut_stream_decides_recurrence": true,
+      "endpoint_recovery_labels": 4,
+      "lost_bits": 2,
+      "permutation_labels": 16,
+      "probe": 1,
+      "squares": 2,
+      "transient_depth": 2,
+      "updates": 8,
+      "with_probe_decides_recurrence": true
+    },
+    {
+      "bits_still_ambiguous": 0,
+      "cut_stream_decides_recurrence": false,
+      "endpoint_recovery_labels": 16,
+      "lost_bits": 4,
+      "permutation_labels": 16,
+      "probe": 1,
+      "squares": 5,
+      "transient_depth": 4,
+      "updates": 4,
+      "with_probe_decides_recurrence": true
+    },
+    {
+      "bits_still_ambiguous": 2,
+      "cut_stream_decides_recurrence": false,
+      "endpoint_recovery_labels": 16,
+      "lost_bits": 4,
+      "permutation_labels": 16,
+      "probe": 3,
+      "squares": 5,
+      "transient_depth": 4,
+      "updates": 4,
+      "with_probe_decides_recurrence": false
+    },
+    {
+      "bits_still_ambiguous": 2,
+      "cut_stream_decides_recurrence": true,
+      "endpoint_recovery_labels": 4,
+      "lost_bits": 2,
+      "permutation_labels": 16,
+      "probe": 3,
+      "squares": 8,
+      "transient_depth": 2,
+      "updates": 8,
+      "with_probe_decides_recurrence": true
+    },
+    {
+      "bits_still_ambiguous": 2,
+      "cut_stream_decides_recurrence": false,
+      "endpoint_recovery_labels": 256,
+      "lost_bits": 8,
+      "permutation_labels": 256,
+      "probe": 3,
+      "squares": 11,
+      "transient_depth": 8,
+      "updates": 8,
+      "with_probe_decides_recurrence": false
+    }
+  ],
+  "record": "SQ-1 to SQ-6",
+  "reversible_labels_0_to_12": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+  ],
+  "total": 400946,
+  "two_squares": {
+    "bridge": "0001",
+    "coupled": true,
+    "cut_answers": "0001010",
+    "image_sizes_until_stable": [
+      256,
+      128,
+      64
+    ],
+    "path": [
+      "10000000",
+      "11011011",
+      "11111001",
+      "01000010",
+      "11101000",
+      "00110101",
+      "11111001"
+    ],
+    "serial_image_size": 256,
+    "steps_to_cycle": 2,
+    "three_readings_over_all_starts": {
+      "000": 64,
+      "001": 32,
+      "010": 32,
+      "101": 32,
+      "110": 32,
+      "111": 64
+    }
+  }
+}
