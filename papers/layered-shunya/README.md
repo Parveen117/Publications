@@ -10,6 +10,7 @@ The actual archived source at original s=29 supplies 16 derivative-layer interva
 - [Additional symbolic verifier (optional SymPy)](verify_symbolic.py)
 - [Stationary cut-action verifier](verify_cut_action.py)
 - [Directional information flatness (DIF-T1–7)](../directional-information-flatness/THEOREM.md): unconditional faithful comparison-tail operator-norm flatness, conditional square-summable positive-source directional curvature innovation, and an actual finite directional rebound despite decreasing normalized trace. Global order-flatness remains RH-equivalent.
+- [Moving Śūnya recognition gap and actual arithmetic contour certificates](prime-gamma-flux/SHUNYA_RECOGNITION_GAP.md) — quantized radial growth and local winding charge, adapted inverse-energy gap, independently certified low-height counts; global cancellation remains open.
 
 Run from the repository root:
 
@@ -30,6 +31,14 @@ The native stationary action is equivalent to D_s G=0 for intrinsic relative cha
     python3.12 -B papers/layered-shunya/verify_generator_closure.py --require-source
 
 This closes the stationary positive cut branch with its specified source, affine seam convention and cut action; it does not make literal zero sufficient to select motion, remove the holonomy condition, prove RH or identify a physical universal clock.
+
+## Complementary-memory-selected relational cut dynamics (RCD-T1–7)
+
+[Proofs and assumptions](../relational-cut-dynamics/THEOREM.md) · [Exact Python verifier](../relational-cut-dynamics/verify_relational_cut_dynamics.py) · [Certificate](../relational-cut-dynamics/CERTIFICATE.json). Positive quadratic response selects the pair coupling ab/(a+b); general grounded hidden-memory networks select a graph Schur complement. The resulting stationary cut action yields a commutator interaction, conserved weighted generator and energy, and collective seam modes. Dynamic complementary memory instead contributes its own generator channel. 619 exact rational controls; no universal source stiffness, physical clock, empirical interaction law or RH proof is claimed.
+
+## Source-selected native curvature stiffness (RCS-T1–6)
+
+[Proofs](../relational-cut-dynamics/SOURCE_STIFFNESS.md) · [Exact verifier](../relational-cut-dynamics/verify_source_stiffness.py) · [Actual-source certificate](../relational-cut-dynamics/SOURCE_STIFFNESS_CERTIFICATE.json). Declaring higher-cut squared-turn innovation as the native quadratic response selects a positive directional operator, its noncommuting parallel sum, and its unique isotropic mean a_N=Tr(Delta_N)/N. Interlacing proves a_N<pi²/N and kappa_(N,M)<pi²/(N+M). At s=29 all seven stiffness enclosures and six adjacent couplings are strictly positive and separately decreasing; 2048-term outward interval series and exact tail bound. No physical stiffness unit, infinite actual-source positivity or RH proof is claimed.
 
 ## Riemann Hypothesis continuation (LSG-1–5): Li seam geometry and finite-bank flux
 
@@ -90,6 +99,14 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 ## Śūnya source-faithfulness — SSFT-T1–7
 
 **Śūnya source-faithfulness (SSFT-T1–7).** [Proof](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md) · [Python](prime-gamma-flux/verify_shunya_source_faithfulness.py) · [Certificate](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS_CERTIFICATE.json). Exact complementary EMK memory preserves the actual source and original curvature spread; spectral entropic reserve sum <9e−56 per orientation, with zero iff RH. Actual common-carrier recognition completion, exact infinite recovery and polynomial absolute-error decoder from fixed order-one curvature rows: l1 decoder norm 1, residual ≤1/(J−n+1), full source affine inverse norm 2n with conserved mass and c1. 22,803 exact assertions. Input aggregate magnitude remains RH-equivalent; retained memory has the original spectral growth rate, not a new global positivity or RH proof.
+
+## Fixed-origin Śūnya metric — FSO-T1–8
+
+[Proof](prime-gamma-flux/FIXED_ORIGIN_SHUNYA_METRIC.md) · [Python](prime-gamma-flux/verify_fixed_origin_shunya_metric.py) · [Certificate](prime-gamma-flux/FIXED_ORIGIN_SHUNYA_METRIC_CERTIFICATE.json) — Eight statements: exact two-prime fixed-origin metric decoder, sharp relative/absolute distinction and dyadic drift; actual modewise EMK curvature domination with compensated residual norm ≤1; polynomial packet count for absolute-error original-source scalar recovery, and finite-horizon uncompensated seed bound. Actual uniform uncompensated metric stability (RH-equivalent) remains open. 1,883 exact finite controls.
+
+## Relative Śūnya prime transport — RPT-T1–8
+
+**Relative Śūnya prime transport (RPT-T1–8).** [Proof](prime-gamma-flux/RELATIVE_SHUNYA_PRIME_TRANSPORT.md) · [Python](prime-gamma-flux/verify_relative_shunya_prime_transport.py) · [Certificate](prime-gamma-flux/RELATIVE_SHUNYA_PRIME_TRANSPORT_CERTIFICATE.json). Exact relative-zero log-scale cuts on the unchanged actual Λ source, prime-power Euler binding and original return reconstruction. For every actual prime-power cutoff X≥2, centered two-orientation averaged metric reserve <9.7×10⁻⁴⁵ (actual seed <1.1×10⁻⁵³); PNT gives the exact relative limit H²/(I−H²), not its vanishing. Absolute metric growth exponent d=||H||<10⁻²³; uniform signed seam transport/inverse with factor 12 preserves the original arithmetic exponent. Complementary-memory tail is cutoff-uniform in relative frame. 26,921 exact controls, actual prime powers through 4,096, source-bound arithmetic; no RH proof, new zero verification or physical relativity claim.
 
 ## Śūnya native curvature and information flatness — SIF-T1–7
 
