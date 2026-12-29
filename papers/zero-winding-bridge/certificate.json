@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "synthetic_modal_checks": 60,
+  "synthetic_head_total_multiplicity": 7,
+  "exact_source_anchor": "29",
+  "q0_rigorous_lower": "22335123803680689107/2227311404671146393600",
+  "tail_upper_at_verified_height": "251186688000000000000000000000000000000000000/1295999999999999999999999999999999999999999999974008000000000000000000000000000000000000000000130321",
+  "tail_ceiling": "2e-55",
+  "verified_height_imported": 3000000000000,
+  "bridge_coefficients": [
+    "8/9",
+    "1"
+  ],
+  "RH_proved": false,
+  "scope": "Rational identities and synthetic head; actual anchor and inherited-height tail inequalities. No new actual zero contours."
+}
