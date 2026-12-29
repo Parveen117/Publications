@@ -1,0 +1,11 @@
+{
+  "arithmetic_critical_strip_estimate": "unproved",
+  "cut_intervals": 132,
+  "exact_checks": 8331,
+  "inner_residue_zero": "unproved",
+  "max_integer": 2048,
+  "negative_controls": 4,
+  "prime_powers": 340,
+  "primes": 309,
+  "status": "pass"
+}
