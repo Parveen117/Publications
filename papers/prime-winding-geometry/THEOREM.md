@@ -110,6 +110,23 @@ Moreover 4 arcsin² sqrt(d)=4d+O(d²) uniformly near d=0 by the Taylor expansion
 
 This determines the transition profile along the actual arithmetic cutoffs. If δ_X log X→c finite the same limits follow by squeezing between fixed |c|±ε, using monotonicity of each d in |δ| and continuity of J. If |δ_X|log X→infinity (within the strip), F_X→0 by comparison with any fixed c>0 and J(c)≥2c². If |δ_X|log X→0, F_X→1. Close to c=0, J(c)=2c²+c⁴/3+O(c⁶). Thus the width is of order 1/log X in the original sigma coordinate, with the same law in a transported parametrization when the physical parameter displacement is retained.
 
+## T5b. Exact information metric generates the complementary defect
+
+Let A_X(σ)=log zeta_X(2σ), real for σ>0. By direct differentiation of its finite sum of Euler logarithms A_X''(σ)=4g_X(σ). The reflected product from T3 now gives an exact finite-depth identity with no approximation:
+
+    B_X(δ)=−log F_X(1/2+δ)
+          =A_X(1/2+δ)+A_X(1/2−δ)−2A_X(1/2),
+    B_X''(δ)=4[g_X(1/2+δ)+g_X(1/2−δ)].
+
+Since B_X(0)=B_X'(0)=0, integrating twice expresses B_X as the integral of this positive complementary metric with triangular weight |δ|−u over 0<=u<=|δ|. In particular the local defect is a cost accumulated under actual radial change, not a postulated stiffness. At δ=0 its leading coefficient is 4g_X(1/2).
+
+The metric itself has the arithmetic scaling law
+
+    g_X(1/2+c/log X)/(log X)^2 → G(c)=∫_0^1 u exp(−2cu) du.
+    G(0)=1/2; G(c)=[1−(1+2c)exp(−2c)]/(4c²) for c≠0.
+
+To prove this, write p^(−2σ)=p^−1 exp(−2cu_p); for fixed c and X large, σ≥1/4 and the denominator (1−p^(−2σ))^−2 differs from 1 by O_c(1/p), since exp(−2cu_p)≤exp(2|c|). The resulting error after dividing by L² is O_c(L^−2 sum_p (log p)²/p²). Apply the weighted prime estimate in T5 to f(u)=u exp(−2cu). Direct integration gives G. Consequently J''(c)=4[G(c)+G(−c)] by differentiating its integral, with J(0)=J'(0)=0. This recovers the whole transition law from the complementary information metric. The curvature map of T3 and this Hessian are related through the overlap, but they are different functions, and neither is identified with Riemannian spacetime curvature.
+
 ## T6. The precise RH obstruction and what is new
 
 Theorem T5 depends on prime arithmetic and the exact winding weights, not on zero locations, spectral positivity, phase randomization, a fixed absolute observer, or a fitted interaction. It makes the distinction between the winding index, the log displacement and the induced metric explicit.

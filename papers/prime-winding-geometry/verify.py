@@ -121,7 +121,13 @@ def limit_c1():
     _,b=exp_bounds(ju)
     f=outward(1/b,1/a)
     check(Q(2)<jl<=ju<Q(5,2) and Q(9,100)<f[0]<=f[1]<Q(1,10))
-    return dict(J=interval_json((jl,ju)),F=interval_json(f),local_turn_sum=interval_json((4*jl,4*ju)))
+    # G(1)=(1-3 e^-2)/4, G(-1)=(1+e^2)/4; G(0)=1/2.
+    el,eu=exp_bounds(Q(2))
+    gp=outward((1-3/el)/4,(1-3/eu)/4)
+    gm=outward((1+el)/4,(1+eu)/4)
+    check(0<gp[0]<=gp[1]<Q(1,2)<gm[0])
+    return dict(J=interval_json((jl,ju)),F=interval_json(f),local_turn_sum=interval_json((4*jl,4*ju)),
+                metric_G1=interval_json(gp),metric_Gminus1=interval_json(gm),metric_G0=interval_json((Q(1,2),Q(1,2))))
 
 def verify():
     ps=prime_list(64)
@@ -140,6 +146,8 @@ def verify():
             F=(1-r*r)*(1-q*q)/(1-r*q)**2
             d=(r-q)**2/(1-r*q)**2
             check(F+d==1 and (d==0)==(r==q) and 0<F<=1)
+            # Finite complementary difference: exp(-B)=F.
+            check(F*(1-r*q)**2==(1-r*r)*(1-q*q))
             overlaps+=1
     turns=0
     for t in [Q(0),Q(1,10),Q(1,3),Q(2,3),Q(1)]:
