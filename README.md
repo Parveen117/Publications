@@ -1,6 +1,8 @@
 # Publications
 
 <!-- latest-research-navigation:start -->
+**[TCM — two-sided change, retained prime memory and EMK radial transport](papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md).** Exact comparison-carrier polar factorization, consecutive actual prime-mass defect kernel, and unnormalized Möbius prime-power boundary identity; signed return, winding and radial neutrality are distinct. Written derivation; full RH remains open.
+
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
