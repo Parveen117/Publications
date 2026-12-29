@@ -1,0 +1,149 @@
+{
+  "status": "PASS_FINITE_ONLY",
+  "source_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+  "source_ref": "07dc290add2577dd9f95d27d352f4cf00e0c8f70",
+  "inputs": "Imported full-source intervals, q0>1/100, inherited verified height. No independent zero or interval computation.",
+  "columns": [
+    "dimension",
+    "weight",
+    "full_lower_power_of_two",
+    "X9_lower_power_of_two"
+  ],
+  "banks": [
+    [
+      1,
+      "y",
+      -3,
+      -3
+    ],
+    [
+      1,
+      "1-y",
+      -1,
+      -1
+    ],
+    [
+      2,
+      "y",
+      -7,
+      -7
+    ],
+    [
+      2,
+      "1-y",
+      -6,
+      -6
+    ],
+    [
+      3,
+      "y",
+      -12,
+      -12
+    ],
+    [
+      3,
+      "1-y",
+      -11,
+      -11
+    ],
+    [
+      4,
+      "y",
+      -18,
+      -18
+    ],
+    [
+      4,
+      "1-y",
+      -16,
+      -16
+    ],
+    [
+      5,
+      "y",
+      -24,
+      -24
+    ],
+    [
+      5,
+      "1-y",
+      -21,
+      -21
+    ],
+    [
+      6,
+      "y",
+      -29,
+      -29
+    ],
+    [
+      6,
+      "1-y",
+      -27,
+      -27
+    ],
+    [
+      7,
+      "y",
+      -35,
+      -35
+    ],
+    [
+      7,
+      "1-y",
+      -33,
+      -33
+    ],
+    [
+      8,
+      "y",
+      -41,
+      -42
+    ],
+    [
+      8,
+      "1-y",
+      -39,
+      -39
+    ]
+  ],
+  "cut": "all prime powers <=9 or larger covered downsets; full q0 normalization",
+  "strain_norm_upper": "456000000000000000000000000/35999999999999999999999999999999999999999999999639",
+  "RH_proved": false,
+  "innovation": {
+    "activation": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "square_controls": 441,
+    "tail_upper": "27497731/1653750000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "exponent": "-19/3",
+    "zero_limit_established": false
+  }
+}
