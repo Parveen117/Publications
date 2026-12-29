@@ -61,6 +61,7 @@ jobs:
           python -B verify_shunya_information_flatness.py --check
           python -B verify_relative_shunya_prime_transport.py --check
           python -B verify_fixed_origin_shunya_metric.py --check
+          python -B verify_prime_mass_local_generator.py --check
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - name: Recognition gap and exact arithmetic contour replay

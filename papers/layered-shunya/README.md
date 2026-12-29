@@ -100,6 +100,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 **Śūnya source-faithfulness (SSFT-T1–7).** [Proof](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md) · [Python](prime-gamma-flux/verify_shunya_source_faithfulness.py) · [Certificate](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS_CERTIFICATE.json). Exact complementary EMK memory preserves the actual source and original curvature spread; spectral entropic reserve sum <9e−56 per orientation, with zero iff RH. Actual common-carrier recognition completion, exact infinite recovery and polynomial absolute-error decoder from fixed order-one curvature rows: l1 decoder norm 1, residual ≤1/(J−n+1), full source affine inverse norm 2n with conserved mass and c1. 22,803 exact assertions. Input aggregate magnitude remains RH-equivalent; retained memory has the original spectral growth rate, not a new global positivity or RH proof.
 
+## Prime-mass local generator — PML-T1–5
+
+[Proof](prime-gamma-flux/PRIME_MASS_LOCAL_GENERATOR.md) · [Python](prime-gamma-flux/verify_prime_mass_local_generator.py) · [Certificate](prime-gamma-flux/PRIME_MASS_LOCAL_GENERATOR_CERTIFICATE.json) — Actual consecutive prime-power mass insertion selects the same source generator at every fixed logarithmic order; unconditional summability of the quadratic relative metric reserve, normalized local leading coefficient, and exact no-cancellation directed path variation. Summable local errors do not establish RH. 2,682 exact finite controls.
+
 ## Fixed-origin Śūnya metric — FSO-T1–8
 
 [Proof](prime-gamma-flux/FIXED_ORIGIN_SHUNYA_METRIC.md) · [Python](prime-gamma-flux/verify_fixed_origin_shunya_metric.py) · [Certificate](prime-gamma-flux/FIXED_ORIGIN_SHUNYA_METRIC_CERTIFICATE.json) — Eight statements: exact two-prime fixed-origin metric decoder, sharp relative/absolute distinction and dyadic drift; actual modewise EMK curvature domination with compensated residual norm ≤1; polynomial packet count for absolute-error original-source scalar recovery, and finite-horizon uncompensated seed bound. Actual uniform uncompensated metric stability (RH-equivalent) remains open. 1,883 exact finite controls.
