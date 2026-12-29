@@ -4,6 +4,8 @@
 
 **Next foundation — [Recognition Residue Calculus (RRC)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RECOGNITION_RESIDUE_CALCULUS.md).** The typed cut separates recognized and complementary channels. The companion guide explains the public parent recognition/residue/memory logic and links to the exact clock-free transition differential, composition-residue law and morphic memory theorems. Neither the topology nor the calculus removes the obligation to prove each later algebraic, analytic or physical bridge.
 
+**[EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md).** The preferred public name for the native curvature programme is EMK Seam Curvature; distinguish the cut-loop coefficient, connection curvature, Smriti-relative curvature, and the SC-03 distributional seam current. Classical metric curvature is a separately typed target; see the theorem and certificate map.
+
 ## Why topology matters before geometry
 
 Geometry measures and transports a specified structure. Topology asks which distinctions and equivalence classes survive admissible changes, which paths close, and which winding or seam data remain even when a projected reading returns. EMK Cut Topology is where these questions meet the recognition operator. In particular, seam rotation can retain orientation information that ordinary gluing discards. A visible quotient is not automatically the complete state.
@@ -20,6 +22,10 @@ The native construction order is documented in the [native primitive order](http
 | 4. Recognition topology | Nonvanishing phase homotopy preserves integer winding; winding-sector change requires leaving the admitted class. Principal holonomy forgets integer lifts; abelian curvature transgression and scalar unitary phase crossing have separately stated assumptions. | [Recognition topology theorem chain](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/main/theorum/recognition_topology) |
 | 5. Geometry, numbers, calculus | Read the order-sensitive EMK algebra, UGD phase/scale/seam data, geometric representations and connection calculus with their own metric or representation hypotheses. | [EMK/UGD](papers/emk-ugd-algebra/README.md) · [EMK geometry](papers/emk-recognition-geometry/README.md) · [Connection calculus](papers/emk-ugd-algebra/CONNECTION_CALCULUS.md) · [Morphic foundations](MATHEMATICAL_FOUNDATION.md) |
 | 6. Arithmetic and applications | RST-2 checks the finite arithmetic/transfer/fusion spine with separate zero-identification and sign gates. Domain applications need their own source, observer and evidence contracts. | [RST-2](papers/recognition-seam-topology/README.md#rst-2--arithmetic-and-fusion-spine-814-certified) · [certificate](papers/recognition-seam-topology/certificates/rst2_arithmetic_fusion_spine.py) |
+
+## Orientation and reduced history beyond one loop
+
+[SH-G / SH-1](papers/signed-seam-history/README.md) separates negative finite holonomy from conditional smooth connection curvature and proves the sharp reduced-history recognition cost for finite connected signed graphs without face identifications. Nontrivial orientation does not force a monotone history score. Integer winding is complete only for a single free loop; a multi-loop commutator can be invisible to all winding and sign readouts. The finite horizon register is a reversible representation, not a derived physical memory.
 
 ## Bridge to classical recovery: Cut-First Equivalence
 
