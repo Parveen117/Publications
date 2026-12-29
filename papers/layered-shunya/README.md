@@ -9,6 +9,7 @@ The actual archived source at original s=29 supplies 16 derivative-layer interva
 - [Frozen actual source interval extract](source_intervals.json)
 - [Additional symbolic verifier (optional SymPy)](verify_symbolic.py)
 - [Stationary cut-action verifier](verify_cut_action.py)
+- [Moving Śūnya recognition gap and actual arithmetic contour certificates](prime-gamma-flux/SHUNYA_RECOGNITION_GAP.md) — quantized radial growth and local winding charge, adapted inverse-energy gap, independently certified low-height counts; global cancellation remains open.
 
 Run from the repository root:
 
