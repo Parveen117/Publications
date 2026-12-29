@@ -133,6 +133,8 @@ T6 certifies the opposite.
 
 # EMK-G3 — The helical sheet-memory lift: flat is not memoryless
 
+**Scoped written convention audit (29 December): [DECK_CONVENTION_AUDIT.md](DECK_CONVENTION_AUDIT.md).** T1's implemented inverse-fibre deck and T2's tested positive shift have different compensation signs; for the T1 deck use plus-pitch coordinates. Frozen T2 replay is unchanged; the note reconciles the stated correspondence and links the new topology/calculus/geometry/holonomy written proofs.
+
 Source: vault `emk_ugd_recognition_geometry/sections/helical_sheet_memory.tex`
 (245 lines) — the door EMK-G2's closing remark left open. 27 tests;
 76 in this folder.
