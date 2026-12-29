@@ -74,6 +74,41 @@ Finite controls: n=12,p=2 gives I(3)log 2 and I(6)log 2, opposite signs. At X=2 
 * EMK cut topology: signed return and angular winding are different. For a continuous nonvanishing closed loop z:S¹→C\\{0}, multiplication by a continuous positive scalar function r preserves degree by the nonvanishing homotopy ((1-s)+sr)z. It may change radial size. Conversely a returned endpoint does not determine winding: z_k(θ)=exp(ikθ) has endpoints 1 and degree k for integral k. The positive radial factor and orientation path must be carried separately. No winding charge is defined across a vanished phase without a valid punctured carrier and a chosen loop. No identification of this scalar degree with the full RPT generator is made.
 * EMK seam curvature: a flat one-parameter transport square is not positive-metric neutrality. Since U(t+s)=U(t)U(s), the rectangular loop U(t)U(s)U(-t)U(-s)=I even for H≠0. This is compatible with the already-distinct cut-loop, connection, distributional and memory-relative curvature definitions; it does not set every curvature channel to zero.
 
+## TCM-6 — Actual divisibility cut cube and unnormalized signed refinement
+
+Here the cut-cube is constructed directly from the actual source, without an invented sector distribution. This complements the signed prime-correlation and sieve-memory developments [ATC #385](https://github.com/Parveen117/Publications/pull/385) (head 88bfe98af7b55c7fd69a2f588b39a2b70d990131) and [PSM #393](https://github.com/Parveen117/Publications/pull/393) (head d7a36309817ccff8e8141d3ac2f68b0cd6760c92), both still draft at this writing. The following finite identity is independently proved, not dependent on either draft being merged.
+
+For a finite set P of distinct actual primes, define the causal raw source
+
+    F_P(t) = sum_{n≤exp(t), gcd(n,prod P)=1} I(n)/n,
+    F_P(t)=0 for t<0; I=-mu.
+
+For S⊆P the actual sector F_(P,S)(t) is the sum of I(n)/n for n≤exp(t) with precisely S as the set of prime divisors of n belonging to P (other primes unrestricted). Let d_S=prod_{p in S}p. Since I(n)=0 for nonsquarefree n, every contributing n in this sector has the unique form d_S m with gcd(m,prod P)=1. Therefore
+
+    F_(P,S)(t)=mu(d_S)/d_S F_P(t-log d_S).
+
+This is an exact partition of the raw source F_empty, retaining actual divisibility labels. No uniform sector weights are imposed. Define the causal delay A_p f(t)=f(t-log p)/p. The delays commute. For a sign pattern T⊆P, use unnormalized cut-cube coefficients
+
+    C_(P,T)=sum_{S⊆P} prod_{p in T} s_p(S) F_(P,S),
+    s_p(S)=+1 if p in S, -1 otherwise.
+
+Expanding the product using the actual sector formula gives
+
+    C_(P,T)=(-1)^|T| prod_{p in T}(Iop+A_p)
+                       prod_{p in P minus T}(Iop-A_p) F_P,
+    C_(P,empty)=F_empty.
+
+Here Iop is the identity operator, not the arithmetic function I(n). Proof: for a prime outside T the absent and present factors are Iop and -A_p; inside T the absent sign is -1 and the present sign +1, giving -Iop and -A_p. Multiply, using commuting delays. Inversion is the finite sign-character orthogonality law: every sector F_(P,S) equals 2^(-|P|) sum_T prod_{p in T}s_p(S) C_(P,T). That inverse coordinate factor is not a normalization of the arithmetic source.
+
+Add the next actual prime q not in P. Splitting each old sector into q-absent and q-present gives F_P=(Iop-A_q)F_(P union q). The inverse on causal functions exists exactly: (Iop-A_q)^(-1)f(t)=sum_{j=0}^{floor(t/log q)}q^(-j)f(t-j log q) for t≥0. Telescoping proves both inverse identities on every finite t, with zero extension for t<0; no limiting assumption is required. Hence
+
+    C_(P union q,T)=C_(P,T)                    for T⊆P,
+    C_(P union q,T union q)=-(Iop+A_q)(Iop-A_q)^(-1) C_(P,T).
+
+The old correlations are preserved exactly as old readings of the refined cube, while the new signed interaction has an explicit arithmetic delay transport. This holds for actual consecutive primes and every finite cutoff, including intervening prime powers through the original Möbius source. It is not an assertion that new signed channels vanish. For the first q=2 at t=log 2, the sectors are -1 and +1/2; the old coefficient is -1/2 and the new signed coefficient (present minus absent) is 3/2. A scalar cancellation criterion alone therefore misses the signed interaction channels. Sector labels distinguish divisibility, not the sign of an arbitrary sector sum.
+
+This establishes the concrete arithmetic-to-cut-cube map and refinement law. The remaining bridge is to prove that the actual adverse RPT radial channel is controlled by, or is a faithful image of, these coefficients with sufficient all-depth control. The identity is a new algebraic reading of actual arithmetic, not a new RH bound. In particular a signed moment or old-channel preservation cannot be substituted for that bridge.
+
 ## Remaining questions
 
-TCM-4 is an exact native arithmetic boundary separation. TCM-3 is an exact radial-defect detector for actual prime mass. The missing step is a source-faithful, all-depth implication from signed arithmetic memory to vanishing D on the actual RPT seed, or a different complete proof of RH. Distinguish these targets rather than equating their vanishing. No positivity theorem, new prime-distribution estimate, external validation, or resolution of RH is claimed here.
+TCM-4 is an exact native arithmetic boundary separation, TCM-6 constructs the actual divisibility-sector refinement law, and TCM-3 is an exact radial-defect detector for actual prime mass. The missing step is a source-faithful, all-depth implication from signed arithmetic memory to vanishing D on the actual RPT seed, or a different complete proof of RH. Distinguish these targets rather than equating their vanishing. No positivity theorem, new prime-distribution estimate, external validation, or resolution of RH is claimed here.
