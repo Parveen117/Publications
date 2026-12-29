@@ -104,6 +104,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/ARITHMETIC_TOPOLOGY_SIGNED_CORRELATION.md) · [Python](prime-gamma-flux/verify_arithmetic_topology_correlation.py) · [Certificate](prime-gamma-flux/ATC_EXACT_REPLAY.json) — Exact signed arithmetic-index/prime-power convolution, zero weighted global moment and reciprocal-source reconstruction; exponential signed-correlation tail criterion is RH-equivalent, not proved. 8,331 exact finite controls at cutoff 2,048, with mutation and synthetic slow-tail controls.
 
+## Signed prime scale overlap × atomic EMK curvature — SAC-T1–7
+
+[Proof](prime-gamma-flux/PRIME_SCALE_ATOMIC_CURVATURE.md) · [Python](prime-gamma-flux/verify_prime_scale_atomic_curvature.py) · [Certificate](prime-gamma-flux/SAC_EXACT_REPLAY.json) — Signed prime-scale overlap and source-weighted EMK curvature give an unconditional exponential tail on the specified atomic carrier; the cumulative ATC observer is unbounded there and the RH-equivalent scale estimate remains open. 97,776 exact finite controls at cutoff 4,096.
+
 ## Śūnya complementary residue — SRE-T1–8 (elimination audit)
 
 [Proof](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION.md) · [Python](prime-gamma-flux/verify_shunya_residue_elimination.py) · [Certificate](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION_CERTIFICATE.json) — Actual signed Euler logarithm and exact tilted two-channel quotient, divergent complementary normalizations, zero-tilt centered prime-mass transport with all polynomial displacement moments. Positive-only independent-cut factorization ruled out even with positive reservoir; actual 300th complementary finite difference strictly negative. Critical-strip exponential cancellation and RH remain open. 10,051 exact finite controls.

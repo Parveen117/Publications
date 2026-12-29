@@ -74,6 +74,14 @@ jobs:
           cmp "$atc_optimized" ATC_EXACT_REPLAY.json
           cat "$atc_normal"
           rm "$atc_normal" "$atc_optimized"
+          sac_normal="$(mktemp)"
+          sac_optimized="$(mktemp)"
+          python -B verify_prime_scale_atomic_curvature.py --check --max-integer 4096 > "$sac_normal"
+          python -B -O verify_prime_scale_atomic_curvature.py --check --max-integer 4096 > "$sac_optimized"
+          cmp "$sac_normal" SAC_EXACT_REPLAY.json
+          cmp "$sac_optimized" SAC_EXACT_REPLAY.json
+          cat "$sac_normal"
+          rm "$sac_normal" "$sac_optimized"
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - name: Recognition gap and exact arithmetic contour replay

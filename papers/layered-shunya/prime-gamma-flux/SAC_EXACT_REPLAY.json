@@ -1,0 +1,14 @@
+{
+  "atomic_exponential_tail": "proved in specified carrier",
+  "cumulative_RH_scale_bound": "unproved",
+  "exact_checks": 97776,
+  "max_integer": 4096,
+  "negative_controls": 4,
+  "negative_cross_cell_pairs": 2768,
+  "ordered_prime_overlap_pairs": 2500,
+  "positive_cross_cell_pairs": 6778,
+  "prime_powers": 604,
+  "primes": 564,
+  "scales": 13,
+  "status": "pass"
+}
