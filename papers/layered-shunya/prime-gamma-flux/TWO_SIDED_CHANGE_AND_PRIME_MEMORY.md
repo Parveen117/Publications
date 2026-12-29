@@ -109,6 +109,23 @@ The old correlations are preserved exactly as old readings of the refined cube, 
 
 This establishes the concrete arithmetic-to-cut-cube map and refinement law. The remaining bridge is to prove that the actual adverse RPT radial channel is controlled by, or is a faithful image of, these coefficients with sufficient all-depth control. The identity is a new algebraic reading of actual arithmetic, not a new RH bound. In particular a signed moment or old-channel preservation cannot be substituted for that bridge.
 
+## TCM-7 — Separate carried sign memory from newly generated causal innovation
+
+The shared [calculus development 01](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/f4805ed0111539bb09ae3d9fdb4109de677ec115/calculus) derives general multi-cut composition and typed adapters. Its [actual prime CPI-1–4](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/f4805ed0111539bb09ae3d9fdb4109de677ec115/calculus/12-prime-change/CAUSAL_INNOVATION.md) applies TCM-6 without normalizing the signed arithmetic source.
+
+Writing C=C_(P,T), C_new=C_(P union q,T union q), A_q f(t)=f(t-log q)/q, the exact TCM-6 law gives
+
+    C_new=-C+J_q,
+    J_q=-2 A_q (Iop-A_q)^(-1) C.
+
+The inverse is pointwise finite: J_q(t)=-2 sum_{k≥1:k log q≤t} q^(-k) C(t-k log q). Therefore J_q=0 before log q. For log q≤t<log q+log 2, just the first delay contributes, and only n=1 contributes to its input. Since I(1)=-1 and all old divisibility labels are absent there,
+
+    J_q(t)=2 (-1)^|T| / q.
+
+This is the exact nonzero first innovation on the actual source for each next prime q. It is not an adverse radial mode. On any finite horizon with causal zero extension, the shift norm on L^p (1≤p≤infinity) is ≤1/q. The finite inverse geometric sums show both the transfer (Iop+A_q)(Iop-A_q)^(-1) and its inverse have norm ≤(q+1)/(q-1), while ||J_q||≤2/(q-1)||C||. Neither the raw new signed channel nor its first innovation is compelled to vanish. No all-depth cancellation or bound on the RPT radial generator follows.
+
+Thus the calculus has identified a compulsory causal arithmetic memory: any proposed arithmetic-to-radial identification must not mistakenly declare this raw innovation identically zero. The faithful radial readout itself and its vanishing remain open. Neither the smallness of a bound nor a returned old signed coefficient supplies that step.
+
 ## Remaining questions
 
 TCM-4 is an exact native arithmetic boundary separation, TCM-6 constructs the actual divisibility-sector refinement law, and TCM-3 is an exact radial-defect detector for actual prime mass. The missing step is a source-faithful, all-depth implication from signed arithmetic memory to vanishing D on the actual RPT seed, or a different complete proof of RH. Distinguish these targets rather than equating their vanishing. No positivity theorem, new prime-distribution estimate, external validation, or resolution of RH is claimed here.
