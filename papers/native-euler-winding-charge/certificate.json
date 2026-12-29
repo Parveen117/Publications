@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "minimizing_gauge_controls": 174,
+  "complementary_laurent_cancellation_controls": 495,
+  "native_rotation_and_relative_error_controls": 130,
+  "formal_prime_innovation_controls": 63,
+  "reflection_and_polynomial_controls": 21,
+  "source_git_blob_pins": {
+    "verify_recognition_gap.py": "8252065647a18e4fa8913fb36c8495764b981324",
+    "RECOGNITION_GAP_CERTIFICATE.json": "8fb5304583f04604e24468efb8ee89b855100f21"
+  },
+  "actual_contours_replayed": [
+    {
+      "name": "first_zero_symmetric_head",
+      "box": [
+        "2/5",
+        "3/5",
+        "14",
+        "57/4"
+      ],
+      "sample_count": 90,
+      "winding": 1,
+      "polyline_margin_squared": "50852159411430034663140969323851275040409540850221209/1754626506918391266625301250245440784420937465588336295936",
+      "uniform_error": "145001/100000000",
+      "max_width_units": 351840
+    },
+    {
+      "name": "right_of_first_zero",
+      "box": [
+        "3/4",
+        "4/5",
+        "141/10",
+        "283/20"
+      ],
+      "sample_count": 20,
+      "winding": 0,
+      "polyline_margin_squared": "2196665879839763542839386156687045968308053365839025/13690251093874588555444954264131886411491904316520792064",
+      "uniform_error": "145001/100000000",
+      "max_width_units": 88621
+    }
+  ],
+  "charged_actual_contour": {
+    "winding": 1,
+    "relative_error_strictly_greater_than": 1,
+    "scope": "every finite prime reference, by T5"
+  },
+  "scope": "Exact rational finite controls and replay of previously certified actual low-height arithmetic. Universal claims are written proofs. No off-line zero asserted, no new high-height check.",
+  "RH_proved": false
+}
