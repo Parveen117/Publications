@@ -1,0 +1,394 @@
+{
+  "A": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  ],
+  "arrows": 580,
+  "controller_mark_pairs": 17152,
+  "decoded_rotations": 73,
+  "diamonds": 819,
+  "max_count_error": "2/9",
+  "minimax_count_only_error": "3/16",
+  "product_controls": [
+    {
+      "both_E": "1/4",
+      "copies": 1,
+      "grouped_D": "2/9",
+      "serial_D": "2/9"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 2,
+      "grouped_D": "2/9",
+      "serial_D": "1/9"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 3,
+      "grouped_D": "2/9",
+      "serial_D": "2/27"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 4,
+      "grouped_D": "2/9",
+      "serial_D": "1/18"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 8,
+      "grouped_D": "2/9",
+      "serial_D": "1/36"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 16,
+      "grouped_D": "2/9",
+      "serial_D": "1/72"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 32,
+      "grouped_D": "2/9",
+      "serial_D": "1/144"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 64,
+      "grouped_D": "2/9",
+      "serial_D": "1/288"
+    },
+    {
+      "both_E": "1/4",
+      "copies": 128,
+      "grouped_D": "2/9",
+      "serial_D": "1/576"
+    }
+  ],
+  "rank_readings": [
+    {
+      "k": 0,
+      "states": 1,
+      "units": [
+        0
+      ]
+    },
+    {
+      "k": 1,
+      "states": 7,
+      "units": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "k": 2,
+      "states": 21,
+      "units": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "k": 3,
+      "states": 35,
+      "units": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "k": 4,
+      "states": 35,
+      "units": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "k": 5,
+      "states": 25,
+      "units": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "k": 6,
+      "states": 21,
+      "units": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "k": 7,
+      "states": 19,
+      "units": [
+        16,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "k": 8,
+      "states": 8,
+      "units": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "k": 9,
+      "states": 1,
+      "units": [
+        24
+      ]
+    }
+  ],
+  "refinements": [
+    {
+      "n": 2,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/4",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "1/4"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/8",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "5/16"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/16",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "21/64"
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/32",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "85/256"
+        ]
+      }
+    },
+    {
+      "n": 32,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/64",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "341/1024"
+        ]
+      }
+    },
+    {
+      "n": 64,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/128",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "1365/4096"
+        ]
+      }
+    },
+    {
+      "n": 128,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/256",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "5461/16384"
+        ]
+      }
+    },
+    {
+      "n": 256,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/512",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "21845/65536"
+        ]
+      }
+    },
+    {
+      "n": 512,
+      "uniform_error_and_energy": {
+        "alternating": [
+          "1/1024",
+          "1/4"
+        ],
+        "linear": [
+          "0",
+          "0"
+        ],
+        "square": [
+          "1/4",
+          "87381/262144"
+        ]
+      }
+    }
+  ],
+  "schedules_by_DP": 38304,
+  "scope": "Finite constructed responses. No physical duration data.",
+  "states": 173,
+  "status": "PASS",
+  "strict_intervals": 4487,
+  "weights": {
+    "02": 2,
+    "03": 1,
+    "04": 4,
+    "12": 2,
+    "13": 1,
+    "14": 4,
+    "23": 3,
+    "24": 2,
+    "34": 5
+  }
+}

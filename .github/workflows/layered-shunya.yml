@@ -56,6 +56,7 @@ jobs:
           python -B verify_shunya_variation_completion.py --check
           python -B verify_aggregate_curvature_tower.py --check
           python -B verify_shunya_curvature_recovery.py --check
+          python -B verify_shunya_source_faithfulness.py --check
           # Replay the independent native-curvature/information-flatness certificate.
           python -B verify_shunya_information_flatness.py --check
           python -B verify_relative_shunya_prime_transport.py --check
@@ -63,4 +64,6 @@ jobs:
           python -B verify_prime_mass_local_generator.py --check
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
+      - name: Recognition gap and exact arithmetic contour replay
+        run: python -B papers/layered-shunya/prime-gamma-flux/verify_recognition_gap.py --check
       - run: git diff --exit-code -- papers/layered-shunya
