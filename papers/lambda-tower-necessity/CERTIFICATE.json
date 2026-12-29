@@ -1,0 +1,112 @@
+{
+  "actual_source": {
+    "anchor": "3249/4",
+    "certified_word_dimension": 15,
+    "certified_word_radius": 7,
+    "energy_excess_rational_bound": "173641/4054218750000000000000000000000000000000000000000000000000000",
+    "fresh_prime_gamma_evaluation": false,
+    "growth_excess_rational_bound": "76/12000000000000000000001083",
+    "growth_factor_excess_strict_upper": "6.34e-24",
+    "imported_verified_height": 3000000000000,
+    "lower_pivot_powers10": {
+      "direct_word": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -2,
+        -2,
+        -2,
+        -2
+      ],
+      "even": [
+        0,
+        -2,
+        -3,
+        -4,
+        -6,
+        -7,
+        -9,
+        -10
+      ],
+      "odd": [
+        -1,
+        -3,
+        -4,
+        -5,
+        -7,
+        -8,
+        -10
+      ]
+    },
+    "moment_sha256": "49808f64cc42ff2caa74f108a3537551d87361e29ebe1086bcbd494703918d0d",
+    "moments": 16,
+    "one_return_absolute_energy_excess_strict_upper": "4.29e-56",
+    "positive_even_pivots": 8,
+    "positive_odd_pivots": 7,
+    "positive_word_pivots": 15,
+    "q0_sha256": "7d14130bba841ce5867912dd092c6ecdbdb2be185195c5e17387b4126065589f",
+    "s": 29,
+    "source_pinned_ref": "07dc290add2577dd9f95d27d352f4cf00e0c8f70"
+  },
+  "comparison_source": {
+    "a": "9",
+    "delta": "1/4",
+    "gamma": "7",
+    "negative_polynomial_coefficients": [
+      "112119967870565751337857796944/1051124916604639559165751760895",
+      "-889652930043601848448921883043/1051124916604639559165751760895",
+      "1"
+    ],
+    "negative_signed_curvature": "-269721321812890964729926778880/262381171007900163975219455103553363",
+    "not_actual_zeta_zeros": true,
+    "outer_eigenvalue_modulus_squared": "953/905",
+    "per_atom_first_step_excess": "1152/862465"
+  },
+  "counts": {
+    "actual_equilibrium_bounds": 7,
+    "actual_even_gram_pivots": 8,
+    "actual_odd_gram_pivots": 7,
+    "actual_source_binding": 3,
+    "actual_word_gram_pivots": 15,
+    "complementary_split": 91,
+    "differential_layer_recurrence": 91,
+    "fixture_determinant_factor": 8,
+    "fixture_finite_dimension": 2,
+    "fixture_mass": 2,
+    "fixture_real_normalization": 2,
+    "fixture_real_pairing": 520,
+    "fixture_signed_conservation": 50,
+    "fixture_signed_potential_preserved": 6,
+    "fixture_three_atom_full_rank": 2,
+    "gaussian_rational_anchor_derivative": 12,
+    "gaussian_rational_cosine_energy": 144,
+    "gaussian_rational_eigenvalues": 24,
+    "gaussian_rational_one_step": 24,
+    "off_line_growth": 1,
+    "off_line_negative_gram": 2,
+    "positive_fixture": 6,
+    "refinement_derivative_commutes": 91,
+    "symbolic_cut_algebra": 14,
+    "symbolic_leading_coefficients": 24,
+    "symbolic_toeplitz_congruence": 2925,
+    "symbolic_word_normal_form": 24,
+    "word_basis_determinant": 13
+  },
+  "schema": "LTN_1_7_EXACT_REPLAY_V1",
+  "scope": {
+    "all_order_actual_positivity_proved": false,
+    "finite_replay_proves_universal_theorem": false,
+    "independent_novelty_review": false,
+    "rh_proved": false
+  },
+  "status": "PASS_ALGEBRAIC_NECESSITY_AND_FINITE_SOURCE_NOT_RH",
+  "total_assertions": 4118
+}

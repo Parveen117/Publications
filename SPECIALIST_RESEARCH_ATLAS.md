@@ -10,6 +10,8 @@ This atlas answers a different question from the [research-work index](RESEARCH_
 
 **[Entropy logic and entropic gates](papers/entropy-gates/README.md)** · 28 December 2026. [Recognition Entropy Gates v5](papers/entropy-gates/THEOREM.md) gives five checks, a sharp linear readout margin and a regenerative full-adder replay. The matched linear detector ties. A laboratory test needs calibrated interaction and error bounds, unseen inputs and measured rail restoration costs.
 
+**Cross-disciplinary terminology — [EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md).** Use this name when discussing the framework's native curvature programme, and follow the qualified theorem references to distinguish different mathematical carriers from conventional metric curvature. The existing specialist routes and their historical source titles remain intact.
+
 ## First reading for every discipline
 
 1. [Relational Science](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/d04245d69e2f0bc78f0ddfa87327d86744fc262f/RELATIONAL_SCIENCE.md) — why evidence, retained relations, and reproducibility matter.

@@ -48,16 +48,16 @@ PY
 
 The normalized margin quantifies tolerance to score error. It says nothing about joules per bit. Independent calibration, unseen trials, and the cost of input restoration would be needed for a physical comparison.
 
-## Related research drafts
+## Related research
 
-These links point to specific public draft revisions. Their arguments are independent of the v5 replay. The examples above require only the files on the default branch.
+The papers below explore what a reading can distinguish. Each has its own assumptions. The v5 replay runs independently of them.
 
 | Question | Further reading |
 |---|---|
-| Which curvature is being measured? | [Seam curvature terminology](https://github.com/Parveen117/Publications/blob/542149efe2d4eaa15cfd528ce67135ec786ab17a/SEAM_CURVATURE.md) ([#343](https://github.com/Parveen117/Publications/pull/343)) and [two models agreeing at a seam](https://github.com/Parveen117/Publications/blob/3c23403224ba785e866fcfd3a74cbdc359d353ff/papers/emk-einstein/README.md) ([#346](https://github.com/Parveen117/Publications/pull/346)) |
-| Can a receiver recover information absent from its first reading? | [An evolving screen and a fixed cut](https://github.com/Parveen117/Publications/blob/baf2924e25ea78551812441273df9b4b78b3e58c/papers/emk-evolving-screen/README.md) ([#347](https://github.com/Parveen117/Publications/pull/347)) |
-| Can a sequence of visible answers hide whether a state returns? | [Feedback and recurrence](https://github.com/Parveen117/Publications/blob/f06d32f14d46d03a0771dd3a31859152a223aa8e/papers/emk-cut-feedback/README.md) ([#349](https://github.com/Parveen117/Publications/pull/349)) |
-| When does orientation retain enough history? | [Signed seam history](https://github.com/Parveen117/Publications/blob/883693304383ede6ae3b4ae16f17c791c2cbac47/papers/signed-seam-history/README.md) ([#350](https://github.com/Parveen117/Publications/pull/350)) |
-| Can residual distinctions generate a new observation and an order? | [Residue-generated cuts](https://github.com/Parveen117/Publications/blob/36465ba4b2eae09441ee04cf5b747c682bbf23fd/papers/seam-residue-generated-cut/README.md) ([#351](https://github.com/Parveen117/Publications/pull/351)) and [Causal precedence and recognition time](https://github.com/Parveen117/Publications/blob/8d38bd2b6467040e5f8b12a99ebe5b4f8adc0a60/papers/observation-causal-time/THEOREM.md) ([#352](https://github.com/Parveen117/Publications/pull/352)) |
+| Which curvature is being measured? | [Seam curvature terminology](../../SEAM_CURVATURE.md) ([#343](https://github.com/Parveen117/Publications/pull/343)) and [two models agreeing at a seam](../emk-einstein/README.md) ([#346](https://github.com/Parveen117/Publications/pull/346)) |
+| Can a receiver recover information absent from its first reading? | [An evolving screen and a fixed cut](../emk-evolving-screen/README.md) ([#347](https://github.com/Parveen117/Publications/pull/347)) |
+| Can a sequence of visible answers hide whether a state returns? | [Feedback and recurrence](../emk-cut-feedback/README.md) ([#349](https://github.com/Parveen117/Publications/pull/349)) |
+| When does orientation retain enough history? | [Signed seam history](../signed-seam-history/README.md) ([#350](https://github.com/Parveen117/Publications/pull/350)) |
+| Can residual distinctions generate a new observation and an order? | [Residue-generated cuts](../seam-residue-generated-cut/README.md) ([#351](https://github.com/Parveen117/Publications/pull/351)) and [Causal precedence and recognition time](../observation-causal-time/THEOREM.md) ([#352](https://github.com/Parveen117/Publications/pull/352)) |
 
 An observed difference between histories alone does not establish physical irreversibility or a clock.

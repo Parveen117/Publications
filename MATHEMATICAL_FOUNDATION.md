@@ -6,6 +6,8 @@ The common mathematical foundation is **Morphic operator algebra and its recogni
 
 **[Measure theory and integration](MEASURE_THEORY.md)** · 22 December 2026. Read the T01 refinement-count construction, the corrected tail-multiplier estimate and the rational UGD action together. [IO-6](papers/invariants-of-incomplete-observation/THEOREM.md#7-io-6-native-refinement-and-completion) gives a bounded simple-function criterion for how many response levels remain visible under completion.
 
+**[EMK Seam Curvature (native curvature)](SEAM_CURVATURE.md)** is the controlled public name for the framework's cut-graded ordered-transport curvature programme. The linked source map distinguishes the exact connection, observer, memory-relative and distributional objects, the conditional Hessian/Riemann bridge, and their existing Python certificates.
+
 ## What the existing sources already provide
 
 | Mathematical layer | Source and exact role |

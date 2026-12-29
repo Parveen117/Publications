@@ -1,0 +1,205 @@
+{
+  "adjacent_pair_kappa": [
+    {
+      "depths": [
+        1,
+        2
+      ],
+      "kappa": [
+        "0.204000498",
+        "0.204000499"
+      ]
+    },
+    {
+      "depths": [
+        2,
+        3
+      ],
+      "kappa": [
+        "0.107574753",
+        "0.107574754"
+      ]
+    },
+    {
+      "depths": [
+        3,
+        4
+      ],
+      "kappa": [
+        "0.070742713",
+        "0.070742714"
+      ]
+    },
+    {
+      "depths": [
+        4,
+        5
+      ],
+      "kappa": [
+        "0.050867411",
+        "0.050867412"
+      ]
+    },
+    {
+      "depths": [
+        5,
+        6
+      ],
+      "kappa": [
+        "0.039080915",
+        "0.039080925"
+      ]
+    },
+    {
+      "depths": [
+        6,
+        7
+      ],
+      "kappa": [
+        "0.033088466",
+        "0.033088688"
+      ]
+    }
+  ],
+  "counts": {
+    "anisotropic_ledger": 2,
+    "finite_source_coupling_decrease": 5,
+    "finite_source_stiffness_decrease": 6,
+    "isotropic_projection": 3,
+    "jacobi_beta": 7,
+    "jacobi_diagonal": 8,
+    "noncommuting": 1,
+    "nonnegative_walk_compatible": 14343,
+    "parallel_sum": 2,
+    "positive_pair": 6,
+    "positive_source_A": 8,
+    "positive_source_B": 8,
+    "positive_source_H": 8,
+    "positive_source_hi": 8,
+    "positive_source_lo": 8,
+    "quadratic_beta": 7,
+    "scalarization_blindness": 3,
+    "scale_nonidentifiability": 1,
+    "series_tail": 1,
+    "source_pin": 3,
+    "strict_trace_lower": 7,
+    "universal_pair_bound": 6,
+    "universal_trace_bound": 7
+  },
+  "scope": "archived actual source intervals; declared curvature cost, no physical calibration",
+  "series_order": 2048,
+  "sha256": {
+    "SOURCE_STIFFNESS.md": "c114f03c8c9900b707a377799b50744548cbb7431a0fe64bfec0d4b534b08b60",
+    "verify_relational_cut_dynamics.py": "f35da3f8b0c2bb7e59119cf3e4246e53625aea55750350e570baa6926cec8346",
+    "verify_source_stiffness.py": "5dab1efdda8a49c257755ff3ffefdf89b05b522d05d7cc7a521944830bd269bf"
+  },
+  "source_sha256": "efbdf0097008b38a55cf5319c8640957bd66913ca8ca3481591d2b43c5beb86d",
+  "stiffness": [
+    {
+      "a": [
+        "0.713872707",
+        "0.713872708"
+      ],
+      "beta": [
+        "0.062512666",
+        "0.062512667"
+      ],
+      "depth": 1,
+      "trace_innovation": [
+        "0.713872707",
+        "0.713872708"
+      ]
+    },
+    {
+      "a": [
+        "0.285621349",
+        "0.285621350"
+      ],
+      "beta": [
+        "0.048029347",
+        "0.048029348"
+      ],
+      "depth": 2,
+      "trace_innovation": [
+        "0.571242699",
+        "0.571242700"
+      ]
+    },
+    {
+      "a": [
+        "0.172570815",
+        "0.172570816"
+      ],
+      "beta": [
+        "0.043461564",
+        "0.043461565"
+      ],
+      "depth": 3,
+      "trace_innovation": [
+        "0.517712445",
+        "0.517712446"
+      ]
+    },
+    {
+      "a": [
+        "0.119889574",
+        "0.119889575"
+      ],
+      "beta": [
+        "0.036248813",
+        "0.036248814"
+      ],
+      "depth": 4,
+      "trace_innovation": [
+        "0.479558299",
+        "0.479558300"
+      ]
+    },
+    {
+      "a": [
+        "0.088355276",
+        "0.088355277"
+      ],
+      "beta": [
+        "0.029198474",
+        "0.029198475"
+      ],
+      "depth": 5,
+      "trace_innovation": [
+        "0.441776380",
+        "0.441776382"
+      ]
+    },
+    {
+      "a": [
+        "0.070077117",
+        "0.070077147"
+      ],
+      "beta": [
+        "0.026405026",
+        "0.026405027"
+      ],
+      "depth": 6,
+      "trace_innovation": [
+        "0.420462703",
+        "0.420462877"
+      ]
+    },
+    {
+      "a": [
+        "0.062687993",
+        "0.062688765"
+      ],
+      "beta": [
+        "0.027436623",
+        "0.027436624"
+      ],
+      "depth": 7,
+      "trace_innovation": [
+        "0.438815957",
+        "0.438821355"
+      ]
+    }
+  ],
+  "total": 14458
+}
