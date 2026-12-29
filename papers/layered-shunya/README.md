@@ -100,6 +100,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 **Śūnya source-faithfulness (SSFT-T1–7).** [Proof](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md) · [Python](prime-gamma-flux/verify_shunya_source_faithfulness.py) · [Certificate](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS_CERTIFICATE.json). Exact complementary EMK memory preserves the actual source and original curvature spread; spectral entropic reserve sum <9e−56 per orientation, with zero iff RH. Actual common-carrier recognition completion, exact infinite recovery and polynomial absolute-error decoder from fixed order-one curvature rows: l1 decoder norm 1, residual ≤1/(J−n+1), full source affine inverse norm 2n with conserved mass and c1. 22,803 exact assertions. Input aggregate magnitude remains RH-equivalent; retained memory has the original spectral growth rate, not a new global positivity or RH proof.
 
+## Critical-line information conservation — CIC-T1–7
+
+[Proof](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION.md) · [Python](prime-gamma-flux/verify_critical_line_information_conservation.py) · [Certificate](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION_CERTIFICATE.json) — Exact Euler/Laplace source kernel, finite critical-line inverse Gram energy with retained repaired tail, and its decreasing limit exp(2B(1/2))−1. Actual degrees 0–5 certified (error 2.27046… to <0.12957), naive normalized Euler inverse provably diverges. Zero limiting energy and RH remain open. 49,246 exact finite controls.
+
 ## Prime–Gamma directed strain — PGS-T1–7
 
 [Proof](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN.md) · [Python](prime-gamma-flux/verify_prime_gamma_directed_strain.py) · [Certificate](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN_CERTIFICATE.json) — Exact zero-free Gamma separation and actual Euler-anchor/critical-line gap; native transverse resolvent divided differences positive through order 749,999,999,999, with explicit bound 124/T^(2m+1). Fresh four-anchor rational Euler intervals, theoretical critical-line target enclosures, and rigorous integral tail. Exact strain cancellation remains open; 9,426 finite exact checks.
