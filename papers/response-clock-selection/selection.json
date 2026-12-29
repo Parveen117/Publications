@@ -1,0 +1,92 @@
+{
+  "cross_readings": [
+    0,
+    -4
+  ],
+  "legal_edges": 580,
+  "mixed": {
+    "02": 8,
+    "03": 8,
+    "04": 8,
+    "12": 8,
+    "13": 8,
+    "14": 8,
+    "23": 8,
+    "24": 8,
+    "34": 8
+  },
+  "mixed_gram": [
+    [
+      8,
+      -4,
+      0
+    ],
+    [
+      -4,
+      8,
+      -4
+    ],
+    [
+      0,
+      -4,
+      8
+    ]
+  ],
+  "modulus": 256,
+  "phase_total": 72,
+  "prefixes": 173,
+  "raw": {
+    "02": 6,
+    "03": 3,
+    "04": 12,
+    "12": 6,
+    "13": 3,
+    "14": 12,
+    "23": 9,
+    "24": 6,
+    "34": 15
+  },
+  "raw_gram": [
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ],
+  "schedules_by_dp": 38304,
+  "scope": "Exact constructed interaction and negative controls. No measured clock data.",
+  "short_gain_candidates": [
+    3
+  ],
+  "signed_controls": {
+    "free_modular_parameters": 2,
+    "order_two_parameters": 1,
+    "real_symmetric_dimensions": [
+      1,
+      2,
+      5
+    ]
+  },
+  "single_factor_words": 16640,
+  "status": "PASS",
+  "wrapped_gain_candidates": [
+    3,
+    35,
+    67,
+    99,
+    131,
+    163,
+    195,
+    227
+  ]
+}

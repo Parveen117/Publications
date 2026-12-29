@@ -1,0 +1,370 @@
+{
+  "review_date": "2026-12-18",
+  "source_repository": "Parveen117/RH-Framework",
+  "branches": [
+    {
+      "branch": "agent/completed-weil-carrier-docking",
+      "head": "45d7cf7c465524da30818ccd836411ab6d759eb1",
+      "head_tree": "e4013670e3da3c711d7fd58b3d32575c2234f182",
+      "last_commit_utc": "2026-08-01T11:22:26Z",
+      "tracked_blobs": 56,
+      "same_head_aliases": [
+        "agent/native-euler-balance-derivation"
+      ],
+      "classification": "Historical docking architecture",
+      "treatment": "Public endpoint/foundation overlap; same-head aliases deduplicated."
+    },
+    {
+      "branch": "agent/d01-native-weil-promotion-audit",
+      "head": "2d851ffd62978e89d76905f7ea042713593b0c2f",
+      "head_tree": "c4b381bfc7495fa8989389793ff99bd4a4ae1d59",
+      "last_commit_utc": "2026-08-12T15:19:04Z",
+      "tracked_blobs": 77,
+      "same_head_aliases": [],
+      "classification": "Historical source/chart audit",
+      "treatment": "Index with SE4 correction; no current sign promotion."
+    },
+    {
+      "branch": "agent/d02-target-faithful-bilateral-completion",
+      "head": "f1af92df521d8e50633fe40fcaf8d5a8bd68b5e7",
+      "head_tree": "c4a766c9159465fd751bdc265d1fd17074d0d116",
+      "last_commit_utc": "2026-08-12T15:42:46Z",
+      "tracked_blobs": 88,
+      "same_head_aliases": [],
+      "classification": "Bilateral framework already public",
+      "treatment": "Link public Weil paper/capsules and current source boundaries."
+    },
+    {
+      "branch": "agent/d03-beta-one-fifth-independent",
+      "head": "0ea0b5fcacd86b601d19e4ed0ba3455323c56e39",
+      "head_tree": "254e4846b4640919f93c88b619bcf382ca501c12",
+      "last_commit_utc": "2026-08-12T20:53:08Z",
+      "tracked_blobs": 115,
+      "same_head_aliases": [],
+      "classification": "Root-calibration history",
+      "treatment": "Index only; generic engine retains method, 1/5 and 2/5 describe declared graphs."
+    },
+    {
+      "branch": "agent/d03-beta-two-fifths-independent",
+      "head": "04d4c499c11c28860b32eaacfdee0dd542f39f98",
+      "head_tree": "db276ffd5c6dbd6ec61255e4aad467a186c9eccc",
+      "last_commit_utc": "2026-08-12T20:29:47Z",
+      "tracked_blobs": 110,
+      "same_head_aliases": [],
+      "classification": "Root-calibration history",
+      "treatment": "Index only; generic engine retains method, 1/5 and 2/5 describe declared graphs."
+    },
+    {
+      "branch": "agent/d03-compact-seam-integer",
+      "head": "191f7e704adc03337ef8084b7f8da789844ec422",
+      "head_tree": "95f23feac90631f46197fb02e0c292cd73ed4c74",
+      "last_commit_utc": "2026-08-12T15:47:51Z",
+      "tracked_blobs": 92,
+      "same_head_aliases": [],
+      "classification": "General reduction already public",
+      "treatment": "Public seam/single-sector capsule and Weil PDF; no duplicate theorem."
+    },
+    {
+      "branch": "agent/d03-scientific-adapter-campaign",
+      "head": "9215523058a77fd38020e3192e8b5bb8fe4dce1f",
+      "head_tree": "de0fc834b666770c83ad2f719ff3661bc789e7b9",
+      "last_commit_utc": "2026-08-12T17:19:03Z",
+      "tracked_blobs": 105,
+      "same_head_aliases": [],
+      "classification": "Historical source-binding campaign",
+      "treatment": "Index only; cannot override current central-Gamma correction."
+    },
+    {
+      "branch": "agent/d04-near-zero-coercivity-audit",
+      "head": "4c3359668f8957c7e4de75cecb292a64465e0d74",
+      "head_tree": "82f0923c4dc7ef13cdb302a64c2a9ebd443a53e4",
+      "last_commit_utc": "2026-08-12T22:19:34Z",
+      "tracked_blobs": 125,
+      "same_head_aliases": [],
+      "classification": "Missing calibration audit",
+      "treatment": "Reopen note copied; source identity and outward far bound remain open."
+    },
+    {
+      "branch": "agent/generic-adapter-independence-engine",
+      "head": "6895fda784a8c679f4ff13fc7001b0444c8e546b",
+      "head_tree": "e96a95ca6deb0d4a776a0804bb3837ff2502df18",
+      "last_commit_utc": "2026-08-13T09:28:06Z",
+      "tracked_blobs": 123,
+      "same_head_aliases": [],
+      "classification": "Concrete root-accounting method",
+      "treatment": "Generic engine copied; beta is declared overlap, not truth probability."
+    },
+    {
+      "branch": "agent/l0-rank-one-seam-jet-schur",
+      "head": "fc2f69a4ca174aa80b0aed3ed6e3d2ae0cbb2588",
+      "head_tree": "2451f1df4349de5bc77049a40b7ffe0939b77c00",
+      "last_commit_utc": "2026-08-12T22:43:59Z",
+      "tracked_blobs": 125,
+      "same_head_aliases": [],
+      "classification": "Publicly consumed audit",
+      "treatment": "Exact six-node packet copied; YM7 already adopts its warning."
+    },
+    {
+      "branch": "agent/native-euler-balance-derivation",
+      "head": "45d7cf7c465524da30818ccd836411ab6d759eb1",
+      "head_tree": "e4013670e3da3c711d7fd58b3d32575c2234f182",
+      "last_commit_utc": "2026-08-01T11:22:26Z",
+      "tracked_blobs": 56,
+      "same_head_aliases": [
+        "agent/completed-weil-carrier-docking"
+      ],
+      "classification": "Historical docking architecture",
+      "treatment": "Public endpoint/foundation overlap; same-head aliases deduplicated."
+    },
+    {
+      "branch": "agent/native-iota-complex-euler",
+      "head": "ed071c8bed8da8d98d178cfdc20c494b5d6f9242",
+      "head_tree": "23dba753e6fd8854c9e38f1b87177f29d4a4a9cb",
+      "last_commit_utc": "2026-08-01T11:44:57Z",
+      "tracked_blobs": 57,
+      "same_head_aliases": [],
+      "classification": "Public foundation overlap",
+      "treatment": "F00E already public; link canonical source."
+    },
+    {
+      "branch": "agent/native-operator-bridge",
+      "head": "40c4d8730e6015f018be2ec0783d6922c182074e",
+      "head_tree": "a822c05ff2a3c1044badcd0d2f7b883aa6f03b16",
+      "last_commit_utc": "2026-08-01T12:05:22Z",
+      "tracked_blobs": 61,
+      "same_head_aliases": [],
+      "classification": "Historical operator construction",
+      "treatment": "Canonical engine is RKF/operator_foundation; retain lineage."
+    },
+    {
+      "branch": "agent/native-w3-kernel-faithfulness",
+      "head": "c2a05268279f701f265cbb29f1bb0995ac0924e7",
+      "head_tree": "d25a51ead84f62c0634ff40cefe98e2014c29fc8",
+      "last_commit_utc": "2026-08-12T08:05:47Z",
+      "tracked_blobs": 159,
+      "same_head_aliases": [],
+      "classification": "Publicly overlapping faithfulness work",
+      "treatment": "Compare N10/N11/T47; no blanket old-T21 promotion."
+    },
+    {
+      "branch": "agent/native-zeta-derivation",
+      "head": "c588ded973a395b5fce37c82f670616160979a2e",
+      "head_tree": "a580a0a499d76401e205de36be4d0d2384bb9338",
+      "last_commit_utc": "2026-08-02T04:39:13Z",
+      "tracked_blobs": 143,
+      "same_head_aliases": [],
+      "classification": "Broad foundation/manuscript branch",
+      "treatment": "F00E/G/H/I and manuscript overlap public work; no wholesale import."
+    },
+    {
+      "branch": "agent/num1-cut-packet-arithmetic",
+      "head": "b61a5189d7f017b74a6011bddeabec7cd6689235",
+      "head_tree": "891f1c380c06ffa7ee22dc90ecfc73f06cbd43a8",
+      "last_commit_utc": "2026-08-12T18:39:31Z",
+      "tracked_blobs": 197,
+      "same_head_aliases": [],
+      "classification": "Distinct formal artifact",
+      "treatment": "NUM1-K1 source copied; K2 and real completion open."
+    },
+    {
+      "branch": "agent/reviewer-verification-spine",
+      "head": "f442968ff3460387265116a12453037031db9cfb",
+      "head_tree": "5a06bc65602f21c6070f8f9b03bfbc9e3c13970d",
+      "last_commit_utc": "2026-08-01T06:33:37Z",
+      "tracked_blobs": 80,
+      "same_head_aliases": [],
+      "classification": "Historical operator construction",
+      "treatment": "Canonical engine is RKF/operator_foundation; retain lineage."
+    },
+    {
+      "branch": "agent/t01-e4d-mean-multiplier",
+      "head": "9f3de41f7cbc4f2be3701a4a256eab2dd0736dbf",
+      "head_tree": "5b3640dc30bd1883148f694cff7e5276db2af94a",
+      "last_commit_utc": "2026-08-22T14:58:01Z",
+      "tracked_blobs": 78,
+      "same_head_aliases": [],
+      "classification": "Public Yang-Mills/RH connection",
+      "treatment": "Public YM-31 onward retains mean/alternating-product distinctions."
+    },
+    {
+      "branch": "agent/t02-state-locked-carrier-docking",
+      "head": "c466831ca5bee4ac609bce88b3cbc4ab10a329be",
+      "head_tree": "a716ba31003e0026db8535e1a671d610f14b79e8",
+      "last_commit_utc": "2026-08-01T10:17:59Z",
+      "tracked_blobs": 53,
+      "same_head_aliases": [],
+      "classification": "Historical carrier adapter",
+      "treatment": "Pins alone do not identify the current corrected Weil target."
+    },
+    {
+      "branch": "agent/t03-action-domain-adapter",
+      "head": "83386b68caad4cecb2d2de622557979b8e126bb5",
+      "head_tree": "3eb354fd2c3336acc53b304be4f64fd79000fb15",
+      "last_commit_utc": "2026-08-01T09:28:36Z",
+      "tracked_blobs": 27,
+      "same_head_aliases": [],
+      "classification": "Historical domain adapter",
+      "treatment": "Classical-origin labels retained; actual source binding separate."
+    },
+    {
+      "branch": "agent/t04-native-completed-weil-endpoint-reduction",
+      "head": "967838702e79a00cad9ed27360c12184b505d179",
+      "head_tree": "de6ef0759a657eaa42933da1a6ab2971f57608cf",
+      "last_commit_utc": "2026-08-02T07:51:53Z",
+      "tracked_blobs": 60,
+      "same_head_aliases": [],
+      "classification": "Endpoint reduction already public",
+      "treatment": "Read corrected public programme with old manuscript."
+    },
+    {
+      "branch": "agent/t05-native-ugd-group-action-transport",
+      "head": "74f33bbb68f3d52949a5801237f76f03fb928f26",
+      "head_tree": "b04f9e8d63332d8a8d8397190fff821b6da83ace",
+      "last_commit_utc": "2026-08-02T11:38:20Z",
+      "tracked_blobs": 63,
+      "same_head_aliases": [],
+      "classification": "Historical representation/Gram chain",
+      "treatment": "Index provenance; no unqualified old carrier/source promotion."
+    },
+    {
+      "branch": "agent/t06-positive-scale-ugd-shadow-adapter",
+      "head": "56254f901a049a2282d65f0fc23070ef277d265b",
+      "head_tree": "529b9a6e37132c9be3790f96f61dfba3886bfb54",
+      "last_commit_utc": "2026-08-02T11:44:09Z",
+      "tracked_blobs": 70,
+      "same_head_aliases": [],
+      "classification": "Historical representation/Gram chain",
+      "treatment": "Index provenance; no unqualified old carrier/source promotion."
+    },
+    {
+      "branch": "agent/t07-actual-five-label-ugd-representation-image",
+      "head": "5f3a913740d1d8497d13b361b2738f63d5821427",
+      "head_tree": "695a7d9bb0698fe6dca793ff55e21926cdd381da",
+      "last_commit_utc": "2026-08-02T12:19:08Z",
+      "tracked_blobs": 84,
+      "same_head_aliases": [],
+      "classification": "Historical representation/Gram chain",
+      "treatment": "Index provenance; no unqualified old carrier/source promotion."
+    },
+    {
+      "branch": "agent/t08-actual-fh15-source-gram-certificate",
+      "head": "43e6b8502ee283c20dbf6480329b71bee2f29acc",
+      "head_tree": "48b59bfdc077dd86c7dc6fd2c92b65b4a0606dd8",
+      "last_commit_utc": "2026-08-02T16:21:32Z",
+      "tracked_blobs": 87,
+      "same_head_aliases": [],
+      "classification": "Historical representation/Gram chain",
+      "treatment": "Index provenance; no unqualified old carrier/source promotion."
+    },
+    {
+      "branch": "agent/t09-diagonal-t03-completion-schedule",
+      "head": "02a749536a239544900754b150545b66cf9e046d",
+      "head_tree": "5ea4f927b0bad4af969badb46e089458533d1895",
+      "last_commit_utc": "2026-08-02T16:30:41Z",
+      "tracked_blobs": 91,
+      "same_head_aliases": [],
+      "classification": "Publicly cited predecessor",
+      "treatment": "Read selected T11 snapshot and YM75; no duplicate copy."
+    },
+    {
+      "branch": "agent/t10-adaptive-e5-numerical-refinement",
+      "head": "558d885abd5aee1fe1047dbec0ec0b0b5bfe82e5",
+      "head_tree": "d7af38ad6fa7961de73b5dc89c0172ac5ef30255",
+      "last_commit_utc": "2026-08-02T16:39:06Z",
+      "tracked_blobs": 95,
+      "same_head_aliases": [],
+      "classification": "Publicly cited predecessor",
+      "treatment": "Read selected T11 snapshot and YM75; no duplicate copy."
+    },
+    {
+      "branch": "agent/t11-uniform-scaled-gram-solve-modulus",
+      "head": "c8d7a1eb24fa4f22eeaff06d9d8ebdfd9106820a",
+      "head_tree": "f3b176f701b3654ace5f3a364abc181d71008b5b",
+      "last_commit_utc": "2026-08-02T16:51:29Z",
+      "tracked_blobs": 111,
+      "same_head_aliases": [],
+      "classification": "Publicly cited, source access missing",
+      "treatment": "T09-T11 copied; YM75 already consumes the method."
+    },
+    {
+      "branch": "claude/d03-p6-execution",
+      "head": "1a675231cdfbae37849084a7ffbaeb658a369dd9",
+      "head_tree": "c5e4a00b78e6cfd50828454b9458607f0899feec",
+      "last_commit_utc": "2026-08-12T20:59:22Z",
+      "tracked_blobs": 109,
+      "same_head_aliases": [
+        "d03-p6-execution"
+      ],
+      "classification": "Historical source-binding campaign",
+      "treatment": "Index only; cannot override current central-Gamma correction."
+    },
+    {
+      "branch": "claude/t01d-adapter-lab",
+      "head": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "head_tree": "8acc58e3a1203f3136f6b2952fa1b45eb55e3064",
+      "last_commit_utc": "2026-08-13T08:50:23Z",
+      "tracked_blobs": 261,
+      "same_head_aliases": [
+        "t01d-adapter-lab"
+      ],
+      "classification": "Mixed exploratory/corrective laboratory",
+      "treatment": "MB5/XA3 copied; WIA3 necessity rejected in current review."
+    },
+    {
+      "branch": "corrections/native-prerequisites-2026-09-25",
+      "head": "e12f9b019ae1595f371022a775f7ce189be03fbb",
+      "head_tree": "7387105a8252b28d022e29b08ddf077996c31a3e",
+      "last_commit_utc": "2026-09-25T02:47:29Z",
+      "tracked_blobs": 78,
+      "same_head_aliases": [],
+      "classification": "Historical correction",
+      "treatment": "Corrected T01-E4 copied; public N07/YM75 already contain the principle."
+    },
+    {
+      "branch": "d03-p6-execution",
+      "head": "1a675231cdfbae37849084a7ffbaeb658a369dd9",
+      "head_tree": "c5e4a00b78e6cfd50828454b9458607f0899feec",
+      "last_commit_utc": "2026-08-12T20:59:22Z",
+      "tracked_blobs": 109,
+      "same_head_aliases": [
+        "claude/d03-p6-execution"
+      ],
+      "classification": "Historical source-binding campaign",
+      "treatment": "Index only; cannot override current central-Gamma correction."
+    },
+    {
+      "branch": "main",
+      "head": "401bdac6ff8eddb3a654647e81fd5b506957f711",
+      "head_tree": "b4441eef28b3d4505320442584d4edd515dd46df",
+      "last_commit_utc": "2026-12-16T13:03:00Z",
+      "tracked_blobs": 78,
+      "same_head_aliases": [],
+      "classification": "Baseline plus newer navigation",
+      "treatment": "Stale active-branch pointer; not all developments merged here."
+    },
+    {
+      "branch": "t01d-adapter-lab",
+      "head": "97be08b476b42395298b3fd7d88c460710e31c9b",
+      "head_tree": "8acc58e3a1203f3136f6b2952fa1b45eb55e3064",
+      "last_commit_utc": "2026-08-13T08:50:23Z",
+      "tracked_blobs": 261,
+      "same_head_aliases": [
+        "claude/t01d-adapter-lab"
+      ],
+      "classification": "Mixed exploratory/corrective laboratory",
+      "treatment": "MB5/XA3 copied; WIA3 necessity rejected in current review."
+    }
+  ],
+  "coverage": {
+    "current_source_branches": 34,
+    "distinct_source_branch_heads": 31,
+    "unique_git_blobs": 657,
+    "utf8_blobs_retrieved_and_git_hash_checked": 639,
+    "pyc_blobs_excluded_from_text_review": 18,
+    "scope": "All current branch-head tree inventories; selected close content review. Not all historical commits/deleted branches/every proof."
+  },
+  "public_main_comparison": {
+    "Parveen117/Publications": "6f8c92b33da4589bde995cf7dfa1ba651c68a1bf",
+    "Parveen117/Recognition-Kernel-Framework": "016dfeda7f5711e8c06944d15e11fd6dc66600f7"
+  }
+}
