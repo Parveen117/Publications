@@ -1,0 +1,484 @@
+{
+  "actual_shells": [
+    {
+      "cut": 16,
+      "density_interval": [
+        "0.191808191",
+        "0.191808192"
+      ],
+      "positive_repair_squared_norm_lower": "0.000000000",
+      "prime_count": 6,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 5,
+          "minimum_negative_mass_interval": [
+            "0.029866000",
+            "0.029866001"
+          ],
+          "prefix_exact_through": 32
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 19,
+          "minimum_negative_mass_interval": [
+            "0.178026200",
+            "0.178026201"
+          ],
+          "prefix_exact_through": 64
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 50,
+          "minimum_negative_mass_interval": [
+            "0.340415624",
+            "0.340415625"
+          ],
+          "prefix_exact_through": 128
+        }
+      ]
+    },
+    {
+      "cut": 32,
+      "density_interval": [
+        "0.152852151",
+        "0.152852152"
+      ],
+      "positive_repair_squared_norm_lower": "0.000000000",
+      "prime_count": 11,
+      "shells": [
+        {
+          "anchor_negative": false,
+          "factor": 2,
+          "forced_nonzero": 7,
+          "minimum_negative_mass_interval": [
+            "0.000000000",
+            "0.000000000"
+          ],
+          "prefix_exact_through": 64
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 29,
+          "minimum_negative_mass_interval": [
+            "0.139121620",
+            "0.139121621"
+          ],
+          "prefix_exact_through": 128
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 81,
+          "minimum_negative_mass_interval": [
+            "0.273659759",
+            "0.273659760"
+          ],
+          "prefix_exact_through": 256
+        }
+      ]
+    },
+    {
+      "cut": 64,
+      "density_interval": [
+        "0.131587351",
+        "0.131587352"
+      ],
+      "positive_repair_squared_norm_lower": "0.002261045",
+      "prime_count": 18,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 13,
+          "minimum_negative_mass_interval": [
+            "0.012226220",
+            "0.012226221"
+          ],
+          "prefix_exact_through": 128
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 54,
+          "minimum_negative_mass_interval": [
+            "0.138194813",
+            "0.138194814"
+          ],
+          "prefix_exact_through": 256
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 152,
+          "minimum_negative_mass_interval": [
+            "0.266453694",
+            "0.266453695"
+          ],
+          "prefix_exact_through": 512
+        }
+      ]
+    },
+    {
+      "cut": 128,
+      "density_interval": [
+        "0.113866340",
+        "0.113866341"
+      ],
+      "positive_repair_squared_norm_lower": "0.010549011",
+      "prime_count": 31,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 23,
+          "minimum_negative_mass_interval": [
+            "0.012102252",
+            "0.012102253"
+          ],
+          "prefix_exact_through": 256
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 97,
+          "minimum_negative_mass_interval": [
+            "0.129125311",
+            "0.129125312"
+          ],
+          "prefix_exact_through": 512
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 270,
+          "minimum_negative_mass_interval": [
+            "0.239474452",
+            "0.239474453"
+          ],
+          "prefix_exact_through": 1024
+        }
+      ]
+    },
+    {
+      "cut": 256,
+      "density_interval": [
+        "0.100353296",
+        "0.100353297"
+      ],
+      "positive_repair_squared_norm_lower": "0.030801741",
+      "prime_count": 54,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 43,
+          "minimum_negative_mass_interval": [
+            "0.016669762",
+            "0.016669763"
+          ],
+          "prefix_exact_through": 512
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 175,
+          "minimum_negative_mass_interval": [
+            "0.118026662",
+            "0.118026663"
+          ],
+          "prefix_exact_through": 1024
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 489,
+          "minimum_negative_mass_interval": [
+            "0.219429415",
+            "0.219429416"
+          ],
+          "prefix_exact_through": 2048
+        }
+      ]
+    },
+    {
+      "cut": 512,
+      "density_interval": [
+        "0.089255885",
+        "0.089255886"
+      ],
+      "positive_repair_squared_norm_lower": "0.084333387",
+      "prime_count": 97,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 75,
+          "minimum_negative_mass_interval": [
+            "0.012101013",
+            "0.012101014"
+          ],
+          "prefix_exact_through": 1024
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 313,
+          "minimum_negative_mass_interval": [
+            "0.105499277",
+            "0.105499278"
+          ],
+          "prefix_exact_through": 2048
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 879,
+          "minimum_negative_mass_interval": [
+            "0.199350640",
+            "0.199350641"
+          ],
+          "prefix_exact_through": 4096
+        }
+      ]
+    },
+    {
+      "cut": 1024,
+      "density_interval": [
+        "0.080646809",
+        "0.080646810"
+      ],
+      "positive_repair_squared_norm_lower": "0.172602387",
+      "prime_count": 172,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 137,
+          "minimum_negative_mass_interval": [
+            "0.012751454",
+            "0.012751455"
+          ],
+          "prefix_exact_through": 2048
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 575,
+          "minimum_negative_mass_interval": [
+            "0.099381140",
+            "0.099381141"
+          ],
+          "prefix_exact_through": 4096
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 1627,
+          "minimum_negative_mass_interval": [
+            "0.184725579",
+            "0.184725580"
+          ],
+          "prefix_exact_through": 8192
+        }
+      ]
+    },
+    {
+      "cut": 2048,
+      "density_interval": [
+        "0.073453153",
+        "0.073453154"
+      ],
+      "positive_repair_squared_norm_lower": "0.381444331",
+      "prime_count": 309,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 255,
+          "minimum_negative_mass_interval": [
+            "0.013176533",
+            "0.013176534"
+          ],
+          "prefix_exact_through": 4096
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 1063,
+          "minimum_negative_mass_interval": [
+            "0.092014254",
+            "0.092014255"
+          ],
+          "prefix_exact_through": 8192
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 3001,
+          "minimum_negative_mass_interval": [
+            "0.172340165",
+            "0.172340166"
+          ],
+          "prefix_exact_through": 16384
+        }
+      ]
+    },
+    {
+      "cut": 4096,
+      "density_interval": [
+        "0.067356729",
+        "0.067356730"
+      ],
+      "positive_repair_squared_norm_lower": "0.733222540",
+      "prime_count": 564,
+      "shells": [
+        {
+          "anchor_negative": true,
+          "factor": 2,
+          "forced_nonzero": 464,
+          "minimum_negative_mass_interval": [
+            "0.011480991",
+            "0.011480992"
+          ],
+          "prefix_exact_through": 8192
+        },
+        {
+          "anchor_negative": true,
+          "factor": 4,
+          "forced_nonzero": 1957,
+          "minimum_negative_mass_interval": [
+            "0.085568730",
+            "0.085568731"
+          ],
+          "prefix_exact_through": 16384
+        },
+        {
+          "anchor_negative": true,
+          "factor": 8,
+          "forced_nonzero": 5556,
+          "minimum_negative_mass_interval": [
+            "0.159527071",
+            "0.159527072"
+          ],
+          "prefix_exact_through": 32768
+        }
+      ]
+    }
+  ],
+  "checks": 321156,
+  "critical_gap_zero": "not proved",
+  "crt": [
+    {
+      "corr_squared": "1",
+      "new_prime_count": 1,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "3/11",
+      "new_prime_count": 2,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "3/29",
+      "new_prime_count": 3,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "1/23",
+      "new_prime_count": 4,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "1/51",
+      "new_prime_count": 5,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "9/998",
+      "new_prime_count": 6,
+      "old_prime_count": 1
+    },
+    {
+      "corr_squared": "1",
+      "new_prime_count": 2,
+      "old_prime_count": 2
+    },
+    {
+      "corr_squared": "11/29",
+      "new_prime_count": 3,
+      "old_prime_count": 2
+    },
+    {
+      "corr_squared": "11/69",
+      "new_prime_count": 4,
+      "old_prime_count": 2
+    },
+    {
+      "corr_squared": "11/153",
+      "new_prime_count": 5,
+      "old_prime_count": 2
+    },
+    {
+      "corr_squared": "33/998",
+      "new_prime_count": 6,
+      "old_prime_count": 2
+    },
+    {
+      "corr_squared": "1",
+      "new_prime_count": 3,
+      "old_prime_count": 3
+    },
+    {
+      "corr_squared": "29/69",
+      "new_prime_count": 4,
+      "old_prime_count": 3
+    },
+    {
+      "corr_squared": "29/153",
+      "new_prime_count": 5,
+      "old_prime_count": 3
+    },
+    {
+      "corr_squared": "87/998",
+      "new_prime_count": 6,
+      "old_prime_count": 3
+    },
+    {
+      "corr_squared": "1",
+      "new_prime_count": 4,
+      "old_prime_count": 4
+    },
+    {
+      "corr_squared": "23/51",
+      "new_prime_count": 5,
+      "old_prime_count": 4
+    },
+    {
+      "corr_squared": "207/998",
+      "new_prime_count": 6,
+      "old_prime_count": 4
+    },
+    {
+      "corr_squared": "1",
+      "new_prime_count": 5,
+      "old_prime_count": 5
+    },
+    {
+      "corr_squared": "459/998",
+      "new_prime_count": 6,
+      "old_prime_count": 5
+    },
+    {
+      "corr_squared": "1",
+      "new_prime_count": 6,
+      "old_prime_count": 6
+    }
+  ],
+  "scope": "exact rational finite source controls; infinite statements are written proofs",
+  "status": "pass"
+}

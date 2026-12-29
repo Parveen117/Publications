@@ -104,3 +104,31 @@ jobs:
       - name: Recognition gap and exact arithmetic contour replay
         run: python -B papers/layered-shunya/prime-gamma-flux/verify_recognition_gap.py --check
       - run: git diff --exit-code -- papers/layered-shunya
+  prime-path-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Exact arithmetic topology, two-path curvature and prime-sieve memory
+        working-directory: papers/layered-shunya/prime-gamma-flux
+        run: |
+          python -B verify_arithmetic_topology_correlation.py --check > /tmp/atc.json
+          cmp ATC_EXACT_REPLAY.json /tmp/atc.json
+          python -B verify_prime_scale_atomic_curvature.py --check > /tmp/sac.json
+          cmp SAC_EXACT_REPLAY.json /tmp/sac.json
+          python -B verify_two_path_recognition.py --check --max-n 256 --train 2048 --validation 524288 --multi > /tmp/tpr.json
+          cmp TPR_CERTIFICATE.json /tmp/tpr.json
+          python -B verify_two_seed_change_module.py --check > /tmp/tpr-seeds.json
+          cmp TPR_TWO_SEED_REPLAY.json /tmp/tpr-seeds.json
+          python -B verify_two_path_directional_curvature.py --check > /tmp/tdc.json
+          cmp TDC_REPLAY.json /tmp/tdc.json
+          python -B verify_prime_sieve_memory.py --check > /tmp/psm.json
+          cmp PSM_REPLAY.json /tmp/psm.json
+          python -O -B verify_prime_sieve_memory.py --check > /tmp/psm-opt.json
+          cmp PSM_REPLAY.json /tmp/psm-opt.json
+      - run: git diff --exit-code -- papers/layered-shunya
