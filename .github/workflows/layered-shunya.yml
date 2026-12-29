@@ -91,6 +91,14 @@ jobs:
           cmp "$tpr_seed" TPR_TWO_SEED_REPLAY.json
           cat "$tpr_seed"
           rm "$tpr_normal" "$tpr_seed"
+          tdc_normal="$(mktemp)"
+          tdc_optimized="$(mktemp)"
+          python -B verify_two_path_directional_curvature.py --check > "$tdc_normal"
+          python -B -O verify_two_path_directional_curvature.py --check > "$tdc_optimized"
+          cmp "$tdc_normal" TDC_REPLAY.json
+          cmp "$tdc_optimized" TDC_REPLAY.json
+          cat "$tdc_normal"
+          rm "$tdc_normal" "$tdc_optimized"
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - name: Recognition gap and exact arithmetic contour replay

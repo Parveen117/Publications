@@ -112,6 +112,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/TWO_PATH_ANALYTIC_RECOGNITION.md) · [Python](prime-gamma-flux/verify_two_path_recognition.py) · [Certificate](prime-gamma-flux/TPR_CERTIFICATE.json) · [Two-seed Python](prime-gamma-flux/verify_two_seed_change_module.py) · [Two-seed certificate](prime-gamma-flux/TPR_TWO_SEED_REPLAY.json) — Exact base-2/base-3 chart gluing, boundary memory and critical recognition metric; 61,667 finite exact replay checks and certified multiscale improvements. The two-seed rational dilation fit beats both theoretical single-seed cutoff floors. Critical norm zero and RH-equivalent path-residue zero remain unproved.
 
+## Directional two-path coupling and native curvature endpoint — TDC-T1–7
+
+[Proof](prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md) · [Python](prime-gamma-flux/verify_two_path_directional_curvature.py) · [Certificate](prime-gamma-flux/TDC_REPLAY.json) — Exact semidefinite directional parallel sum, common memory projection, noncommuting resolvent and native EMK endpoint cusp; multiplicity-faithful strain-to-residue bridge and actual two-seed arithmetic trial bound with omitted scales enclosed. 488 exact finite controls. All-depth signed-source positivity, prime signed cancellation and complementary residue zero remain unproved.
+
 ## Śūnya complementary residue — SRE-T1–8 (elimination audit)
 
 [Proof](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION.md) · [Python](prime-gamma-flux/verify_shunya_residue_elimination.py) · [Certificate](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION_CERTIFICATE.json) — Actual signed Euler logarithm and exact tilted two-channel quotient, divergent complementary normalizations, zero-tilt centered prime-mass transport with all polynomial displacement moments. Positive-only independent-cut factorization ruled out even with positive reservoir; actual 300th complementary finite difference strictly negative. Critical-strip exponential cancellation and RH remain open. 10,051 exact finite controls.
