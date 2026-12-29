@@ -108,6 +108,10 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 
 [Proof](prime-gamma-flux/PRIME_SCALE_ATOMIC_CURVATURE.md) · [Python](prime-gamma-flux/verify_prime_scale_atomic_curvature.py) · [Certificate](prime-gamma-flux/SAC_EXACT_REPLAY.json) — Signed prime-scale overlap and source-weighted EMK curvature give an unconditional exponential tail on the specified atomic carrier; the cumulative ATC observer is unbounded there and the RH-equivalent scale estimate remains open. 97,776 exact finite controls at cutoff 4,096.
 
+## Two-path analytic change and critical recognition gap — TPR-T1–10
+
+[Proof](prime-gamma-flux/TWO_PATH_ANALYTIC_RECOGNITION.md) · [Python](prime-gamma-flux/verify_two_path_recognition.py) · [Certificate](prime-gamma-flux/TPR_CERTIFICATE.json) · [Two-seed Python](prime-gamma-flux/verify_two_seed_change_module.py) · [Two-seed certificate](prime-gamma-flux/TPR_TWO_SEED_REPLAY.json) — Exact base-2/base-3 chart gluing, boundary memory and critical recognition metric; 61,667 finite exact replay checks and certified multiscale improvements. The two-seed rational dilation fit beats both theoretical single-seed cutoff floors. Critical norm zero and RH-equivalent path-residue zero remain unproved.
+
 ## Śūnya complementary residue — SRE-T1–8 (elimination audit)
 
 [Proof](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION.md) · [Python](prime-gamma-flux/verify_shunya_residue_elimination.py) · [Certificate](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION_CERTIFICATE.json) — Actual signed Euler logarithm and exact tilted two-channel quotient, divergent complementary normalizations, zero-tilt centered prime-mass transport with all polynomial displacement moments. Positive-only independent-cut factorization ruled out even with positive reservoir; actual 300th complementary finite difference strictly negative. Critical-strip exponential cancellation and RH remain open. 10,051 exact finite controls.

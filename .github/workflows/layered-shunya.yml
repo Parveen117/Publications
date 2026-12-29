@@ -82,6 +82,15 @@ jobs:
           cmp "$sac_optimized" SAC_EXACT_REPLAY.json
           cat "$sac_normal"
           rm "$sac_normal" "$sac_optimized"
+          tpr_normal="$(mktemp)"
+          tpr_seed="$(mktemp)"
+          python -B verify_two_path_recognition.py --check --max-n 256 --train 2048 --validation 524288 --multi > "$tpr_normal"
+          cmp "$tpr_normal" TPR_CERTIFICATE.json
+          cat "$tpr_normal"
+          python -B verify_two_seed_change_module.py --check > "$tpr_seed"
+          cmp "$tpr_seed" TPR_TWO_SEED_REPLAY.json
+          cat "$tpr_seed"
+          rm "$tpr_normal" "$tpr_seed"
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - name: Recognition gap and exact arithmetic contour replay
