@@ -16,6 +16,8 @@
 
 [Application portfolio: 30 checks across 15 global challenges](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/GLOBAL_APPLICATIONS.md) · [Hardware and real-data evidence](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/DEVELOPED_ENGINEERING_APPLICATIONS.md) · [Cross-repository application audit and exact certificates](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/c8eeb86bef3bc694617f63fdf70eca21a29811f9/covariant/DEC30_APPLICATION_UPGRADES.md) · [Company vision — Celextrix Private Limited](https://github.com/Monty-Dabas/Parveen117/blob/main/VISION.md).
 
+**[Publications itself — IEL evidence before canonical commitment](provenance/iel_publication/README.md).** Review a theorem together with its exact candidate revision, source digests, declared prerequisite graph and missing-evidence alternatives. The finite validator has 21 targeted tests passing in normal and optimized Python; the [EMK-G3 receipt](provenance/iel_publication/emkg3_pilot.json) pins four actual artifacts and leaves independent review/replay explicit. This is a prospective review pilot, not automatic proof validation or mandatory CI enforcement.
+
 ## Current mathematics and physics — 28–30 December 2026
 
 The current route starts with **Śūnya, invariant change and recognition closure**, then derives the missing responses and adaptive geometry rather than treating a fixed geometry as the starting endpoint. Follow the explicit source hypotheses and exact proofs at each stage.
