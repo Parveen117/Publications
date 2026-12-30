@@ -1,5 +1,7 @@
 # Publications
 
+**30 December archival release — [Zenodo 10.5281/zenodo.25800958](https://doi.org/10.5281/zenodo.25800958).** Exact Publications source at `e30422782d9d5b534eed22089a1baec113a7509c`, plus separately pinned changed-file evidence from 13 public PRs across six repositories. Earlier archive files are retained; draft RH developments remain distinguished from merged source and RH remains open.
+
 <!-- latest-research-navigation:start -->
 
 ## Flagship applications — recognition before commitment
