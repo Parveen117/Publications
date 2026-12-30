@@ -6,6 +6,8 @@
 
 ## Flagship applications — recognition before commitment
 
+**[Recognition Energy Economy (REE-1–7)](papers/recognition-energy-economy/README.md) — global energy application.** One common mathematical framework for avoiding redundant evidence acquisition, storage and reconstruction, computation, AI retrieval, network repair and ledger verification while preserving the same service and necessary complementary memory. Exact finite cost bounds, matched conventional optima, negative controls, separate physical-joule admission and six hardware benchmark lanes; no measured global energy reduction claimed.
+
 **[30 December — Global Application Upgrade II](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/dbf58ed0b798a1939c909122d320d4352d7b0172/applications/recognition_ops/PHASE2_ADAPTIVE_RECOGNITION.md).** [PR #25](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/25) merged after all three observed CI workflows passed. Exact weighted fixed and adaptive next-evidence planning across the unchanged 30 operational contracts in 15 domains: 30 status and 30 full-receipt synthetic fixture comparisons, blind witnesses, and a synthetic adaptive worst cost of 2 vs fixed 3. No new field performance or authorization. Separate domain-specific validation remains required.
 
 **Trust is computable.** The framework now connects evidence, decision, complementary memory and adaptive observation: what must be recognized, which missing information matters, how much must be retained, and when the available evidence is sufficient. This is the current application-led reading route.
