@@ -1,0 +1,34 @@
+{
+  "actual_zeros_evaluated": 0,
+  "band_depths": [
+    1,
+    16
+  ],
+  "by_group": {
+    "adjacent_control": 1,
+    "bands": 1648,
+    "collision_control": 4,
+    "corner": 34,
+    "count_constants": 3,
+    "deficit": 204,
+    "lagrange": 32,
+    "monic_lower": 34,
+    "monic_upper": 34,
+    "orthogonality": 38,
+    "ratio_sum": 4,
+    "spacing_constants": 1,
+    "trace": 4,
+    "turn_budget": 196,
+    "weight": 68,
+    "weight_constants": 1
+  },
+  "checks": 2306,
+  "inputs": "published count envelope and SII source assumptions are analytic inputs",
+  "scope": "exact arithmetic and synthetic finite controls only",
+  "synthetic_sizes": [
+    5,
+    8,
+    11,
+    14
+  ]
+}
