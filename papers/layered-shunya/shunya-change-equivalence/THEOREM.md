@@ -290,3 +290,34 @@ unconditional analytic recognition equivalence and a finite lossless
 bridge back to the verified source banks. This is a mathematical
 closure of the stated representational question, not a proof of an
 unrestricted ontological identity or a physical law.
+
+## Physical-law interface (algebraic consequence of SCE-2)
+
+On the open Cayley chart let K(s) be any differentiable cut, Z a fixed
+reference cut in a parallel frame, W(s)=K(s)Z, and G(s)=K'(s)K(s).
+Then W'=G W. Differentiating the exact rational inverse in SCE-2,
+without commuting A with its derivative, gives
+
+    W' = (I+W) A' (I−A)^(-1)
+       = 2(I−A)^(-1) A' (I−A)^(-1),
+    A' = (1/2)(I−A) G (I+A).
+
+Conversely G=2(I−A)^(-1) A' (I+A)^(-1). This proves a lossless
+local first-order evolution interface; it is valid also when G varies.
+On the inherited SGC stationary branch, A is a spectral function of
+sG and the expression simplifies to A'=G(I−A²)/2. These formulas
+are coordinate identities on the existing chart, not an added force law.
+
+For the already-derived [RCD interaction](../../relational-cut-dynamics/THEOREM.md)
+with its declared stiffnesses, inertial weights and instantaneous
+hidden-response regime, substitute K_i=(I+A_i)(I−A_i)^(-1)Z_i into
+m_i G_i' = −Σ_j κ_ij [K_i,K_j]. Together with the first-order identity
+above, this is an equivalent representation of the same interaction
+on the chart, not a new empirical prediction. It makes the division
+between kinematics/reconstruction and source-selected interaction
+explicit: SCE supplies interchangeable state coordinates; the response
+cost and physical calibration still choose G'. Chart crossings need
+another chart, and arbitrary reference holonomy is still subject to SGC-6.
+The finite certificate tests the underlying Cayley inverse and signed
+controls; this differential identity follows from the displayed product
+rule and is not an additional certified experiment.
