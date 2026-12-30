@@ -25,3 +25,7 @@ The Recognition Kernel Framework [four representation horizons](https://github.c
 - [HH holonomy](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/4f9d7d3d9dc1f808605310bd4492993035524391/calculus/geometry-topology/HOLONOMY_HORIZON.md): branch cocycle, nonsplitting and the full deck convention proof.
 
 The new evidence is exact written derivation from declared carriers, not a new certificate, external validation or universal geometric closure. No claim concerning individual mathematical conjectures is made.
+
+## Executable follow-up · 30 December 2026
+
+The [companion proof and replay](ACTUAL_DECK.md) now checks the actual T1 deck. The [historical geometry README](README.md) is pinned by downstream verifiers. Read its G3 T2 row as the simultaneous positive-shift calculation only. For the inverse-fibre action use the plus-pitch coordinates above. The [new certificate](certificates/EMKG3_ACTUAL_DECK_RESULT.json) records the −4/5 defect and 5,880 exact comparisons. The [regression tests](tests/test_emkg3_actual_deck.py) include 12 mutation controls. The original evidence remains byte-identical.
