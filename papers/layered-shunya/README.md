@@ -1,5 +1,7 @@
 # Layered Śūnya — minimal complementary closure, cut propagation and source-depth innovation
 
+**RH route status: open.** [Machine-readable proof and replay index](prime-gamma-flux/RH_RESEARCH_ROUTE.json) · [TDC directional two-path curvature](prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md) · [PSM prime-sieve memory and signed correction](prime-gamma-flux/PRIME_SIEVE_MEMORY.md). PSM proves exact full-residue covariance and exponential normalized scale decorrelation, but positive-only repairs fail in the actual critical norm. The signed cofinal repair and complementary residue zero remain open.
+
 **Flagship foundational synthesis, 28 December 2026.** In the existing RH Lambda tower's positive response fibres, a complete idempotent recognition cut requires an independent complementary channel. The minimum closure is unique up to hidden basis. Its two source reflections determine the unique minimum-cost intermediate cut; the stationary cut action propagates it on a positive return branch. Every dyadic seam subdivision has zero odd compressed motion, but the recovered squared relational turn is positive. Across each certified source-depth extension, the recovered squared turn increases strictly on every old direction, even though the raw boundary innovation has rank one.
 
 The actual archived source at original s=29 supplies 16 derivative-layer intervals and eight positive directions. The replay verifies 32 positive interval-LDL pivots and seven rigorous lower bounds for the trace of the strictly positive source-depth innovation. For example the 1→2 increase has trace >0.083350 (dimensionless). These are mathematical inequalities in the acquired source metric, not physical energy measurements. The all-order positivity gate of the RH source remains equivalent to RH, not established by the finite replays.
@@ -21,6 +23,12 @@ The first script checks the source extract against the existing pinned ILC certi
 
 **Why it matters:** the amount of minimal supplementary information, the intermediate reflection and the positive refinement cost no longer have to be assigned independently once the admitted positive source response and declared cut-action principle are fixed. Any physical realization still needs a source, observation protocol and physical calibration.
 
+
+## Śūnya–change equivalence (SCE-1–7, 30 December 2026)
+
+[Proofs and exact scope](shunya-change-equivalence/THEOREM.md) · [Python verifier](shunya-change-equivalence/verify.py) · [Certificate](shunya-change-equivalence/CERTIFICATE.json). The ordered short-seam cut pair and marked signed Cayley change are exactly invertible; the strict source response is recovered by Y=(I−A²)^(-1). ICT's scalar change germ and integrated return germ are mutually invertible without RH. The normalized jet through order 2N−1 reconstructs the admitted depth-N source cut, and the source-typed cut recovers that jet; a shorter prefix fails uniformly in the strict finite class. 664 exact controls (24 positive interval pivots from the frozen actual depth-8 source and eight sharp-prefix controls), reproducible in normal and optimized Python. No new source evaluation, all-order positivity, physical law or unmarked zero/change identity is claimed.
+
+    python3.12 -B papers/layered-shunya/shunya-change-equivalence/verify.py --check
 
 ## Final stationary generator closure (SGC-1–7)
 
@@ -99,6 +107,38 @@ At a fixed actual ξ anchor, arbitrary real signed polynomials have worst normal
 ## Śūnya source-faithfulness — SSFT-T1–7
 
 **Śūnya source-faithfulness (SSFT-T1–7).** [Proof](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md) · [Python](prime-gamma-flux/verify_shunya_source_faithfulness.py) · [Certificate](prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS_CERTIFICATE.json). Exact complementary EMK memory preserves the actual source and original curvature spread; spectral entropic reserve sum <9e−56 per orientation, with zero iff RH. Actual common-carrier recognition completion, exact infinite recovery and polynomial absolute-error decoder from fixed order-one curvature rows: l1 decoder norm 1, residual ≤1/(J−n+1), full source affine inverse norm 2n with conserved mass and c1. 22,803 exact assertions. Input aggregate magnitude remains RH-equivalent; retained memory has the original spectral growth rate, not a new global positivity or RH proof.
+
+## Arithmetic topology × signed prime correlation — ATC-T1–6
+
+[Proof](prime-gamma-flux/ARITHMETIC_TOPOLOGY_SIGNED_CORRELATION.md) · [Python](prime-gamma-flux/verify_arithmetic_topology_correlation.py) · [Certificate](prime-gamma-flux/ATC_EXACT_REPLAY.json) — Exact signed arithmetic-index/prime-power convolution, zero weighted global moment and reciprocal-source reconstruction; exponential signed-correlation tail criterion is RH-equivalent, not proved. 8,331 exact finite controls at cutoff 2,048, with mutation and synthetic slow-tail controls.
+
+## Signed prime scale overlap × atomic EMK curvature — SAC-T1–7
+
+[Proof](prime-gamma-flux/PRIME_SCALE_ATOMIC_CURVATURE.md) · [Python](prime-gamma-flux/verify_prime_scale_atomic_curvature.py) · [Certificate](prime-gamma-flux/SAC_EXACT_REPLAY.json) — Signed prime-scale overlap and source-weighted EMK curvature give an unconditional exponential tail on the specified atomic carrier; the cumulative ATC observer is unbounded there and the RH-equivalent scale estimate remains open. 97,776 exact finite controls at cutoff 4,096.
+
+## Two-path analytic change and critical recognition gap — TPR-T1–10
+
+[Proof](prime-gamma-flux/TWO_PATH_ANALYTIC_RECOGNITION.md) · [Python](prime-gamma-flux/verify_two_path_recognition.py) · [Certificate](prime-gamma-flux/TPR_CERTIFICATE.json) · [Two-seed Python](prime-gamma-flux/verify_two_seed_change_module.py) · [Two-seed certificate](prime-gamma-flux/TPR_TWO_SEED_REPLAY.json) — Exact base-2/base-3 chart gluing, boundary memory and critical recognition metric; 61,667 finite exact replay checks and certified multiscale improvements. The two-seed rational dilation fit beats both theoretical single-seed cutoff floors. Critical norm zero and RH-equivalent path-residue zero remain unproved.
+
+## Directional two-path coupling and native curvature endpoint — TDC-T1–7
+
+[Proof](prime-gamma-flux/TWO_PATH_DIRECTIONAL_CURVATURE.md) · [Python](prime-gamma-flux/verify_two_path_directional_curvature.py) · [Certificate](prime-gamma-flux/TDC_REPLAY.json) — Exact semidefinite directional parallel sum, common memory projection, noncommuting resolvent and native EMK endpoint cusp; multiplicity-faithful strain-to-residue bridge and actual two-seed arithmetic trial bound with omitted scales enclosed. 488 exact finite controls. All-depth signed-source positivity, prime signed cancellation and complementary residue zero remain unproved.
+
+## Śūnya complementary residue — SRE-T1–8 (elimination audit)
+
+[Proof](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION.md) · [Python](prime-gamma-flux/verify_shunya_residue_elimination.py) · [Certificate](prime-gamma-flux/SHUNYA_COMPLEMENTARY_RESIDUE_ELIMINATION_CERTIFICATE.json) — Actual signed Euler logarithm and exact tilted two-channel quotient, divergent complementary normalizations, zero-tilt centered prime-mass transport with all polynomial displacement moments. Positive-only independent-cut factorization ruled out even with positive reservoir; actual 300th complementary finite difference strictly negative. Critical-strip exponential cancellation and RH remain open. 10,051 exact finite controls.
+
+## Śūnya constructive inverse — SCI-T1–8
+
+[Proof](prime-gamma-flux/SHUNYA_CONSTRUCTIVE_INVERSE.md) · [Python](prime-gamma-flux/verify_shunya_constructive_inverse.py) · [Certificate](prime-gamma-flux/SHUNYA_CONSTRUCTIVE_INVERSE_CERTIFICATE.json) — Explicit diagonal finite-precision inverse with unconditional strong recovered-output convergence; exact complementary energy ledger and retained inner-channel gap. Actual line zero imposes inverse norm cost ≥1/(176000η). Fresh 16,384-cut degree-8 Gram, 4,096 correction steps, final certified error <0.072530. Zero residual/RH remain open; 279,495 exact checks including freshly replayed dependency controls.
+
+## Critical-line information conservation — CIC-T1–7
+
+[Proof](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION.md) · [Python](prime-gamma-flux/verify_critical_line_information_conservation.py) · [Certificate](prime-gamma-flux/CRITICAL_LINE_INFORMATION_CONSERVATION_CERTIFICATE.json) — Exact Euler/Laplace source kernel, finite critical-line inverse Gram energy with retained repaired tail, and its decreasing limit exp(2B(1/2))−1. Actual degrees 0–5 certified (error 2.27046… to <0.12957), naive normalized Euler inverse provably diverges. Zero limiting energy and RH remain open. 49,246 exact finite controls.
+
+## Prime–Gamma directed strain — PGS-T1–7
+
+[Proof](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN.md) · [Python](prime-gamma-flux/verify_prime_gamma_directed_strain.py) · [Certificate](prime-gamma-flux/PRIME_GAMMA_DIRECTED_STRAIN_CERTIFICATE.json) — Exact zero-free Gamma separation and actual Euler-anchor/critical-line gap; native transverse resolvent divided differences positive through order 749,999,999,999, with explicit bound 124/T^(2m+1). Fresh four-anchor rational Euler intervals, theoretical critical-line target enclosures, and rigorous integral tail. Exact strain cancellation remains open; 9,426 finite exact checks.
 
 ## Prime-mass local generator — PML-T1–5
 

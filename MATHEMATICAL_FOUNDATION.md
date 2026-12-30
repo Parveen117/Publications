@@ -1,6 +1,6 @@
 # Mathematical foundation and development route
 
-**[Four native-to-conventional representation horizons](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/4f9d7d3d9dc1f808605310bd4492993035524391/calculus).** Exact typed topological, calculus, geometry and holonomy bridges, with proof of the actual cut-stable quotient and metric recovery and a [G3 deck sign audit](papers/emk-recognition-geometry/DECK_CONVENTION_AUDIT.md). Written proofs, no new replay.
+**[Four native-to-conventional representation horizons](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/4f9d7d3d9dc1f808605310bd4492993035524391/calculus).** Exact typed topological, calculus, geometry and holonomy bridges, with proof of the actual cut-stable quotient and metric recovery and a [G3 deck sign audit](papers/emk-recognition-geometry/DECK_CONVENTION_AUDIT.md). The [companion G3 proof and replay](papers/emk-recognition-geometry/ACTUAL_DECK.md) checks the implemented inverse-fibre deck and preserves the historical evidence.
 
 Author: Monty Dabas. Updated: 17 October 2026.
 
