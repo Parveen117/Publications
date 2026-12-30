@@ -1,8 +1,9 @@
 name: Yang-Mills certified benchmark
 
+# Legacy aggregate benchmark is intentionally on-demand: YM37 (~16 min),
+# YM40 (~4 min) and the full historical replay are not routine PR gates.
+# The individual path-scoped YM theorem workflows remain unchanged.
 on:
-  push:
-  pull_request:
   workflow_dispatch:
 
 permissions:
