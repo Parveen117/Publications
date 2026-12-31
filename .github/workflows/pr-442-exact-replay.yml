@@ -1,0 +1,19 @@
+name: PR 442 written theorem integrity
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-circular-strip/THEOREM.md'
+      - '.github/workflows/pr-442-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: test -s 'papers/shunya-circular-strip/THEOREM.md'
+      - run: git diff --check HEAD^ HEAD
+      - run: git diff --exit-code

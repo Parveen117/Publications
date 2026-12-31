@@ -17,3 +17,6 @@ python -B PATH/certificate.py
 ```
 
 Exact synthetic replay: 8,192 fixed and 8,192 adaptive oracle comparisons (4,432 infeasible each); 256 box profiles with all 16 cost corners; 896 rank profiles; three multiplexer profiles with matched decision-tree optima. Negative controls include missing evidence, receipt blindness, restricted catalogue, hidden delayed memory, overlapping costs, overhead reversals and rebound. The small two-probe sweep has no strict adaptive advantage; the explicit three-probe multiplexer does versus fixed, ties matched adaptive, and reverses with enough setup overhead. No actual physical energy trials are included.
+
+
+**[31 December — Circular recognition checkpoint pilot](crd_checkpoint/README.md).** Exact relative additive checkpoints of declared categories, matched conventional omit-last comparison, negative controls and certificate. Apply existing REE event-set interval algebra to eight omitted uint64 payload bytes and encode/decode overhead. Matched conventional omission has the same byte cost; overhead may outweigh avoided raw payload cost. No physical energy saving claimed.
