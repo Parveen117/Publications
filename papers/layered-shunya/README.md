@@ -30,6 +30,12 @@ The first script checks the source extract against the existing pinned ILC certi
 
     python3.12 -B papers/layered-shunya/shunya-change-equivalence/verify.py --check
 
+## Absolute recognition depth and curvature (ARD-1–4)
+
+[Proof](absolute-recognition-depth/THEOREM.md) · [Verifier](absolute-recognition-depth/verify.py) · [Finite certificate](absolute-recognition-depth/CERTIFICATE.json) · [Dynamic EMK geometry](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/5c68d0486a47deceb52abfe1d1ad64af63433788/calculus/04-emk-connection/DYNAMIC_RECOGNITION_GEOMETRY.md). At native label one the first missed Chebyshev return and the monic absolute-energy defect have the same leading logarithmic rate. The inverse cost refers to absolute error in a specific marked reading with all other inputs fixed.
+
+    python3.12 -IB papers/layered-shunya/absolute-recognition-depth/verify.py --check
+
 ## Final stationary generator closure (SGC-1–7)
 
 [Full generator-closure proof](GENERATOR_CLOSURE.md) · [Exact dependency-free replay](verify_generator_closure.py)
