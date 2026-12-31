@@ -1,0 +1,65 @@
+{
+  "RH": "OPEN",
+  "actual_C_strictly_below_17": true,
+  "actual_C_upper": "17",
+  "actual_Taylor_tail_order_100_radius_6_over_5_strict_upper": "1/100000000000000000000000000",
+  "actual_anchor": "5329/4",
+  "actual_high_order_coefficients_evaluated": false,
+  "actual_unknown_winding_evaluated": false,
+  "coarse_mesh_rejected": true,
+  "finite_jet_negative_controls": [
+    {
+      "all_disk_dominance_bounds": true,
+      "degree": 2,
+      "initial_exact_jet_order": 1,
+      "off_seam_pair_by_written_rouche_proof": 1,
+      "same_coefficients_through_order": 1
+    },
+    {
+      "all_disk_dominance_bounds": true,
+      "degree": 3,
+      "initial_exact_jet_order": 2,
+      "off_seam_pair_by_written_rouche_proof": 1,
+      "same_coefficients_through_order": 2
+    },
+    {
+      "all_disk_dominance_bounds": true,
+      "degree": 6,
+      "initial_exact_jet_order": 5,
+      "off_seam_pair_by_written_rouche_proof": 1,
+      "same_coefficients_through_order": 5
+    },
+    {
+      "all_disk_dominance_bounds": true,
+      "degree": 9,
+      "initial_exact_jet_order": 8,
+      "off_seam_pair_by_written_rouche_proof": 1,
+      "same_coefficients_through_order": 8
+    }
+  ],
+  "new_foundational_assumptions": 0,
+  "pinned_SCAR_blob": "079ca82cb6a43bba3ee448541d7e17b7d92695b5",
+  "schema": "SAWC-1-6/rational-support/v1",
+  "scope": "Pinned arithmetic tail majorant and exact finite rational controls; no new zero height, no actual unknown winding or global closure.",
+  "status": "PASS",
+  "synthetic_distinct_real_roots": {
+    "H_upper": 0,
+    "S": 2,
+    "W": 2
+  },
+  "synthetic_double_vs_pair": [
+    {
+      "known_synthetic_H": 0,
+      "relative_upper": 1,
+      "sign_lower": 0,
+      "total_winding": 2
+    },
+    {
+      "known_synthetic_H": 1,
+      "relative_upper": 1,
+      "sign_lower": 0,
+      "total_winding": 2
+    }
+  ],
+  "synthetic_nonzero_error_accepted": true
+}
