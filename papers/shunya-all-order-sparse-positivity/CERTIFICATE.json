@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact rational controls and fresh outward prime\u2013Gamma intervals; no actual new zero, all-order positivity, infinite asymptotic or RH verification.",
+  "actual_source_sha256": "ece1c96809b3735a43f6f51156f81bff2fdd20d43be8473d3367a4216b7db810",
+  "old_source_sha256": "4e184a4f7d8bc12a41e6bfe96cf7b97eb32bbc17cf362c2cbfa12ea6c9ba4fb3",
+  "actual_sparse_checks_by_depth": {
+    "1": 528,
+    "2": 136,
+    "3": 55,
+    "4": 36,
+    "5": 21,
+    "6": 15,
+    "7": 10,
+    "8": 10,
+    "9": 6,
+    "10": 6,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "15": 3,
+    "16": 3,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1,
+    "21": 1,
+    "22": 1,
+    "23": 1,
+    "24": 1,
+    "25": 1,
+    "26": 1,
+    "27": 1,
+    "28": 1,
+    "29": 1,
+    "30": 1,
+    "31": 1,
+    "32": 1
+  },
+  "actual_sparse_total": 857,
+  "new_sparse_signs": 637,
+  "counts": {
+    "active_arc_necessary": 56,
+    "actual_deck_total_interval": 119,
+    "actual_deletion_interval_overlap": 738,
+    "actual_prime_cutoff": 1,
+    "actual_q0_positive": 1,
+    "actual_sparse_positive_sign": 857,
+    "ellipse_alignment": 37,
+    "ellipse_radial_identity": 100,
+    "ellipse_upper_bound": 37,
+    "exact_alignment_phase": 37,
+    "exact_phase_localization_identity": 700,
+    "exact_stochastic_deletion": 1332,
+    "exact_total_and_negative_mass": 74,
+    "exact_variation_ledger": 72,
+    "fresh_source_anchor_and_degree": 1,
+    "fresh_source_deck_digest": 1,
+    "fresh_sparse_count": 1,
+    "frozen_old_source_digest": 1,
+    "inherited_height_rate_upper": 1,
+    "joint_wedge_exponent": 7,
+    "lambda_cosh_squared": 100,
+    "model_real_deck": 1406,
+    "modeled_exponential_lower": 29,
+    "moving_anchor_bound": 100,
+    "native_interval_precision": 1,
+    "negative_finite_anchor_nonzero": 80,
+    "negative_mass_nonzero": 35,
+    "negative_model_eventual_negative": 1,
+    "negative_moving_anchor_masks_nonzero": 7,
+    "old_moment_overlap": 16,
+    "old_q0_overlap": 1,
+    "phase_polynomial_exact": 37,
+    "real_deck_constant": 37
+  },
+  "total": 6023,
+  "negative_controls": 123,
+  "synthetic_model_traces": [
+    {
+      "kind": "real",
+      "exact_trace": [
+        {
+          "N": 0,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 4,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 8,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 12,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 20,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 28,
+          "V": "1",
+          "L": "0"
+        },
+        {
+          "N": 36,
+          "V": "1",
+          "L": "0"
+        }
+      ],
+      "negative_degrees": 0
+    },
+    {
+      "kind": "nonreal",
+      "exact_trace": [
+        {
+          "N": 0,
+          "V": "5/4",
+          "L": "0"
+        },
+        {
+          "N": 4,
+          "V": "4387/2048",
+          "L": "1827/4096"
+        },
+        {
+          "N": 8,
+          "V": "318097/65536",
+          "L": "236177/131072"
+        },
+        {
+          "N": 12,
+          "V": "404942001555/34359738368",
+          "L": "361992328595/68719476736"
+        },
+        {
+          "N": 20,
+          "V": "40450686140499035535/576460752303423488",
+          "L": "39730110200119756175/1152921504606846976"
+        },
+        {
+          "N": 28,
+          "V": "4034090531443713827036820409/9671406556917033397649408",
+          "L": "4022001273247567535289758649/19342813113834066795298816"
+        },
+        {
+          "N": 36,
+          "V": "201420067849787254424369386250526063/81129638414606681695789005144064",
+          "L": "201318655801768996072249649994095983/162259276829213363391578010288128"
+        }
+      ],
+      "negative_degrees": 35
+    }
+  ]
+}
