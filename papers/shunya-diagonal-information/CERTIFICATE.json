@@ -1,0 +1,33 @@
+{
+  "scope": "Finite exact rational/integer identities and models only; actual Q, actual zero locations, infinite estimates and RH are not evaluated.",
+  "status": "PASS",
+  "counts": {
+    "balance_identity": 495,
+    "common_exact_prefix": 598,
+    "constant_source_jet": 160,
+    "depth_norm_enclosure": 46,
+    "inherited_cutoff_constant": 1,
+    "invariant_product": 495,
+    "modeled_backward_recursion": 100,
+    "modeled_energy_ledger": 100,
+    "modeled_telescoping": 100,
+    "multiplicity_jet_product": 480,
+    "negative_drop_denominator": 4059,
+    "negative_forward_backward_confusion": 80,
+    "negative_off_diagonal_zero": 36,
+    "negative_prefix_hypothesis": 1,
+    "negative_reflection_symmetry": 9,
+    "negative_unmarked_side_loss": 1,
+    "prime_diagonal_bridge": 4059,
+    "prime_overlap": 4059,
+    "prime_range": 4059,
+    "refinement_composition": 4455,
+    "same_actual_coefficients": 598,
+    "same_repair_difference": 3588,
+    "signed_loss": 495,
+    "tail_gain_cayley": 270,
+    "unique_maximum": 495
+  },
+  "total": 28839,
+  "negative_controls": 4186
+}

@@ -1,0 +1,120 @@
+{
+  "capsule": "EMK-G3 actual T1 deck / T2 correction",
+  "frozen_replay": "byte-identical",
+  "frozen_sha256": {
+    "../tests/test_emkg3.py": "7e17d8801b6d0d3bf2c45331091c9d75e17863b6b23cc9ccd428e95513b56f11",
+    "EMKG3_RESULT.json": "b9439313f184de6696547394c96b4b510691b99729a0ce01f9d4749a154481f7",
+    "EXPECTED_EMKG3.sha256": "de933075638dac49f1559a3ad29e4d4f3f47af816d9c582453f6f9a1e5b72123",
+    "emkg2_global_quotient_holonomy.py": "22110bf90e40ab838759fe34f12048417043404b8f8e04ccfa93704bca97fd1c",
+    "emkg3_helical_sheet_memory.py": "0a627fc63eb9b00b79871fdb0f4c39abdb0b9373c714a458badc6cb9dee9bb65"
+  },
+  "minus_scale_one_step": "-4/5",
+  "pitches": [
+    "3/5",
+    "2/25",
+    "2/5"
+  ],
+  "point_winding_pairs": 5880,
+  "points": 392,
+  "revision": "7761e93a2a2ba2e588d2a4438a1de3b2963ee294",
+  "verdict": "PASS",
+  "winding_samples": [
+    -1000000000001,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    1000000000001
+  ],
+  "witnesses": {
+    "-1": {
+      "deck_fibre_from_zero": [
+        3,
+        "2/5",
+        2
+      ],
+      "return_from_zero": [
+        3,
+        "-2/5",
+        -2
+      ],
+      "unwrapped_periods": [
+        "-3",
+        "-2/5"
+      ]
+    },
+    "-2": {
+      "deck_fibre_from_zero": [
+        0,
+        "4/5",
+        4
+      ],
+      "return_from_zero": [
+        0,
+        "-4/5",
+        -4
+      ],
+      "unwrapped_periods": [
+        "-6",
+        "-4/5"
+      ]
+    },
+    "0": {
+      "deck_fibre_from_zero": [
+        0,
+        "0",
+        0
+      ],
+      "return_from_zero": [
+        0,
+        "0",
+        0
+      ],
+      "unwrapped_periods": [
+        "0",
+        "0"
+      ]
+    },
+    "1": {
+      "deck_fibre_from_zero": [
+        3,
+        "-2/5",
+        -2
+      ],
+      "return_from_zero": [
+        3,
+        "2/5",
+        2
+      ],
+      "unwrapped_periods": [
+        "3",
+        "2/5"
+      ]
+    },
+    "2": {
+      "deck_fibre_from_zero": [
+        0,
+        "-4/5",
+        -4
+      ],
+      "return_from_zero": [
+        0,
+        "4/5",
+        4
+      ],
+      "unwrapped_periods": [
+        "6",
+        "4/5"
+      ]
+    }
+  }
+}

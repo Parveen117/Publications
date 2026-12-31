@@ -1,0 +1,95 @@
+{
+  "RH": "OPEN",
+  "actual_arithmetic": {
+    "G_s35_exact_zero_for_R_up_to": "9000000000000000000001190",
+    "RH": "OPEN",
+    "actual_off_line_integer_count": "NOT EVALUATED",
+    "new_s37_source": [
+      {
+        "cutoff": 1024,
+        "last": 1021,
+        "primes": 172,
+        "source_sha256": "ebfe7ae4504463251b6e03434a073b1a25e1bfc1bfeae54a54462d90aafd3e2e"
+      },
+      {
+        "cutoff": 2048,
+        "last": 2039,
+        "primes": 309,
+        "source_sha256": "35e83a4c77183331fc3593122b2875ecc1566aec9d564f31cdf8716ade0937c9"
+      }
+    ],
+    "relative_width_strict_upper": "1/18000000000000000000000000",
+    "s35_to_s37_I_nonnegative_upper": "2201/1500000000000",
+    "s35_to_s37_shift": "142",
+    "s37_V_nonnegative_upper": "804679000000000000000000000000000000000000000000000000/51467733240703694747866128949761641554401332608966086142807604580035999741817660955982045654381860785381944841",
+    "s37_a": "5329/4",
+    "s37_minus_qprime_interval": [
+      "1629113649334041306262213131296696000730550561796082817526740889609202083485471131459909109442266832161291601772863684567902329615209907750456778801140965560801813134787480550344913830060786400117419291681752311080953/666125000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "16291136493340413062622131312966960007305505617960828175267408896092020834854711314599091094422668383152843182113478859134929865328369112980644459371738015156572198573543584045017709973541196146067734355534347990912593/6661250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "s37_q_interval": [
+      "635404114082761663553902826540267179683967069246494890651945735555999996812563715505951180918294577597307961/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "635404114082761663553902826540267179683967069246494890651945735555999996812563715505951180918294578204940707/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "tail_G_and_I": "NOT EVALUATED"
+  },
+  "check_counts": {
+    "actual_V_upper": 1,
+    "actual_exact_silent_window": 1,
+    "actual_fixed_inherited_anchor": 1,
+    "actual_independent_prime_count": 2,
+    "actual_minus_qprime_factor": 1,
+    "actual_outward_full_tail_scope": 2,
+    "actual_outward_positive_intersection": 5,
+    "actual_prime_counts": 1,
+    "actual_relative_width_upper": 1,
+    "actual_tail_factor": 1,
+    "actual_tangent_crescent_area_upper": 1,
+    "actual_unit_moment": 1,
+    "fresh_actual_anchor_degree": 2,
+    "fresh_actual_cutoffs": 1,
+    "frozen_SRAE_scope": 1,
+    "negative_signed_returns_not_placement": 4,
+    "negative_zero_point_loses_one_sided_integer": 4,
+    "synthetic_arbitrarily_shrinking_area": 3,
+    "synthetic_colliding_marks_recovered": 2,
+    "synthetic_common_original_radius": 5,
+    "synthetic_complementary_path_act_and_integer_period": 3,
+    "synthetic_distinct_colliding_widths": 1,
+    "synthetic_exact_crescent_count": 20,
+    "synthetic_exact_relative_velocity": 4,
+    "synthetic_exact_residual_curvature": 4,
+    "synthetic_high_mark_limit": 1,
+    "synthetic_high_tiny_transverse_mark": 4,
+    "synthetic_microscopic_inverse": 5,
+    "synthetic_old_variance_from_act_profile": 1,
+    "synthetic_one_sided_integer_and_seam_multiplicity": 1,
+    "synthetic_positive_even_profile": 3,
+    "synthetic_positive_tiny_width": 4,
+    "synthetic_profile_first_moment": 1,
+    "synthetic_profile_second_moment": 1,
+    "synthetic_real_line_crescent_empty": 20,
+    "synthetic_tiny_area": 4,
+    "synthetic_two_rational_radii": 4
+  },
+  "definition_freeze_sha256": "c901ff7063548b7213e03c4546cdfcd02b2f03f48f9f63c39255857ef02d2353",
+  "frozen_sources_sha256": {
+    "papers/native-common-cone-limit/native_engine/native_operator.cjs": "304963cccf4320d76dd36147e5c15ad579e9d0496c86fb1f942543bc692e06a3",
+    "papers/native-infinite-layer-cut/source_layers.cjs": "a46967d9992a50fb4f52839130b05540126d247633f68752e5ebca949f754a07",
+    "papers/native-prime-innovation-window/full_source.cjs": "0a31da302a467333f005d77bb30e3d21a0bfcca7a2cc8aea91696bb15d78ed30",
+    "papers/native-prime-observation-closure/observation_adapter.cjs": "ddb8385edb0cec94b6634bfd8f1f08189dd5eb6a7b236d439f001b9ca51a9c0b",
+    "papers/native-prime-observer-sectors/observer_adapter.cjs": "b04c5c5346fbfaf1dec5cbaee5c875b3644abd0a1a0fdf5a55ac11fb4138f40f",
+    "papers/shunya-continuous-self-recognition/THEOREM.md": "52e5c39fb9a454146640343c149bfdb8392fd0d910285b8d468df647e87f44a0",
+    "papers/shunya-diagonal-information/THEOREM.md": "d93cc8b530d1210aeb749e5195b8d4887450ebe5aba477e482e151036d7bf5dd",
+    "papers/shunya-dynamic-relational-exactness/THEOREM.md": "b08760da80f1f1f0f52a59e30b04f888a4948411f09ddef08193f5a6d6f58f95",
+    "papers/shunya-recognition-act-exactness/CERTIFICATE.json": "f23d5f13100abf75cce9daa9a81e21545355c9f4623e405c7d023bcc974da7a8",
+    "papers/shunya-recognition-act-exactness/THEOREM.md": "94d4eead7026efcf7afc1ff29624d72b6860cc433f28efd2516e38f96b92a71e",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b"
+  },
+  "new_assertions": 121,
+  "new_foundational_assumptions": 0,
+  "remote_base": "50b35bd1ae7c0a364ff98f7edf2c79db7a957aa0",
+  "schema": "SCAR-1-7/v1",
+  "scope": "Derived complementary path acts and local integer transport detector; fresh actual prime-Gamma factors, inherited height window and exact finite synthetic controls. No actual unknown crescent count or all-tail closure.",
+  "status": "PASS"
+}

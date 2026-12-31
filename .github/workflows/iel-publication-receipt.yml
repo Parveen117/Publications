@@ -1,0 +1,71 @@
+name: IEL publication receipt
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - 'provenance/iel_publication/**'
+      - '.github/workflows/iel-publication-receipt.yml'
+      - 'GOVERNANCE.md'
+      - 'README.md'
+      - 'AGENTS.md'
+  push:
+    branches: [main]
+    paths:
+      - 'provenance/iel_publication/**'
+      - '.github/workflows/iel-publication-receipt.yml'
+      - 'GOVERNANCE.md'
+      - 'README.md'
+      - 'AGENTS.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  receipt-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact pinned candidate and its parent
+        run: git fetch --no-tags --depth=2 origin b2416e7428773856edc3f893cae06dcfd10414be
+      - name: Receipt controls in normal and optimized modes
+        run: |
+          python -B -m unittest discover -s provenance/iel_publication -p test_verify.py
+          python -OB -m unittest discover -s provenance/iel_publication -p test_verify.py
+      - name: Replay actual EMK-G3 candidate, not scientific proof
+        run: |
+          set -euo pipefail
+          for mode in -B -OB; do
+            python "$mode" provenance/iel_publication/verify.py provenance/iel_publication/emkg3_pilot.json \
+              --expected-candidate b2416e7428773856edc3f893cae06dcfd10414be \
+              --expected-digest 180dfb6bdb82482d863f5806f1d7186f5445f5fbda8d8155e20772ea9c729854 > "${RUNNER_TEMP}/iel${mode}.json"
+          done
+          cmp "${RUNNER_TEMP}/iel-B.json" "${RUNNER_TEMP}/iel-OB.json"
+          cat "${RUNNER_TEMP}/iel-B.json"
+          python - "${RUNNER_TEMP}/iel-B.json" <<'PY'
+          import json, sys
+          result = json.load(open(sys.argv[1]))
+          expected = {
+              "decision": "REQUEST_EVIDENCE",
+              "checked_artifact_count": 4,
+              "candidate_anchor_checked": True,
+              "receipt_anchor_checked": True,
+              "contradictions": [],
+              "minimal_missing_sets": [
+                  ["independent-lab-replay", "independent-proof-review"],
+                  ["independent-proof-review", "independent-replay"],
+              ],
+          }
+          for key, value in expected.items():
+              if result.get(key) != value:
+                  raise SystemExit(f"Mismatch for {key}: {result.get(key)!r}")
+          PY
+          git diff --exit-code

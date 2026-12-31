@@ -24,6 +24,12 @@ The first script checks the source extract against the existing pinned ILC certi
 **Why it matters:** the amount of minimal supplementary information, the intermediate reflection and the positive refinement cost no longer have to be assigned independently once the admitted positive source response and declared cut-action principle are fixed. Any physical realization still needs a source, observation protocol and physical calibration.
 
 
+## Śūnya–change equivalence (SCE-1–7, 30 December 2026)
+
+[Proofs and exact scope](shunya-change-equivalence/THEOREM.md) · [Python verifier](shunya-change-equivalence/verify.py) · [Certificate](shunya-change-equivalence/CERTIFICATE.json). The ordered short-seam cut pair and marked signed Cayley change are exactly invertible; the strict source response is recovered by Y=(I−A²)^(-1). ICT's scalar change germ and integrated return germ are mutually invertible without RH. The normalized jet through order 2N−1 reconstructs the admitted depth-N source cut, and the source-typed cut recovers that jet; a shorter prefix fails uniformly in the strict finite class. 664 exact controls (24 positive interval pivots from the frozen actual depth-8 source and eight sharp-prefix controls), reproducible in normal and optimized Python. No new source evaluation, all-order positivity, physical law or unmarked zero/change identity is claimed.
+
+    python3.12 -B papers/layered-shunya/shunya-change-equivalence/verify.py --check
+
 ## Final stationary generator closure (SGC-1–7)
 
 [Full generator-closure proof](GENERATOR_CLOSURE.md) · [Exact dependency-free replay](verify_generator_closure.py)
