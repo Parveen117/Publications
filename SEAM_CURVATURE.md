@@ -1,5 +1,7 @@
 # EMK Seam Curvature — controlled public terminology
 
+**[TCM radial/orientation separation](papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md#tcm-2--geometry-distinguish-signed-return-from-radial-neutrality).** On the RPT normal comparison carrier, the polar factorization gives an involutive orientation and an independent positive radial factor; flat closed transport need not be a positive isometry. This is not a new universal curvature definition.
+
 22 December 2026 · terminology and theorem navigation, not a new theorem, certificate, or manuscript edition.
 
 **Preferred public name: EMK Seam Curvature (native curvature).** Use “EMK Seam Curvature” on first mention, “seam curvature” subsequently when the carrier is clear, and retain the historically published names and exact theorem identifiers in citations. This names the framework's cut-graded, ordered-transport and recognition-curvature programme: the obstruction detected through a declared seam, route comparison and retained distinctions. It is not a claim that the word “seam” makes all mathematical curvature objects identical or that familiar connection/commutator identities are new. The terminology has existing provenance: [T43 §9, Eq. (9.4)](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/894e64c811b0a5344b266d70bf19308008131f0e/theorum/43_bilateral_jet_flow_recognition_capstone_theorem.md#9-seam-curvature-consumed-by-the-jet-observer) explicitly calls its observed operator coefficient seam curvature.

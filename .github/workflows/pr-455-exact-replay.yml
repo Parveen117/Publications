@@ -1,0 +1,24 @@
+name: PR 455 exact certificate replay
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-heat-rank/CERTIFICATE.json'
+      - 'papers/shunya-heat-rank/THEOREM.md'
+      - 'papers/shunya-heat-rank/verify.py'
+      - '.github/workflows/pr-455-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B 'papers/shunya-heat-rank/verify.py' > /tmp/pr-455-normal.json
+      - run: python -OB 'papers/shunya-heat-rank/verify.py' > /tmp/pr-455-optimized.json
+      - run: cmp 'papers/shunya-heat-rank/CERTIFICATE.json' /tmp/pr-455-normal.json
+      - run: cmp /tmp/pr-455-normal.json /tmp/pr-455-optimized.json
+      - run: git diff --exit-code
