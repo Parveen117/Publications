@@ -4,6 +4,17 @@
 
 <!-- latest-research-navigation:start -->
 
+## Flagship mathematics — 31 December: Circular Recognition and Minimum Memory
+
+**Recognize the return without forgetting the change.** [CRD-1–8 exact theorem](papers/emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md) · [Python replay](papers/emk-recognition-geometry/certificates/crd_circular_recognition.py) · [100-check exact certificate](papers/emk-recognition-geometry/certificates/CRD_RESULT.json).
+
+\[ C_b C_a(x)=x+(b-a),\qquad m_{\min}=\operatorname{rank}\begin{pmatrix}V\\U\end{pmatrix}-\operatorname{rank}(V). \]
+
+Here two individually reversible complementary cuts generate directed transport on the declared affine fibre. In the corrected EMK-G3 example two circuits return the visible phase but advance support by 4/5 and sheet by 4. On a finitely generated additive transport lattice, the rank difference is the exact necessary and sufficient number of additional integer additive readings for full operation reconstruction, with phase and orientation retained where needed. Phase-only recognition needs one extra channel on the G3 single-circuit orbit; exact phase plus support needs none. Changing generators, denominators or measurement precision can change the contract.
+
+**Global relevance:** AI state retention, reconstructible ledger checkpoints, network transport and recognition energy economy can use this theorem when their additive generator and visible-readout contracts are established. It does not itself prove savings in bytes, joules, or transaction-security guarantees, and is independent of RH.
+
+
 ## Flagship applications — recognition before commitment
 
 **[Recognition Energy Economy (REE-1–7)](papers/recognition-energy-economy/README.md) — global energy application.** One common mathematical framework for avoiding redundant evidence acquisition, storage and reconstruction, computation, AI retrieval, network repair and ledger verification while preserving the same service and necessary complementary memory. Exact finite cost bounds, matched conventional optima, negative controls, separate physical-joule admission and six hardware benchmark lanes; no measured global energy reduction claimed.
@@ -53,6 +64,8 @@ The current route starts with **Śūnya, invariant change and recognition closur
 **Reading order:** start with the applications above, then [Recognition Kernel current calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/main/calculus), [Publications current mathematics](https://github.com/Monty-Dabas/Publications/blob/main/README.md#current-mathematics-and-physics--2830-december-2026) and [Physics Derivations](https://github.com/Monty-Dabas/Recognition-Physics-Derivations). Older standalone Morphic Algebra, Morphic Calculus, early EMK geometry and recognition-seam manuscripts remain valuable provenance and foundational references; they are not the default route to the latest version. Preserve their exact source revisions and use the newer proof and certificate when the result has been extended or corrected. The older 20 December index remains a dated snapshot, not the current frontier.
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
+
+**31 December — Circular Recognition Dynamics (CRD-1–8; independent of RH).** [Proof](papers/emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md) · [Exact rational verifier](papers/emk-recognition-geometry/certificates/crd_circular_recognition.py) · [100-check certificate](papers/emk-recognition-geometry/certificates/CRD_RESULT.json). Complementary affine involutions compose into directed translations; the corrected EMK-G3 circuit has an exact signed two-cut factorization on its compatible fibre. The alternating normal form, order commutator and two-torsion origin obstruction retain hidden return data. Finite cut-network loop reconstruction and the exact minimum relative additive ledger rank distinguish phase closure from operator closure. Fixed-lattice refinement stabilizes; unbounded dyadic denominators and the positive-pairing/robustness obstruction delimit the result. No physical-law assumption, RH claim, or modification of the frozen dynamic cut or EMK-G3 evidence.
 
 **31 December — Śūnya dyadic refinement for Navier–Stokes and quantum gravity.** [NS49: signed off-plane dyadic ledger](papers/navier-stokes-cut-memory/NS49_DYADIC_OFFPLANE_LEDGER.md) · [QG-SDR: adaptive tidal reconstruction and interaction selector](papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_REFINEMENT.md). For actual periodic Navier–Stokes, each fixed/coarse heat scale is energy-paid while the compensated signed ultraviolet aggregate is the remaining continuation gate; an actual Fourier pair has identical complete instantaneous spectral energy and opposite stretching. In the supplied gravity sectors, positive nested curvature budgets, noise-aware tidal comparison and the sharp-cost marked-focus obstruction distinguish balance from response. Exact finite certificates: [NS49](papers/navier-stokes-cut-memory/NS49_CERTIFICATE.json) (1,498 checks) · [QG-SDR](papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_CERTIFICATE.json) (5,153 checks). Global Navier–Stokes regularity and native unrestricted quantum gravity remain open.
 
