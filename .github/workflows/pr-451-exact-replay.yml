@@ -1,0 +1,25 @@
+name: PR 451 exact certificate replay
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'papers/shunya-arithmetic-abel-inertia/CERTIFICATE.json'
+      - 'papers/shunya-arithmetic-abel-inertia/THEOREM.md'
+      - 'papers/shunya-arithmetic-abel-inertia/verify.py'
+      - '.github/workflows/pr-451-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B 'papers/shunya-arithmetic-abel-inertia/verify.py' > /tmp/saai-normal.json
+      - run: python -OB 'papers/shunya-arithmetic-abel-inertia/verify.py' > /tmp/saai-optimized.json
+      - run: cmp 'papers/shunya-arithmetic-abel-inertia/CERTIFICATE.json' /tmp/saai-normal.json
+      - run: cmp /tmp/saai-normal.json /tmp/saai-optimized.json
+      - run: git diff --exit-code

@@ -1,0 +1,140 @@
+{
+  "actual_rational_bound_depths": [
+    {
+      "depth": 1,
+      "minimum_gap": "7/144000000000000000000000000",
+      "minimum_mode_weight": "14641/23887872000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "8",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 2,
+      "minimum_gap": "7/2304000000000000000000000000",
+      "minimum_mode_weight": "14641/6115295232000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "128",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 3,
+      "minimum_gap": "7/36864000000000000000000000000",
+      "minimum_mode_weight": "14641/1565515579392000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "2048",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 4,
+      "minimum_gap": "7/589824000000000000000000000000",
+      "minimum_mode_weight": "14641/400771988324352000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "32768",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 5,
+      "minimum_gap": "7/9437184000000000000000000000000",
+      "minimum_mode_weight": "14641/102597629011034112000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "524288",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 6,
+      "minimum_gap": "7/150994944000000000000000000000000",
+      "minimum_mode_weight": "14641/26264993026824732672000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "8388608",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 7,
+      "minimum_gap": "7/2415919104000000000000000000000000",
+      "minimum_mode_weight": "14641/6723838214867131564032000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "134217728",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 8,
+      "minimum_gap": "7/38654705664000000000000000000000000",
+      "minimum_mode_weight": "14641/1721302583005985680392192000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "2147483648",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 9,
+      "minimum_gap": "7/618475290624000000000000000000000000",
+      "minimum_mode_weight": "14641/440653461249532334180401152000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "34359738368",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 10,
+      "minimum_gap": "7/9895604649984000000000000000000000000",
+      "minimum_mode_weight": "14641/112807286079880277550182694912000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "549755813888",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 11,
+      "minimum_gap": "7/158329674399744000000000000000000000000",
+      "minimum_mode_weight": "14641/28878665236449351052846769897472000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "8796093022208",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 12,
+      "minimum_gap": "7/2533274790395904000000000000000000000000",
+      "minimum_mode_weight": "14641/7392938300531033869528773093752832000000000000000000000000000000000000000000000000",
+      "return_numerator_scale": "140737488355328",
+      "schur_bound": "minimum_mode_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    }
+  ],
+  "arithmetic": "fractions.Fraction; no floats, assert or third-party libraries",
+  "check_counts": {
+    "IRH1.distinct_synthetic_support": 3,
+    "IRH1.energy_sequence": 3,
+    "IRH2.full_strict": 3,
+    "IRH2.self_adjoint": 80,
+    "IRH2.strict_forms": 80,
+    "IRH3.cayley": 16,
+    "IRH3.graph_reflections": 16,
+    "IRH3.graph_return": 16,
+    "IRH3.graph_weighted": 16,
+    "IRH3.innovation": 16,
+    "IRH3.innovation_hs": 16,
+    "IRH3.nesting": 16,
+    "IRH3.residue_nonzero": 16,
+    "IRH3.residue_rank_one": 16,
+    "IRH3.square_support": 16,
+    "IRH3.weighted_projection": 16,
+    "IRH4.cumulative": 16,
+    "IRH4.norm_one": 16,
+    "IRH4.orthogonality": 36,
+    "IRH4.rank_budget": 16,
+    "IRH5.next_moment": 16,
+    "IRH5.positive_schur": 16,
+    "IRH5.prefix": 16,
+    "IRH5.return_prefix": 16,
+    "IRH5.sharp_return": 16,
+    "IRH6.adjacent_gap": 78,
+    "IRH6.deficit_lower": 1,
+    "IRH6.deficit_upper": 1,
+    "IRH6.inherited_count_lower": 1,
+    "IRH6.interior_band": 90,
+    "IRH6.positive_actual_bound": 12,
+    "IRH6.rational_deficit": 810,
+    "IRH6.rational_mode_enclosure": 810,
+    "IRH7.exterior_prefix": 16,
+    "IRH7.finite_extension_depth": 48,
+    "IRH7.finite_extension_prefix": 48,
+    "IRH7.finite_mass": 16,
+    "IRH7.finite_terminates": 16,
+    "IRH7.infinite_has_new_reading": 16,
+    "IRH7.uniform_strict_extension": 16,
+    "IRH8.finite_periodic": 1,
+    "IRH8.finite_saturation": 1
+  },
+  "frozen_main": "fe7fd904a964be308641d2752cb1bcdb9eb5469c",
+  "rcg_head": "c31690bfd6c0146d32cff7bf632650b46e8c865e",
+  "sce_head": "e8d02901bf227b20e96e167fe37195ba4b86735d",
+  "scope": "exact synthetic finite algebra plus explicit rational actual-source band-bound replay dependent on the frozen SII analytic count and tail bounds; no new xi evaluation or RH positivity",
+  "synthetic_source_families": 3,
+  "theorems": "IRH-1--8",
+  "total_checks": 2490
+}

@@ -1,0 +1,26 @@
+name: Shunya complementary minimum exact certificate
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-complementary-minimum/**'
+      - 'papers/shunya-universal-cut-identity/THEOREM.md'
+      - 'papers/shunya-maximum-information-necessity/THEOREM.md'
+      - 'papers/shunya-diagonal-information/THEOREM.md'
+      - 'papers/shunya-all-order-sparse-positivity/**'
+      - 'papers/yang-mills-certified-benchmark/YM77_PHYSICAL_SMEARING_AND_CONTINUUM_SURVIVAL.md'
+      - 'papers/yang-mills-certified-benchmark/YM93_BOCHNER_CONTINUATION.md'
+      - 'papers/einstein-wilson-observations/JOINT_LIMIT.md'
+      - '.github/workflows/shunya-complementary-minimum.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python papers/shunya-complementary-minimum/verify.py
+      - run: python -O papers/shunya-complementary-minimum/verify.py

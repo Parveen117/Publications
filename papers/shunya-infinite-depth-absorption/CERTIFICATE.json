@@ -1,0 +1,96 @@
+{
+  "RH": "OPEN",
+  "actual_bounds": {
+    "s29": {
+      "C": "70682926527739574025002308259103975272714285090102869979276570598366588857126000000000000000000000000/66883654770838921506246690886207950545428570364574408915773451724756640578413963702643800996398519031",
+      "C_strict_upper": "2",
+      "all_depth_factor": "beta_upper^(2m)*(1+2m)^2",
+      "base_E_strict_upper": "(1/2)*1e-4243",
+      "base_capacity_strict_upper": "1/10",
+      "beta": "5776000000000000000000000000/63999999999999999999999999999999999999999999869679",
+      "beta_strict_upper": "1/10000000000000000000000",
+      "rho": "361/8000000000000000000000000"
+    },
+    "s31": {
+      "C": "229012681949876219841012404493840011400417862389866452411374587834729113132364400000000000000000000000/216703041457518105680245606478880022800835725563256443090045535133125480660659210305411625910052519199",
+      "C_strict_upper": "2",
+      "all_depth_factor": "beta_upper^(2m)*(1+2m)^2",
+      "base_E_strict_upper": "(1/2)*1e-4224",
+      "base_capacity_strict_upper": "1/10",
+      "beta": "535824000000000000000000000000/5183999999999999999999999999999999999999999986154159",
+      "beta_strict_upper": "1/5000000000000000000000",
+      "rho": "3721/72000000000000000000000000"
+    }
+  },
+  "actual_predecessor_envelope_assertions": 108744,
+  "check_counts": {
+    "actual_SIMA_envelope_replay": 2,
+    "actual_base_capacity": 2,
+    "actual_base_exponent": 2,
+    "actual_extension_beta": 2,
+    "actual_extension_comparison": 16,
+    "actual_extension_decreasing": 16,
+    "actual_extension_derivative_constant": 2,
+    "actual_improved_finite_factor": 2,
+    "actual_moment_deck_hash": 2,
+    "actual_upper_bound_is_not_equality": 16,
+    "actual_windows": 1,
+    "synthetic_adjacent_capacity_nonzero": 45,
+    "synthetic_adjacent_phase_lower": 45,
+    "synthetic_exact_rank_one_capacity": 48,
+    "synthetic_exact_trace_conservation": 48,
+    "synthetic_extension_bound": 9,
+    "synthetic_finite_absorption_not_uniform": 3,
+    "synthetic_last_cardinal_ratio": 45,
+    "synthetic_projection_not_source_annihilation": 3,
+    "synthetic_real_source_zero_residual_and_capacity": 8,
+    "synthetic_residual_positive_decreasing": 48,
+    "synthetic_residual_upper": 48,
+    "synthetic_single_coordinate_lower_bound": 48,
+    "synthetic_sparse_nonreal_positive_real_weight": 3,
+    "synthetic_two_coordinate_lower": 48
+  },
+  "frozen_sources_sha256": {
+    "RH_CONJUGATE_CANCELLATION_INDEX.md": "a27c87647590c13fc6a07e877314809883912428414007f889afe7b9e5343df5",
+    "RH_QUADRATIC_PHASE_WINDOW.md": "093c891affe2ef122e316dbcc3ef71c297e17f7da4580677b05c34983a97404c",
+    "papers/layered-shunya/prime-gamma-flux/SIGNED_GAP.md": "35d4e63d350e5c49487531b2ae240b17a877258e69bf999e6ba22a7fabf8c429",
+    "papers/shunya-all-order-sparse-positivity/ACTUAL_MOMENTS.json": "ece1c96809b3735a43f6f51156f81bff2fdd20d43be8473d3367a4216b7db810",
+    "papers/shunya-all-order-sparse-positivity/THEOREM.md": "c556e845fb78aebc45f95cc3f28e7bf13742e0fdfd2cec4b688450e767b81335",
+    "papers/shunya-intrinsic-attainment/CERTIFICATE.json": "5421154be3da329a1a5f2c6713417cb17ffe0be0c79d9e8836d3a415b72a1e0a",
+    "papers/shunya-intrinsic-attainment/THEOREM.md": "d292959d11fa01f745de70a9295f4c2621a75e2ba1dd6d239905c3fbe542f7eb",
+    "papers/shunya-intrinsic-attainment/verify.py": "be788b8e05d9cdd88fd0ac644adb04c70f90cae5b2065cc3edd17128ca2429e3",
+    "papers/shunya-intrinsic-minimum/ACTUAL_MOMENTS_S31.json": "9414806d81feb5cad03e68a7b1628ec8366115775f7fc2ece99bf5d608b09ba3",
+    "papers/shunya-intrinsic-minimum/THEOREM.md": "de890b4b58dbc19bb2573b837675d569f20565dddb3e65040be643f6266b3829",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b"
+  },
+  "new_assertions": 512,
+  "new_foundational_assumptions": 0,
+  "radial_source_closure": "OPEN",
+  "remote_base": "8a81aebd2c8e1ca32511aeffda7929402b86c9ce",
+  "schema": "SIDA-1-7/v1",
+  "scope": "Exact fraction envelope arithmetic; projection and capacity identities on synthetic data. Infinite results are analytic proofs. No new zero-height verification.",
+  "status": "PASS",
+  "synthetic_negative_controls": {
+    "1": {
+      "depth": 16,
+      "final_capacity_above_one": true,
+      "initial_capacity_below_one": true,
+      "negative_source_trace_nonzero": true,
+      "residual_strictly_decreasing_positive": true
+    },
+    "2": {
+      "depth": 16,
+      "final_capacity_above_one": true,
+      "initial_capacity_below_one": true,
+      "negative_source_trace_nonzero": true,
+      "residual_strictly_decreasing_positive": true
+    },
+    "3": {
+      "depth": 16,
+      "final_capacity_above_one": true,
+      "initial_capacity_below_one": true,
+      "negative_source_trace_nonzero": true,
+      "residual_strictly_decreasing_positive": true
+    }
+  }
+}

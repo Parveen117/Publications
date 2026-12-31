@@ -1,0 +1,96 @@
+{
+  "schema": "iel-publication-receipt/1",
+  "repository": "Monty-Dabas/Publications",
+  "base": "c4eb74cc1490791899050e1e686cd11799507319",
+  "candidate": "b2416e7428773856edc3f893cae06dcfd10414be",
+  "tree": "b37cc58fa7a130d9ccf071f9c6cccc5fa8f89657",
+  "claim": {
+    "id": "EMK-G3-review-pilot",
+    "statement": "Record the corrected inverse-fibre deck invariance result, retain its historical checks, and require independent written proof review and independent replay under this pilot review contract.",
+    "scope": "Pinned T1 constant-pitch deck only; no new numerical replay, independent proof review, physical evidence or general geometry claim."
+  },
+  "previous_receipt_sha256": null,
+  "nodes": [
+    {
+      "id": "corrected-proof",
+      "kind": "evidence",
+      "state": "PASS",
+      "evidence_class": "artifact_presence",
+      "record": "Corrected written derivation located in the candidate Git tree; not a new proof review.",
+      "artifacts": [
+        {
+          "path": "papers/emk-recognition-geometry/ACTUAL_DECK.md",
+          "git_blob": "e812b0fe8945165fe3713be93cf9eb334bcda484",
+          "sha256": "5c65dd94735b47c367cd50c9011c861a4b4d17ad91dd354c4be27cf93551b432"
+        }
+      ]
+    },
+    {
+      "id": "recorded-replay",
+      "kind": "evidence",
+      "state": "PASS",
+      "evidence_class": "recorded_replay",
+      "record": "Merged candidate contains the historical exact replay certificate and source; not executed in this pilot.",
+      "artifacts": [
+        {
+          "path": "papers/emk-recognition-geometry/certificates/EMKG3_ACTUAL_DECK_RESULT.json",
+          "git_blob": "8f5a8735f3a4745810fc95b9235c5677b1bf5a7e",
+          "sha256": "7e0c49d7821605a8d049364be17fba25364794678417b53080caadc128e02f35"
+        },
+        {
+          "path": "papers/emk-recognition-geometry/certificates/emkg3_actual_deck.py",
+          "git_blob": "77735be617268ad6deba4f72be1704d8dd928ef2",
+          "sha256": "600240ea0395400c7e1a1eccb1fc2d29c9c10027c702ea34a94a621fdaa5b551"
+        },
+        {
+          "path": "papers/emk-recognition-geometry/tests/test_emkg3_actual_deck.py",
+          "git_blob": "f0409e656ccc1eaece33aa8221ba2f2e521086c5",
+          "sha256": "7707d043c3a761a2824bdc9ee7d7e3d855d7dd3f2b6bc5f706ba2ce2bb8e5f11"
+        }
+      ]
+    },
+    {
+      "id": "independent-proof-review",
+      "kind": "evidence",
+      "state": "MISSING",
+      "evidence_class": "external_review",
+      "record": "Obtain independent scoped proof assessment and retain its review artifact.",
+      "artifacts": []
+    },
+    {
+      "id": "independent-replay",
+      "kind": "evidence",
+      "state": "MISSING",
+      "evidence_class": "independent_replay",
+      "record": "Obtain independently executed replay of the documented target and retain its actual result.",
+      "artifacts": []
+    },
+    {
+      "id": "independent-lab-replay",
+      "kind": "evidence",
+      "state": "MISSING",
+      "evidence_class": "independent_replay",
+      "record": "Alternative independent replay route: a separately controlled verification environment records the exact command and outcome; not a substitute for written proof review.",
+      "artifacts": []
+    },
+    {
+      "id": "review",
+      "kind": "gate",
+      "alternatives": [
+        [
+          "corrected-proof",
+          "recorded-replay",
+          "independent-proof-review",
+          "independent-replay"
+        ],
+        [
+          "corrected-proof",
+          "recorded-replay",
+          "independent-proof-review",
+          "independent-lab-replay"
+        ]
+      ]
+    }
+  ],
+  "root": "review"
+}

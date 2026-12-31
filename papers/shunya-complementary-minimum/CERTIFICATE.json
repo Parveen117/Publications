@@ -1,0 +1,38 @@
+{
+  "actual_inherited_constants": {
+    "YM93_dimensionless_gap_floor": "16/125",
+    "fixed_spatial_J3_dyadic_band_lower": "4381/93750",
+    "native_fixed_anchor_budget_strict_upper": "12e-48",
+    "physical_gap_floor_in_units_c_over_a": "32/25"
+  },
+  "check_counts": {
+    "UV_IR_controls": 16,
+    "complementary_projection": 722,
+    "dyadic_telescope": 3510,
+    "kernel_enclosures": 96,
+    "native_radial_bound": 4,
+    "radial_negative_control": 180,
+    "source_constants": 7,
+    "two_cut": 68,
+    "unseen_gap_control": 4
+  },
+  "frozen_base_commit": "1b6eaac7da37fb2f7a8ba3a7e6ee5a600d29ab8b",
+  "schema": "SCME-1-7/v1",
+  "scope": "Exact finite rational regression and source integrity; no new computed zeta zeros or physical vacuum simulation.",
+  "source_sha256": {
+    "papers/einstein-wilson-observations/JOINT_LIMIT.md": "37dc74bc0ee2c50336046860f17199bc25e1b3a5b79047e82df9feb1517c061c",
+    "papers/shunya-all-order-sparse-positivity/ACTUAL_MOMENTS.json": "ece1c96809b3735a43f6f51156f81bff2fdd20d43be8473d3367a4216b7db810",
+    "papers/shunya-all-order-sparse-positivity/THEOREM.md": "c556e845fb78aebc45f95cc3f28e7bf13742e0fdfd2cec4b688450e767b81335",
+    "papers/shunya-diagonal-information/THEOREM.md": "d93cc8b530d1210aeb749e5195b8d4887450ebe5aba477e482e151036d7bf5dd",
+    "papers/shunya-maximum-information-necessity/THEOREM.md": "511f88437345dd719bce490fbd84fa102a0e86aee8bac219c1efbc1d15acff69",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b",
+    "papers/yang-mills-certified-benchmark/YM77_PHYSICAL_SMEARING_AND_CONTINUUM_SURVIVAL.md": "4d9ba6257ad0e8726f0c6ab6d18e55eb15e78502d1d0addd15d6c1f99b519be1",
+    "papers/yang-mills-certified-benchmark/YM93_BOCHNER_CONTINUATION.md": "48aa56db40e9df939c0bec3417e4961100d270c8535904b1da3321e2e7a091ac"
+  },
+  "status": {
+    "RH": "OPEN",
+    "continuum_YM": "OPEN",
+    "new_foundational_assumptions": 0
+  },
+  "total_checks": 4607
+}
