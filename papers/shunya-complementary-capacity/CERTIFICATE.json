@@ -1,0 +1,80 @@
+{
+  "RH": "OPEN",
+  "SIDA_replayed_assertions": 512,
+  "SIMA_actual_replayed_assertions": 108744,
+  "actual_164_bounds": {
+    "s29": {
+      "C_strict_upper": "121/120",
+      "eta_strict_upper": "1/11",
+      "gap_strict_lower": "10/11"
+    },
+    "s31": {
+      "C_strict_upper": "121/120",
+      "eta_strict_upper": "1/11",
+      "gap_strict_lower": "10/11"
+    }
+  },
+  "check_counts": {
+    "actual_164_cut_capacity_bounds": 2,
+    "actual_164_relative_capacity_bound": 2,
+    "actual_SIDA_exact_replay": 1,
+    "axis_swap": 1,
+    "balanced_dual_inverse": 6,
+    "balanced_swap_invariance": 6,
+    "capacity_formula": 6,
+    "coupling_invariance": 16,
+    "diagonal_projectors": 1,
+    "double_legendre_involution": 8,
+    "flat_stable_no_uniform_gap": 5,
+    "odd_orientation": 1,
+    "post_hessian": 8,
+    "potential_exchange": 16,
+    "raw_exchange_not_positive": 2,
+    "raw_swap_invariant": 6,
+    "reciprocal_capacity_ratio": 16,
+    "saturation_formula": 6,
+    "signed_caloric_mechanical_exchange": 16,
+    "synthetic_distinct_narrow_pairs": 3,
+    "synthetic_generalized_coupling": 9,
+    "synthetic_matrix_double_legendre": 9,
+    "synthetic_modal_second_trace": 21,
+    "synthetic_modal_trace": 21,
+    "synthetic_operator_capacity": 9,
+    "synthetic_operator_reciprocal": 9,
+    "synthetic_pair_gram_psd": 21,
+    "synthetic_positive_swap": 9,
+    "synthetic_positive_two_leg_decomposition": 9,
+    "synthetic_two_independent_modes": 3,
+    "synthetic_two_modes_capacity_above_one": 3
+  },
+  "frozen_sources_sha256": {
+    "RH_SHUNYA_POTENTIAL.md": "7fe7136fa7553ec64d011200658c60e7d6ad1788329c7a3d9505f2b8b9497315",
+    "papers/native-relational-zero-coherence/THEOREM.md": "5ac72253c81ba4472968f354afab40e1b60c17fafcd7a3cb6262f306b94425a5",
+    "papers/native-thermodynamic-curvature/THEOREM.md": "a01db1d145ad6155632aa2c7e239114c4e4c736dd2b814f059d5c3d3945fda29",
+    "papers/shunya-infinite-depth-absorption/CERTIFICATE.json": "04f290b0a8a414f8e60374b07423ee45513f6aec78e8c33866a86bfea4addd1c",
+    "papers/shunya-infinite-depth-absorption/THEOREM.md": "8e8140787fc68856e1060d82d4844858cf3e99ab18aff2edf284c036fc94ca4a",
+    "papers/shunya-infinite-depth-absorption/verify.py": "05f5581dccf3279f4a9d483e92bf2655027bf65bbc46981caca3ebdc0c7e37de",
+    "papers/thermo-compass-foundations/THEOREM.md": "783caecc1d6d0156576f07d0fea4d3f14c9c4124d1a901aaa1ac0b48c54fd7c4"
+  },
+  "new_assertions": 251,
+  "new_foundational_assumptions": 0,
+  "radial_source_closure": "OPEN",
+  "remote_base": "d78cc358b60f1190f51f6b0977636ac849e08df4",
+  "schema": "SCC-1-7/v1",
+  "scope": "Exact rational adapters and synthetic controls; actual inherited prime-Gamma envelope. Infinite results analytic, no new ordinates.",
+  "status": "PASS",
+  "synthetic_multi_pair_controls": {
+    "1": {
+      "depth": 12,
+      "two_independent_capacity_modes_gt_1": true
+    },
+    "2": {
+      "depth": 12,
+      "two_independent_capacity_modes_gt_1": true
+    },
+    "3": {
+      "depth": 12,
+      "two_independent_capacity_modes_gt_1": true
+    }
+  }
+}

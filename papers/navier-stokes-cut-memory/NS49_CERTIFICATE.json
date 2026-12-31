@@ -1,0 +1,35 @@
+{
+  "actual_fourier": {
+    "energy": 16,
+    "opposite_residual": 0,
+    "opposite_stretching": -8,
+    "palinstrophy": 384,
+    "positive_residual": 5,
+    "stretching": 8
+  },
+  "actual_fourier_positive_mode_transfers": [
+    -4,
+    3,
+    1
+  ],
+  "counts": {
+    "AEG_one_missing_direction": 1,
+    "actual_cut": 12,
+    "actual_fourier_totals": 1,
+    "actual_residual_collision": 1,
+    "coarse_viscous_budget": 440,
+    "divergence_free": 12,
+    "dyadic_telescope": 440,
+    "energy_cancellation": 2,
+    "individual_actual_transfers": 1,
+    "positive_heat_slots": 440,
+    "positive_part_lipschitz": 121,
+    "rectification_not_identity": 1,
+    "source_pair_flip": 1,
+    "source_sign_flip": 1,
+    "unsmoothed_source_cancellation": 24
+  },
+  "scope": "Exact finite algebra and initial Fourier datum; no nonlinear time simulation, regularity or blowup proof.",
+  "status": "PASS",
+  "total": 1498
+}
