@@ -1,0 +1,32 @@
+name: Circular recognition dynamics exact replay
+on:
+  pull_request:
+    paths:
+      - 'papers/emk-recognition-geometry/**'
+      - '.github/workflows/circular-recognition-dynamics.yml'
+      - 'README.md'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/emk-recognition-geometry/**'
+      - '.github/workflows/circular-recognition-dynamics.yml'
+      - 'README.md'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Byte-identical normal and optimized exact replay
+        working-directory: papers/emk-recognition-geometry/certificates
+        run: |
+          cp CRD_RESULT.json /tmp/crd-expected.json
+          python -B crd_circular_recognition.py
+          cmp /tmp/crd-expected.json CRD_RESULT.json
+          python -OB crd_circular_recognition.py
+          cmp /tmp/crd-expected.json CRD_RESULT.json
+          git diff --exit-code

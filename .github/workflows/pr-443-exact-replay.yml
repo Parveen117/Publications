@@ -1,0 +1,22 @@
+name: PR 443 exact certificate replay
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-arithmetic-winding-certificate/THEOREM.md'
+      - 'papers/shunya-arithmetic-winding-certificate/verify.py'
+      - 'papers/shunya-arithmetic-winding-certificate/CERTIFICATE.json'
+      - '.github/workflows/pr-443-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B 'papers/shunya-arithmetic-winding-certificate/verify.py'
+      - run: git diff --exit-code -- 'papers/shunya-arithmetic-winding-certificate/CERTIFICATE.json'
+      - run: git diff --exit-code

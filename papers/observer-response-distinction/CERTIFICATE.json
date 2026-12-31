@@ -1,0 +1,151 @@
+{
+  "actual_rational_bounds": [
+    {
+      "depth": 1,
+      "minimum_delay_deficit": "1/192000000000000000000000000",
+      "minimum_gap": "7/144000000000000000000000000",
+      "minimum_weight": "14641/23887872000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 2,
+      "minimum_delay_deficit": "1/3072000000000000000000000000",
+      "minimum_gap": "7/2304000000000000000000000000",
+      "minimum_weight": "14641/6115295232000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 3,
+      "minimum_delay_deficit": "1/49152000000000000000000000000",
+      "minimum_gap": "7/36864000000000000000000000000",
+      "minimum_weight": "14641/1565515579392000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 4,
+      "minimum_delay_deficit": "1/786432000000000000000000000000",
+      "minimum_gap": "7/589824000000000000000000000000",
+      "minimum_weight": "14641/400771988324352000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 5,
+      "minimum_delay_deficit": "1/12582912000000000000000000000000",
+      "minimum_gap": "7/9437184000000000000000000000000",
+      "minimum_weight": "14641/102597629011034112000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 6,
+      "minimum_delay_deficit": "1/201326592000000000000000000000000",
+      "minimum_gap": "7/150994944000000000000000000000000",
+      "minimum_weight": "14641/26264993026824732672000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 7,
+      "minimum_delay_deficit": "1/3221225472000000000000000000000000",
+      "minimum_gap": "7/2415919104000000000000000000000000",
+      "minimum_weight": "14641/6723838214867131564032000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 8,
+      "minimum_delay_deficit": "1/51539607552000000000000000000000000",
+      "minimum_gap": "7/38654705664000000000000000000000000",
+      "minimum_weight": "14641/1721302583005985680392192000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 9,
+      "minimum_delay_deficit": "1/824633720832000000000000000000000000",
+      "minimum_gap": "7/618475290624000000000000000000000000",
+      "minimum_weight": "14641/440653461249532334180401152000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 10,
+      "minimum_delay_deficit": "1/13194139533312000000000000000000000000",
+      "minimum_gap": "7/9895604649984000000000000000000000000",
+      "minimum_weight": "14641/112807286079880277550182694912000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 11,
+      "minimum_delay_deficit": "1/211106232532992000000000000000000000000",
+      "minimum_gap": "7/158329674399744000000000000000000000000",
+      "minimum_weight": "14641/28878665236449351052846769897472000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    },
+    {
+      "depth": 12,
+      "minimum_delay_deficit": "1/3377699720527872000000000000000000000000",
+      "minimum_gap": "7/2533274790395904000000000000000000000000",
+      "minimum_weight": "14641/7392938300531033869528773093752832000000000000000000000000000000000000000000000000",
+      "weighted_schur_lower_bound": "minimum_delay_deficit**2 * minimum_weight * minimum_gap**(2*depth)/(depth+1)**2"
+    }
+  ],
+  "arithmetic": "fractions.Fraction; no floating approximations, asserts, or dependencies",
+  "checks": {
+    "ORDC1.equal_pair": 18,
+    "ORDC1.pythagoras": 18,
+    "ORDC2.commutator": 18,
+    "ORDC2.graph_endpoint": 18,
+    "ORDC2.graph_support": 18,
+    "ORDC2.nilpotent": 18,
+    "ORDC2.nonselfadjoint_boundary": 1,
+    "ORDC2.norm_identity": 18,
+    "ORDC2.projection": 18,
+    "ORDC2.rescale": 18,
+    "ORDC2.residue_nonzero": 18,
+    "ORDC3.backward_orientation": 18,
+    "ORDC3.beta_bound": 18,
+    "ORDC3.forward_orientation": 18,
+    "ORDC3.input_support": 18,
+    "ORDC3.native_negative_square": 18,
+    "ORDC3.range_support": 18,
+    "ORDC3.rank_one_formula": 18,
+    "ORDC3.source_graph": 18,
+    "ORDC4.next_gap": 54,
+    "ORDC4.observer_coupling": 54,
+    "ORDC4.old_equal": 54,
+    "ORDC5.exact_next": 46,
+    "ORDC5.identical_fixed_transcript": 46,
+    "ORDC5.nonrepeat": 46,
+    "ORDC5.zero_fixed": 46,
+    "ORDC6.nonzero_constant": 46,
+    "ORDC6.nonzero_shared": 46,
+    "ORDC6.orthogonality": 46,
+    "ORDC6.prefix_and_next": 46,
+    "ORDC6.residual_nonzero": 46,
+    "ORDC6.three_choice": 46,
+    "ORDC6.weighted_next_gap": 46,
+    "ORDC7.fixed_state_map_change": 18,
+    "ORDC7.invariant_cut": 1,
+    "ORDC7.readout_change_without_update": 1,
+    "ORDC8.finite_periodic": 1,
+    "ORDC8.injective_fixed_observer": 1,
+    "actual.all_depth_positive_bound": 12,
+    "actual.band_interior": 90,
+    "actual.band_separation": 78,
+    "actual.deficit_lower": 1,
+    "actual.deficit_upper": 1,
+    "actual.delay_deficit_bound": 90,
+    "actual.inherited_count": 1,
+    "actual.synthetic_interpolation_bound": 12,
+    "source.orthogonal_monic": 64,
+    "source.positive_schur": 3,
+    "source.strict_distinct": 3
+  },
+  "frozen_main": "fe7fd904a964be308641d2752cb1bcdb9eb5469c",
+  "irh_head": "c1a8d74b2dda2d0abc29b5c9c14f9ba5c3889f02",
+  "rcg_head": "c31690bfd6c0146d32cff7bf632650b46e8c865e",
+  "scope": "synthetic exact finite controls; rational actual-source weighted bound from pinned IRH/SII count and high-mode inequalities, not fresh xi evaluation or signed RH positivity",
+  "statistics": {
+    "boundary_cases": 18,
+    "same_source_delayed_cases": 46,
+    "synthetic_source_families": 3
+  },
+  "theorems": "ORDC-1--8",
+  "total_checks": 1370
+}

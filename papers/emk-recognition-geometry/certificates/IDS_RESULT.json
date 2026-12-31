@@ -1,0 +1,56 @@
+{
+  "adaptive_word_bank_dimensions": [
+    1,
+    2,
+    4,
+    4
+  ],
+  "by_category": {
+    "active_rank": 26,
+    "adaptive_bank": 4,
+    "adaptive_graph_span": 13,
+    "anchor": 4,
+    "anchor_negative": 4,
+    "even_odd": 78,
+    "even_returns": 78,
+    "finite_commutator": 12,
+    "frozen_source": 4,
+    "graph_involutions": 52,
+    "hidden_order": 2,
+    "independent_projector": 39,
+    "inverse_cayley": 13,
+    "inverse_graph": 26,
+    "metric_covariance": 5,
+    "missing_second_gram": 4,
+    "native_emk": 2,
+    "negative_sign": 104,
+    "positive_source": 4,
+    "repeated_block": 8,
+    "scalar_rotation": 7,
+    "simple_spectrum": 3,
+    "singular_marks": 2
+  },
+  "checks": 494,
+  "different_anchor_drift": "6",
+  "fixed_base_commutator_ranks": [
+    2,
+    0,
+    0,
+    2
+  ],
+  "local_frozen_pins": {
+    "emk-recognition-geometry/NONCOMMUTATIVE_CIRCULAR_RECOGNITION.md": "7ace900ad93163b1df7e8ae814b0bdaaa5d5a4e4",
+    "emk-ugd-algebra/CONNECTION_CALCULUS.md": "d07f13191ce6443ca54966b0e751a585108254d2",
+    "emk-ugd-algebra/README.md": "33c86acf1cbff1238df18d34aa62bedc78d74161",
+    "layered-shunya/GENERATOR_CLOSURE.md": "39e7f174740b54b7125f54d96f5d98f18482fcd8"
+  },
+  "native_slope_one": "EMK quarter-turn",
+  "proof": "IDS-1\u20138",
+  "scope": "Finite exact fixtures and algebraic/source provenance only; no RH, autonomous physical law, or actual-prime arithmetic evaluation.",
+  "sharp_marks": {
+    "fully_repeated_rank_2": 2,
+    "positive_multiplicity_2": 2,
+    "simple_rank_3": 1
+  },
+  "status": "PASS"
+}
