@@ -6,6 +6,8 @@
 
 ## Flagship applications — recognition before commitment
 
+**[Recognition Energy Economy (REE-1–7)](papers/recognition-energy-economy/README.md) — global energy application.** One common mathematical framework for avoiding redundant evidence acquisition, storage and reconstruction, computation, AI retrieval, network repair and ledger verification while preserving the same service and necessary complementary memory. Exact finite cost bounds, matched conventional optima, negative controls, separate physical-joule admission and six hardware benchmark lanes; no measured global energy reduction claimed.
+
 ### Equilibria — flagship economic layer | Public testnet live, 31 December 2026
 
 **Money that asks for evidence before changing its supply.** [Equilibria (tEQL7)](https://github.com/Monty-Dabas/equilibria-protocol-public) translates selected recognition mathematics into executable monetary rules. Both the [token](https://sepolia.etherscan.io/tx/0x7c1ca1ebe665483057a11a16888bbd1e1434ac87af1789a9574297524f4f5996) and [C-IEL settlement contract](https://sepolia.etherscan.io/tx/0xb727efeb97de7d876efab48d8d6700ff17fb14411b8be40cf154dafba3dbc124) were deployed on Ethereum Sepolia, with 1,000 initial test tokens and a 1,000,000 test cap.
