@@ -1,0 +1,17 @@
+name: PR 403 written proof integrity
+on:
+  pull_request:
+    paths:
+      - 'papers/generative-physics-invariant-change/THEOREM.md'
+      - '.github/workflows/pr-403-written-integrity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -s 'papers/generative-physics-invariant-change/THEOREM.md' && test "$(git hash-object 'papers/generative-physics-invariant-change/THEOREM.md')" = '9db9580fff222ad88e83c2df3a5e7de0cd2b5e45'
+      - run: '! grep -nE "^(<<<<<<<|=======|>>>>>>>)" "papers/generative-physics-invariant-change/THEOREM.md"'
+      - run: git diff --exit-code
