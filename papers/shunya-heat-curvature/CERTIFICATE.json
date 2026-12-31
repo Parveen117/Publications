@@ -1,0 +1,140 @@
+{
+  "title": "SHLC exact logarithmic curvature cone and rank 2048",
+  "actual": {
+    "fresh_prime_Gamma_h1": [
+      {
+        "s": 52,
+        "a": "10609/4",
+        "h1_interval": [
+          "94226721652936702124932882120911337126972894142542405410863418672455/3369993333393829974333376885877453834204643052817571560137951281152",
+          "753813773223493616999463056985189638267867734147200992542906939321485/26959946667150639794667015087019630673637144422540572481103610249216"
+        ],
+        "S_upper": "4290846677367116029848559050502099112566894337136956905535165655509382248818874359130859375/153432051403892650499022074014823690679608547437036923883713656776974219479175405143851008",
+        "prime_cutoffs": [
+          128,
+          256
+        ],
+        "gamma_shifts": [
+          192,
+          256
+        ],
+        "prime_counts": [
+          31,
+          54
+        ],
+        "prime_power_counts": [
+          44,
+          70
+        ]
+      },
+      {
+        "s": 54,
+        "a": "11449/4",
+        "h1_interval": [
+          "6218044061192196933993665387353699512450983383605177796059685041655/210624583337114373395836055367340864637790190801098222508621955072",
+          "795909639832601207551189169599094287241603054878101707029372603671337/26959946667150639794667015087019630673637144422540572481103610249216"
+        ],
+        "S_upper": "4889109824389698973239541329724374899198554112475054492040879199610013954818248748779296875/165580503018490616982119306758008901365900486342410758935303766277648962090402414317273088",
+        "prime_cutoffs": [
+          128,
+          256
+        ],
+        "gamma_shifts": [
+          192,
+          256
+        ],
+        "prime_counts": [
+          31,
+          54
+        ],
+        "prime_power_counts": [
+          44,
+          70
+        ]
+      }
+    ],
+    "psi_quarter_minus_logpi": [
+      "-72416889234237455570881867097377297406782558270616166286117418475413/13479973333575319897333507543509815336818572211270286240551805124608",
+      "-36208444617118727785440933548613115178468078403990080734806926209613/6739986666787659948666753771754907668409286105635143120275902562304"
+    ],
+    "log2_interval": [
+      "18687211020381960287278961438292188228571477255688502128730264377179/26959946667150639794667015087019630673637144422540572481103610249216",
+      "4671802755095490071819740359573047057142869313922125532182566094295/6739986666787659948666753771754907668409286105635143120275902562304"
+    ]
+  },
+  "cone": {
+    "rank_time_cone": "1/4503599627370496",
+    "alpha_at_cone_boundary_lower": "13/12",
+    "prime_relative_bound": "1/83741363734449699992939844797661708288",
+    "pole_relative_bound": "1/524288"
+  },
+  "global_rank": {
+    "D": 2048,
+    "t_star": "1/9223372036854775808",
+    "real_prefix_B": 1000000000000000000000000,
+    "inherited_T": 3000000000000,
+    "witness_relative_prefix_upper": "1/16777216",
+    "witness_relative_tail_upper": "1/30001",
+    "witness_log_gap_lower": "16792410768862625/549755813888",
+    "large_time_log_gap_lower": "66264144227452237/10995116277760",
+    "large_time_relative_nonreal_bound": "512/140625"
+  },
+  "recurrence": {
+    "identity_orders_checked": 14,
+    "all_degree_proofs_in_theorem": true
+  },
+  "negative_controls": {
+    "synthetic_only": true,
+    "uniform_rank_control": 2048,
+    "nonreal_pair_real_part": 9000000000000000000000001,
+    "imaginary_dyadic_exponent": -400000000,
+    "derivative_log2_bound": 360536090,
+    "finite_real_proxy_Gamma_norm": "2139/64"
+  },
+  "checks": 511,
+  "categories": {
+    "fresh_actual_arithmetic_S": 2,
+    "gamma_constant": 1,
+    "log2_interval": 1,
+    "pi_interval": 1,
+    "rank_time_product": 1,
+    "Hermite_contour_translation_threshold": 1,
+    "prime_Gaussian_tail_exponent": 1,
+    "prime_relative_error": 1,
+    "pole_relative_upper": 1,
+    "Gamma_log_lower_constant": 1,
+    "curvature_cone_alpha_lower": 1,
+    "Gamma_upper_constant": 1,
+    "real_prefix_and_nonreal_tail": 1,
+    "witness_prefix_constants": 1,
+    "unit_separation_cover_norm_upper": 1,
+    "witness_tail_monotone": 1,
+    "witness_tail_exponent_gap": 1,
+    "witness_tail_relative_bound": 1,
+    "relative_tail_monotone": 1,
+    "large_time_log_gap": 1,
+    "large_time_relative_nonreal_tail": 1,
+    "Hermite_orthogonality": 120,
+    "Hermite_derivative": 14,
+    "Laguerre_eval_bound": 15,
+    "Laguerre_eval_induction": 14,
+    "Laguerre_orthogonality": 120,
+    "curvature_reference_ratio": 14,
+    "synthetic_prefix_bound": 1,
+    "synthetic_derivative_prefactor": 1,
+    "synthetic_tiny_pair_bound": 1,
+    "synthetic_source_norm": 1,
+    "finite_rank_positive": 1,
+    "next_rank_negative": 1,
+    "real_discrete_reference_lower_fails": 1,
+    "continuous_reference_norm_positive": 1
+  },
+  "prime_interval_check_categories": {
+    "log_unit": 175,
+    "actual_positive_moments": 4,
+    "conjugate_moments_real": 5
+  },
+  "inherited_height_reverified": false,
+  "unknown_nonreal_pairs": "NOT EVALUATED",
+  "RH": "OPEN"
+}
