@@ -1,0 +1,1518 @@
+{
+  "RH": "OPEN",
+  "YM_continuum": "OPEN",
+  "actual_decks": {
+    "s29": {
+      "anchor": "3249/4",
+      "bank_results": [
+        {
+          "J": 0,
+          "certified_leading": 16,
+          "dimension": 16,
+          "n": 1
+        },
+        {
+          "J": 1,
+          "certified_leading": 16,
+          "dimension": 16,
+          "n": 1
+        },
+        {
+          "J": 2,
+          "certified_leading": 15,
+          "dimension": 15,
+          "n": 1
+        },
+        {
+          "J": 3,
+          "certified_leading": 15,
+          "dimension": 15,
+          "n": 1
+        },
+        {
+          "J": 4,
+          "certified_leading": 14,
+          "dimension": 14,
+          "n": 1
+        },
+        {
+          "J": 5,
+          "certified_leading": 14,
+          "dimension": 14,
+          "n": 1
+        },
+        {
+          "J": 6,
+          "certified_leading": 13,
+          "dimension": 13,
+          "n": 1
+        },
+        {
+          "J": 7,
+          "certified_leading": 13,
+          "dimension": 13,
+          "n": 1
+        },
+        {
+          "J": 8,
+          "certified_leading": 12,
+          "dimension": 12,
+          "n": 1
+        },
+        {
+          "J": 9,
+          "certified_leading": 12,
+          "dimension": 12,
+          "n": 1
+        },
+        {
+          "J": 10,
+          "certified_leading": 11,
+          "dimension": 11,
+          "n": 1
+        },
+        {
+          "J": 11,
+          "certified_leading": 11,
+          "dimension": 11,
+          "n": 1
+        },
+        {
+          "J": 12,
+          "certified_leading": 10,
+          "dimension": 10,
+          "n": 1
+        },
+        {
+          "J": 13,
+          "certified_leading": 10,
+          "dimension": 10,
+          "n": 1
+        },
+        {
+          "J": 14,
+          "certified_leading": 9,
+          "dimension": 9,
+          "n": 1
+        },
+        {
+          "J": 15,
+          "certified_leading": 9,
+          "dimension": 9,
+          "n": 1
+        },
+        {
+          "J": 16,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 1
+        },
+        {
+          "J": 17,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 1
+        },
+        {
+          "J": 18,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 1
+        },
+        {
+          "J": 19,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 1
+        },
+        {
+          "J": 20,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 1
+        },
+        {
+          "J": 21,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 1
+        },
+        {
+          "J": 22,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 1
+        },
+        {
+          "J": 23,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 1
+        },
+        {
+          "J": 24,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 1
+        },
+        {
+          "J": 25,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 1
+        },
+        {
+          "J": 26,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 1
+        },
+        {
+          "J": 27,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 1
+        },
+        {
+          "J": 28,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 1
+        },
+        {
+          "J": 29,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 1
+        },
+        {
+          "J": 30,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 1
+        },
+        {
+          "J": 31,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 1
+        },
+        {
+          "J": 0,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 2
+        },
+        {
+          "J": 1,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 2
+        },
+        {
+          "J": 2,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 2
+        },
+        {
+          "J": 3,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 2
+        },
+        {
+          "J": 4,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 2
+        },
+        {
+          "J": 5,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 2
+        },
+        {
+          "J": 6,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 2
+        },
+        {
+          "J": 7,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 2
+        },
+        {
+          "J": 8,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 2
+        },
+        {
+          "J": 9,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 2
+        },
+        {
+          "J": 10,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 2
+        },
+        {
+          "J": 11,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 2
+        },
+        {
+          "J": 12,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 2
+        },
+        {
+          "J": 13,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 2
+        },
+        {
+          "J": 14,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 2
+        },
+        {
+          "J": 15,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 2
+        },
+        {
+          "J": 0,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 3
+        },
+        {
+          "J": 1,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 3
+        },
+        {
+          "J": 2,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 3
+        },
+        {
+          "J": 3,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 3
+        },
+        {
+          "J": 4,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 3
+        },
+        {
+          "J": 5,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 3
+        },
+        {
+          "J": 6,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 3
+        },
+        {
+          "J": 7,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 3
+        },
+        {
+          "J": 8,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 3
+        },
+        {
+          "J": 9,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 3
+        },
+        {
+          "J": 0,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 4
+        },
+        {
+          "J": 1,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 4
+        },
+        {
+          "J": 2,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 4
+        },
+        {
+          "J": 3,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 4
+        },
+        {
+          "J": 4,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 4
+        },
+        {
+          "J": 5,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 4
+        },
+        {
+          "J": 6,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 4
+        },
+        {
+          "J": 7,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 4
+        },
+        {
+          "J": 0,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 5
+        },
+        {
+          "J": 1,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 5
+        },
+        {
+          "J": 2,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 5
+        },
+        {
+          "J": 3,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 5
+        },
+        {
+          "J": 4,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 5
+        },
+        {
+          "J": 5,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 5
+        },
+        {
+          "J": 0,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 6
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 6
+        },
+        {
+          "J": 2,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 6
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 6
+        },
+        {
+          "J": 4,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 6
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 7
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 7
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 7
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 7
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 8
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 8
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 8
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 8
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 9
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 9
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 9
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 10
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 10
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 10
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 11
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 11
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 12
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 12
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 13
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 13
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 14
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 14
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 15
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 15
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 16
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 16
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 17
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 18
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 19
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 20
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 21
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 22
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 23
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 24
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 25
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 26
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 27
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 28
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 29
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 30
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 31
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 32
+        }
+      ],
+      "banks_tested": 119,
+      "full_banks_certified": 119,
+      "leading_positive": 463,
+      "leading_tests": 463,
+      "q_lower": "1434152566304675613761749416846057178794955507612762633329449932024838338477463500698902452644783568189756387/100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "radial_rounded_upper": "423/50000000000000000000000000000000000000000000000000000000000",
+      "radial_upper_rational": "109022000000000000000000000000000000000000000000000000/12907373096742080523855744751614514609154599568514863699965049388223545046297171506290122073803052113707807483",
+      "source_sha256": "ece1c96809b3735a43f6f51156f81bff2fdd20d43be8473d3367a4216b7db810",
+      "trace_rounded_upper": "91/500000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "trace_upper_rational": "810941084467200000000000045052282470400000001651291454200780800000000091738414122265600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/4476490116494726930906782185917252325320041463763061213965919121229731835594683523775773417617054384240754568072814974021656262734071600970196839242255153000408570697272941055831141610911350945985263489013414554730956541615276077607372429320284146239027811104551"
+    },
+    "s31": {
+      "anchor": "3721/4",
+      "bank_results": [
+        {
+          "J": 0,
+          "certified_leading": 16,
+          "dimension": 16,
+          "n": 1
+        },
+        {
+          "J": 1,
+          "certified_leading": 16,
+          "dimension": 16,
+          "n": 1
+        },
+        {
+          "J": 2,
+          "certified_leading": 15,
+          "dimension": 15,
+          "n": 1
+        },
+        {
+          "J": 3,
+          "certified_leading": 15,
+          "dimension": 15,
+          "n": 1
+        },
+        {
+          "J": 4,
+          "certified_leading": 14,
+          "dimension": 14,
+          "n": 1
+        },
+        {
+          "J": 5,
+          "certified_leading": 14,
+          "dimension": 14,
+          "n": 1
+        },
+        {
+          "J": 6,
+          "certified_leading": 13,
+          "dimension": 13,
+          "n": 1
+        },
+        {
+          "J": 7,
+          "certified_leading": 13,
+          "dimension": 13,
+          "n": 1
+        },
+        {
+          "J": 8,
+          "certified_leading": 12,
+          "dimension": 12,
+          "n": 1
+        },
+        {
+          "J": 9,
+          "certified_leading": 12,
+          "dimension": 12,
+          "n": 1
+        },
+        {
+          "J": 10,
+          "certified_leading": 11,
+          "dimension": 11,
+          "n": 1
+        },
+        {
+          "J": 11,
+          "certified_leading": 11,
+          "dimension": 11,
+          "n": 1
+        },
+        {
+          "J": 12,
+          "certified_leading": 10,
+          "dimension": 10,
+          "n": 1
+        },
+        {
+          "J": 13,
+          "certified_leading": 10,
+          "dimension": 10,
+          "n": 1
+        },
+        {
+          "J": 14,
+          "certified_leading": 9,
+          "dimension": 9,
+          "n": 1
+        },
+        {
+          "J": 15,
+          "certified_leading": 9,
+          "dimension": 9,
+          "n": 1
+        },
+        {
+          "J": 16,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 1
+        },
+        {
+          "J": 17,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 1
+        },
+        {
+          "J": 18,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 1
+        },
+        {
+          "J": 19,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 1
+        },
+        {
+          "J": 20,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 1
+        },
+        {
+          "J": 21,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 1
+        },
+        {
+          "J": 22,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 1
+        },
+        {
+          "J": 23,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 1
+        },
+        {
+          "J": 24,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 1
+        },
+        {
+          "J": 25,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 1
+        },
+        {
+          "J": 26,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 1
+        },
+        {
+          "J": 27,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 1
+        },
+        {
+          "J": 28,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 1
+        },
+        {
+          "J": 29,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 1
+        },
+        {
+          "J": 30,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 1
+        },
+        {
+          "J": 31,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 1
+        },
+        {
+          "J": 0,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 2
+        },
+        {
+          "J": 1,
+          "certified_leading": 8,
+          "dimension": 8,
+          "n": 2
+        },
+        {
+          "J": 2,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 2
+        },
+        {
+          "J": 3,
+          "certified_leading": 7,
+          "dimension": 7,
+          "n": 2
+        },
+        {
+          "J": 4,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 2
+        },
+        {
+          "J": 5,
+          "certified_leading": 6,
+          "dimension": 6,
+          "n": 2
+        },
+        {
+          "J": 6,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 2
+        },
+        {
+          "J": 7,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 2
+        },
+        {
+          "J": 8,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 2
+        },
+        {
+          "J": 9,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 2
+        },
+        {
+          "J": 10,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 2
+        },
+        {
+          "J": 11,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 2
+        },
+        {
+          "J": 12,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 2
+        },
+        {
+          "J": 13,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 2
+        },
+        {
+          "J": 14,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 2
+        },
+        {
+          "J": 15,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 2
+        },
+        {
+          "J": 0,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 3
+        },
+        {
+          "J": 1,
+          "certified_leading": 5,
+          "dimension": 5,
+          "n": 3
+        },
+        {
+          "J": 2,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 3
+        },
+        {
+          "J": 3,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 3
+        },
+        {
+          "J": 4,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 3
+        },
+        {
+          "J": 5,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 3
+        },
+        {
+          "J": 6,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 3
+        },
+        {
+          "J": 7,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 3
+        },
+        {
+          "J": 8,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 3
+        },
+        {
+          "J": 9,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 3
+        },
+        {
+          "J": 0,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 4
+        },
+        {
+          "J": 1,
+          "certified_leading": 4,
+          "dimension": 4,
+          "n": 4
+        },
+        {
+          "J": 2,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 4
+        },
+        {
+          "J": 3,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 4
+        },
+        {
+          "J": 4,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 4
+        },
+        {
+          "J": 5,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 4
+        },
+        {
+          "J": 6,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 4
+        },
+        {
+          "J": 7,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 4
+        },
+        {
+          "J": 0,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 5
+        },
+        {
+          "J": 1,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 5
+        },
+        {
+          "J": 2,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 5
+        },
+        {
+          "J": 3,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 5
+        },
+        {
+          "J": 4,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 5
+        },
+        {
+          "J": 5,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 5
+        },
+        {
+          "J": 0,
+          "certified_leading": 3,
+          "dimension": 3,
+          "n": 6
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 6
+        },
+        {
+          "J": 2,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 6
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 6
+        },
+        {
+          "J": 4,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 6
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 7
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 7
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 7
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 7
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 8
+        },
+        {
+          "J": 1,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 8
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 8
+        },
+        {
+          "J": 3,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 8
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 9
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 9
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 9
+        },
+        {
+          "J": 0,
+          "certified_leading": 2,
+          "dimension": 2,
+          "n": 10
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 10
+        },
+        {
+          "J": 2,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 10
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 11
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 11
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 12
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 12
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 13
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 13
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 14
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 14
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 15
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 15
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 16
+        },
+        {
+          "J": 1,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 16
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 17
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 18
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 19
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 20
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 21
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 22
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 23
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 24
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 25
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 26
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 27
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 28
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 29
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 30
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 31
+        },
+        {
+          "J": 0,
+          "certified_leading": 1,
+          "dimension": 1,
+          "n": 32
+        }
+      ],
+      "banks_tested": 119,
+      "full_banks_certified": 119,
+      "leading_positive": 463,
+      "leading_tests": 463,
+      "q_lower": "277817729802351281190382455469239314801280865458875367322963657588462849262802605428147129763548364546140587/20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "radial_rounded_upper": "999/100000000000000000000000000000000000000000000000000000000000",
+      "radial_upper_rational": "224748400000000000000000000000000000000000000000000000/22503236113990453776420978893008384498903750102168904753160056264665490790287011039679917510847417528237387547",
+      "source_sha256": "9414806d81feb5cad03e68a7b1628ec8366115775f7fc2ece99bf5d608b09ba3",
+      "trace_rounded_upper": "123/500000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "trace_upper_rational": "1395755199220285440000000077541955512238080003727894398790006978560000207105244377222609920000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/5689476022311854009845917220864817252926541784910446132907343375267364391084084782517221914591266041099131243396221121318881247213393451131063938975042162548388454767173717157728770699983710022458158394314805014685648847984064047391582351278182542905357221636459231"
+    }
+  },
+  "actual_leading_test_total": 926,
+  "actual_positive_leading_tests": 926,
+  "assertions": 887,
+  "check_counts": {
+    "UV_control": 7,
+    "UV_slot_upper_tends_zero": 7,
+    "YM80_B": 1,
+    "YM80_beta": 1,
+    "YM93_gap": 1,
+    "actual_YM93_physical_scaling": 4,
+    "actual_anchor": 2,
+    "actual_bank_exact_ldl": 238,
+    "actual_moment_intervals": 2,
+    "actual_positive_banks": 2,
+    "actual_prime_sieve": 2,
+    "actual_q_interval": 2,
+    "actual_rounding_protocol": 2,
+    "actual_trace_and_radial_bounds": 2,
+    "bounded_phase_control": 7,
+    "energy_band": 7,
+    "heat_loss_comparison_algebra": 21,
+    "hidden_pair_all_order_negative": 3,
+    "hidden_pair_finite_positive": 3,
+    "imaginary_trace_bound": 36,
+    "infrared_tail": 21,
+    "negative_control": 1,
+    "positive_control": 1,
+    "synthetic_isolation": 1,
+    "synthetic_real_isolator": 1,
+    "synthetic_shift_negative": 7,
+    "synthetic_shift_real": 7,
+    "synthetic_signed_presence": 1,
+    "tower_parity_compression": 448,
+    "tower_tail_bound": 28,
+    "ultraviolet_tail": 21
+  },
+  "frozen_sources_sha256": {
+    "RH_CONJUGATE_CANCELLATION_INDEX.md": "a27c87647590c13fc6a07e877314809883912428414007f889afe7b9e5343df5",
+    "papers/lambda-tower-necessity/THEOREM.md": "5786c3c20ddaec3de6cae683a96ca0a8887df8285144ea27588076392383c2e2",
+    "papers/native-infinite-layer-cut/source_layers.cjs": "a46967d9992a50fb4f52839130b05540126d247633f68752e5ebca949f754a07",
+    "papers/shunya-all-order-sparse-positivity/ACTUAL_MOMENTS.json": "ece1c96809b3735a43f6f51156f81bff2fdd20d43be8473d3367a4216b7db810",
+    "papers/shunya-all-order-sparse-positivity/THEOREM.md": "c556e845fb78aebc45f95cc3f28e7bf13742e0fdfd2cec4b688450e767b81335",
+    "papers/shunya-complementary-minimum/CERTIFICATE.json": "b474b31f0284254101c26a8ce77b5b70600bf73d7c6eb6e2c8cbf534ab34e218",
+    "papers/shunya-complementary-minimum/THEOREM.md": "93c535327b8345a77464a1a068a85fb5a9fa5d16c656f8d7d35f8ded36211ffe",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b",
+    "papers/yang-mills-certified-benchmark/YM78_STATIONARY_DERIVATIVE_AND_ENERGY_SURVIVAL.md": "76639e716fefdf92b72ab425f9127a2df75e9acef5bd8bfa8a1402123ed222c1",
+    "papers/yang-mills-certified-benchmark/YM80_BOUNDED_PHASE_ENERGY_CERTIFICATES.md": "fca55ea2f5b4e94b854d3c6c5c5060e2b3e2cd52036b524c43d24d1a2728111f",
+    "papers/yang-mills-certified-benchmark/YM93_BOCHNER_CONTINUATION.md": "48aa56db40e9df939c0bec3417e4961100d270c8535904b1da3321e2e7a091ac"
+  },
+  "new_foundational_assumptions": 0,
+  "remote_base": "2b8fd32f417e64a03b298e93530c9a252029964c",
+  "schema": "SIMP-1-7/v1",
+  "scope": "Actual finite prime-Gamma interval matrices, exact rational analytic-bound arithmetic and synthetic controls; no new zero heights or continuum vacuum simulation.",
+  "status": "PASS"
+}
