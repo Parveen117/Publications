@@ -1,0 +1,46 @@
+{
+  "by_category": {
+    "cocycle": 576,
+    "cocycle_average": 80,
+    "finite_linear_drift": 10,
+    "frozen_parent": 2,
+    "future_rank": 5,
+    "involutions": 8,
+    "ledger_rank": 1,
+    "localized": 16,
+    "mod5": 30,
+    "native_finite_group": 5,
+    "native_translation": 2,
+    "negative_control": 13,
+    "noncommuting": 3,
+    "nonsplit": 21,
+    "orthogonal_fixture": 48,
+    "rational_split": 80,
+    "schreier": 64,
+    "section_product": 80
+  },
+  "checks": 1044,
+  "finite_drift": [
+    "0",
+    "0",
+    "-2"
+  ],
+  "future_visible_extra_rank": {
+    "diagonal": 0,
+    "localized_rational": 1,
+    "native": 1
+  },
+  "localization_kernel": "4 Z[1/5] + i Z[1/5]",
+  "max_checked_rotation_power": 10,
+  "native_kernel": "Z^2",
+  "native_orientation_order": 8,
+  "non_split_kernel": "2 Z e3",
+  "non_split_orientation_order": 4,
+  "parent_pins": {
+    "emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md": "125468fde783b19ff8fddf871548c3fe48fa2a0e",
+    "emk-ugd-algebra/README.md": "33c86acf1cbff1238df18d34aa62bedc78d74161"
+  },
+  "proof": "NCR-1\u20138",
+  "scope": "Exact finite fixtures and provenance; universal claims are in the written proof. Neither actual prime transport nor RH certified.",
+  "status": "PASS"
+}
