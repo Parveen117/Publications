@@ -1,0 +1,77 @@
+{
+  "RH": "OPEN",
+  "SCC_replayed_assertions": 251,
+  "SEG_replayed_assertions": 1043,
+  "SIDA_replayed_assertions": 512,
+  "SIMA_actual_replayed_assertions": 108744,
+  "SREX_replayed_assertions": 418,
+  "SUCG_replayed_assertions": 992,
+  "actual_fold_bounds": {
+    "s29": {
+      "I_2_1_strict_upper": "1e-20",
+      "Vhat_minus_V_n1_m_1e14_strict_upper": "1e-57",
+      "all_orders_through": 1500000000000,
+      "anchor": "3249/4",
+      "central_log_integral_strict_upper": "1e-22",
+      "mixed_variance_estimator_value": "NOT EVALUATED"
+    },
+    "s31": {
+      "I_2_1_strict_upper": "1e-20",
+      "Vhat_minus_V_n1_m_1e14_strict_upper": "1e-57",
+      "all_orders_through": 1500000000000,
+      "anchor": "3721/4",
+      "central_log_integral_strict_upper": "1e-22",
+      "mixed_variance_estimator_value": "NOT EVALUATED"
+    }
+  },
+  "check_counts": {
+    "actual_SREX_full_replay": 1,
+    "actual_anchor_q": 2,
+    "actual_cosine_bound_through_T_over_2": 1,
+    "actual_estimator_error_upper": 2,
+    "actual_finite_sign_window": 1,
+    "actual_special_integral_upper": 2,
+    "exact_root_fold_polynomial": 6,
+    "exact_synthetic_phase_cosine": 288,
+    "exact_truncated_fold_correction": 6,
+    "explicit_power_alias_negative_control": 1,
+    "line_exact_correction": 288,
+    "mixed_lattice_chain_rule": 24,
+    "nonreal_double_pole_coefficient": 1,
+    "special_fold_telescoping": 2,
+    "synthetic_adjacent_power_nonalias": 39,
+    "synthetic_eventual_both_derivative_signs": 1,
+    "synthetic_exact_rational_meromorphic_recurrence": 45,
+    "synthetic_fold_coefficient_lower": 4,
+    "synthetic_fold_tail_bound": 6,
+    "synthetic_one_sided_recovery": 4,
+    "synthetic_radial_holomorphic_defect": 8,
+    "synthetic_radial_pole_recurrence": 33,
+    "synthetic_real_derivative_coefficients": 45,
+    "synthetic_special_fold_integral_enclosure_control": 2,
+    "universal_fold_coefficient_lower_sample": 8
+  },
+  "frozen_sources_sha256": {
+    "RH_CONJUGATE_CANCELLATION_INDEX.md": "a27c87647590c13fc6a07e877314809883912428414007f889afe7b9e5343df5",
+    "papers/lambda-tower-necessity/THEOREM.md": "5786c3c20ddaec3de6cae683a96ca0a8887df8285144ea27588076392383c2e2",
+    "papers/shunya-emergent-geometry/THEOREM.md": "768fd79a3d2a054e21e97be15a71110165734a2662217b28ca3d039debfaae88",
+    "papers/shunya-intrinsic-attainment/CERTIFICATE.json": "5421154be3da329a1a5f2c6713417cb17ffe0be0c79d9e8836d3a415b72a1e0a",
+    "papers/shunya-relational-exactness/CERTIFICATE.json": "700fb74d3ba868b34a557112b430e97568139bd3bc124049d4e92e03fc3542fb",
+    "papers/shunya-relational-exactness/THEOREM.md": "d5d48f4d601b504ee57ed1b927ec332c0beeb845dbf3cd705b6b9552efb77a7f",
+    "papers/shunya-relational-exactness/verify.py": "81333e1062f66edcfd276a5714f98024765673ba17877f41f509d2138c8e3837",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b"
+  },
+  "new_assertions": 820,
+  "new_foundational_assumptions": 0,
+  "radial_source_closure": "OPEN",
+  "remote_base": "a088ae6a1ddb17be641094da145690db222c83dd",
+  "schema": "SMMC-1-8/v1",
+  "scope": "Inherited actual prime\u2013Gamma envelope + exact rational bound checks; synthetic folds, lattice and pole controls. Actual integral not evaluated. Infinite statements proved in THEOREM.md.",
+  "status": "PASS",
+  "synthetic_higher_change": {
+    "first_later_positive_order": 15,
+    "first_negative_order": 8,
+    "synthetic_only": true,
+    "tested_through": 44
+  }
+}

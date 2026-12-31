@@ -1,0 +1,69 @@
+name: December 31 integrated exact replay
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-all-order-sparse-positivity/**'
+      - 'papers/shunya-complementary-minimum/**'
+      - 'papers/shunya-intrinsic-minimum/**'
+      - 'papers/shunya-intrinsic-attainment/**'
+      - 'papers/navier-stokes-cut-memory/NS49*'
+      - 'papers/navier-stokes-cut-memory/verify_ns49.py'
+      - 'papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL*'
+      - 'papers/native-winding-inertia/verify_shunya_dyadic_tidal.py'
+      - '.github/workflows/dec31-integrated-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    name: ${{ matrix.name }} exact replay
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: SASP
+            verifier: papers/shunya-all-order-sparse-positivity/verify.py
+            args: '--check'
+            fresh: '--fresh-source'
+          - name: SCME
+            verifier: papers/shunya-complementary-minimum/verify.py
+            args: ''
+            fresh: ''
+          - name: SIMP
+            verifier: papers/shunya-intrinsic-minimum/verify.py
+            args: ''
+            fresh: '--fresh-source'
+          - name: SIMA
+            verifier: papers/shunya-intrinsic-attainment/verify.py
+            args: ''
+            fresh: ''
+          - name: NS49
+            verifier: papers/navier-stokes-cut-memory/verify_ns49.py
+            args: '--check'
+            fresh: ''
+          - name: QG-SDR
+            verifier: papers/native-winding-inertia/verify_shunya_dyadic_tidal.py
+            args: '--check'
+            fresh: ''
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Normal exact replay
+        run: python -B "$VERIFIER" $ARGS $FRESH
+        env:
+          VERIFIER: ${{ matrix.verifier }}
+          ARGS: ${{ matrix.args }}
+          FRESH: ${{ matrix.fresh }}
+      - name: Optimized exact replay
+        run: python -OB "$VERIFIER" $ARGS
+        env:
+          VERIFIER: ${{ matrix.verifier }}
+          ARGS: ${{ matrix.args }}
+      - name: Verify frozen files unchanged
+        run: git diff --exit-code

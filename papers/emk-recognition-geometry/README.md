@@ -1,5 +1,7 @@
 # EMK recognition geometry — the rotational seam metric (EMK-G1)
 
+**[Two-sided EMK geometry extension (TCM)](../layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md).** The declared RPT normal comparison carrier separates orientation generator, positive radial strain, and complemented memory. This gives a new scoped transport diagnostic, not identification with metric curvature or a proof of RH.
+
 The geometry layer. EMK-1/EMK-2 identify the seam algebraically; this
 capsule certifies the metric that gives it lengths, geodesics and
 curvature.
