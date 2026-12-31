@@ -69,7 +69,7 @@ The current route starts with **Śūnya, invariant change and recognition closur
 
 **[Central calculus collection](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/bb47346aaf1ccea3efda86e06f427f1e4d93fc3a/calculus).** Eleven public calculus families/subfamilies, the RRC parent language, latest prime-sector draft extension, and associated EMK geometry/topology, with revision-pinned canonical source links.
 
-**[TCM — two-sided change, retained prime memory and EMK radial transport](papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md).** Exact comparison-carrier polar factorization, consecutive actual prime-mass defect kernel, and unnormalized Möbius prime-power boundary identity; signed return, winding and radial neutrality are distinct. Written derivation; full RH remains open.
+**[TCM — two-sided change, retained prime memory and EMK radial transport](papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md).** Exact comparison-carrier polar factorization, consecutive actual prime-mass defect kernel, and unnormalized Möbius prime-power boundary identity; signed return, winding and radial neutrality are distinct. Written derivation; full RH remains open. [EMK geometry adapter note](papers/emk-recognition-geometry/TCM_NAVIGATION.md).
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
