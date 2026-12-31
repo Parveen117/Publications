@@ -27,6 +27,12 @@ jobs:
       - run: python -B papers/layered-shunya/verify.py --require-source
       - run: python -B papers/layered-shunya/verify_cut_action.py
       - run: python -B papers/layered-shunya/verify_generator_closure.py --require-source
+      - name: Exact marked Śūnya–change equivalence
+        run: |
+          python -B papers/layered-shunya/shunya-change-equivalence/verify.py --check > /tmp/sce-replay.json
+          python -B -O papers/layered-shunya/shunya-change-equivalence/verify.py --check > /tmp/sce-opt.json
+          cmp papers/layered-shunya/shunya-change-equivalence/CERTIFICATE.json /tmp/sce-replay.json
+          cmp /tmp/sce-replay.json /tmp/sce-opt.json
       - run: python -m pip install sympy==1.14.0 mpmath==1.3.0
       - name: Exact signed curvature and non-collapse replay
         working-directory: papers/layered-shunya/prime-gamma-flux
@@ -61,8 +67,74 @@ jobs:
           python -B verify_shunya_information_flatness.py --check
           python -B verify_relative_shunya_prime_transport.py --check
           python -B verify_fixed_origin_shunya_metric.py --check
+          python -B verify_prime_mass_local_generator.py --check
+          python -B verify_prime_gamma_directed_strain.py --check
+          python -B verify_critical_line_information_conservation.py --check
+          python -B verify_shunya_constructive_inverse.py --check
+          python -B verify_shunya_residue_elimination.py --check
+          atc_normal="$(mktemp)"
+          atc_optimized="$(mktemp)"
+          python -B verify_arithmetic_topology_correlation.py --check --max-integer 2048 > "$atc_normal"
+          python -B -O verify_arithmetic_topology_correlation.py --check --max-integer 2048 > "$atc_optimized"
+          cmp "$atc_normal" ATC_EXACT_REPLAY.json
+          cmp "$atc_optimized" ATC_EXACT_REPLAY.json
+          cat "$atc_normal"
+          rm "$atc_normal" "$atc_optimized"
+          sac_normal="$(mktemp)"
+          sac_optimized="$(mktemp)"
+          python -B verify_prime_scale_atomic_curvature.py --check --max-integer 4096 > "$sac_normal"
+          python -B -O verify_prime_scale_atomic_curvature.py --check --max-integer 4096 > "$sac_optimized"
+          cmp "$sac_normal" SAC_EXACT_REPLAY.json
+          cmp "$sac_optimized" SAC_EXACT_REPLAY.json
+          cat "$sac_normal"
+          rm "$sac_normal" "$sac_optimized"
+          tpr_normal="$(mktemp)"
+          tpr_seed="$(mktemp)"
+          python -B verify_two_path_recognition.py --check --max-n 256 --train 2048 --validation 524288 --multi > "$tpr_normal"
+          cmp "$tpr_normal" TPR_CERTIFICATE.json
+          cat "$tpr_normal"
+          python -B verify_two_seed_change_module.py --check > "$tpr_seed"
+          cmp "$tpr_seed" TPR_TWO_SEED_REPLAY.json
+          cat "$tpr_seed"
+          rm "$tpr_normal" "$tpr_seed"
+          tdc_normal="$(mktemp)"
+          tdc_optimized="$(mktemp)"
+          python -B verify_two_path_directional_curvature.py --check > "$tdc_normal"
+          python -B -O verify_two_path_directional_curvature.py --check > "$tdc_optimized"
+          cmp "$tdc_normal" TDC_REPLAY.json
+          cmp "$tdc_optimized" TDC_REPLAY.json
+          cat "$tdc_normal"
+          rm "$tdc_normal" "$tdc_optimized"
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 --cutoff 65536 --output NONCOLLAPSE_SOURCE_CERTIFICATE.json
           python -B verify_noncollapse_source.py --dimension 40 --anchors 29 31 --cutoff 131072 --output NONCOLLAPSE_SOURCE_WIDE_CERTIFICATE.json
       - name: Recognition gap and exact arithmetic contour replay
         run: python -B papers/layered-shunya/prime-gamma-flux/verify_recognition_gap.py --check
+      - run: git diff --exit-code -- papers/layered-shunya
+  prime-path-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Exact arithmetic topology, two-path curvature and prime-sieve memory
+        working-directory: papers/layered-shunya/prime-gamma-flux
+        run: |
+          python -B verify_arithmetic_topology_correlation.py --check > /tmp/atc.json
+          cmp ATC_EXACT_REPLAY.json /tmp/atc.json
+          python -B verify_prime_scale_atomic_curvature.py --check > /tmp/sac.json
+          cmp SAC_EXACT_REPLAY.json /tmp/sac.json
+          python -B verify_two_path_recognition.py --check --max-n 256 --train 2048 --validation 524288 --multi > /tmp/tpr.json
+          cmp TPR_CERTIFICATE.json /tmp/tpr.json
+          python -B verify_two_seed_change_module.py --check > /tmp/tpr-seeds.json
+          cmp TPR_TWO_SEED_REPLAY.json /tmp/tpr-seeds.json
+          python -B verify_two_path_directional_curvature.py --check > /tmp/tdc.json
+          cmp TDC_REPLAY.json /tmp/tdc.json
+          python -B verify_prime_sieve_memory.py --check > /tmp/psm.json
+          cmp PSM_REPLAY.json /tmp/psm.json
+          python -O -B verify_prime_sieve_memory.py --check > /tmp/psm-opt.json
+          cmp PSM_REPLAY.json /tmp/psm-opt.json
       - run: git diff --exit-code -- papers/layered-shunya

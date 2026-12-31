@@ -1,0 +1,103 @@
+{
+  "RH": "OPEN",
+  "SCC_replayed_assertions": 251,
+  "SEG_replayed_assertions": 1043,
+  "SIDA_replayed_assertions": 512,
+  "SIMA_actual_replayed_assertions": 108744,
+  "SUCG_replayed_assertions": 992,
+  "actual_phase_uncertainty_bounds": {
+    "s29": {
+      "all_admitted_fixed_anchor_powers": true,
+      "linear_reflection_defect_n1_strict_upper": "1e-55",
+      "normalized_risk_claim": "only n=1 mass=1",
+      "phase_risk_unnormalized_strict_upper": "1e-33"
+    },
+    "s31": {
+      "all_admitted_fixed_anchor_powers": true,
+      "linear_reflection_defect_n1_strict_upper": "1e-55",
+      "normalized_risk_claim": "only n=1 mass=1",
+      "phase_risk_unnormalized_strict_upper": "1e-33"
+    }
+  },
+  "check_counts": {
+    "actual_SEG_full_replay": 1,
+    "actual_like_antilinear_covariance": 12,
+    "actual_phase_risk_upper": 2,
+    "actual_power_risk_sample_arithmetic": 8,
+    "actual_q_interval_and_anchor": 2,
+    "actual_reflection_defect_upper": 2,
+    "actual_uniform_n_ge_two_risk": 2,
+    "affine_relational_covariance": 12,
+    "conditional_mean": 30,
+    "conditional_variance": 30,
+    "exact_finite_multi_anchor_matching": 18,
+    "exact_rational_readout_interpolation": 18,
+    "exact_risk_decomposition": 90,
+    "held_out_readout_distinguishes_banks": 2,
+    "individual_fixed_predicate": 12,
+    "interval_certifies_nonzero": 8,
+    "interval_contains_zero": 8,
+    "inverse_interval_endpoints": 16,
+    "inverse_minimax_radius": 16,
+    "linear_reflection_vs_actual_pair_covariance": 3,
+    "matched_finite_data_different_reflection_defect": 2,
+    "matching_total_integer_multiplicity": 2,
+    "multiplicity_common_denominator": 2,
+    "nonzero_constant_covariant_first_change": 4,
+    "nonzero_constant_covariant_second_change": 4,
+    "opposite_individual_reflection_predicates": 2,
+    "optimal_sign_classification": 5,
+    "orbit_magnitude_exact_regardless_sign": 15,
+    "pair_total_variation": 5,
+    "phase_energy_and_recognition_risk": 12,
+    "positive_integer_multiplicities": 2,
+    "retained_recognition_energy": 30,
+    "synthetic_matching_normalized_moment": 16,
+    "synthetic_matching_positive_q": 5,
+    "synthetic_narrow_nonreal_mark_above_T": 2,
+    "synthetic_rational_span_solution": 2,
+    "transported_involution": 4,
+    "transported_metric_exactness": 12
+  },
+  "frozen_sources_sha256": {
+    "RH_CONJUGATE_CANCELLATION_INDEX.md": "a27c87647590c13fc6a07e877314809883912428414007f889afe7b9e5343df5",
+    "papers/shunya-complementary-capacity/THEOREM.md": "636d93259782a51590c1bd1a6a4ed9b9d9fd55da55c656ae5b8efdaf214ba45f",
+    "papers/shunya-emergent-geometry/CERTIFICATE.json": "23edbe0aee36551fe361700a0c5e9bc89dbcb4d54d7132c28fd2018e1a21e9ab",
+    "papers/shunya-emergent-geometry/THEOREM.md": "768fd79a3d2a054e21e97be15a71110165734a2662217b28ca3d039debfaae88",
+    "papers/shunya-emergent-geometry/verify.py": "e2a3e729a381a37ccd575ecec9ce928436389bcfc7992996c465460cb90c4916",
+    "papers/shunya-infinite-depth-absorption/THEOREM.md": "8e8140787fc68856e1060d82d4844858cf3e99ab18aff2edf284c036fc94ca4a",
+    "papers/shunya-intrinsic-attainment/CERTIFICATE.json": "5421154be3da329a1a5f2c6713417cb17ffe0be0c79d9e8836d3a415b72a1e0a",
+    "papers/shunya-intrinsic-attainment/THEOREM.md": "d292959d11fa01f745de70a9295f4c2621a75e2ba1dd6d239905c3fbe542f7eb",
+    "papers/shunya-uniform-capacity-gap/THEOREM.md": "825a96dbfec5677417f37ccc52fd98bdc4edac037a71abce8ef5a097cc8c2c97",
+    "papers/shunya-universal-cut-identity/THEOREM.md": "20fdca2cdbb45abea0a26906ef7578d09c5aff81b6476ddd74401872216f2a5b"
+  },
+  "new_assertions": 418,
+  "new_foundational_assumptions": 0,
+  "radial_source_closure": "OPEN",
+  "remote_base": "048ff93e18834a7f1ead0f1b5413383e9c2a6311",
+  "schema": "SREX-1-8/v1",
+  "scope": "Actual inherited uncertainty envelope; synthetic exact moving frame, stochastic risk and finite multi-anchor readout controls; infinite proofs written. No new ordinate or prime moment.",
+  "status": "PASS",
+  "synthetic_finite_integer_marked_counterbanks": [
+    {
+      "V_real_zero_V_mixed_positive": true,
+      "exact_matching": true,
+      "held_out_anchor": "3721/4",
+      "held_out_power": 3,
+      "independent_real_nodes": 8,
+      "positive_integer_pair_multiplicity_bit_length": 3841,
+      "readout_count_including_redundancy": 8,
+      "scope": "synthetic only; not actual q, not asserted actual count bound"
+    },
+    {
+      "V_real_zero_V_mixed_positive": true,
+      "exact_matching": true,
+      "held_out_anchor": "3721/4",
+      "held_out_power": 2,
+      "independent_real_nodes": 9,
+      "positive_integer_pair_multiplicity_bit_length": 7313,
+      "readout_count_including_redundancy": 10,
+      "scope": "synthetic only; not actual q, not asserted actual count bound"
+    }
+  ]
+}

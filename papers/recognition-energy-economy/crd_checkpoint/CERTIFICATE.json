@@ -1,0 +1,34 @@
+{
+  "cases": {
+    "loss": {
+      "interval": [
+        "-2",
+        "-1"
+      ],
+      "status": "WORSE"
+    },
+    "positive": {
+      "interval": [
+        "6",
+        "15"
+      ],
+      "status": "SAVING"
+    },
+    "uncertain": {
+      "interval": [
+        "-4",
+        "9"
+      ],
+      "status": "UNRESOLVED"
+    }
+  },
+  "declared_cost_units": "synthetic, not joules",
+  "matched_conventional_bytes": 8,
+  "physical_joules_measured": false,
+  "raw_payload_bytes": 16,
+  "relative_payload_bytes": 8,
+  "release_authorized": false,
+  "schema": "crd-ree-relative-cost/1",
+  "shared_metadata_excluded": true,
+  "source_sha256": "3168eff4cf368320f3a733f9cd30cedd5f839ead3a2061a0b1158cf2b7d09d59"
+}

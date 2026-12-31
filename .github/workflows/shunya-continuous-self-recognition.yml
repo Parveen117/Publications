@@ -1,0 +1,42 @@
+name: Shunya continuous self-recognition exact certificate
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-continuous-self-recognition/**'
+      - 'papers/shunya-mixed-moment-cancellation/**'
+      - 'papers/native-infinite-layer-cut/**'
+      - 'papers/native-prime-innovation-window/**'
+      - 'papers/native-prime-observation-closure/**'
+      - 'papers/shunya-relational-exactness/**'
+      - 'papers/shunya-emergent-geometry/**'
+      - 'papers/shunya-uniform-capacity-gap/**'
+      - 'papers/shunya-complementary-capacity/**'
+      - 'papers/shunya-infinite-depth-absorption/**'
+      - 'papers/shunya-intrinsic-attainment/**'
+      - 'papers/shunya-intrinsic-minimum/**'
+      - 'papers/shunya-universal-cut-identity/**'
+      - 'papers/shunya-all-order-sparse-positivity/**'
+      - 'papers/native-thermodynamic-curvature/**'
+      - 'papers/thermo-compass-foundations/**'
+      - 'papers/native-relational-zero-coherence/**'
+      - 'papers/layered-shunya/prime-gamma-flux/SIGNED_GAP.md'
+      - 'RH_SHUNYA_POTENTIAL.md'
+      - 'RH_QUADRATIC_PHASE_WINDOW.md'
+      - 'RH_CONJUGATE_CANCELLATION_INDEX.md'
+      - '.github/workflows/shunya-continuous-self-recognition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python papers/shunya-continuous-self-recognition/verify.py
+      - run: python -O papers/shunya-continuous-self-recognition/verify.py

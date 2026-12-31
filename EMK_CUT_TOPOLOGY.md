@@ -1,5 +1,7 @@
 # EMK Topology (Cut Topology) — a cut-first foundation
 
+**[Four representation horizons](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/4f9d7d3d9dc1f808605310bd4492993035524391/calculus).** Actual cut-stable T0 quotient, exact EMK orbit metric, distributional/inner calculus and lifted holonomy correspondence; [deck convention audit](papers/emk-recognition-geometry/DECK_CONVENTION_AUDIT.md). Written source-derived mathematical development; prior certificates unchanged.
+
 **[Two-sided change and topology (TCM)](papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md#tcm-5--topology-and-calculus-adapters).** A positive radial multiplier preserves winding of a nonvanishing closed phase; endpoint return does not determine winding or retained history. This extension explicitly separates signed return, radial defect and winding charge.
 
 **Read this alongside Morphic Algebra, Morphic Calculus, EMK geometry, UGD and recognition-seam calculus.** The organising premise is that a typed cut is the first operation of distinction: before identifying a point, distance, coordinate or visible object, declare what separates or recognizes the alternatives. The programme constructs the relevant topological and geometric structures on an admitted carrier and retains the complement and history of that cut. It does not make a metric or an ordinary Hilbert space primitive. This is the cut-first research architecture; each construction must still establish its own hypotheses and compatibility maps.
