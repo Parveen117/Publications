@@ -1,0 +1,38 @@
+{
+  "H201_marks": [
+    "3/5",
+    "-3/5"
+  ],
+  "H201_same_total_focus": "5/4",
+  "H201_third_gram_jets": [
+    "-1/64",
+    "-11/512"
+  ],
+  "counts": {
+    "AEG_one_missing_direction": 1,
+    "H201_same_cut_minimum": 2,
+    "actual_H201_focus_product": 77,
+    "adaptive_noise_bound": 20,
+    "balanced_mark_identity": 77,
+    "dyadic_choice": 20,
+    "endpoint_enclosure": 810,
+    "exact_curvature_increment": 810,
+    "exact_tidal_kernel": 810,
+    "first_dyadic_return": 810,
+    "increment_bounds": 810,
+    "kernel_increment_mass": 10,
+    "kernel_mass": 10,
+    "kernel_positivity": 650,
+    "marked_inverse": 77,
+    "marked_third_jet_distinguishes": 1,
+    "minimality_defect_relation": 77,
+    "noise_constant": 1,
+    "positive_unseen_tail": 1,
+    "source_constants": 1,
+    "swap_blindness": 77,
+    "unsigned_cost_collision": 1
+  },
+  "scope": "Exact rational identities and manufactured polynomial tests; no new H271 physical histories, ODE replay or native gravity-law proof.",
+  "status": "PASS",
+  "total": 5153
+}

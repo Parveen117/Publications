@@ -1,0 +1,43 @@
+name: Shunya NS49 and quantum-gravity dyadic certificates
+on:
+  pull_request:
+    paths:
+      - 'papers/navier-stokes-cut-memory/NS49_DYADIC_OFFPLANE_LEDGER.md'
+      - 'papers/navier-stokes-cut-memory/verify_ns49.py'
+      - 'papers/navier-stokes-cut-memory/NS49_CERTIFICATE.json'
+      - 'papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_REFINEMENT.md'
+      - 'papers/native-winding-inertia/verify_shunya_dyadic_tidal.py'
+      - 'papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_CERTIFICATE.json'
+      - '.github/workflows/shunya-ns-qg-dyadic.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/navier-stokes-cut-memory/NS49_DYADIC_OFFPLANE_LEDGER.md'
+      - 'papers/navier-stokes-cut-memory/verify_ns49.py'
+      - 'papers/navier-stokes-cut-memory/NS49_CERTIFICATE.json'
+      - 'papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_REFINEMENT.md'
+      - 'papers/native-winding-inertia/verify_shunya_dyadic_tidal.py'
+      - 'papers/native-winding-inertia/SHUNYA_DYADIC_TIDAL_CERTIFICATE.json'
+      - '.github/workflows/shunya-ns-qg-dyadic.yml'
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        verifier:
+          - papers/navier-stokes-cut-memory/verify_ns49.py
+          - papers/native-winding-inertia/verify_shunya_dyadic_tidal.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Normal exact replay
+        run: python -B "${{ matrix.verifier }}" --check
+      - name: Optimized exact replay
+        run: python -OB "${{ matrix.verifier }}" --check
+      - name: Verify no files changed
+        run: git diff --exit-code

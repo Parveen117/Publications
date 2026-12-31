@@ -1,0 +1,26 @@
+name: CRD domain checkpoint replay
+on:
+  pull_request:
+    paths:
+      - 'papers/recognition-energy-economy/crd_checkpoint/**'
+      - 'papers/recognition-energy-economy/certificate.py'
+      - '.github/workflows/crd-domain-checkpoint.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/recognition-energy-economy/crd_checkpoint/**'
+      - 'papers/recognition-energy-economy/certificate.py'
+      - '.github/workflows/crd-domain-checkpoint.yml'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python -B papers/recognition-energy-economy/crd_checkpoint/replay.py
+          python -OB papers/recognition-energy-economy/crd_checkpoint/replay.py

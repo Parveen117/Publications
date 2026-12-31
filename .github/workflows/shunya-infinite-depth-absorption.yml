@@ -1,0 +1,26 @@
+name: Shunya infinite-depth absorption exact certificate
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-infinite-depth-absorption/**'
+      - 'papers/shunya-intrinsic-attainment/**'
+      - 'papers/shunya-intrinsic-minimum/**'
+      - 'papers/shunya-universal-cut-identity/**'
+      - 'papers/shunya-all-order-sparse-positivity/**'
+      - 'papers/layered-shunya/prime-gamma-flux/SIGNED_GAP.md'
+      - 'RH_QUADRATIC_PHASE_WINDOW.md'
+      - 'RH_CONJUGATE_CANCELLATION_INDEX.md'
+      - '.github/workflows/shunya-infinite-depth-absorption.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python papers/shunya-infinite-depth-absorption/verify.py
+      - run: python -O papers/shunya-infinite-depth-absorption/verify.py
