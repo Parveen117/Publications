@@ -1,0 +1,30 @@
+name: Shunya recognition-act exactness certificate
+on:
+  pull_request:
+    paths:
+      - 'papers/shunya-recognition-act-exactness/**'
+      - 'papers/shunya-dynamic-relational-exactness/**'
+      - 'papers/shunya-continuous-self-recognition/THEOREM.md'
+      - 'papers/native-infinite-layer-cut/source_layers.cjs'
+      - 'papers/native-common-cone-limit/native_engine/native_operator.cjs'
+      - 'papers/native-prime-observation-closure/observation_adapter.cjs'
+      - 'papers/native-prime-innovation-window/full_source.cjs'
+      - 'papers/native-prime-observer-sectors/observer_adapter.cjs'
+      - '.github/workflows/shunya-recognition-act-exactness.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -B papers/shunya-recognition-act-exactness/verify.py
+      - run: python -OB papers/shunya-recognition-act-exactness/verify.py
+      - run: git diff --exit-code
