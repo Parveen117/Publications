@@ -1,0 +1,71 @@
+{
+  "by_category": {
+    "active_rotation": 16,
+    "arithmetic": 33,
+    "chart_boundary": 5,
+    "contraction_exact": 16,
+    "exact_feedback": 32,
+    "finite_injectivity": 16,
+    "frozen_source": 4,
+    "gain_identity": 10,
+    "gram_update": 16,
+    "graph_involution": 32,
+    "inverse_condition": 6,
+    "lipschitz_derivative": 62,
+    "lipschitz_scalar": 49,
+    "matrix_HS_lipschitz": 16,
+    "metric_covariance": 4,
+    "moving_source": 2,
+    "moving_source_negative": 2,
+    "noncommuting_lipschitz": 1,
+    "odd_alias": 3,
+    "odd_read": 16,
+    "polar_sign": 32,
+    "rank_noise_negative": 2,
+    "rank_preservation": 23,
+    "rational_inverse_boundary": 1,
+    "response_update": 32,
+    "scalar_cubic": 7,
+    "scalar_exact": 14,
+    "scalar_global": 7,
+    "scalar_sign": 7,
+    "sharp_floor": 6,
+    "sharpness": 2,
+    "skew_grade": 32,
+    "source_retention": 39,
+    "spectral_selection": 12,
+    "starting_graph": 16,
+    "support_preservation": 32,
+    "tracking_matrix": 6,
+    "tracking_scalar": 8
+  },
+  "checks": 619,
+  "dominant_block_control": {
+    "after_three_ratio": "162962864/1414171668001",
+    "initial_ratio": "2/3",
+    "leading_limit_rank": 4,
+    "rank_at_every_step": 6
+  },
+  "global_unforced_amplitude_factor_bound": "1/2",
+  "local_frozen_pins": {
+    "emk-recognition-geometry/INTRINSIC_DIRECTION_SELECTION.md": "058b16c38ec9f4ad3ef71232ff0a742094b811c7",
+    "emk-recognition-geometry/NONCOMMUTATIVE_CIRCULAR_RECOGNITION.md": "7ace900ad93163b1df7e8ae814b0bdaaa5d5a4e4",
+    "emk-ugd-algebra/README.md": "33c86acf1cbff1238df18d34aa62bedc78d74161",
+    "layered-shunya/GENERATOR_CLOSURE.md": "39e7f174740b54b7125f54d96f5d98f18482fcd8"
+  },
+  "orthogonal_minus_one_branch": "fixed, odd reading zero",
+  "persistent_floor_witness": {
+    "disturbance": "2/3",
+    "fixed_amplitude": "1"
+  },
+  "proof": "IRPS-1\u20138",
+  "scalar_slopes": [
+    "1",
+    "1/3",
+    "1/33",
+    "1/36003"
+  ],
+  "scope": "Exact finite rational controls only; analytic claims in written proof. No physical law, actual-prime/RH closure, or prior replay.",
+  "sharp_HS_comparison_constant": "9/16",
+  "status": "PASS"
+}

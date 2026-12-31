@@ -1,0 +1,24 @@
+name: PR 449 exact certificate replay
+on:
+  pull_request:
+    paths:
+      - 'papers/emk-recognition-geometry/INTRINSIC_RANK_PRESERVATION.md'
+      - 'papers/emk-recognition-geometry/certificates/irps_rank_stabilization.py'
+      - 'papers/emk-recognition-geometry/certificates/IRPS_RESULT.json'
+      - '.github/workflows/pr-449-exact-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B 'papers/emk-recognition-geometry/certificates/irps_rank_stabilization.py' > /tmp/pr-449-normal.json
+      - run: python -OB 'papers/emk-recognition-geometry/certificates/irps_rank_stabilization.py' > /tmp/pr-449-optimized.json
+      - run: cmp 'papers/emk-recognition-geometry/certificates/IRPS_RESULT.json' /tmp/pr-449-normal.json
+      - run: cmp /tmp/pr-449-normal.json /tmp/pr-449-optimized.json
+      - run: git diff --exit-code
