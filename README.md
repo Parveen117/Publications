@@ -8,12 +8,16 @@
 
 **Recognize the return without forgetting the change.** [CRD-1–8 exact theorem](papers/emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md) · [Python replay](papers/emk-recognition-geometry/certificates/crd_circular_recognition.py) · [100-check exact certificate](papers/emk-recognition-geometry/certificates/CRD_RESULT.json).
 
-\[ C_b C_a(x)=x+(b-a),\qquad m_{\min}=\operatorname{rank}\begin{pmatrix}V\\U\end{pmatrix}-\operatorname{rank}(V). \]
+$
+C_b C_a(x)=x+(b-a),\qquad m_{\min}=\operatorname{rank}\begin{pmatrix}V\\U\end{pmatrix}-\operatorname{rank}(V).
+$
 
 Here two individually reversible complementary cuts generate directed transport on the declared affine fibre. In the corrected EMK-G3 example two circuits return the visible phase but advance support by 4/5 and sheet by 4. On a finitely generated additive transport lattice, the rank difference is the exact necessary and sufficient number of additional integer additive readings for full operation reconstruction, with phase and orientation retained where needed. Phase-only recognition needs one extra channel on the G3 single-circuit orbit; exact phase plus support needs none. Changing generators, denominators or measurement precision can change the contract.
 
 **Global relevance:** AI state retention, reconstructible ledger checkpoints, network transport and recognition energy economy can use this theorem when their additive generator and visible-readout contracts are established. It does not itself prove savings in bytes, joules, or transaction-security guarantees, and is independent of RH.
 
+
+**Applied results (31 December):** [Global application checkpoint proofs](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/8a82711f4f2abf80f9c58a5d638c43f380893675/applications/recognition_ops/CRD_APPLICATION_CHECKPOINTS.md) now exercise all 30 unchanged recognition-operation contracts across 480 four-event synthetic sequences. With a shared authenticated total and declared category codebook, the two-category aggregate needs 8 additional payload bytes rather than 16 in a raw uint64 histogram; the matched conventional omit-last codec ties. Original evidence and chronological logs remain necessary. Separate exact pilots: [AI law-discovery reports](https://github.com/Monty-Dabas/Artificial-intelligence/pull/40), [IEL evidence-planning outcomes](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/pull/9), [Relational Internet repair outcomes](https://github.com/Monty-Dabas/quantum-classical-provisional/pull/33), and [REE paired interval cost](papers/recognition-energy-economy/crd_checkpoint/README.md). These are checkpoint/telemetry pilots, not live protocol modifications or system-wide resource savings.
 
 ## Flagship applications — recognition before commitment
 
