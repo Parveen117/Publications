@@ -1,0 +1,26 @@
+name: Recognition Energy Economy finite certificate
+on:
+  pull_request:
+    paths:
+      - 'papers/recognition-energy-economy/**'
+      - '.github/workflows/recognition-energy-economy.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/recognition-energy-economy/**'
+      - '.github/workflows/recognition-energy-economy.yml'
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest discover -s papers/recognition-energy-economy -p certificate.py
+      - run: python -OB -m unittest discover -s papers/recognition-energy-economy -p certificate.py
+      - run: |
+          python -B papers/recognition-energy-economy/certificate.py > /tmp/ree.json
+          diff -u papers/recognition-energy-economy/CERTIFICATE.json /tmp/ree.json

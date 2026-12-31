@@ -1,0 +1,50 @@
+name: RH stacked exact finite certificates
+on:
+  pull_request:
+    paths:
+      - 'papers/rh-recursive-recognition-gate/**'
+      - 'papers/rh-prime-recursive-transport/**'
+      - 'papers/rh-primitive-recognition-cancellation/**'
+      - 'papers/shunya-diagonal-information/**'
+      - 'papers/shunya-maximum-information-necessity/**'
+      - 'papers/shunya-universal-cut-identity/**'
+      - '.github/workflows/rh-stacked-exact-certificates.yml'
+      - 'papers/lambda-tower-necessity/ILC_SOURCE_INTERVALS.json'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/rh-recursive-recognition-gate/**'
+      - 'papers/rh-prime-recursive-transport/**'
+      - 'papers/rh-primitive-recognition-cancellation/**'
+      - 'papers/shunya-diagonal-information/**'
+      - 'papers/shunya-maximum-information-necessity/**'
+      - 'papers/shunya-universal-cut-identity/**'
+      - '.github/workflows/rh-stacked-exact-certificates.yml'
+      - 'papers/lambda-tower-necessity/ILC_SOURCE_INTERVALS.json'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        stage:
+          - rh-recursive-recognition-gate
+          - rh-prime-recursive-transport
+          - rh-primitive-recognition-cancellation
+          - shunya-diagonal-information
+          - shunya-maximum-information-necessity
+          - shunya-universal-cut-identity
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # Finite certificate replay only; this is not an RH proof or independent mathematical review.
+      - name: Normal exact replay
+        run: python -B "papers/${{ matrix.stage }}/verify.py" --check
+      - name: Optimized exact replay
+        run: python -OB "papers/${{ matrix.stage }}/verify.py" --check
+      - name: Verify frozen recorded files were not modified
+        run: git diff --exit-code
