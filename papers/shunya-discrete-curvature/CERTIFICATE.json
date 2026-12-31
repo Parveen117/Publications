@@ -1,0 +1,272 @@
+{
+  "title": "SHDC intrinsic discrete curvature and rank 2^28",
+  "actual": {
+    "fresh_h1": [
+      {
+        "s": 46,
+        "a": "8281/4",
+        "h1_interval": [
+          "157688666414782129545024345383394604879929334272499316627906002152423/6739986666787659948666753771754907668409286105635143120275902562304",
+          "630754665659128518180097381535086732156202685160079958658486031222825/26959946667150639794667015087019630673637144422540572481103610249216"
+        ],
+        "S_upper": "30798485030768371967674427963414107457653795998586717986873321591869772970676422119140625/1316082258248113035668866880511731157681626714748832130588928529239763782882925993787392",
+        "prime_cutoffs": [
+          160,
+          320
+        ],
+        "gamma_shifts": [
+          224,
+          320
+        ],
+        "prime_counts": [
+          37,
+          66
+        ],
+        "prime_power_counts": [
+          50,
+          83
+        ]
+      },
+      {
+        "s": 48,
+        "a": "9025/4",
+        "h1_interval": [
+          "671214218977222550035927148106622981624093330609005718849865976714203/26959946667150639794667015087019630673637144422540572481103610249216",
+          "335607109488611275017963574054071767574215830238236838699520021128559/13479973333575319897333507543509815336818572211270286240551805124608"
+        ],
+        "S_upper": "65006562223871340313635861031710988552646676769364060131228220645302579014301300048828125/2610470852898729702617917273982060153423446395738068127157160434371179811102946614050816",
+        "prime_cutoffs": [
+          160,
+          320
+        ],
+        "gamma_shifts": [
+          224,
+          320
+        ],
+        "prime_counts": [
+          37,
+          66
+        ],
+        "prime_power_counts": [
+          50,
+          83
+        ]
+      }
+    ],
+    "psi_quarter_minus_logpi_interval": [
+      "-72416889234237455570881867097310248715730121019072191743294367703345/13479973333575319897333507543509815336818572211270286240551805124608",
+      "-72416889234237455570881867097293279065341979018217087124421759153749/13479973333575319897333507543509815336818572211270286240551805124608"
+    ],
+    "log2_interval": [
+      "18687211020381960287278961438292188228571477255688502128730264377179/26959946667150639794667015087019630673637144422540572481103610249216",
+      "4671802755095490071819740359573047057142869313922125532182566094295/6739986666787659948666753771754907668409286105635143120275902562304"
+    ],
+    "log_4_3_interval": [
+      "1938973332598845025313164730539831533654095489687563010295860334579/6739986666787659948666753771754907668409286105635143120275902562304",
+      "7755893330395380101252658922159326134616381958750252041183441338317/26959946667150639794667015087019630673637144422540572481103610249216"
+    ]
+  },
+  "analytic_constants": {
+    "rank": 268435456,
+    "t_star": "1/35184372088832",
+    "rank_time_cone": "1/131072",
+    "alpha_boundary_lower": "581/2000",
+    "real_prefix_B": 1000000000000000000000000,
+    "separation": "1/1099511627776",
+    "prefix_cover_upper": "1/256",
+    "witness_log_gap_lower": "17946348190756257/2097152",
+    "witness_tail_upper": "1/8000000001",
+    "large_time_log_gap_lower": "743409380124640589/41943040",
+    "large_time_nonreal_fraction_upper": "16384/95367431640625"
+  },
+  "negative_controls": {
+    "synthetic_only": true,
+    "two_pair_unit_phase": [
+      {
+        "rank": 1,
+        "relative_trace": "0",
+        "relative_determinant": "1",
+        "curvature_gate": "0",
+        "signed_inertia": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 2,
+        "relative_trace": "25/7833",
+        "relative_determinant": "7783/7833",
+        "curvature_gate": "25/7833",
+        "signed_inertia": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 3,
+        "relative_trace": "22855909/3306397029",
+        "relative_determinant": "9782383313/9919191087",
+        "curvature_gate": "95942623232/25733688076707",
+        "signed_inertia": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 4,
+        "relative_trace": "42368505568222166/329383958038251675",
+        "relative_determinant": "49098308977880159/65876791607650335",
+        "curvature_gate": "2018160488929437524819449/16523898126580950775457945",
+        "signed_inertia": [
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 5,
+        "relative_trace": "13513367973717868717578514/13171765964008624195964825",
+        "relative_determinant": "-12488561944590135152737447/13171765964008624195964825",
+        "curvature_gate": "146941782778821770404235997828619306600192/129342287017044188125055008227486045881435",
+        "signed_inertia": [
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 6,
+        "relative_trace": "2",
+        "relative_determinant": "1",
+        "curvature_gate": "12830163954299379674351136/12488561944590135152737447",
+        "signed_inertia": [
+          4,
+          2,
+          0
+        ]
+      }
+    ],
+    "two_pair_rational_phases": [
+      {
+        "rank": 1,
+        "relative_trace": "12608/21125",
+        "relative_determinant": "-4091/21125",
+        "curvature_gate": "12608/21125",
+        "signed_inertia": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 2,
+        "relative_trace": "31491913/33094425",
+        "relative_determinant": "-4402771/11031475",
+        "curvature_gate": "-5666127/10681601",
+        "signed_inertia": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 3,
+        "relative_trace": "737178299149/558781097901",
+        "relative_determinant": "-42293469367/4656509149175",
+        "curvature_gate": "2371004034702608/4852436317922453",
+        "signed_inertia": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 4,
+        "relative_trace": "85875915089577077558/55665888908464533075",
+        "relative_determinant": "4950506074051691473/18555296302821511025",
+        "curvature_gate": "216994489600792911589561427/14287990091561036544460451",
+        "signed_inertia": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "rank": 5,
+        "relative_trace": "22393532842390524124424978/13171765964008624195964825",
+        "relative_determinant": "5271767792755175660955481/13171765964008624195964825",
+        "curvature_gate": "-652246120468632024817556621899558784304816/2608276296432481098207924128889596498417489",
+        "signed_inertia": [
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "rank": 6,
+        "relative_trace": "2",
+        "relative_determinant": "1",
+        "curvature_gate": "-3949999085626724267504672/5271767792755175660955481",
+        "signed_inertia": [
+          4,
+          2,
+          0
+        ]
+      }
+    ],
+    "uniform_rank_control": 268435456,
+    "high_pair_real_part": 9000000000000000000000001,
+    "imaginary_dyadic_exponent": -100000000000000000000,
+    "perturbation_derivative_log2_bound": 6196953064444788796
+  },
+  "checks": 341,
+  "categories": {
+    "fresh_actual_source_S": 2,
+    "actual_gamma_density_constant": 1,
+    "log2_enclosure": 1,
+    "log_4_3_enclosure": 1,
+    "pi_enclosure": 1,
+    "rank_time_cone": 1,
+    "Laguerre_hard_edge_induction": 32,
+    "exp_half_upper": 1,
+    "hard_edge_mass_constant_3": 1,
+    "Hermite_translation_threshold": 1,
+    "gaussian_prime_decay_threshold": 1,
+    "prime_relative_error": 1,
+    "relative_gamma_alpha_constant": 1,
+    "alpha_at_cone_boundary": 1,
+    "pole_relative_upper": 1,
+    "relative_upper_constant": 1,
+    "real_prefix_and_nonreal_tail": 1,
+    "cover_constants": 1,
+    "scaled_separated_cover": 1,
+    "witness_tail_monotone": 1,
+    "witness_tail_log_gap": 1,
+    "witness_cover_contradiction": 1,
+    "intrinsic_tail_monotone": 1,
+    "intrinsic_tail_log_gap": 1,
+    "all_time_relative_tail_bound": 1,
+    "intrinsic_rank_one_increment": 12,
+    "intrinsic_contraction": 12,
+    "signed_inertia_threshold": 12,
+    "intrinsic_determinant_factor": 12,
+    "intrinsic_local_gate": 12,
+    "full_discrete_pair_saturation": 2,
+    "two_pair_exact_inertia": 1,
+    "synthetic_prefix": 1,
+    "synthetic_prefix_lower_dyadic": 1,
+    "synthetic_derivative_prefactor": 1,
+    "synthetic_tiny_pair_control": 1,
+    "synthetic_S_upper": 1
+  },
+  "prime_interval_categories": {
+    "log_unit": 212,
+    "actual_positive_moments": 4
+  },
+  "inherited_height_reverified": false,
+  "unknown_nonreal_pairs": "NOT EVALUATED",
+  "RH": "OPEN"
+}
