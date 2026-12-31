@@ -8,9 +8,9 @@
 
 **Recognize the return without forgetting the change.** [CRD-1–8 exact theorem](papers/emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md) · [Python replay](papers/emk-recognition-geometry/certificates/crd_circular_recognition.py) · [100-check exact certificate](papers/emk-recognition-geometry/certificates/CRD_RESULT.json).
 
-$
+$$
 C_b C_a(x)=x+(b-a),\qquad m_{\min}=\operatorname{rank}\begin{pmatrix}V\\U\end{pmatrix}-\operatorname{rank}(V).
-$
+$$
 
 Here two individually reversible complementary cuts generate directed transport on the declared affine fibre. In the corrected EMK-G3 example two circuits return the visible phase but advance support by 4/5 and sheet by 4. On a finitely generated additive transport lattice, the rank difference is the exact necessary and sufficient number of additional integer additive readings for full operation reconstruction, with phase and orientation retained where needed. Phase-only recognition needs one extra channel on the G3 single-circuit orbit; exact phase plus support needs none. Changing generators, denominators or measurement precision can change the contract.
 
