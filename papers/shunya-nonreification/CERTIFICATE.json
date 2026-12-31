@@ -1,0 +1,147 @@
+{
+  "RH": "OPEN",
+  "SCC_replayed_assertions": 251,
+  "SCSR_replayed_assertions": 405,
+  "SDRE_replayed_assertions": 228,
+  "SEG_replayed_assertions": 1043,
+  "SIDA_replayed_assertions": 512,
+  "SIMA_actual_replayed_assertions": 108744,
+  "SMMC_replayed_assertions": 820,
+  "SREX_replayed_assertions": 418,
+  "SUCG_replayed_assertions": 992,
+  "actual_adaptive_count_limit": "NOT EVALUATED",
+  "actual_curvature_record": "NOT EVALUATED",
+  "check_counts": {
+    "actual_normalized_envelope_decreases": 1,
+    "actual_resolution_envelope": 2,
+    "actual_tail_bound_not_uniform_adaptive": 1,
+    "all_anchor_phase_normalized_bound": 2,
+    "fresh_actual_seam_mass_lower": 2,
+    "fresh_actual_two_larger_anchors_two_cutoffs": 1,
+    "fresh_anchor_degree": 4,
+    "fresh_moment_overlap": 8,
+    "fresh_outward_rounding": 4,
+    "fresh_prime_counts": 2,
+    "fresh_prime_enumeration": 4,
+    "fresh_q_overlap": 2,
+    "frozen_SDRE_full_replay": 1,
+    "synthetic_adaptive_count_survives_fixed_detector": 1,
+    "synthetic_adaptive_weighted_count_lower": 1,
+    "synthetic_count_still_two": 16,
+    "synthetic_exact_filter_scaling": 4,
+    "synthetic_exact_scaled_mark": 4,
+    "synthetic_exact_second_order_q_difference": 16,
+    "synthetic_filter_nonnegative": 4,
+    "synthetic_monotone_inverse_anchor_filter": 3,
+    "synthetic_near_seam_BL_envelope_shrinks": 12,
+    "synthetic_phase_collapse_mass_survives": 3,
+    "synthetic_positive_radial_derivative": 4,
+    "synthetic_signed_balance_not_fixed": 1,
+    "synthetic_uniform_angle_bound": 4,
+    "synthetic_uniform_near_seam_phase": 16,
+    "synthetic_uniform_resolvent_continuity": 16
+  },
+  "fresh_larger_actual_anchors": {
+    "s101": {
+      "adaptive_epsilon_a_minus2_filter_upper": "1e-15",
+      "adaptive_raw_bound_a5_B4": "40308412372053100921737/256000000000000000000000000000000000000",
+      "anchor": "40401/4",
+      "fixed_resolution_one_filter_strict_upper": "1e-31",
+      "fresh_sources": [
+        {
+          "count": 31,
+          "cutoff": 128,
+          "last": 127,
+          "sha256": "7a05f7c8b627725d0579339c1024011081e22c86f34ab9bc5de8ce25e13ebbf5"
+        },
+        {
+          "count": 54,
+          "cutoff": 256,
+          "last": 251,
+          "sha256": "e81d8ec22bc716caac5876deaa7015fb3723af8b4216963ada22644467315ab1"
+        }
+      ],
+      "off_line_mass_strict_upper": "1e-6",
+      "phase_squared_strict_upper": "1/40400",
+      "q_interval": [
+        "17457162719384400574910185906724852899965062695876700897740512168989030870748000434800621056881080525347379/2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "139657301755075204599281487253798823199720501567013607181924097351912246965984003478404968455048644203135011/20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "uniform_n1_V_upper": "2/80799"
+    },
+    "s501": {
+      "adaptive_epsilon_a_minus2_filter_upper": "1e-8",
+      "adaptive_raw_bound_a5_B4": "91914105939132951120924095910091/62208000000000000000000000000000000000000",
+      "anchor": "1002001/4",
+      "fixed_resolution_one_filter_strict_upper": "1e-30",
+      "fresh_sources": [
+        {
+          "count": 31,
+          "cutoff": 128,
+          "last": 127,
+          "sha256": "bc4667771cee7bdab840e816fb365ac8f137cafd60ab035c7ad3a05893000575"
+        },
+        {
+          "count": 54,
+          "cutoff": 256,
+          "last": 251,
+          "sha256": "223983dbf6918ce40a83a80cce48b78938fcd5dc5bc284495adb3c905ef35338"
+        }
+      ],
+      "off_line_mass_strict_upper": "1e-5",
+      "phase_squared_strict_upper": "1/1002000",
+      "q_interval": [
+        "5475429214093044639207458307150437111354282453665295319750370382093572395185883229327039647615355822324421/2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "109508584281860892784149166143008742227085649073305906395007407641871447903717664586540792952307116446488423/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "uniform_n1_V_upper": "2/2003999"
+    }
+  },
+  "frozen_sources_sha256": {
+    "papers/native-infinite-layer-cut/source_layers.cjs": "a46967d9992a50fb4f52839130b05540126d247633f68752e5ebca949f754a07",
+    "papers/shunya-continuous-self-recognition/THEOREM.md": "52e5c39fb9a454146640343c149bfdb8392fd0d910285b8d468df647e87f44a0",
+    "papers/shunya-dynamic-relational-exactness/CERTIFICATE.json": "e6c94b863e84bf634e5827ebf58cc411fb77f68ea3da6a290355358c77080ce1",
+    "papers/shunya-dynamic-relational-exactness/THEOREM.md": "b08760da80f1f1f0f52a59e30b04f888a4948411f09ddef08193f5a6d6f58f95",
+    "papers/shunya-dynamic-relational-exactness/verify.py": "2f0605663f0a9d9d7c4c794e8ba53be3be6b47d6ce8c66e038bef745bfd92637",
+    "papers/shunya-mixed-moment-cancellation/THEOREM.md": "7a06981ec3ba47979add7ff4367ecc01775319fc50b908f2543caffd99e33e3c"
+  },
+  "new_assertions": 139,
+  "new_foundational_assumptions": 0,
+  "remote_base": "9b5248e1a12918110862729b33b3d291f2cc9bdd",
+  "schema": "SNRA-1-8/v1",
+  "scope": "Exact analytic all-anchor and limit laws in THEOREM.md, fresh finite actual prime\u2013Gamma and rational synthetic controls here; no logical independence assertion.",
+  "status": "PASS",
+  "synthetic_resolution_controls": {
+    "adaptive_mass_strict_lower_at_last": "19/10",
+    "anchor_steps": [
+      {
+        "a": "3249/4",
+        "adaptive_filter": "1002862414008677574942672117429157112001/82944000000111594862429036517574952666101429834256741",
+        "fixed_filter": "1152000000000768000000000128000/4147200000005529600001903392000001267699200033985237",
+        "r_squared": "168896016/20736000000027648000003756960000002498496000169286185"
+      },
+      {
+        "a": "9000000000006000000000001",
+        "adaptive_filter": "3779136000012597120000018895680000016796160000009797760000003919104000001088640000000207360000000025920000000001920000000000064/3779136000012597120000018895680000016796160000009797760000003919104000001171584000000317952000000081216000000014208000000001089",
+        "fixed_filter": "230400000000153600000000025600/3317760000004423680000232611840000154091520000025641",
+        "r_squared": "20736000000027648000000013824000000003072000000000256/82944000000110592000000055296000000012288000000001025"
+      },
+      {
+        "a": "900000000000600000000000100",
+        "adaptive_filter": "377913600001259712000001889568000001679616000000979776000000391910400000108864000000020736000000002592000000000192000000000006400000000/377913600001259712000001889568000001679616000000979776000000391910400000108864211527956736282037250592140990112192031318464006402608289",
+        "fixed_filter": "5760000000003840000000000640000/211527936000282037248000146750112000035158464000003248289",
+        "r_squared": "207360000000276480000000138240000000030720000000002560000/211527936000282037248000140990112000031318464000002608289"
+      },
+      {
+        "a": "9000000000006000000000001000000",
+        "adaptive_filter": "3779136000012597120000018895680000016796160000009797760000003919104000001088640000000207360000000025920000000001920000000000064000000000000000000000000/3779136000012597120000018895680000016796160000009797760000003919104000001088640000000228096041472074304055296043392027360017248005952003520000480000289",
+        "fixed_filter": "5760000000003840000000000640000/20736041472048384055296041472027365777184005955843520000480640289",
+        "r_squared": "20736000000027648000000013824000000003072000000000256000000000000/20736041472048384055296041472027360017184005952003520000480000289"
+      }
+    ],
+    "fixed_filter_strict_upper_at_last": "1e-10",
+    "positive_height_pair_count": 2,
+    "real_control_count": 0,
+    "synthetic_only": true
+  }
+}
