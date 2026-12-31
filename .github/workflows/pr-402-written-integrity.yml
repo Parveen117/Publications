@@ -1,0 +1,20 @@
+name: PR 402 written proof integrity
+on:
+  pull_request:
+    paths:
+      - 'papers/universal-sectoral-field-calculus/SECTOR_SPACE.md'
+      - 'papers/universal-sectoral-field-calculus/THEOREM.md'
+      - '.github/workflows/pr-402-written-integrity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -s 'papers/universal-sectoral-field-calculus/SECTOR_SPACE.md' && test "$(git hash-object 'papers/universal-sectoral-field-calculus/SECTOR_SPACE.md')" = '692a467c3cb72f90c3fb598a68f01a554a3f1793'
+      - run: '! grep -nE "^(<<<<<<<|=======|>>>>>>>)" "papers/universal-sectoral-field-calculus/SECTOR_SPACE.md"'
+      - run: test -s 'papers/universal-sectoral-field-calculus/THEOREM.md' && test "$(git hash-object 'papers/universal-sectoral-field-calculus/THEOREM.md')" = '61b2bc620fd19ab68cdf4dfd09fb31d3fdc5eb41'
+      - run: '! grep -nE "^(<<<<<<<|=======|>>>>>>>)" "papers/universal-sectoral-field-calculus/THEOREM.md"'
+      - run: git diff --exit-code

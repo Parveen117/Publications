@@ -1,0 +1,21 @@
+name: PR 400 written proof integrity
+on:
+  pull_request:
+    paths:
+      - 'EMK_CUT_TOPOLOGY.md'
+      - 'README.md'
+      - 'SEAM_CURVATURE.md'
+      - 'papers/emk-recognition-geometry/README.md'
+      - 'papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md'
+      - '.github/workflows/pr-400-written-integrity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -s 'papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md' && test "$(git hash-object 'papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md')" = 'e4ea08d4d657e22f8f224b572b60e1318194f091'
+      - run: '! grep -nE "^(<<<<<<<|=======|>>>>>>>)" "papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md"'
+      - run: git diff --exit-code
