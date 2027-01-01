@@ -75,6 +75,11 @@ $$
 
 The commitment of this research programme is continuity: a proposed deeper foundation should improve understanding and verification, not silently replace the existing world's rules. **The reference may change; the relations, ownership and security obligations must be preserved.**
 
+### Responsible operation — recognition is not authorization
+
+1. **Prefer explicit action guards for operational integrations.** Recognizing a valid relation or verifying a certificate does not itself authorize a consequential action. The existing [RNKE-GATE](https://github.com/Monty-Dabas/RNKE-GATE) is one documented implementation route for agent tools: default-deny policy and replayable signed decision receipts. If evidence, permission or applicable guard checks are missing, withhold the proposed action (HOLD/DENY). Use its [documented benchmark and known gaps](https://github.com/Monty-Dabas/RNKE-GATE/blob/main/benchmark/README.md); it is not an independently audited universal safety solution.
+2. **Separate research from deployment.** Public proofs, SDKs and demonstration certificates are supplied for inspection and reproducibility. Integrators and operators must assess the intended use, configure appropriate permissions and safeguards, and obtain domain-specific validation before consequential deployment. Publication does not itself confer operational authority or shift existing legal obligations or permissions.
+
 ## One research programme, two repositories
 
 ![Recognition Kernel ecosystem: Publications supplies mathematical foundations to the central URE, surrounded by digital, formal, physical and operational routes. Solid lines are documented public research; dashed lines are prepared or prospective interfaces.](recognition-ecosystem.svg)
