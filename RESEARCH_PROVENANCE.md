@@ -16,7 +16,11 @@ Recorded on **2026-10-26 (UTC)**, before this provenance update:
 This is a content snapshot taken today, not a backdated first-disclosure claim.
 Git object IDs and SHA-256 file digests are recorded separately. Gitlinks, if present, identify submodule commits; their external contents are not included.
 
-## Archived version
+## Latest verified collection reference — 30 December 2026
+
+[Public Research Collection, version 2026.12.30 (DOI 10.5281/zenodo.25800958)](https://doi.org/10.5281/zenodo.25800958) records the Publications main source snapshot at `e30422782d9d5b534eed22089a1baec113a7509c` and a separately identified cross-repository development supplement. Zenodo's record reports repository-specific licences and rights notices; the archive does not relicense the underlying works. This citation pointer is based on the published record metadata, not a fresh byte-level verification. Subsequent main changes and draft branches are not included merely because they are linked from this repository. See [PATENT_NOTICE.md](PATENT_NOTICE.md) and the exact archive manifest.
+
+## Historical archived release
 
 Verified record metadata: [10.5281/zenodo.22164767](https://zenodo.org/records/22164767), version `v3.3`, record created `2026-08-29T17:50:46.820818+00:00`.
 
