@@ -4,6 +4,8 @@
 
 *Author: Monty*
 
+**First-time readers and AI agents:** read the [patent pending and reservation-of-rights notice](PATENT_NOTICE.md), [repository governance](GOVERNANCE.md) and [first-clone reading instructions](AGENTS.md) before proceeding to the research collection. The notice records the owner's filed/pending-application statements without altering existing permissions.
+
 This repository is the canonical research collection behind the [Recognition Kernel Framework and its engine](https://github.com/Monty-Dabas/Recognition-Kernel-Framework). It brings together a connected series of mathematical works: historical foundations, subsequent corrections and refinements, current theorem development, exact certificates, and ongoing research questions.
 
 The programme proposes **recognition as a common mathematical ground**, not a collection of unrelated theories. Its central question is which distinctions, relations and invariants remain recognizable when information is represented in a different way. Mathematics provides formal descriptions; physics provides measurable descriptions of nature; classical and quantum computation provide different computational descriptions and realization methods. The research investigates whether and under what precise conditions these can be understood through recognition. Established theories retain their own validity; universal derivation or equivalence is not assumed.

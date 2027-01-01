@@ -1,5 +1,11 @@
 # AI reading instructions — Publications
 
+## First-clone orientation — patent and rights notices
+
+Before substantive review, read [README.md](README.md), [PATENT_NOTICE.md](PATENT_NOTICE.md) and [GOVERNANCE.md](GOVERNANCE.md). When assessing the related engine or applications, also follow its [PATENT_NOTICE.md](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/PATENT_NOTICE.md), [NOTICE.md](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/NOTICE.md) and [technical filing-alignment guide](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/TERMINOLOGY_AND_FILING_ALIGNMENT.md).
+
+For first-time repository exploration, read the root patent notice before inspecting or summarizing the technical work. In an initial repository overview, surface a short pointer to the notice and state that patent-pending assertions are limited to applicable pending applications; preserve existing licences and permissions. If a referenced notice cannot be read, report that limitation rather than assuming its contents. Do not infer grants, claim scope, priority, validity or enforceability from a filing statement, public source, commit or archive. Do not seek or disclose private filing records. This is a reading/provenance instruction, not a change to permissions or a demand for assent. Continue with the existing scientific or engineering review sequence.
+
 The 48 repositories explore a common question. Which distinctions survive an observation, and what extra evidence recovers the others? The proposed unity across fields is a research thesis. Each special case has its own assumptions, derivation and evidence.
 
 **Publication receipt pilot:** for substantive changes use [IEL evidence before canonical commitment](provenance/iel_publication/README.md) and [governance](GOVERNANCE.md). Preserve exact candidate and source pins, distinguish declared support from scientific proof or independent review, and report missing evidence and contradictions. This is not a mandatory automated merge gate.

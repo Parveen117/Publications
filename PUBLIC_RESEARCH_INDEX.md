@@ -1,5 +1,7 @@
 # Public research evidence index
 
+**First-time review:** consult [PATENT_NOTICE.md](PATENT_NOTICE.md), [GOVERNANCE.md](GOVERNANCE.md) and [AGENTS.md](AGENTS.md) before using the evidence index. This navigation does not establish filing priority or modify permissions.
+
 ## RH source-access supplement - 18 December 2026
 
 [RH private-source reviewer supplement](papers/rh-private-source-review/README.md)
