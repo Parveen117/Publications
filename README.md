@@ -18,9 +18,9 @@ The programme proposes **recognition as a common mathematical ground**, not a co
 
 Imagine the ground/reference level moving uniformly for everyone. For coordinates in an ordered affine space represented by real heights, let the same constant \(c\) apply to every participant:
 
-$
+$$
 h_i'=h_i+c,\qquad h_i'-h_j'=h_i-h_j.
-$
+$$
 
 **Proof.** Subtracting gives \((h_i+c)-(h_j+c)=h_i-h_j\). Consequently \(h_i>h_j\) if and only if \(h_i'>h_j'\), and equality and every pairwise difference are preserved. A taller building remains taller; a shorter building remains shorter. The common reference shift creates no relative displacement and no redistribution. This is a standard exact translation-invariance identity, used here to explain the proposed foundational perspective, not a claim of mathematical novelty for the identity itself.
 
@@ -31,6 +31,17 @@ Applied as a conservative change of description, the intended framework preserve
 **No live cryptographic or financial system is modified by this research statement.** Publishing or studying the framework does not execute a blockchain transaction, reveal private keys, modify signatures, change consensus rules or grant access to anyone's funds. Existing wallets, currencies, ledgers, accounts, contracts and ownership records continue under their own applicable protocols and rules. No emergency asset movement or migration is proposed.
 
 There is a precise conditional non-interference argument: if a new reference is purely descriptive and the cryptographic implementation, encoded inputs, keys, randomness distribution, adversary capabilities and verification/consensus rules remain identical, then the underlying security experiment remains identical (couple both runs using the same randomness). Its output and adversarial success probability are therefore unchanged. This establishes **preservation under a non-operative reference change**, not a blanket proof of the security of every current algorithm, protocol or future implementation. New attack methods, cryptographic primitives or operational integrations must be evaluated separately under their own threat models, proofs, independent audits and deployment controls. A genuine vulnerability, if established, should be handled through responsible disclosure.
+
+**CRNI-1 — Cryptographic Reference Non-Interference.** For a fixed cryptographic experiment, a purely descriptive common reference shift \(R_c\) leaves the complete cryptographic state/transition/observation interface and admissible adversary class unchanged. For every adversary \(A\) and winning event \(W\),
+
+$$
+\Pr[G_c^A\in W]=\Pr[G_0^A\in W],
+\qquad \Delta_{\mathrm{security}}(A,c)=0.
+$$
+
+**Proof.** Couple the initial states, keys and random tapes, including the adversary's tape. Identical states and observations at round zero imply identical next adversarial actions and, by the unchanged transition and observation functions, identical subsequent states and observations. Induction gives identical complete transcripts and winning events, and therefore the same winning probability. Any previously proved security bound transfers unchanged within this model; this does not establish a new hardness assumption or universal security. The assumption includes any observable side channels and adversary capabilities.
+
+[SDK rc2 candidate: exact theorem, offline public-byte and declared-contract comparison, and negative controls](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/4383f8ea5251c2551c82e285dc90b8a4ceff8af5/sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift) · [Review PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). The candidate passed 13 SDK unit tests in both normal and optimized Python locally; the finite check is not a proof that an arbitrary implementation satisfies CRNI-1.
 
 The commitment of this research programme is continuity: a proposed deeper foundation should improve understanding and verification, not silently replace the existing world's rules. **The reference may change; the relations, ownership and security obligations must be preserved.**
 
