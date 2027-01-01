@@ -10,6 +10,30 @@ This repository is the canonical research collection behind the [Recognition Ker
 
 The programme proposes **recognition as a common mathematical ground**, not a collection of unrelated theories. Its central question is which distinctions, relations and invariants remain recognizable when information is represented in a different way. Mathematics provides formal descriptions; physics provides measurable descriptions of nature; classical and quantum computation provide different computational descriptions and realization methods. The research investigates whether and under what precise conditions these can be understood through recognition. Established theories retain their own validity; universal derivation or equivalence is not assumed.
 
+## Public assurance — a shared foundation, not a disruption
+
+**A new reference does not, by itself, move anyone's assets or break anyone's cryptography.** The Recognition Kernel programme investigates a proposed common mathematical foundation beneath existing representations. It is not a proposal to reset the economy, replace ownership, invalidate existing currencies, or alter cryptocurrency balances. The discovery or publication of a mathematical reference is not a transaction, a protocol upgrade, or an instruction to migrate funds.
+
+### 1. Common reference shift — preservation of relative position
+
+Imagine the ground/reference level moving uniformly for everyone. For coordinates in an ordered affine space represented by real heights, let the same constant \(c\) apply to every participant:
+
+$
+h_i'=h_i+c,\qquad h_i'-h_j'=h_i-h_j.
+$
+
+**Proof.** Subtracting gives \((h_i+c)-(h_j+c)=h_i-h_j\). Consequently \(h_i>h_j\) if and only if \(h_i'>h_j'\), and equality and every pairwise difference are preserved. A taller building remains taller; a shorter building remains shorter. The common reference shift creates no relative displacement and no redistribution. This is a standard exact translation-invariance identity, used here to explain the proposed foundational perspective, not a claim of mathematical novelty for the identity itself.
+
+Applied as a conservative change of description, the intended framework preserves the relations and rights already represented: a larger and a smaller company retain their ordering under the same order-preserving reference shift, and existing asset ownership and recorded balances remain untouched. Actual monetary balances are not to be translated, reissued or reassigned by this analogy. The identity preserves differences and ordering, not arbitrary absolute quantities, ratios, market prices or economic outcomes. Real-world values can change for independent reasons; the reference argument makes no prediction about them.
+
+### 2. Cryptography and digital assets — non-interference by design
+
+**No live cryptographic or financial system is modified by this research statement.** Publishing or studying the framework does not execute a blockchain transaction, reveal private keys, modify signatures, change consensus rules or grant access to anyone's funds. Existing wallets, currencies, ledgers, accounts, contracts and ownership records continue under their own applicable protocols and rules. No emergency asset movement or migration is proposed.
+
+There is a precise conditional non-interference argument: if a new reference is purely descriptive and the cryptographic implementation, encoded inputs, keys, randomness distribution, adversary capabilities and verification/consensus rules remain identical, then the underlying security experiment remains identical (couple both runs using the same randomness). Its output and adversarial success probability are therefore unchanged. This establishes **preservation under a non-operative reference change**, not a blanket proof of the security of every current algorithm, protocol or future implementation. New attack methods, cryptographic primitives or operational integrations must be evaluated separately under their own threat models, proofs, independent audits and deployment controls. A genuine vulnerability, if established, should be handled through responsible disclosure.
+
+The commitment of this research programme is continuity: a proposed deeper foundation should improve understanding and verification, not silently replace the existing world's rules. **The reference may change; the relations, ownership and security obligations must be preserved.**
+
 ## One research programme, two repositories
 
 ![Recognition Kernel ecosystem: Publications supplies mathematical foundations to the central URE, surrounded by digital, formal, physical and operational routes. Solid lines are documented public research; dashed lines are prepared or prospective interfaces.](recognition-ecosystem.svg)
