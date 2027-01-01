@@ -1,0 +1,31 @@
+name: REP-1 exact compositional representations
+
+on:
+  pull_request:
+    paths:
+      - 'papers/native-recognition-representations/**'
+      - '.github/workflows/rep1-compositional-representations.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'papers/native-recognition-representations/**'
+      - '.github/workflows/rep1-compositional-representations.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rep1-exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Verify frozen exact certificate
+        run: |
+          python -B papers/native-recognition-representations/rep1_verify.py
+          python -OB papers/native-recognition-representations/rep1_verify.py
+          git diff --exit-code -- papers/native-recognition-representations
