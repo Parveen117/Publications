@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1010" viewBox="0 0 1440 1010" role="img" aria-labelledby="title description">
+<title id="title">Recognition Kernel — one mathematical foundation, many representations</title>
+<desc id="description">Publications supplies the mathematical foundations to the Recognition Kernel Framework's Unified Recognition Engine. The engine is shown as a central hub with foundation, representation and cognition responsibilities. Twelve surrounding research routes include AI, language, quantum, classical, physics, ledgers, cryptography, data networks, IoT, energy, environment, water, agriculture, biotechnology, materials, robotics and instruments. Solid spokes mean documented public research routes; dashed spokes mean prepared or prospective interfaces, not deployed integration. A scoped checked response or unresolved evidence is the output.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0a1529"/><stop offset="1" stop-color="#08101d"/></linearGradient>
+  <radialGradient id="hub"><stop stop-color="#17414a"/><stop offset=".72" stop-color="#122f41"/><stop offset="1" stop-color="#142339"/></radialGradient>
+  <linearGradient id="top" x1="0" x2="1"><stop stop-color="#20354a"/><stop offset="1" stop-color="#17283a"/></linearGradient>
+  <linearGradient id="card" x1="0" x2="1"><stop stop-color="#142638"/><stop offset="1" stop-color="#102032"/></linearGradient>
+  <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#80f2dc"/><stop offset=".55" stop-color="#529fc5"/><stop offset="1" stop-color="#8ab6ff"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1438" height="1008" rx="26" fill="url(#bg)" stroke="#294358" stroke-width="2"/>
+<circle cx="720" cy="535" r="246" fill="none" stroke="#44627c" stroke-width="1" opacity=".23" stroke-dasharray="2 9"/>
+<circle cx="720" cy="535" r="263" fill="none" stroke="#44627c" stroke-width="1" opacity=".23" stroke-dasharray="2 9"/>
+<path d="M442 535H998M720 270V800" fill="none" stroke="#42637a" stroke-width="1" stroke-linecap="round" opacity="0.24" stroke-dasharray="3 10"/>
+<text x="720" y="57" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#65e4d2" text-anchor="middle" letter-spacing="2.8">ONE MATHEMATICAL FOUNDATION</text>
+<text x="720" y="116" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#e9f3ff" text-anchor="middle">Many representations. One recognition kernel.</text>
+<text x="720" y="146" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#a7bed3" text-anchor="middle">A source-linked research and engineering ecosystem</text>
+<rect x="465" y="171" width="510" height="105" rx="20" fill="url(#top)" stroke="#6097ac" stroke-width="2"/>
+<text x="720" y="203" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#65e4d2" text-anchor="middle" letter-spacing="2">PUBLICATIONS</text>
+<text x="720" y="233" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="middle">Śūnya · cuts · Λ-carrier · EMK / UGD</text>
+<text x="720" y="258" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a7bed3" text-anchor="middle">Recognition calculus · proofs · evidence</text>
+<path d="M720 276V324" fill="none" stroke="#65e4d2" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="720" cy="324" r="5" fill="#65e4d2"/>
+<text x="60" y="270" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#65e4d2" text-anchor="start" letter-spacing="1.4">FORMAL &amp; DIGITAL ROUTES</text>
+<text x="1380" y="270" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#65e4d2" text-anchor="end" letter-spacing="1.4">PHYSICAL &amp; OPERATIONAL ROUTES</text>
+<path d="M420 324 C480 324, 561.0 366.5, 593.0 366.5" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="593.02" cy="366.49" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="288" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="295" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="318" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">AI &amp; language</text>
+<text x="81" y="343" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Evidence · grammar · symbols</text>
+<path d="M420 407 C480 407, 505.3 429.5, 537.3 429.5" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="537.27" cy="429.5" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="371" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="378" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="401" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Quantum &amp; classical</text>
+<text x="81" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">States · operators · readouts</text>
+<path d="M420 490 C480 490, 480.2 498.4, 512.2 498.4" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="512.21" cy="498.36" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="454" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="461" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="484" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Physics &amp; mathematics</text>
+<text x="81" y="509" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Geometry · invariants · proofs</text>
+<path d="M420 573 C480 573, 480.2 571.6, 512.2 571.6" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="512.21" cy="571.64" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="537" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="544" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="567" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">IEL &amp; Equilibria</text>
+<text x="81" y="592" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">History · receipts · accounting</text>
+<path d="M420 656 C480 656, 505.3 640.5, 537.3 640.5" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="537.27" cy="640.5" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="620" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="627" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="650" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Cryptography &amp; SETU</text>
+<text x="81" y="675" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Commitments · transport</text>
+<path d="M420 739 C480 739, 561.0 703.5, 593.0 703.5" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="593.02" cy="703.51" r="4.5" fill="#5dc8c0"/>
+<rect x="60" y="703" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="61" y="710" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="81" y="733" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Supply chain &amp; finance</text>
+<text x="81" y="758" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Flows · ordered records</text>
+<path d="M1020 324 C960 324, 879.0 366.5, 847.0 366.5" fill="none" stroke="#ffc879" stroke-width="2.5" stroke-linecap="round" opacity="0.88" stroke-dasharray="6 7"/>
+<circle cx="846.98" cy="366.49" r="4.5" fill="#ffc879"/>
+<rect x="1020" y="288" width="360" height="72" rx="13" fill="url(#card)" stroke="#836541" stroke-width="1.5"/>
+<rect x="1021" y="295" width="4" height="58" rx="2" fill="#ffc879"/>
+<text x="1041" y="318" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">IoT &amp; edge</text>
+<text x="1041" y="343" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Sensor streams · local recognition</text>
+<path d="M1020 407 C960 407, 934.7 429.5, 902.7 429.5" fill="none" stroke="#5dc8c0" stroke-width="2.5" stroke-linecap="round" opacity="0.88"/>
+<circle cx="902.73" cy="429.5" r="4.5" fill="#5dc8c0"/>
+<rect x="1020" y="371" width="360" height="72" rx="13" fill="url(#card)" stroke="#31566a" stroke-width="1.5"/>
+<rect x="1021" y="378" width="4" height="58" rx="2" fill="#5dc8c0"/>
+<text x="1041" y="401" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Energy &amp; environment</text>
+<text x="1041" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Power · climate · time series</text>
+<path d="M1020 490 C960 490, 959.8 498.4, 927.8 498.4" fill="none" stroke="#ffc879" stroke-width="2.5" stroke-linecap="round" opacity="0.88" stroke-dasharray="6 7"/>
+<circle cx="927.79" cy="498.36" r="4.5" fill="#ffc879"/>
+<rect x="1020" y="454" width="360" height="72" rx="13" fill="url(#card)" stroke="#836541" stroke-width="1.5"/>
+<rect x="1021" y="461" width="4" height="58" rx="2" fill="#ffc879"/>
+<text x="1041" y="484" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Water &amp; agriculture</text>
+<text x="1041" y="509" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Metered flow · observations</text>
+<path d="M1020 573 C960 573, 959.8 571.6, 927.8 571.6" fill="none" stroke="#ffc879" stroke-width="2.5" stroke-linecap="round" opacity="0.88" stroke-dasharray="6 7"/>
+<circle cx="927.79" cy="571.64" r="4.5" fill="#ffc879"/>
+<rect x="1020" y="537" width="360" height="72" rx="13" fill="url(#card)" stroke="#836541" stroke-width="1.5"/>
+<rect x="1021" y="544" width="4" height="58" rx="2" fill="#ffc879"/>
+<text x="1041" y="567" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Biotech &amp; materials</text>
+<text x="1041" y="592" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Assays · measured response</text>
+<path d="M1020 656 C960 656, 934.7 640.5, 902.7 640.5" fill="none" stroke="#ffc879" stroke-width="2.5" stroke-linecap="round" opacity="0.88" stroke-dasharray="6 7"/>
+<circle cx="902.73" cy="640.5" r="4.5" fill="#ffc879"/>
+<rect x="1020" y="620" width="360" height="72" rx="13" fill="url(#card)" stroke="#836541" stroke-width="1.5"/>
+<rect x="1021" y="627" width="4" height="58" rx="2" fill="#ffc879"/>
+<text x="1041" y="650" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Robotics &amp; instruments</text>
+<text x="1041" y="675" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Offsets · calibration</text>
+<path d="M1020 739 C960 739, 879.0 703.5, 847.0 703.5" fill="none" stroke="#ffc879" stroke-width="2.5" stroke-linecap="round" opacity="0.88" stroke-dasharray="6 7"/>
+<circle cx="846.98" cy="703.51" r="4.5" fill="#ffc879"/>
+<rect x="1020" y="703" width="360" height="72" rx="13" fill="url(#card)" stroke="#836541" stroke-width="1.5"/>
+<rect x="1021" y="710" width="4" height="58" rx="2" fill="#ffc879"/>
+<text x="1041" y="733" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e9f3ff" text-anchor="start">Assurance interfaces</text>
+<text x="1041" y="758" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="start">Consistency · evidence obligations</text>
+<circle cx="720" cy="535" r="208" fill="#102237" stroke="#2a6276" stroke-width="2"/>
+<circle cx="720" cy="535" r="193" fill="url(#hub)" stroke="url(#ring)" stroke-width="3"/>
+<circle cx="720" cy="535" r="181" fill="none" stroke="#487a8d" stroke-width="1"/>
+<text x="720" y="428" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#65e4d2" text-anchor="middle" letter-spacing="0.4">RECOGNITION KERNEL FRAMEWORK</text>
+<text x="720" y="478" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#e9f3ff" text-anchor="middle">Recognition</text>
+<text x="720" y="530" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#e9f3ff" text-anchor="middle">Kernel</text>
+<text x="720" y="563" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#65e4d2" text-anchor="middle">Unified Recognition Engine</text>
+<path d="M614 585 H826" fill="none" stroke="#6e9baa" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+<text x="720" y="615" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#e9f3ff" text-anchor="middle">Foundation · Representation</text>
+<text x="720" y="642" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#e9f3ff" text-anchor="middle">Cognition</text>
+<text x="720" y="673" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a7bed3" text-anchor="middle">Typed views · retained memory</text>
+<path d="M720 744V790" fill="none" stroke="#65e4d2" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="720" cy="790" r="5" fill="#65e4d2"/>
+<rect x="444" y="790" width="552" height="83" rx="18" fill="url(#top)" stroke="#6097ac" stroke-width="2"/>
+<text x="720" y="825" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#e9f3ff" text-anchor="middle">Checked response  /  HOLD</text>
+<text x="720" y="853" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a7bed3" text-anchor="middle">Task readout or explicit missing-evidence obligation</text>
+<path d="M91 921H143" fill="none" stroke="#65e4d2" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="158" y="929" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#e9f3ff" text-anchor="start">Documented public research route</text>
+<path d="M757 921H809" fill="none" stroke="#ffc879" stroke-width="3" stroke-linecap="round" opacity="1" stroke-dasharray="6 7"/>
+<text x="824" y="929" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#e9f3ff" text-anchor="start">Prepared or prospective interface</text>
+<text x="720" y="973" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#a7bed3" text-anchor="middle">Connections indicate research scope, not completed integration or field validation.</text>
+</svg>

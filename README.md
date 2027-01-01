@@ -12,16 +12,9 @@ The programme proposes **recognition as a common mathematical ground**, not a co
 
 ## One research programme, two repositories
 
-```mermaid
-flowchart TB
-    R["Recognition<br/>Proposed common mathematical foundation"]
-    R --> M["Mathematics<br/>Formal structures and invariants"]
-    R --> P["Physics<br/>Observations, geometry and laws"]
-    R --> C["Conventional computation<br/>States, algorithms and outputs"]
-    R --> Q["Quantum computation<br/>States, operators and readouts"]
-    R --> T["Recognition Kernel Engine<br/>Technology and applications"]
-    T --> V["Engineering validation<br/>Verified tasks and matched benchmarks"]
-```
+![Recognition Kernel ecosystem: Publications supplies mathematical foundations to the central URE, surrounded by digital, formal, physical and operational routes. Solid lines are documented public research; dashed lines are prepared or prospective interfaces.](recognition-ecosystem.svg)
+
+*Shared research map: solid spokes denote documented public research routes; dashed spokes denote prepared or prospective interfaces, not deployed or completed integration.*
 
 The branches represent research directions and proposed correspondences, not completed derivations of all disciplines. Specific results state the carrier, assumptions, evidence and limitations under which a relation is proved. The engine is the technological realization of selected results, not itself a proof of the full foundational programme.
 
