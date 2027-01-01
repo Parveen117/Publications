@@ -26,6 +26,22 @@ $$
 
 Applied as a conservative change of description, the intended framework preserves the relations and rights already represented: a larger and a smaller company retain their ordering under the same order-preserving reference shift, and existing asset ownership and recorded balances remain untouched. Actual monetary balances are not to be translated, reissued or reassigned by this analogy. The identity preserves differences and ordering, not arbitrary absolute quantities, ratios, market prices or economic outcomes. Real-world values can change for independent reasons; the reference argument makes no prediction about them.
 
+### Universal Reference Neutrality (URNP-1)
+
+**A common reference is for everyone.** In a declared common affine scalar coordinate, a reference change creates no differential displacement or special mathematical advantage for a company, nation, currency or participant.
+
+$$
+(\exists c\;\forall i:\ y_i=x_i+c)
+\quad\Longleftrightarrow\quad
+(\forall i,j:\ y_i-y_j=x_i-x_j).
+$$
+
+**Proof.** A uniform shift cancels in every difference. Conversely, fix any participant \(a\). Equality of the pairwise differences \(y_i-y_a=x_i-x_a\) implies \(y_i-x_i=y_a-x_a\) for every \(i\). Thus one common shift exists; all relative displacements are zero, and equality and ordering are preserved. The choice of anchor is immaterial. This theorem concerns the declared scalar affine model, not an arbitrary topology change, and it does not assert equal technological capabilities, access, real-world performance or investment outcomes.
+
+**Neutrality declaration.** Monty presents this foundational research in an individual capacity, not as a representative of India or any other nation, government or financial market. The framework is not intended to privilege a corporation, national economy or currency. A mathematical reference shift is no reason to transfer funds, redistribute assets, change investments or abandon established technologies. Practical advantages must be separately evidenced.
+
+[URNP-1 exact SDK check and negative controls](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/77921991b0734693791643a313713d8fe511d8d8/sdk/README.md#urnp-1--universal-reference-neutrality) · [SDK candidate PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). All 16 SDK tests passed locally in both normal and optimized Python. The wheel was built and installed offline; the candidate is under review.
+
 ### 2. Cryptography and digital assets — non-interference by design
 
 **No live cryptographic or financial system is modified by this research statement.** Publishing or studying the framework does not execute a blockchain transaction, reveal private keys, modify signatures, change consensus rules or grant access to anyone's funds. Existing wallets, currencies, ledgers, accounts, contracts and ownership records continue under their own applicable protocols and rules. No emergency asset movement or migration is proposed.
