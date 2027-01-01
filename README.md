@@ -12,6 +12,18 @@ The programme proposes **recognition as a common mathematical ground**, not a co
 
 ## Public assurance — a shared foundation, not a disruption
 
+**Mathematical verification status — proved under the stated models.** These are exact written mathematical results, not merely expressions of intent: URNP-1 proves common-reference neutrality; CRNI-1 proves preservation of an unchanged cryptographic security experiment; the state-projection identity below proves non-interference with an unchanged ledger. The assumptions and independent verification route are explicit. They are not unconditional claims about all cryptographic algorithms, markets, or implementations.
+
+**Ledger and ownership projection (LNI-1).** Model a reference-only update on a state with a ledger \(L\) and descriptive reference \(r\) as \(F_c(L,r)=(L,r+c)\). Let \(\pi_L(L,r)=L\). Then
+
+$$
+\pi_L\circ F_c=\pi_L,\qquad
+B_i(\pi_L(F_c(L,r)))=B_i(L),\qquad
+O_i(\pi_L(F_c(L,r)))=O_i(L),
+$$
+
+where \(B_i\) and \(O_i\) are a participant's recorded balance and ownership as functions of that ledger. **Proof:** substitution gives \(\pi_L(F_c(L,r))=\pi_L(L,r+c)=L\); applying the same balance and ownership functions to identical ledger state gives identical results. A purely descriptive reference shift therefore neither transfers funds nor redistributes recorded ownership. This is a mathematically verifiable non-operative update identity, not a prediction about investor behaviour, market prices, or subsequent independent transactions. The reference update must actually leave the ledger untouched.
+
 **A new reference does not, by itself, move anyone's assets or break anyone's cryptography.** The Recognition Kernel programme investigates a proposed common mathematical foundation beneath existing representations. It is not a proposal to reset the economy, replace ownership, invalidate existing currencies, or alter cryptocurrency balances. The discovery or publication of a mathematical reference is not a transaction, a protocol upgrade, or an instruction to migrate funds.
 
 ### 1. Common reference shift — preservation of relative position
