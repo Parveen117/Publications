@@ -1,5 +1,51 @@
 # Publications
 
+**The mathematical foundations of recognition and its representations**
+
+*Author: Monty*
+
+This repository is the canonical research collection behind the [Recognition Kernel Framework and its engine](https://github.com/Monty-Dabas/Recognition-Kernel-Framework). It brings together a connected series of mathematical works: historical foundations, subsequent corrections and refinements, current theorem development, exact certificates, and ongoing research questions.
+
+The programme proposes **recognition as a common mathematical ground**, not a collection of unrelated theories. Its central question is which distinctions, relations and invariants remain recognizable when information is represented in a different way. Mathematics provides formal descriptions; physics provides measurable descriptions of nature; classical and quantum computation provide different computational descriptions and realization methods. The research investigates whether and under what precise conditions these can be understood through recognition. Established theories retain their own validity; universal derivation or equivalence is not assumed.
+
+## One research programme, two repositories
+
+```mermaid
+flowchart TB
+    R["Recognition<br/>Proposed common mathematical foundation"]
+    R --> M["Mathematics<br/>Formal structures and invariants"]
+    R --> P["Physics<br/>Observations, geometry and laws"]
+    R --> C["Conventional computation<br/>States, algorithms and outputs"]
+    R --> Q["Quantum computation<br/>States, operators and readouts"]
+    R --> T["Recognition Kernel Engine<br/>Technology and applications"]
+    T --> V["Engineering validation<br/>Verified tasks and matched benchmarks"]
+```
+
+The branches represent research directions and proposed correspondences, not completed derivations of all disciplines. Specific results state the carrier, assumptions, evidence and limitations under which a relation is proved. The engine is the technological realization of selected results, not itself a proof of the full foundational programme.
+
+| Repository | Purpose |
+| --- | --- |
+| **Publications (this repository)** | Mathematical foundations, theorem statements, proofs, original and corrected papers, derivation series, certificates and research frontiers. |
+| [**Recognition Kernel Framework**](https://github.com/Monty-Dabas/Recognition-Kernel-Framework) | Recognition Kernel Engine, representation interfaces, learning, application prototypes, source-linked engineering benchmarks and independent validation. |
+
+## A reading guide through the mathematical work
+
+| Stage | Where to start |
+| --- | --- |
+| **Historical foundations** | [Collected theorem volume](book/recognition-kernel-collected-volume/README.md) — read with its [correction and supersession record](papers/corrections-2026-09-25/README.md). |
+| **Recognition and measurement** | [Physics from Cuts](papers/uncut-cut-measurement/README.md) and [Layered Śūnya](papers/layered-shunya/README.md) — cut, observation, complementary information and lawful continuation. |
+| **Representation and memory** | [REP-0 / REP-1 representation series](papers/native-recognition-representations/REP1_COMPOSITION.md), [Circular Recognition Dynamics (CRD-1–8)](papers/emk-recognition-geometry/CIRCULAR_RECOGNITION_DYNAMICS.md) and [Intrinsic Rank Preservation](papers/emk-recognition-geometry/INTRINSIC_RANK_PRESERVATION.md). |
+| **Mathematics for technology** | [Recognition Energy Economy](papers/recognition-energy-economy/THEOREM.md), [engine mathematics-to-technology atlas](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/applications/recognition_unified/THEOREM_TECHNOLOGY_ATLAS.md) and [technological architecture](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/TECHNOLOGICAL_ARCHITECTURE.md). |
+| **Recent and open research** | [Current RH research route](papers/layered-shunya/prime-gamma-flux/RH_RESEARCH_ROUTE.json), [Quantum Gravity direction](QUANTUM_GRAVITY_DIRECTION.md), the [detailed research index below](#detailed-research-index), and [development branches and pull requests](https://github.com/Monty-Dabas/Publications/pulls). |
+
+**How to evaluate this work:** begin with the relevant source paper and its claim boundary; follow the exact proof and versioned certificate, then the engineering implementation where one exists. Historical editions document the development of the ideas; newer corrections supersede identified earlier claims. Distinguish merged source from draft branches, mathematical proof from finite computational replay, and simulated or historical-data results from independent laboratory or field validation. The Riemann Hypothesis, the four-dimensional Yang–Mills mass gap and the general quantum-gravity programme remain open; their partial results are not claims of complete resolution.
+
+For the practical question *what does recognition do?*, start with the [engine and application overview](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/README.md). For the scientific question *why do the recognition operations work?*, start with the linked mathematics here.
+
+## Detailed research index
+
+The following existing research index is retained in full, including prior dates, source references, claim boundaries and archive instructions. It is a chronological research record, not a single simultaneous release. The [original pre-overview revision](https://github.com/Monty-Dabas/Publications/blob/d24e58540f3b3c6ac44244ce53c63d264ee8379b/README.md) is also available.
+
 **30 December archival release — [Zenodo 10.5281/zenodo.25800958](https://doi.org/10.5281/zenodo.25800958).** Exact Publications source at `e30422782d9d5b534eed22089a1baec113a7509c`, plus separately pinned changed-file evidence from 13 public PRs across six repositories. Earlier archive files are retained; draft RH developments remain distinguished from merged source and RH remains open.
 
 <!-- latest-research-navigation:start -->
