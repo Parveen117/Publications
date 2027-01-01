@@ -1,0 +1,71 @@
+{
+  "emk": {
+    "full_rank": 2,
+    "gate_depth": 2,
+    "hidden_rank": 1,
+    "word_checks": 63
+  },
+  "feedback": {
+    "cases": 160,
+    "nonlinear_port_steps": 6,
+    "rank_controls": 160,
+    "raw_cross_witness_rank": [
+      1,
+      2
+    ],
+    "subspace_controls": 320
+  },
+  "hierarchy": {
+    "hidden_initial_preparation_rank": [
+      1,
+      2
+    ],
+    "nested_dimensions": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "word_equivalence_checks": 252
+  },
+  "schema": "REP-1",
+  "scope": "integer/rational finite algebra; no arithmetic source replay",
+  "sharp_late_returns": [
+    {
+      "first_nonzero_word_length": 2,
+      "hidden_dim": 1,
+      "rank": 2,
+      "word_checks": 4
+    },
+    {
+      "first_nonzero_word_length": 3,
+      "hidden_dim": 2,
+      "rank": 3,
+      "word_checks": 5
+    },
+    {
+      "first_nonzero_word_length": 4,
+      "hidden_dim": 3,
+      "rank": 4,
+      "word_checks": 6
+    },
+    {
+      "first_nonzero_word_length": 5,
+      "hidden_dim": 4,
+      "rank": 5,
+      "word_checks": 7
+    },
+    {
+      "first_nonzero_word_length": 6,
+      "hidden_dim": 5,
+      "rank": 6,
+      "word_checks": 8
+    }
+  ],
+  "word_memory": {
+    "cases": 352,
+    "gate_checks": 352,
+    "rank_checks": 352,
+    "word_checks": 13984
+  }
+}

@@ -10,6 +10,16 @@ history and every declared readout?**
 - [Source lineage and claim boundary](SOURCE_MAP.md)
 - [Common mathematical foundation](../../MATHEMATICAL_FOUNDATION.md)
 
+## REP-1 continuation (compositional representations)
+
+The proposed REP-1 extension preserves REP-0 and develops its prepared ordered-history semantics into exact hierarchical quotients, port-complete substitution, return-memory compression, interface rank and the inherited Λ-tower obstruction to fixed finite exact scalar recognition.
+
+- [REP-1 definitions and proofs](REP1_COMPOSITION.md)
+- [Pinned source audit and overlap review](REP1_SOURCE_MAP.md)
+- [Exact Python verifier](rep1_verify.py) and [frozen certificate](REP1_CERTIFICATE.json)
+
+This is a proof-first admission layer for URRL, not a replacement application adapter or a demonstrated runtime speedup.
+
 ## Result
 
 For a finite prepared representation, the smallest carrier that reproduces
