@@ -1,11 +1,17 @@
 cff-version: 1.2.0
-message: Cite the specific paper and exact archived release DOI or commit used. See
-  PUBLIC_RESEARCH_INDEX.md and RESEARCH_PROVENANCE.md for version-level evidence.
+message: Cite the specific paper and exact commit or archived version used. The
+  December 30 public collection is a source snapshot, not the latest live checkout.
+  See RESEARCH_PROVENANCE.md for archive boundaries and rights notices.
 title: Recognition Kernel Research Publications and Reproducibility Collection
 type: software
 authors:
 - family-names: Dabas
   given-names: Monty
   orcid: https://orcid.org/0009-0005-6948-209X
-repository-code: https://github.com/Parveen117/Publications
-url: https://github.com/Parveen117/Publications
+repository-code: https://github.com/Monty-Dabas/Publications
+url: https://github.com/Monty-Dabas/Publications
+repository-artifact: https://doi.org/10.5281/zenodo.25800958
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25800958
+  description: December 30, 2026 cross-repository public research collection containing a pinned Publications main snapshot, not later commits.
