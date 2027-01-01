@@ -48,6 +48,8 @@ For the practical question *what does recognition do?*, start with the [engine a
 
 The following existing research index is retained in full, including prior dates, source references, claim boundaries and archive instructions. It is a chronological research record, not a single simultaneous release. The [original pre-overview revision](https://github.com/Monty-Dabas/Publications/blob/d24e58540f3b3c6ac44244ce53c63d264ee8379b/README.md) is also available.
 
+**1 January 2027 archival release — [Zenodo 10.5281/zenodo.25860692](https://doi.org/10.5281/zenodo.25860692).** Version 2027.01.01 preserves the previous eleven collection files and adds the exact main source snapshot `022b20c4f64cc575f82795c4c659a145411af080` (4,183 files, 11/11 observed push workflows successful). Archive checksums, exact scope and the repository-specific rights policy are recorded in [provenance](RESEARCH_PROVENANCE.md). The corresponding engine archive with separate draft-branch evidence is [10.5281/zenodo.25860763](https://doi.org/10.5281/zenodo.25860763). Later commits are not automatically included.
+
 **30 December archival release — [Zenodo 10.5281/zenodo.25800958](https://doi.org/10.5281/zenodo.25800958).** Exact Publications source at `e30422782d9d5b534eed22089a1baec113a7509c`, plus separately pinned changed-file evidence from 13 public PRs across six repositories. Earlier archive files are retained; draft RH developments remain distinguished from merged source and RH remains open.
 
 <!-- latest-research-navigation:start -->
