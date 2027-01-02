@@ -2425,3 +2425,8 @@ retained in the same source-bound certificate.
 Spacetime and the quantum/classical correspondence are explicit derivation
 targets. See the manuscript, claim ledger and reproducible certificate in the
 programme folder; the finite checks do not establish a complete physical theory.
+
+
+## SCS-10 — computation-independent authorization safety (separate reference SDK)
+
+[Written finite-model theorem, code-to-model refinement and complete assumptions](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/a02ce2868fe0b319c833569649f3e106fe3b68c7/sdk/SOVEREIGN_SAFETY.md) · [author verification and adverse controls](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/a02ce2868fe0b319c833569649f3e106fe3b68c7/sdk/SOVEREIGN_SAFETY_VERIFICATION.json) · [central SDK PR #82](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/82). Under the independently protected local authorization and journal, complete effect mediation and atomic-append contracts, every admitted reference ledger effect preserves the declared invariant against arbitrary quantum-generated public byte inputs, irrespective of cryptographic hardness. This is a scoped integrity/authorization result, not an unconditional claim of message secrecy or unbreakable encryption. In particular no SETU handshake, ratchet, signatures, wallet, live assets or physical devices are changed or qualified by this result. A future operational SETU integration would need its own implementation refinement and complete mediation proof. Independently reproduce the central SDK using the pinned checkout and `python3.12 -B -m recognition_sdk.sovereign_safety --verify`. Independent proof review and physical qualification are not represented as completed.
